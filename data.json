@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T20:00:44Z",
+  "updated": "2026-11-28T22:00:55Z",
   "venue": {
     "name": "Whiskey Girl",
     "address": "702 Fifth Ave (at G St), Gaslamp Quarter, San Diego, CA 92101",
@@ -1361,20 +1361,6 @@
   "news": [
     {
       "date": "2026-11-28",
-      "source": "Liverpool Echo",
-      "title": "Liverpool line-up vs Everton: Agreement reached as Trey Nyoni and Rio Ngumoha decisions made",
-      "summary": "Liverpool take on Everton at Hill Dickinson Stadium on Sunday afternoon in a midday kick-off",
-      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-line-up-vs-everton-34977396"
-    },
-    {
-      "date": "2026-11-28",
-      "source": "Liverpool Echo",
-      "title": "Everton line-up vs Liverpool: Jack Grealish decision reached amid James Tarkowski disagreement",
-      "summary": "Our Everton writers select their line-ups for the Merseyside derby against Liverpool at Hill Dickinson Stadium on Sunday, with the camp split on how to replace suspended captain…",
-      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/everton-xi-vs-liverpool-jack-34979098"
-    },
-    {
-      "date": "2026-11-28",
       "source": "BBC Sport",
       "title": "Gerrard on Anfield hat-trick against Everton after years of stick",
       "summary": "Gerrard on Anfield hat-trick against Everton after years of stick",
@@ -1382,6 +1368,24 @@
       "img": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/0113/live/8393ab40-eb50-11f1-a094-5fdc692f3e33.jpg",
       "big": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/0113/live/8393ab40-eb50-11f1-a094-5fdc692f3e33.jpg",
       "tall": true
+    },
+    {
+      "date": "2026-11-28",
+      "source": "Liverpool Echo",
+      "title": "Andoni Iraola looks for Liverpool statement at Everton after rare Jurgen Klopp-style move",
+      "summary": "The ECHO's Liverpool FC correspondent Paul Gorst previews Sunday's 249th Merseyside derby against Everton",
+      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/andoni-iraola-looks-liverpool-statement-34980321",
+      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article34958604.ece/ALTERNATES/s615/0_GettyImages-2305898193.jpg",
+      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article34958604.ece/ALTERNATES/s1200/0_GettyImages-2305898193.jpg"
+    },
+    {
+      "date": "2026-11-28",
+      "source": "Liverpool Echo",
+      "title": "6 Liverpool players could miss Merseyside derby as Everton star's absence confirmed",
+      "summary": "Andoni Iraola has six injury doubts including Victor Munoz and Cody Gakpo, while David Moyes has one confirmed absentee for Sunday's Merseyside derby at Hill Dickinson Stadium",
+      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-everton-injury-news-merseyside-34980591",
+      "img": "https://i2-prod.liverpoolecho.co.uk/sport/football/football-news/article34980590.ece/ALTERNATES/s615/0_Everton-v-Liverpool-Premier-League-202627.jpg",
+      "big": "https://i2-prod.liverpoolecho.co.uk/sport/football/football-news/article34980590.ece/ALTERNATES/s1200/0_Everton-v-Liverpool-Premier-League-202627.jpg"
     },
     {
       "date": "2026-11-28",
