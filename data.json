@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T15:30:51Z",
+  "updated": "2026-11-28T17:30:48Z",
   "venue": {
     "name": "Whiskey Girl",
     "address": "702 Fifth Ave (at G St), Gaslamp Quarter, San Diego, CA 92101",
@@ -395,7 +395,7 @@
         "w": 5,
         "d": 5,
         "l": 2,
-        "gf": 21,
+        "gf": 24,
         "ga": 11,
         "pts": 20
       },
@@ -403,12 +403,12 @@
         "pos": 6,
         "team": "Leeds United",
         "p": 12,
-        "w": 4,
-        "d": 6,
+        "w": 5,
+        "d": 5,
         "l": 2,
-        "gf": 14,
+        "gf": 17,
         "ga": 9,
-        "pts": 18
+        "pts": 20
       },
       {
         "pos": 7,
@@ -489,17 +489,6 @@
       },
       {
         "pos": 14,
-        "team": "Coventry City",
-        "p": 12,
-        "w": 4,
-        "d": 1,
-        "l": 7,
-        "gf": 13,
-        "ga": 21,
-        "pts": 13
-      },
-      {
-        "pos": 15,
         "team": "Nottingham Forest",
         "p": 12,
         "w": 3,
@@ -507,6 +496,17 @@
         "l": 6,
         "gf": 12,
         "ga": 17,
+        "pts": 12
+      },
+      {
+        "pos": 15,
+        "team": "Coventry City",
+        "p": 12,
+        "w": 4,
+        "d": 0,
+        "l": 8,
+        "gf": 13,
+        "ga": 24,
         "pts": 12
       },
       {
@@ -550,7 +550,7 @@
         "d": 5,
         "l": 6,
         "gf": 14,
-        "ga": 24,
+        "ga": 27,
         "pts": 8
       },
       {
@@ -970,17 +970,6 @@
       "venueClosed": false,
       "watchAt": "whiskeygirl",
       "usLocked": false,
-      "ground": {
-        "name": "Anfield",
-        "city": "Liverpool",
-        "country": "England"
-      },
-      "oppKit": {
-        "id": "357",
-        "color": "ffffff",
-        "alt": "ffcd00",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png"
-      },
       "h2h": [
         {
           "date": "2026-08-02",
@@ -1017,7 +1006,18 @@
           "r": "L",
           "comp": "Premier League"
         }
-      ]
+      ],
+      "ground": {
+        "name": "Anfield",
+        "city": "Liverpool",
+        "country": "England"
+      },
+      "oppKit": {
+        "id": "357",
+        "color": "ffffff",
+        "alt": "ffcd00",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png"
+      }
     },
     {
       "opp": "AFC Bournemouth",
@@ -1361,19 +1361,31 @@
   "news": [
     {
       "date": "2026-11-28",
+      "source": "BBC Sport",
+      "title": "Gerrard on Anfield hat-trick against Everton after years of stick",
+      "summary": "Gerrard on Anfield hat-trick against Everton after years of stick",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cw24erzj74p6o",
+      "img": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/0113/live/8393ab40-eb50-11f1-a094-5fdc692f3e33.jpg",
+      "big": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/0113/live/8393ab40-eb50-11f1-a094-5fdc692f3e33.jpg",
+      "tall": true
+    },
+    {
+      "date": "2026-11-28",
+      "source": "Liverpool Echo",
+      "title": "Andoni Iraola looks for Liverpool statement at Everton after rare Jurgen Klopp-style move",
+      "summary": "The ECHO's Liverpool FC correspondent Paul Gorst previews Sunday's 249th Merseyside derby against Everton",
+      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/andoni-iraola-looks-liverpool-statement-34980321",
+      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article34958604.ece/ALTERNATES/s615/0_GettyImages-2305898193.jpg",
+      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article34958604.ece/ALTERNATES/s1200/0_GettyImages-2305898193.jpg"
+    },
+    {
+      "date": "2026-11-28",
       "source": "Liverpool Echo",
       "title": "6 Liverpool players could miss Merseyside derby as Everton star's absence confirmed",
       "summary": "Andoni Iraola has six injury doubts including Victor Munoz and Cody Gakpo, while David Moyes has one confirmed absentee for Sunday's Merseyside derby at Hill Dickinson Stadium",
       "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-everton-injury-news-merseyside-34980591",
       "img": "https://i2-prod.liverpoolecho.co.uk/sport/football/football-news/article34980590.ece/ALTERNATES/s615/0_Everton-v-Liverpool-Premier-League-202627.jpg",
       "big": "https://i2-prod.liverpoolecho.co.uk/sport/football/football-news/article34980590.ece/ALTERNATES/s1200/0_Everton-v-Liverpool-Premier-League-202627.jpg"
-    },
-    {
-      "date": "2026-11-28",
-      "source": "Liverpool Echo",
-      "title": "Steven Gerrard says two men key to Florian Wirtz change at Liverpool - 'It's been a combination'",
-      "summary": "Liverpool legend Steven Gerrard gives his verdict on Florian Wirtz' recent improvement at Anfield",
-      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/steven-gerrard-says-two-men-34980096"
     },
     {
       "date": "2026-11-28",
@@ -1448,16 +1460,6 @@
       "url": "https://www.theguardian.com/football/2026/nov/26/manchester-united-liverpool-tottenham-arsenal-city-legal-claim-financial-breaches-damages",
       "img": "https://i.guim.co.uk/img/media/2d8800366f7f8332f94b19e7e27114372d9bb59f/286_0_3540_2832/master/3540.jpg?width=460&quality=85&auto=format&fit=max&s=ec75ddd9f30bfa084e1a475c57889cba",
       "big": "https://i.guim.co.uk/img/media/2d8800366f7f8332f94b19e7e27114372d9bb59f/286_0_3540_2832/master/3540.jpg?width=700&quality=85&auto=format&fit=max&s=f6d565605d4e4f5543f67d3b3c756ddf"
-    },
-    {
-      "date": "2026-11-25",
-      "source": "BBC Sport",
-      "title": "'They are absolutely frightening' - Liverpool fan after UCL win",
-      "summary": "Liverpool fan Nahyan Chowdhury believes his side are finally starting to click under new manager Andoni Iraola.",
-      "url": "https://www.bbc.co.uk/sport/football/videos/c68j4plpxl47o",
-      "img": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/b4a3/live/8705e900-e96b-11f1-a094-5fdc692f3e33.jpg",
-      "big": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/b4a3/live/8705e900-e96b-11f1-a094-5fdc692f3e33.jpg",
-      "tall": true
     },
     {
       "date": "2026-11-25",
