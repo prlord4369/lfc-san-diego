@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T12:16:27Z",
+  "updated": "2026-11-28T15:30:51Z",
   "venue": {
     "name": "Whiskey Girl",
     "address": "702 Fifth Ave (at G St), Gaslamp Quarter, San Diego, CA 92101",
@@ -390,6 +390,28 @@
       },
       {
         "pos": 5,
+        "team": "Brentford",
+        "p": 12,
+        "w": 5,
+        "d": 5,
+        "l": 2,
+        "gf": 21,
+        "ga": 11,
+        "pts": 20
+      },
+      {
+        "pos": 6,
+        "team": "Leeds United",
+        "p": 12,
+        "w": 4,
+        "d": 6,
+        "l": 2,
+        "gf": 14,
+        "ga": 9,
+        "pts": 18
+      },
+      {
+        "pos": 7,
         "team": "AFC Bournemouth",
         "p": 11,
         "w": 5,
@@ -398,28 +420,6 @@
         "gf": 18,
         "ga": 14,
         "pts": 18
-      },
-      {
-        "pos": 6,
-        "team": "Brentford",
-        "p": 11,
-        "w": 4,
-        "d": 5,
-        "l": 2,
-        "gf": 20,
-        "ga": 11,
-        "pts": 17
-      },
-      {
-        "pos": 7,
-        "team": "Leeds United",
-        "p": 11,
-        "w": 4,
-        "d": 5,
-        "l": 2,
-        "gf": 14,
-        "ga": 9,
-        "pts": 17
       },
       {
         "pos": 8,
@@ -489,6 +489,17 @@
       },
       {
         "pos": 14,
+        "team": "Coventry City",
+        "p": 12,
+        "w": 4,
+        "d": 1,
+        "l": 7,
+        "gf": 13,
+        "ga": 21,
+        "pts": 13
+      },
+      {
+        "pos": 15,
         "team": "Nottingham Forest",
         "p": 12,
         "w": 3,
@@ -496,17 +507,6 @@
         "l": 6,
         "gf": 12,
         "ga": 17,
-        "pts": 12
-      },
-      {
-        "pos": 15,
-        "team": "Coventry City",
-        "p": 11,
-        "w": 4,
-        "d": 0,
-        "l": 7,
-        "gf": 13,
-        "ga": 21,
         "pts": 12
       },
       {
@@ -545,12 +545,12 @@
       {
         "pos": 19,
         "team": "Manchester United",
-        "p": 11,
+        "p": 12,
         "w": 1,
         "d": 5,
-        "l": 5,
+        "l": 6,
         "gf": 14,
-        "ga": 23,
+        "ga": 24,
         "pts": 8
       },
       {
@@ -969,7 +969,55 @@
       "scope": "domestic",
       "venueClosed": false,
       "watchAt": "whiskeygirl",
-      "usLocked": false
+      "usLocked": false,
+      "ground": {
+        "name": "Anfield",
+        "city": "Liverpool",
+        "country": "England"
+      },
+      "oppKit": {
+        "id": "357",
+        "color": "ffffff",
+        "alt": "ffcd00",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png"
+      },
+      "h2h": [
+        {
+          "date": "2026-08-02",
+          "ha": "H",
+          "score": "2-4",
+          "r": "L",
+          "comp": "Club Friendly"
+        },
+        {
+          "date": "2026-01-01",
+          "ha": "H",
+          "score": "0-0",
+          "r": "D",
+          "comp": "Premier League"
+        },
+        {
+          "date": "2025-12-06",
+          "ha": "A",
+          "score": "3-3",
+          "r": "D",
+          "comp": "Premier League"
+        },
+        {
+          "date": "2023-04-17",
+          "ha": "A",
+          "score": "6-1",
+          "r": "W",
+          "comp": "Premier League"
+        },
+        {
+          "date": "2022-10-29",
+          "ha": "H",
+          "score": "1-2",
+          "r": "L",
+          "comp": "Premier League"
+        }
+      ]
     },
     {
       "opp": "AFC Bournemouth",
@@ -1313,6 +1361,31 @@
   "news": [
     {
       "date": "2026-11-28",
+      "source": "Liverpool Echo",
+      "title": "6 Liverpool players could miss Merseyside derby as Everton star's absence confirmed",
+      "summary": "Andoni Iraola has six injury doubts including Victor Munoz and Cody Gakpo, while David Moyes has one confirmed absentee for Sunday's Merseyside derby at Hill Dickinson Stadium",
+      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-everton-injury-news-merseyside-34980591",
+      "img": "https://i2-prod.liverpoolecho.co.uk/sport/football/football-news/article34980590.ece/ALTERNATES/s615/0_Everton-v-Liverpool-Premier-League-202627.jpg",
+      "big": "https://i2-prod.liverpoolecho.co.uk/sport/football/football-news/article34980590.ece/ALTERNATES/s1200/0_Everton-v-Liverpool-Premier-League-202627.jpg"
+    },
+    {
+      "date": "2026-11-28",
+      "source": "Liverpool Echo",
+      "title": "Steven Gerrard says two men key to Florian Wirtz change at Liverpool - 'It's been a combination'",
+      "summary": "Liverpool legend Steven Gerrard gives his verdict on Florian Wirtz' recent improvement at Anfield",
+      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/steven-gerrard-says-two-men-34980096"
+    },
+    {
+      "date": "2026-11-28",
+      "source": "BBC Sport",
+      "title": "Work in progress but Liverpool find belief again with Iraola",
+      "summary": "With the attack finally firing and Liverpool looking more solid at the back, Andoni Iraola has got the fans believing again. Just in time for derby day.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmn4k7vdqx4vo",
+      "img": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/ff56/live/93a2e1a0-ea73-11f1-a828-d384c0290f6b.jpg",
+      "big": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/ff56/live/93a2e1a0-ea73-11f1-a828-d384c0290f6b.jpg"
+    },
+    {
+      "date": "2026-11-28",
       "source": "BBC Sport",
       "title": "What does Gerrard think of Ngumoha?",
       "summary": "Steven Gerrard chats to 5 Live Sport and shares his thoughts on 18-year-old Rio Ngumoha.",
@@ -1323,32 +1396,12 @@
     },
     {
       "date": "2026-11-28",
-      "source": "Liverpool Echo",
-      "title": "Jack Grealish comment that enraged Liverpool, angry accusation and Wayne Rooney dinner meeting",
-      "summary": "Everton face Liverpool in the Merseyside derby this weekend and Toffees star Jack Grealish will hope to make an impact at Hill Dickinson Stadium",
-      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/jack-grealish-everton-vs-liverpool-34970179",
-      "amp": true,
-      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article34970389.ece/ALTERNATES/s615/0_GettyImages-2306269240.jpg",
-      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article34970389.ece/ALTERNATES/s1200/0_GettyImages-2306269240.jpg"
-    },
-    {
-      "date": "2026-11-28",
       "source": "The Guardian",
       "title": "Basque to the future: Andoni Iraola fired up for first Merseyside derby",
       "summary": "Liverpool head coach sees parallels with Athletic v Sociedad derby as he comes up against his old foe David Moyes",
       "url": "https://www.theguardian.com/football/2026/nov/28/andoni-iraola-first-merseyside-derby-liverpool-everton-premier-league",
       "img": "https://i.guim.co.uk/img/media/78d6b8f8e7e6b8c5c6c8df0f1c5923faab262c86/274_0_4228_3383/master/4228.jpg?width=460&quality=85&auto=format&fit=max&s=6aeeab9b76e9dad3244cdfffcdeb0442",
       "big": "https://i.guim.co.uk/img/media/78d6b8f8e7e6b8c5c6c8df0f1c5923faab262c86/274_0_4228_3383/master/4228.jpg?width=700&quality=85&auto=format&fit=max&s=6849c603ac3a19b4a69dc8426f9d7384"
-    },
-    {
-      "date": "2026-11-27",
-      "source": "Liverpool Echo",
-      "title": "Alexander Isak sets Liverpool sights on Everton as Andoni Iraola makes goals admission",
-      "summary": "Alexander Isak will lead the line for Liverpool against Everton at Hill Dickinson on Sunday aiming to add to his 10 goals this season",
-      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/alexander-isak-sets-liverpool-sights-34978139",
-      "amp": true,
-      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article34978120.ece/ALTERNATES/s615/2_GettyImages-2272034920.jpg",
-      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article34978120.ece/ALTERNATES/s1200/2_GettyImages-2272034920.jpg"
     },
     {
       "date": "2026-11-27",
@@ -1405,15 +1458,6 @@
       "img": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/b4a3/live/8705e900-e96b-11f1-a094-5fdc692f3e33.jpg",
       "big": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/b4a3/live/8705e900-e96b-11f1-a094-5fdc692f3e33.jpg",
       "tall": true
-    },
-    {
-      "date": "2026-11-25",
-      "source": "BBC Sport",
-      "title": "How Isak and Wirtz are becoming Liverpool's 'big-game players'",
-      "summary": "Match of the Day's Stephen Warnock and Nedum Onuoha analyse the recent resurgence of Alexander Isak and Florian Wirtz for as they led Liverpool to victory against Club…",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cmqx527v3x19o",
-      "img": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/70be/live/120c5330-e927-11f1-99b6-a35a62fa4264.jpg",
-      "big": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/70be/live/120c5330-e927-11f1-99b6-a35a62fa4264.jpg"
     },
     {
       "date": "2026-11-25",
