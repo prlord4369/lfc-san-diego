@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T01:09:50Z",
+  "updated": "2026-11-29T12:16:22Z",
   "venue": {
     "name": "Whiskey Girl",
     "address": "702 Fifth Ave (at G St), Gaslamp Quarter, San Diego, CA 92101",
@@ -724,7 +724,7 @@
       "watchAt": "shakespeares",
       "usLocked": false,
       "us": "USA Network",
-      "usUrl": "https://www.nbcsports.com/soccer/news/premier-league-schedule-for-2026-27-season-released",
+      "usUrl": "https://www.nbcsports.com/soccer/live/everton-vs-liverpool-live-updates-score-goals-highlights-stats-2026-november-29",
       "h2h": [
         {
           "date": "2026-04-19",
@@ -1291,18 +1291,18 @@
       "player": "Cody Gakpo",
       "pos": "FW",
       "status": "out",
-      "issue": "Soleus",
-      "detail": "He strained his calf on Netherlands duty and has not trained with Liverpool since. Iraola has ruled him out of the Everton derby, and he is expected to be out for about two to three weeks.",
+      "issue": "Calf",
+      "detail": "He has a muscle injury and is definitely out of the Everton derby. Iraola says this type of injury normally takes two or three weeks.",
       "reported": "2026-11-27",
       "source": "Liverpool FC",
-      "url": "https://www.liverpoolfc.com/news/liverpools-injury-list-suspensions-and-availability"
+      "url": "https://www.liverpoolfc.com/news/everton-v-liverpool-merseyside-derby-team-news-112026"
     },
     {
       "player": "Ryan Gravenberch",
       "pos": "MF",
       "status": "out",
-      "issue": "Heel pain",
-      "detail": "He is still managing heel pain, and Iraola says it will be difficult for him to play at Everton. No fixed date has been given for his return.",
+      "issue": "Heel",
+      "detail": "He is still dealing with heel pain and is expected to be unavailable for the Everton derby. No fixed return date has been given.",
       "reported": "2026-11-27",
       "source": "Liverpool FC",
       "url": "https://www.liverpoolfc.com/news/everton-v-liverpool-merseyside-derby-team-news-112026"
@@ -1312,17 +1312,17 @@
       "pos": "FW",
       "status": "doubt",
       "issue": "Knee",
-      "detail": "He took a big knock to the knee in the 3-0 win at Club Brugge. Scans showed no disruption in the knee, but he is still doubtful for the Everton derby.",
+      "detail": "He took a heavy knock to the knee against Club Brugge, and scans showed no structural damage. He has not trained and his fitness for the Everton derby is still unclear.",
       "reported": "2026-11-27",
       "source": "Liverpool FC",
-      "url": "https://www.liverpoolfc.com/news/pre-everton-injury-update-victor-munoz-cody-gakpo-and-ryan-gravenberch"
+      "url": "https://www.liverpoolfc.com/news/everton-v-liverpool-merseyside-derby-team-news-112026"
     },
     {
       "player": "Hugo Ekitike",
       "pos": "FW",
       "status": "out",
       "issue": "Achilles",
-      "detail": "He is still recovering from an Achilles rupture, and the club's plan is a return in January 2027.",
+      "detail": "He is still recovering from a long-term Achilles injury. No return date is given in the latest team news.",
       "reported": "2026-11-27",
       "source": "Liverpool FC",
       "url": "https://www.liverpoolfc.com/news/everton-v-liverpool-merseyside-derby-team-news-112026"
@@ -1332,7 +1332,7 @@
       "pos": "DF",
       "status": "out",
       "issue": "Knee",
-      "detail": "He is still recovering from long-term knee surgery and has not returned to games. Iraola's latest update still lists him among the long-term absentees.",
+      "detail": "He is still recovering from long-term knee surgery and has not returned to games. He is building up fitness in training.",
       "reported": "2026-11-27",
       "source": "Liverpool FC",
       "url": "https://www.liverpoolfc.com/news/everton-v-liverpool-merseyside-derby-team-news-112026"
@@ -1342,7 +1342,7 @@
       "pos": "DF",
       "status": "out",
       "issue": "ACL",
-      "detail": "He is still recovering from an ACL injury and has not played since September 2025. He is being brought back slowly toward match fitness.",
+      "detail": "He has not played since September 2025 because of an ACL injury. He is still building up fitness in training and is being brought back slowly.",
       "reported": "2026-11-27",
       "source": "Liverpool FC",
       "url": "https://www.liverpoolfc.com/news/liverpools-injury-list-suspensions-and-availability"
@@ -1352,30 +1352,39 @@
       "pos": "GK",
       "status": "out",
       "issue": "Knee",
-      "detail": "He was listed as unavailable with a knee problem in the Manchester United team news, and no return date was given.",
-      "reported": "2026-11-22",
+      "detail": "He is listed as unavailable with a knee problem in the latest Everton team news. No return date has been given.",
+      "reported": "2026-11-28",
       "source": "This Is Anfield",
-      "url": "https://www.thisisanfield.com/2026/11/liverpool-fc-team-news-vs-man-united/"
+      "url": "https://www.thisisanfield.com/2026/11/liverpool-fc-team-news-vs-everton-available-squad/"
     }
   ],
   "news": [
     {
-      "date": "2026-11-28",
+      "date": "2026-11-29",
+      "source": "The Guardian",
+      "title": "Everton v Liverpool: Premier League – live",
+      "summary": "⚽️ Premier League updates from the 12pm GMT kick-off ⚽️ Live match centre | Premier League table | Email Daniel",
+      "url": "https://www.theguardian.com/football/live/2026/nov/29/everton-v-liverpool-premier-league-live",
+      "img": "https://i.guim.co.uk/img/media/83f71531bea294153736a4d0b1ec95a5339a93c3/279_0_3556_2845/master/3556.jpg?width=460&quality=85&auto=format&fit=max&s=fc4b158711f2ce0c016150b210718404",
+      "big": "https://i.guim.co.uk/img/media/83f71531bea294153736a4d0b1ec95a5339a93c3/279_0_3556_2845/master/3556.jpg?width=700&quality=85&auto=format&fit=max&s=0da2f64160b5f3351a4a13e33d950e3e"
+    },
+    {
+      "date": "2026-11-29",
       "source": "Liverpool Echo",
-      "title": "Andoni Iraola looks for Liverpool statement at Everton after rare Jurgen Klopp-style move",
-      "summary": "The ECHO's Liverpool FC correspondent Paul Gorst previews Sunday's 249th Merseyside derby against Everton",
-      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/andoni-iraola-looks-liverpool-statement-34980321",
-      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article34958604.ece/ALTERNATES/s615/0_GettyImages-2305898193.jpg",
-      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article34958604.ece/ALTERNATES/s1200/0_GettyImages-2305898193.jpg"
+      "title": "Everton vs Liverpool LIVE - latest score, Dominik Szoboszlai goal, live commentary stream",
+      "summary": "Everton take on Liverpool in the 249th Merseyside derby on Sunday afternoon at Hill Dickinson Stadium",
+      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/everton-liverpool-live-score-stream-34975346",
+      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article34982081.ece/ALTERNATES/s615/0_imagemaker-2026-11-29T095956988.jpg",
+      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article34982081.ece/ALTERNATES/s1200/0_imagemaker-2026-11-29T095956988.jpg"
     },
     {
       "date": "2026-11-28",
       "source": "Liverpool Echo",
-      "title": "6 Liverpool players could miss Merseyside derby as Everton star's absence confirmed",
-      "summary": "Andoni Iraola has six injury doubts including Victor Munoz and Cody Gakpo, while David Moyes has one confirmed absentee for Sunday's Merseyside derby at Hill Dickinson Stadium",
-      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-everton-injury-news-merseyside-34980591",
-      "img": "https://i2-prod.liverpoolecho.co.uk/sport/football/football-news/article34980590.ece/ALTERNATES/s615/0_Everton-v-Liverpool-Premier-League-202627.jpg",
-      "big": "https://i2-prod.liverpoolecho.co.uk/sport/football/football-news/article34980590.ece/ALTERNATES/s1200/0_Everton-v-Liverpool-Premier-League-202627.jpg"
+      "title": "Alan Shearer, Duncan Ferguson and Joe Cole make Everton v Liverpool predictions as pundits split",
+      "summary": "The pundits have been making their predictions for today's 249th Merseyside derby between Everton and Liverpool at Hill Dickinson Stadium",
+      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/alan-shearer-duncan-ferguson-joe-34981763",
+      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article34981766.ece/ALTERNATES/s615/0_MixCollage-28-Nov-2026-11-48-PM-7124.jpg",
+      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article34981766.ece/ALTERNATES/s1200/0_MixCollage-28-Nov-2026-11-48-PM-7124.jpg"
     },
     {
       "date": "2026-11-28",
@@ -1439,15 +1448,6 @@
       "url": "https://www.bbc.co.uk/sport/football/articles/cqm2l0gelkzxo",
       "img": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/60ef/live/25c99400-e927-11f1-a094-5fdc692f3e33.jpg",
       "big": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/60ef/live/25c99400-e927-11f1-a094-5fdc692f3e33.jpg"
-    },
-    {
-      "date": "2026-11-25",
-      "source": "The Guardian",
-      "title": "Isak and Wirtz on target as resurgent Liverpool sweep aside Club Brugge",
-      "summary": "Liverpool, from big money individuals to the collective, are building formidable momentum.",
-      "url": "https://www.theguardian.com/football/2026/nov/25/club-brugge-liverpool-champions-league-match-report",
-      "img": "https://i.guim.co.uk/img/media/7f5594be0e1a2dc758f3598b04ccc453de05b28b/1617_333_5847_4677/master/5847.jpg?width=460&quality=85&auto=format&fit=max&s=624dbe1c4cbc9348702fc6b767de52b4",
-      "big": "https://i.guim.co.uk/img/media/7f5594be0e1a2dc758f3598b04ccc453de05b28b/1617_333_5847_4677/master/5847.jpg?width=700&quality=85&auto=format&fit=max&s=915255c6d792a8b7e36a335609cf723e"
     },
     {
       "date": "2026-11-25",
@@ -2875,5 +2875,5 @@
     "headlinesFor": null,
     "checked": "2026-11-29"
   },
-  "fullUpdated": "2026-11-28T12:16:26Z"
+  "fullUpdated": "2026-11-29T12:16:21Z"
 }
