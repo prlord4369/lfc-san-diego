@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T12:16:22Z",
+  "updated": "2026-11-29T14:01:08Z",
   "venue": {
     "name": "Whiskey Girl",
     "address": "702 Fifth Ave (at G St), Gaslamp Quarter, San Diego, CA 92101",
@@ -8,7 +8,7 @@
   "standing": {
     "position": "4th",
     "competition": "Premier League",
-    "record": "P11 W6 D3 L2 · 21 pts"
+    "record": "P12 W6 D4 L2 · 22 pts"
   },
   "squad": {
     "asof": "2026-10-15",
@@ -380,13 +380,13 @@
       {
         "pos": 4,
         "team": "Liverpool",
-        "p": 11,
+        "p": 12,
         "w": 6,
-        "d": 3,
+        "d": 4,
         "l": 2,
-        "gf": 18,
-        "ga": 10,
-        "pts": 21
+        "gf": 19,
+        "ga": 11,
+        "pts": 22
       },
       {
         "pos": 5,
@@ -423,6 +423,17 @@
       },
       {
         "pos": 8,
+        "team": "Everton",
+        "p": 12,
+        "w": 4,
+        "d": 5,
+        "l": 3,
+        "gf": 13,
+        "ga": 15,
+        "pts": 17
+      },
+      {
+        "pos": 9,
         "team": "Chelsea",
         "p": 12,
         "w": 5,
@@ -430,17 +441,6 @@
         "l": 6,
         "gf": 22,
         "ga": 23,
-        "pts": 16
-      },
-      {
-        "pos": 9,
-        "team": "Everton",
-        "p": 11,
-        "w": 4,
-        "d": 4,
-        "l": 3,
-        "gf": 12,
-        "ga": 14,
         "pts": 16
       },
       {
@@ -711,69 +711,17 @@
       "score": "3-0",
       "r": "W",
       "comp": "Champions League"
+    },
+    {
+      "date": "2026-11-29",
+      "opp": "Everton",
+      "ha": "A",
+      "score": "1-1",
+      "r": "D",
+      "comp": "Premier League"
     }
   ],
   "fixtures": [
-    {
-      "kickoff": "2026-11-29T12:00:00Z",
-      "opp": "Everton",
-      "ha": "A",
-      "comp": "Premier League",
-      "scope": "domestic",
-      "venueClosed": false,
-      "watchAt": "shakespeares",
-      "usLocked": false,
-      "us": "USA Network",
-      "usUrl": "https://www.nbcsports.com/soccer/live/everton-vs-liverpool-live-updates-score-goals-highlights-stats-2026-november-29",
-      "h2h": [
-        {
-          "date": "2026-04-19",
-          "ha": "A",
-          "score": "2-1",
-          "r": "W",
-          "comp": "Premier League"
-        },
-        {
-          "date": "2025-09-20",
-          "ha": "H",
-          "score": "2-1",
-          "r": "W",
-          "comp": "Premier League"
-        },
-        {
-          "date": "2025-04-02",
-          "ha": "H",
-          "score": "1-0",
-          "r": "W",
-          "comp": "Premier League"
-        },
-        {
-          "date": "2025-02-12",
-          "ha": "A",
-          "score": "2-2",
-          "r": "D",
-          "comp": "Premier League"
-        },
-        {
-          "date": "2024-04-24",
-          "ha": "A",
-          "score": "0-2",
-          "r": "L",
-          "comp": "Premier League"
-        }
-      ],
-      "ground": {
-        "name": "Hill Dickinson Stadium",
-        "city": "Liverpool",
-        "country": "England"
-      },
-      "oppKit": {
-        "id": "368",
-        "color": "0606fa",
-        "alt": "ffffff",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png"
-      }
-    },
     {
       "kickoff": "2026-12-02T19:30:00Z",
       "opp": "Sunderland",
@@ -1362,16 +1310,16 @@
     {
       "date": "2026-11-29",
       "source": "The Guardian",
-      "title": "Everton v Liverpool: Premier League – live",
-      "summary": "⚽️ Premier League updates from the 12pm GMT kick-off ⚽️ Live match centre | Premier League table | Email Daniel",
+      "title": "Everton 1-1 Liverpool: Premier League – live",
+      "summary": "⚽️ Premier League reaction from the 12pm GMT kick-off ⚽️ Live match centre | Premier League table | Email Daniel",
       "url": "https://www.theguardian.com/football/live/2026/nov/29/everton-v-liverpool-premier-league-live",
-      "img": "https://i.guim.co.uk/img/media/83f71531bea294153736a4d0b1ec95a5339a93c3/279_0_3556_2845/master/3556.jpg?width=460&quality=85&auto=format&fit=max&s=fc4b158711f2ce0c016150b210718404",
-      "big": "https://i.guim.co.uk/img/media/83f71531bea294153736a4d0b1ec95a5339a93c3/279_0_3556_2845/master/3556.jpg?width=700&quality=85&auto=format&fit=max&s=0da2f64160b5f3351a4a13e33d950e3e"
+      "img": "https://i.guim.co.uk/img/media/615baf7faca9a45b07f5edcbdef68a3d328eba02/994_255_5015_4012/master/5015.jpg?width=460&quality=85&auto=format&fit=max&s=a6a01a6c313cc6240135de408f6809bf",
+      "big": "https://i.guim.co.uk/img/media/615baf7faca9a45b07f5edcbdef68a3d328eba02/994_255_5015_4012/master/5015.jpg?width=700&quality=85&auto=format&fit=max&s=6d71a672658a519d93566d7fa577b08f"
     },
     {
       "date": "2026-11-29",
       "source": "Liverpool Echo",
-      "title": "Everton vs Liverpool LIVE - latest score, Dominik Szoboszlai goal, live commentary stream",
+      "title": "Everton vs Liverpool LIVE - latest score, Dominik Szoboszlai scores before Jeremie Frimpong own goal",
       "summary": "Everton take on Liverpool in the 249th Merseyside derby on Sunday afternoon at Hill Dickinson Stadium",
       "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/everton-liverpool-live-score-stream-34975346",
       "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article34982081.ece/ALTERNATES/s615/0_imagemaker-2026-11-29T095956988.jpg",

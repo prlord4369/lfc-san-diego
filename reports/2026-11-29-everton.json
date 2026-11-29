@@ -1,0 +1,588 @@
+{
+ "id": "2026-11-29-everton",
+ "espn": "401879229",
+ "league": "eng.1",
+ "comp": "Premier League",
+ "kickoff": "2026-11-29T12:00:00Z",
+ "ha": "A",
+ "opp": "Everton",
+ "oppAbbr": "EVE",
+ "oppLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
+ "ground": {
+  "name": "Hill Dickinson Stadium",
+  "city": "Liverpool",
+  "country": "England"
+ },
+ "score": {
+  "lfc": 1,
+  "opp": 1
+ },
+ "r": "D",
+ "ht": {
+  "lfc": 1,
+  "opp": 1
+ },
+ "aet": false,
+ "events": [
+  {
+   "min": "5'",
+   "side": "lfc",
+   "kind": "goal",
+   "player": "Dominik Szoboszlai",
+   "assist": "Florian Wirtz"
+  },
+  {
+   "min": "25'",
+   "side": "opp",
+   "kind": "og",
+   "player": "Jeremie Frimpong"
+  },
+  {
+   "min": "59'",
+   "side": "lfc",
+   "kind": "sub",
+   "player": "Trey Nyoni",
+   "off": "Rio Ngumoha"
+  },
+  {
+   "min": "70'",
+   "side": "opp",
+   "kind": "yellow",
+   "player": "Jack Grealish"
+  },
+  {
+   "min": "73'",
+   "side": "opp",
+   "kind": "sub",
+   "player": "Harrison Armstrong",
+   "off": "Hayden Hackney"
+  },
+  {
+   "min": "74'",
+   "side": "opp",
+   "kind": "sub",
+   "player": "Tyrique George",
+   "off": "Tyler Dibling"
+  },
+  {
+   "min": "74'",
+   "side": "lfc",
+   "kind": "sub",
+   "player": "Víctor Muñoz",
+   "off": "Jeremie Frimpong"
+  },
+  {
+   "min": "74'",
+   "side": "lfc",
+   "kind": "sub",
+   "player": "Ronald Araujo",
+   "off": "Bradley Barcola"
+  },
+  {
+   "min": "78'",
+   "side": "opp",
+   "kind": "yellow",
+   "player": "Vitaliy Mykolenko"
+  },
+  {
+   "min": "88'",
+   "side": "lfc",
+   "kind": "yellow",
+   "player": "Trey Nyoni"
+  },
+  {
+   "min": "89'",
+   "side": "opp",
+   "kind": "sub",
+   "player": "Charly Alcaraz",
+   "off": "Kiernan Dewsbury-Hall"
+  },
+  {
+   "min": "89'",
+   "side": "opp",
+   "kind": "sub",
+   "player": "Brennan Johnson",
+   "off": "Jack Grealish"
+  },
+  {
+   "min": "89'",
+   "side": "lfc",
+   "kind": "sub",
+   "player": "Lewis Koumas",
+   "off": "Florian Wirtz"
+  },
+  {
+   "min": "90'+3'",
+   "side": "opp",
+   "kind": "sub",
+   "player": "Merlin Röhl",
+   "off": "Thierno Barry"
+  }
+ ],
+ "stats": [
+  {
+   "label": "Possession",
+   "lfc": 63.9,
+   "opp": 36.1,
+   "unit": "%"
+  },
+  {
+   "label": "Shots",
+   "lfc": 21,
+   "opp": 14,
+   "unit": ""
+  },
+  {
+   "label": "On target",
+   "lfc": 3,
+   "opp": 4,
+   "unit": ""
+  },
+  {
+   "label": "Corners",
+   "lfc": 9,
+   "opp": 5,
+   "unit": ""
+  },
+  {
+   "label": "Pass accuracy",
+   "lfc": 90,
+   "opp": 82,
+   "unit": "%"
+  },
+  {
+   "label": "Saves",
+   "lfc": 3,
+   "opp": 2,
+   "unit": ""
+  },
+  {
+   "label": "Fouls",
+   "lfc": 8,
+   "opp": 13,
+   "unit": ""
+  },
+  {
+   "label": "Offsides",
+   "lfc": 2,
+   "opp": 2,
+   "unit": ""
+  },
+  {
+   "label": "Yellow cards",
+   "lfc": 1,
+   "opp": 2,
+   "unit": ""
+  }
+ ],
+ "lineups": {
+  "opp": {
+   "name": "Everton",
+   "formation": "4-2-3-1",
+   "xi": [
+    {
+     "no": "1",
+     "name": "Pickford",
+     "full": "Jordan Pickford",
+     "pos": "G",
+     "place": 1
+    },
+    {
+     "no": "4",
+     "name": "Branthwaite",
+     "full": "Jarrad Branthwaite",
+     "pos": "CD-L",
+     "place": 6
+    },
+    {
+     "no": "5",
+     "name": "Keane",
+     "full": "Michael Keane",
+     "pos": "CD-R",
+     "place": 5
+    },
+    {
+     "no": "16",
+     "name": "Mykolenko",
+     "full": "Vitaliy Mykolenko",
+     "pos": "LB",
+     "place": 3
+    },
+    {
+     "no": "15",
+     "name": "O'Brien",
+     "full": "Jake O'Brien",
+     "pos": "RB",
+     "place": 2
+    },
+    {
+     "no": "8",
+     "name": "Dewsbury-Hall",
+     "full": "Kiernan Dewsbury-Hall",
+     "pos": "AM",
+     "place": 10,
+     "on": {
+      "no": "24",
+      "name": "Alcaraz",
+      "full": "Charly Alcaraz",
+      "at": "89'"
+     }
+    },
+    {
+     "no": "37",
+     "name": "Garner",
+     "full": "James Garner",
+     "pos": "LM",
+     "place": 4
+    },
+    {
+     "no": "30",
+     "name": "Hackney",
+     "full": "Hayden Hackney",
+     "pos": "RM",
+     "place": 8,
+     "on": {
+      "no": "45",
+      "name": "Armstrong",
+      "full": "Harrison Armstrong",
+      "at": "73'"
+     }
+    },
+    {
+     "no": "11",
+     "name": "Barry",
+     "full": "Thierno Barry",
+     "pos": "F",
+     "place": 9,
+     "on": {
+      "no": "34",
+      "name": "Röhl",
+      "full": "Merlin Röhl",
+      "at": "90'+3'"
+     }
+    },
+    {
+     "no": "10",
+     "name": "Grealish",
+     "full": "Jack Grealish",
+     "pos": "AM-L",
+     "place": 11,
+     "on": {
+      "no": "22",
+      "name": "Johnson",
+      "full": "Brennan Johnson",
+      "at": "89'"
+     }
+    },
+    {
+     "no": "20",
+     "name": "Dibling",
+     "full": "Tyler Dibling",
+     "pos": "AM-R",
+     "place": 7,
+     "on": {
+      "no": "19",
+      "name": "George",
+      "full": "Tyrique George",
+      "at": "74'"
+     }
+    }
+   ],
+   "subs": [
+    {
+     "no": "34",
+     "name": "Röhl",
+     "full": "Merlin Röhl",
+     "pos": "SUB",
+     "place": 0,
+     "came": {
+      "at": "90'+3'",
+      "for": "Barry"
+     }
+    },
+    {
+     "no": "19",
+     "name": "George",
+     "full": "Tyrique George",
+     "pos": "SUB",
+     "place": 0,
+     "came": {
+      "at": "74'",
+      "for": "Dibling"
+     }
+    },
+    {
+     "no": "22",
+     "name": "Johnson",
+     "full": "Brennan Johnson",
+     "pos": "SUB",
+     "place": 0,
+     "came": {
+      "at": "89'",
+      "for": "Grealish"
+     }
+    },
+    {
+     "no": "31",
+     "name": "King",
+     "full": "Tom King",
+     "pos": "SUB",
+     "place": 0
+    },
+    {
+     "no": "12",
+     "name": "Travers",
+     "full": "Mark Travers",
+     "pos": "SUB",
+     "place": 0
+    },
+    {
+     "no": "2",
+     "name": "Maitland-Niles",
+     "full": "Ainsley Maitland-Niles",
+     "pos": "SUB",
+     "place": 0
+    },
+    {
+     "no": "24",
+     "name": "Alcaraz",
+     "full": "Charly Alcaraz",
+     "pos": "SUB",
+     "place": 0,
+     "came": {
+      "at": "89'",
+      "for": "Dewsbury-Hall"
+     }
+    },
+    {
+     "no": "58",
+     "name": "Graham",
+     "full": "Braiden Graham",
+     "pos": "SUB",
+     "place": 0
+    },
+    {
+     "no": "45",
+     "name": "Armstrong",
+     "full": "Harrison Armstrong",
+     "pos": "SUB",
+     "place": 0,
+     "came": {
+      "at": "73'",
+      "for": "Hackney"
+     }
+    }
+   ]
+  },
+  "lfc": {
+   "name": "Liverpool",
+   "formation": "4-2-3-1",
+   "xi": [
+    {
+     "no": "1",
+     "name": "Becker",
+     "full": "Alisson Becker",
+     "pos": "G",
+     "place": 1
+    },
+    {
+     "no": "4",
+     "name": "van Dijk",
+     "full": "Virgil van Dijk",
+     "pos": "CD-L",
+     "place": 6
+    },
+    {
+     "no": "5",
+     "name": "Jacquet",
+     "full": "Jérémy Jacquet",
+     "pos": "CD-R",
+     "place": 5
+    },
+    {
+     "no": "6",
+     "name": "Kerkez",
+     "full": "Milos Kerkez",
+     "pos": "LB",
+     "place": 3
+    },
+    {
+     "no": "30",
+     "name": "Frimpong",
+     "full": "Jeremie Frimpong",
+     "pos": "RB",
+     "place": 2,
+     "on": {
+      "no": "23",
+      "name": "Muñoz",
+      "full": "Víctor Muñoz",
+      "at": "74'"
+     }
+    },
+    {
+     "no": "7",
+     "name": "Wirtz",
+     "full": "Florian Wirtz",
+     "pos": "AM",
+     "place": 10,
+     "on": {
+      "no": "67",
+      "name": "Koumas",
+      "full": "Lewis Koumas",
+      "at": "89'"
+     }
+    },
+    {
+     "no": "10",
+     "name": "Mac Allister",
+     "full": "Alexis Mac Allister",
+     "pos": "LM",
+     "place": 4
+    },
+    {
+     "no": "8",
+     "name": "Szoboszlai",
+     "full": "Dominik Szoboszlai",
+     "pos": "RM",
+     "place": 8
+    },
+    {
+     "no": "9",
+     "name": "Isak",
+     "full": "Alexander Isak",
+     "pos": "F",
+     "place": 9
+    },
+    {
+     "no": "29",
+     "name": "Barcola",
+     "full": "Bradley Barcola",
+     "pos": "AM-L",
+     "place": 11,
+     "on": {
+      "no": "33",
+      "name": "Araujo",
+      "full": "Ronald Araujo",
+      "at": "74'"
+     }
+    },
+    {
+     "no": "73",
+     "name": "Ngumoha",
+     "full": "Rio Ngumoha",
+     "pos": "AM-R",
+     "place": 7,
+     "on": {
+      "no": "42",
+      "name": "Nyoni",
+      "full": "Trey Nyoni",
+      "at": "59'"
+     }
+    }
+   ],
+   "subs": [
+    {
+     "no": "23",
+     "name": "Muñoz",
+     "full": "Víctor Muñoz",
+     "pos": "SUB",
+     "place": 0,
+     "came": {
+      "at": "74'",
+      "for": "Frimpong"
+     }
+    },
+    {
+     "no": "21",
+     "name": "Tsimikas",
+     "full": "Kostas Tsimikas",
+     "pos": "SUB",
+     "place": 0
+    },
+    {
+     "no": "14",
+     "name": "Chiesa",
+     "full": "Federico Chiesa",
+     "pos": "SUB",
+     "place": 0
+    },
+    {
+     "no": "67",
+     "name": "Koumas",
+     "full": "Lewis Koumas",
+     "pos": "SUB",
+     "place": 0,
+     "came": {
+      "at": "89'",
+      "for": "Wirtz"
+     }
+    },
+    {
+     "no": "42",
+     "name": "Nyoni",
+     "full": "Trey Nyoni",
+     "pos": "SUB",
+     "place": 0,
+     "came": {
+      "at": "59'",
+      "for": "Ngumoha"
+     }
+    },
+    {
+     "no": "53",
+     "name": "McConnell",
+     "full": "James McConnell",
+     "pos": "SUB",
+     "place": 0
+    },
+    {
+     "no": "25",
+     "name": "Mamardashvili",
+     "full": "Giorgi Mamardashvili",
+     "pos": "SUB",
+     "place": 0
+    },
+    {
+     "no": "33",
+     "name": "Araujo",
+     "full": "Ronald Araujo",
+     "pos": "SUB",
+     "place": 0,
+     "came": {
+      "at": "74'",
+      "for": "Barcola"
+     }
+    },
+    {
+     "no": "2",
+     "name": "Gomez",
+     "full": "Joe Gomez",
+     "pos": "SUB",
+     "place": 0
+    }
+   ]
+  }
+ },
+ "attendance": 52681,
+ "table": {
+  "comp": "Premier League",
+  "pos": 4,
+  "of": 20,
+  "pts": 22,
+  "played": 12,
+  "w": 6,
+  "d": 4,
+  "l": 2,
+  "before": 4
+ },
+ "links": [
+  {
+   "source": "The Guardian",
+   "title": "Everton 1-1 Liverpool: Premier League – live",
+   "url": "https://www.theguardian.com/football/live/2026/nov/29/everton-v-liverpool-premier-league-live"
+  }
+ ],
+ "story": "Liverpool drew 1-1 away to Everton at Hill Dickinson Stadium in the Premier League, a result that kept them fourth in the table. Dominik Szoboszlai put Liverpool ahead in the 5th minute, with Florian Wirtz providing the assist. Everton levelled in the 25th minute through an own goal by Liverpool's Jeremie Frimpong. The score was still 1-1 at half-time. Liverpool had 63.9% of the possession, 21 shots to Everton's 14 and nine corners to their five. Everton nevertheless had more shots on target, four to Liverpool's three, while Liverpool made three saves and Everton two.",
+ "storyV": 7,
+ "storyChecked": true
+}
