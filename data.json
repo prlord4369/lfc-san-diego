@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T15:30:50Z",
+  "updated": "2026-11-29T17:30:52Z",
   "venue": {
     "name": "Whiskey Girl",
     "address": "702 Fifth Ave (at G St), Gaslamp Quarter, San Diego, CA 92101",
@@ -347,16 +347,27 @@
       {
         "pos": 1,
         "team": "Arsenal",
-        "p": 11,
+        "p": 12,
         "w": 9,
-        "d": 1,
+        "d": 2,
         "l": 1,
-        "gf": 17,
-        "ga": 7,
-        "pts": 28
+        "gf": 18,
+        "ga": 8,
+        "pts": 29
       },
       {
         "pos": 2,
+        "team": "Manchester City",
+        "p": 12,
+        "w": 7,
+        "d": 2,
+        "l": 3,
+        "gf": 23,
+        "ga": 15,
+        "pts": 23
+      },
+      {
+        "pos": 3,
         "team": "Brighton & Hove Albion",
         "p": 12,
         "w": 7,
@@ -364,17 +375,6 @@
         "l": 4,
         "gf": 26,
         "ga": 10,
-        "pts": 22
-      },
-      {
-        "pos": 3,
-        "team": "Manchester City",
-        "p": 11,
-        "w": 7,
-        "d": 1,
-        "l": 3,
-        "gf": 22,
-        "ga": 14,
         "pts": 22
       },
       {
@@ -428,7 +428,7 @@
         "w": 5,
         "d": 3,
         "l": 4,
-        "gf": 13,
+        "gf": 14,
         "ga": 11,
         "pts": 18
       },
@@ -439,8 +439,8 @@
         "w": 4,
         "d": 5,
         "l": 3,
-        "gf": 15,
-        "ga": 11,
+        "gf": 16,
+        "ga": 13,
         "pts": 17
       },
       {
@@ -539,7 +539,7 @@
         "d": 3,
         "l": 7,
         "gf": 8,
-        "ga": 18,
+        "ga": 19,
         "pts": 9
       },
       {
@@ -560,8 +560,8 @@
         "w": 2,
         "d": 1,
         "l": 9,
-        "gf": 12,
-        "ga": 29,
+        "gf": 14,
+        "ga": 30,
         "pts": 7
       }
     ]
@@ -1310,22 +1310,30 @@
     {
       "date": "2026-11-29",
       "source": "Liverpool Echo",
-      "title": "Liverpool expectations take a hit as Everton draw reminds Reds they are a work in progress",
-      "summary": "Ian Doyle with the main talking point from Liverpool's Premier League clash against Everton on Sunday afternoon",
-      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-expectations-take-hit-everton-34981920",
+      "title": "David Moyes makes Hayden Hackney and Tyler Dibling point after Everton 'DNA' inspires Liverpool fightback",
+      "summary": "David Moyes offers his verdict after his Everton side battled back to draw 1-1 with Liverpool in the 249th Merseyside derby",
+      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/david-moyes-makes-hayden-hackney-34981966",
       "amp": true,
-      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article34983076.ece/ALTERNATES/s615/0_GettyImages-2307370006.jpg",
-      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article34983076.ece/ALTERNATES/s1200/0_GettyImages-2307370006.jpg"
+      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article34983426.ece/ALTERNATES/s615/1_GettyImages-2307382389.jpg",
+      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article34983426.ece/ALTERNATES/s1200/1_GettyImages-2307382389.jpg"
     },
     {
       "date": "2026-11-29",
       "source": "Liverpool Echo",
-      "title": "David Moyes got all four of his big calls right as Everton stand up tall against Liverpool",
-      "summary": "The Everton boss surprised many with his team selection for the Merseyside derby, but it paid off",
-      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/david-moyes-four-big-calls-34981954",
-      "amp": true,
-      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article34983013.ece/ALTERNATES/s615/0_GettyImages-2306880785.jpg",
-      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article34983013.ece/ALTERNATES/s1200/0_GettyImages-2306880785.jpg"
+      "title": "Andoni Iraola decision backfires as Liverpool mistake leads to golden opportunity missed",
+      "summary": "Liverpool verdict from Hill Dickinson Stadium as Andoni Iraola's Reds are held to a 1-1 draw with Everton",
+      "url": "https://www.liverpoolecho.co.uk/sport/football/match-reports/andoni-iraola-decision-backfires-liverpool-34981931",
+      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article34983335.ece/ALTERNATES/s615/0_GettyImages-2306873926.jpg",
+      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article34983335.ece/ALTERNATES/s1200/0_GettyImages-2306873926.jpg"
+    },
+    {
+      "date": "2026-11-29",
+      "source": "The Guardian",
+      "title": "Iraola frustrated by Liverpool’s lack of ‘sharpness’ in derby draw with Everton",
+      "summary": "Liverpool head coach says draw ‘not a good point for us’",
+      "url": "https://www.theguardian.com/football/2026/nov/29/liverpool-everton-andoni-iraola-david-moyes-merseyside-derby-premier-league",
+      "img": "https://i.guim.co.uk/img/media/699633f974ed7250ea75b91f933845ff2d4144f4/406_0_4565_3652/master/4565.jpg?width=460&quality=85&auto=format&fit=max&s=144b6984f794602433201b6219810cf3",
+      "big": "https://i.guim.co.uk/img/media/699633f974ed7250ea75b91f933845ff2d4144f4/406_0_4565_3652/master/4565.jpg?width=700&quality=85&auto=format&fit=max&s=f39ecb89f53b87aa40819ee638552999"
     },
     {
       "date": "2026-11-29",
@@ -1349,7 +1357,7 @@
       "date": "2026-11-29",
       "source": "The Guardian",
       "title": "Everton battle back to draw with Liverpool in frantic Merseyside derby",
-      "summary": "Andoni Iraola had hoped to become the seventh permanent Liverpool manager to savour victory in his first Merseyside derby but, despite the perfect start and growing momentum in…",
+      "summary": "Andoni Iraola wanted the perfect ending to a perfect week for Liverpool and David Moyes a reaction to one of his worst since returning as Everton manager.",
       "url": "https://www.theguardian.com/football/2026/nov/29/everton-liverpool-premier-league-match-report",
       "img": "https://i.guim.co.uk/img/media/1ec4d62a01dbf6b2e137032576bd2a0bd709a6dd/409_0_4239_3392/master/4239.jpg?width=460&quality=85&auto=format&fit=max&s=9cfef743dfef5c315f5e893267d00513",
       "big": "https://i.guim.co.uk/img/media/1ec4d62a01dbf6b2e137032576bd2a0bd709a6dd/409_0_4239_3392/master/4239.jpg?width=700&quality=85&auto=format&fit=max&s=1429dce8be670bd4d2e2ee5bbe60ae8f"
@@ -1380,15 +1388,6 @@
       "url": "https://www.bbc.co.uk/sport/football/articles/crgqxn1k283zo",
       "img": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/ae39/live/a021d870-e9ae-11f1-859a-37130cd3a1d7.jpg",
       "big": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/ae39/live/a021d870-e9ae-11f1-859a-37130cd3a1d7.jpg"
-    },
-    {
-      "date": "2026-11-26",
-      "source": "The Guardian",
-      "title": "Premier League: 10 things to look out for this weekend",
-      "summary": "Liam Delap can exploit Chelsea’s defensive woes while Senne Lammens is under pressure against Brentford",
-      "url": "https://www.theguardian.com/football/2026/nov/27/premier-league-10-things-to-look-out-for-this-weekend",
-      "img": "https://i.guim.co.uk/img/media/6b17bad4df91456b787fe6c67a779cca98741573/0_0_5000_4000/master/5000.jpg?width=460&quality=85&auto=format&fit=max&s=af33a069e6f4950fcec8c6ad92177f49",
-      "big": "https://i.guim.co.uk/img/media/6b17bad4df91456b787fe6c67a779cca98741573/0_0_5000_4000/master/5000.jpg?width=700&quality=85&auto=format&fit=max&s=dcaeb8ed13770401f34870ababc4bc51"
     },
     {
       "date": "2026-11-26",
