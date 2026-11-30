@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T04:29:41Z",
+  "updated": "2026-11-30T12:16:28Z",
   "venue": {
     "name": "Whiskey Girl",
     "address": "702 Fifth Ave (at G St), Gaslamp Quarter, San Diego, CA 92101",
@@ -1239,31 +1239,31 @@
       "player": "Cody Gakpo",
       "pos": "FW",
       "status": "out",
-      "issue": "Calf",
-      "detail": "He has a muscle injury and is definitely out of the Everton derby. Iraola says this type of injury normally takes two or three weeks.",
-      "reported": "2026-11-27",
-      "source": "Liverpool FC",
-      "url": "https://www.liverpoolfc.com/news/everton-v-liverpool-merseyside-derby-team-news-112026"
+      "issue": "Muscle",
+      "detail": "He picked up a soleus muscle injury on Netherlands duty and missed the Everton derby. Iraola suggested he could be back for the Champions League game against Porto on December 9.",
+      "reported": "2026-11-28",
+      "source": "This Is Anfield",
+      "url": "https://www.thisisanfield.com/2026/11/victor-munoz-injury-latest-cody-gakpo-return-timeline-iraola/"
     },
     {
       "player": "Ryan Gravenberch",
       "pos": "MF",
       "status": "out",
       "issue": "Heel",
-      "detail": "He is still dealing with heel pain and is expected to be unavailable for the Everton derby. No fixed return date has been given.",
-      "reported": "2026-11-27",
-      "source": "Liverpool FC",
-      "url": "https://www.liverpoolfc.com/news/everton-v-liverpool-merseyside-derby-team-news-112026"
+      "detail": "He is still dealing with heel pain and was not in the matchday squad for the 1-1 draw at Everton. No fixed return date has been given.",
+      "reported": "2026-11-29",
+      "source": "This Is Anfield",
+      "url": "https://www.thisisanfield.com/2026/11/everton-1-1-liverpool-frimpong-own-goal-costs-reds-in-derby/"
     },
     {
       "player": "Hugo Ekitike",
       "pos": "FW",
       "status": "out",
       "issue": "Achilles",
-      "detail": "He is still recovering from a long-term Achilles injury. No return date is given in the latest team news.",
-      "reported": "2026-11-27",
-      "source": "Liverpool FC",
-      "url": "https://www.liverpoolfc.com/news/everton-v-liverpool-merseyside-derby-team-news-112026"
+      "detail": "He is still recovering from a long-term Achilles injury and remains without a return date.",
+      "reported": "2026-11-28",
+      "source": "This Is Anfield",
+      "url": "https://www.thisisanfield.com/2026/11/victor-munoz-injury-latest-cody-gakpo-return-timeline-iraola/"
     },
     {
       "player": "Conor Bradley",
@@ -1298,24 +1298,32 @@
   ],
   "news": [
     {
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "source": "Liverpool Echo",
-      "title": "Liverpool midfielder told he escaped punishment for incident that left Everton star fuming",
-      "summary": "Keith Hackett thinks Everton should have been awarded a free-kick and Liverpool's Trey Nyoni booked for preventing Kiernan Dewsbury-Hall a run at goal in the Merseyside derby",
-      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-midfielder-told-escaped-punishment-34983568",
-      "amp": true,
-      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article34983601.ece/ALTERNATES/s615/0_GettyImages-2306875938.jpg",
-      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article34983601.ece/ALTERNATES/s1200/0_GettyImages-2306875938.jpg"
+      "title": "Virgil van Dijk laments 'sloppy, casual' Liverpool display at Everton and sends strong message",
+      "summary": "Virgil van Dijk reflects on a 'sloppy' and 'casual' Liverpool performance in Sunday's 1-1 draw with Everton in the Merseyside derby",
+      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/virgil-van-dijk-liverpool-everton-34985705",
+      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article34985904.ece/ALTERNATES/s615/0_GettyImages-2306907033.jpg",
+      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article34985904.ece/ALTERNATES/s1200/0_GettyImages-2306907033.jpg"
     },
     {
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "source": "Liverpool Echo",
-      "title": "David Moyes makes Hayden Hackney and Tyler Dibling point after Everton 'DNA' inspires Liverpool fightback",
-      "summary": "David Moyes offers his verdict after his Everton side battled back to draw 1-1 with Liverpool in the 249th Merseyside derby",
-      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/david-moyes-makes-hayden-hackney-34981966",
+      "title": "National media make David Moyes point after Everton derby draw - 'Follows every result'",
+      "summary": "How the national media reacted to the 1-1 draw between Everton and Liverpool in the 249th Merseyside derby",
+      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/national-media-make-david-moyes-34984919",
       "amp": true,
-      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article34983426.ece/ALTERNATES/s615/1_GettyImages-2307382389.jpg",
-      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article34983426.ece/ALTERNATES/s1200/1_GettyImages-2307382389.jpg"
+      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article34985488.ece/ALTERNATES/s615/0_GettyImages-2307370770.jpg",
+      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article34985488.ece/ALTERNATES/s1200/0_GettyImages-2307370770.jpg"
+    },
+    {
+      "date": "2026-11-30",
+      "source": "The Guardian",
+      "title": "Premier League: 10 talking points from the weekend’s action",
+      "summary": "Manchester City’s new midfield clicks into gear, Brentford race away from United and Bradley Barcola struggles",
+      "url": "https://www.theguardian.com/football/2026/nov/30/premier-league-10-talking-points-from-the-weekend-action",
+      "img": "https://i.guim.co.uk/img/media/9566b6204d8cb3c1bd9bbe18a6eb142913226a99/0_0_5000_4000/master/5000.jpg?width=460&quality=85&auto=format&fit=max&s=ec845b7cf67efd0270f2dc1891a462ad",
+      "big": "https://i.guim.co.uk/img/media/9566b6204d8cb3c1bd9bbe18a6eb142913226a99/0_0_5000_4000/master/5000.jpg?width=700&quality=85&auto=format&fit=max&s=5579258bf17df2181c62099cf9517f8a"
     },
     {
       "date": "2026-11-29",
@@ -1361,15 +1369,6 @@
       "url": "https://www.bbc.co.uk/sport/football/articles/cmn4k7vdqx4vo",
       "img": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/ff56/live/93a2e1a0-ea73-11f1-a828-d384c0290f6b.jpg",
       "big": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/ff56/live/93a2e1a0-ea73-11f1-a828-d384c0290f6b.jpg"
-    },
-    {
-      "date": "2026-11-28",
-      "source": "The Guardian",
-      "title": "Basque to the future: Andoni Iraola fired up for first Merseyside derby",
-      "summary": "Liverpool head coach sees parallels with Athletic v Sociedad derby as he comes up against his old foe David Moyes",
-      "url": "https://www.theguardian.com/football/2026/nov/28/andoni-iraola-first-merseyside-derby-liverpool-everton-premier-league",
-      "img": "https://i.guim.co.uk/img/media/78d6b8f8e7e6b8c5c6c8df0f1c5923faab262c86/274_0_4228_3383/master/4228.jpg?width=460&quality=85&auto=format&fit=max&s=6aeeab9b76e9dad3244cdfffcdeb0442",
-      "big": "https://i.guim.co.uk/img/media/78d6b8f8e7e6b8c5c6c8df0f1c5923faab262c86/274_0_4228_3383/master/4228.jpg?width=700&quality=85&auto=format&fit=max&s=6849c603ac3a19b4a69dc8426f9d7384"
     },
     {
       "date": "2026-11-26",
@@ -2815,5 +2814,5 @@
     "headlinesFor": null,
     "checked": "2026-11-30"
   },
-  "fullUpdated": "2026-11-29T12:16:21Z"
+  "fullUpdated": "2026-11-30T12:16:27Z"
 }
