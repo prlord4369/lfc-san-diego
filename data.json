@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T01:54:22Z",
+  "updated": "2026-12-01T06:04:35Z",
   "venue": {
     "name": "Whiskey Girl",
     "address": "702 Fifth Ave (at G St), Gaslamp Quarter, San Diego, CA 92101",
@@ -1299,6 +1299,24 @@
   "news": [
     {
       "date": "2026-11-30",
+      "source": "Liverpool Echo",
+      "title": "Andoni Iraola could axe Liverpool forwards as changes expected vs Sunderland",
+      "summary": "Liverpool are next up against Sunderland in the Premier League with Andoni Iraola facing some selection posers",
+      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/andoni-iraola-could-axe-liverpool-34985083",
+      "amp": true,
+      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article34985097.ece/ALTERNATES/s615/0_GettyImages-2306927140.jpg",
+      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article34985097.ece/ALTERNATES/s1200/0_GettyImages-2306927140.jpg"
+    },
+    {
+      "date": "2026-11-30",
+      "source": "Liverpool Echo",
+      "title": "Ex-Liverpool star who cost £53m takes break from football aged 31",
+      "summary": "A former Liverpool star who set the Reds back £55million in transfer fees has made the decision to step away from the beautiful game at the age of just 31",
+      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-star-quits-new-team-34988510",
+      "amp": true
+    },
+    {
+      "date": "2026-11-30",
       "source": "The Guardian",
       "title": "Premier League: 10 talking points from the weekend’s action",
       "summary": "Manchester City’s new midfield clicks into gear, Brentford race away from United and Bradley Barcola struggles",
@@ -1386,24 +1404,6 @@
       "url": "https://www.skysports.com/football/club-brugge-vs-liverpool/report/577679",
       "img": "https://e0.365dm.com/26/11/768x432/skysports-alexander-isak-liverpool_7416550.jpg?20261125203911",
       "big": "https://e0.365dm.com/26/11/1600x900/skysports-alexander-isak-liverpool_7416550.jpg?20261125203911"
-    },
-    {
-      "date": "2026-11-25",
-      "source": "BBC Sport",
-      "title": "Why are there 2:05pm kick-offs in the Premier League on Sunday?",
-      "summary": "Our Ask Me Anything team explain why the Premier League fixtures have some unusual kick-off times this weekend.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cm4gn8pneklxo",
-      "img": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/93e1/live/1b641f20-e8bf-11f1-99b6-a35a62fa4264.jpg",
-      "big": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/93e1/live/1b641f20-e8bf-11f1-99b6-a35a62fa4264.jpg"
-    },
-    {
-      "date": "2026-11-24",
-      "source": "BBC Sport",
-      "title": "Klopp advice and Iraola confidence boosts Wirtz",
-      "summary": "Florian Wirtz opens up on why it's the best he has felt since joining Liverpool.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c69w91k0j9zeo",
-      "img": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/d8c1/live/b4c97960-e826-11f1-93d4-6d580946ad80.jpg",
-      "big": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/d8c1/live/b4c97960-e826-11f1-93d4-6d580946ad80.jpg"
     }
   ],
   "outlets": [
