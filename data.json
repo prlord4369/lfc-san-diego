@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T22:48:20Z",
+  "updated": "2026-12-02T23:30:47Z",
   "venue": {
     "name": "Whiskey Girl",
     "address": "702 Fifth Ave (at G St), Gaslamp Quarter, San Diego, CA 92101",
@@ -1295,6 +1295,25 @@
   "news": [
     {
       "date": "2026-12-02",
+      "source": "Liverpool Echo",
+      "title": "Andoni Iraola faces uncomfortable Liverpool question as Bradley Barcola starts to change perception",
+      "summary": "The verdict from Paul Gorst as Liverpool beat Sunderland 2-1 at Anfield to go third in the Premier League table",
+      "url": "https://www.liverpoolecho.co.uk/sport/football/match-reports/andoni-iraola-faces-uncomfortable-liverpool-35000546",
+      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35001850.ece/ALTERNATES/s615/0_GettyImages-2307920863.jpg",
+      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35001850.ece/ALTERNATES/s1200/0_GettyImages-2307920863.jpg"
+    },
+    {
+      "date": "2026-12-02",
+      "source": "Liverpool Echo",
+      "title": "Andoni Iraola sends Bradley Barcola message after Liverpool winner and explains wild celebrations",
+      "summary": "Liverpool head coach Andoni Iraola has been speaking after the Premier League clash at home to Sunderland on Wednesday evening",
+      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/andoni-iraola-sends-bradley-barcola-35000466",
+      "amp": true,
+      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35001822.ece/ALTERNATES/s615/0_GettyImages-2307366432.jpg",
+      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35001822.ece/ALTERNATES/s1200/0_GettyImages-2307366432.jpg"
+    },
+    {
+      "date": "2026-12-02",
       "source": "Sky Sports",
       "title": "Barcola bags 95th-minute winner for Liverpool to sink Sunderland",
       "summary": "Bradley Barcola’s first Premier League goal proved to be a 95th-minute winner for Liverpool as they edged to a 2-1 victory over a stubborn Sunderland side at Anfield.",
@@ -1304,30 +1323,12 @@
     },
     {
       "date": "2026-12-02",
-      "source": "Liverpool Echo",
-      "title": "Andoni Iraola's Anfield change had fallen flat before Bradley Barcola gets Liverpool lift-off",
-      "summary": "Ian Doyle with the main talking point from Liverpool's Premier League clash at home to Sunderland on Wednesday evening",
-      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/andoni-iraolas-anfield-change-fallen-35000444",
-      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35001804.ece/ALTERNATES/s615/0_GettyImages-2307373129.jpg",
-      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35001804.ece/ALTERNATES/s1200/0_GettyImages-2307373129.jpg"
-    },
-    {
-      "date": "2026-12-02",
       "source": "The Guardian",
       "title": "Bradley Barcola’s first league goal lifts Liverpool to late win over Sunderland",
       "summary": "It seemed the script had been written. Bradley Barcola had fluffed his lines in front of goal in a Liverpool shirt yet again and Sunderland would hold on to a vital point on the…",
       "url": "https://www.theguardian.com/football/2026/dec/02/liverpool-sunderland-premier-league-match-report",
       "img": "https://i.guim.co.uk/img/media/9f6a89df57b6843a0d39714e51fe3377724dee82/624_290_3315_2652/master/3315.jpg?width=460&quality=85&auto=format&fit=max&s=662611492ddaf837670892d3b9a1fb2e",
       "big": "https://i.guim.co.uk/img/media/9f6a89df57b6843a0d39714e51fe3377724dee82/624_290_3315_2652/master/3315.jpg?width=700&quality=85&auto=format&fit=max&s=b913fff0792d2a1127df79941a9ac67f"
-    },
-    {
-      "date": "2026-12-02",
-      "source": "Liverpool Echo",
-      "title": "Liverpool player ratings as dramatic Bradley Barcola winner spares 4/10 star's blushes",
-      "summary": "Ian Doyle with the Liverpool player ratings and scores from the Premier League clash at home to Sunderland on Wednesday evening",
-      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-player-ratings-breaking-sunderland-35000418",
-      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35001628.ece/ALTERNATES/s615/0_GettyImages-2307916519.jpg",
-      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35001628.ece/ALTERNATES/s1200/0_GettyImages-2307916519.jpg"
     },
     {
       "date": "2026-12-01",
