@@ -1,0 +1,536 @@
+{
+ "id": "2026-12-02-sunderland",
+ "espn": "401879219",
+ "league": "eng.1",
+ "comp": "Premier League",
+ "kickoff": "2026-12-02T19:30:00Z",
+ "ha": "H",
+ "opp": "Sunderland",
+ "oppAbbr": "SUN",
+ "oppLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
+ "ground": {
+  "name": "Anfield",
+  "city": "Liverpool",
+  "country": "England"
+ },
+ "score": {
+  "lfc": 2,
+  "opp": 1
+ },
+ "r": "W",
+ "ht": {
+  "lfc": 1,
+  "opp": 1
+ },
+ "aet": false,
+ "events": [
+  {
+   "min": "9'",
+   "side": "lfc",
+   "kind": "goal",
+   "player": "Florian Wirtz",
+   "assist": "Víctor Muñoz"
+  },
+  {
+   "min": "21'",
+   "side": "lfc",
+   "kind": "yellow",
+   "player": "Trey Nyoni"
+  },
+  {
+   "min": "33'",
+   "side": "opp",
+   "kind": "goal",
+   "player": "Wilson Isidor",
+   "assist": "Trai Hume"
+  },
+  {
+   "min": "45'",
+   "side": "opp",
+   "kind": "yellow",
+   "player": "Noah Sadiki"
+  },
+  {
+   "min": "63'",
+   "side": "lfc",
+   "kind": "sub",
+   "player": "Alexis Mac Allister",
+   "off": "Trey Nyoni"
+  },
+  {
+   "min": "63'",
+   "side": "lfc",
+   "kind": "sub",
+   "player": "Milos Kerkez",
+   "off": "Kostas Tsimikas"
+  },
+  {
+   "min": "63'",
+   "side": "lfc",
+   "kind": "sub",
+   "player": "Bradley Barcola",
+   "off": "Rio Ngumoha"
+  },
+  {
+   "min": "74'",
+   "side": "opp",
+   "kind": "sub",
+   "player": "Nilson Angulo",
+   "off": "Chemsdine Talbi"
+  },
+  {
+   "min": "78'",
+   "side": "lfc",
+   "kind": "sub",
+   "player": "Lewis Koumas",
+   "off": "Víctor Muñoz"
+  },
+  {
+   "min": "85'",
+   "side": "lfc",
+   "kind": "sub",
+   "player": "Jeremie Frimpong",
+   "off": "Ronald Araujo"
+  },
+  {
+   "min": "90'",
+   "side": "opp",
+   "kind": "sub",
+   "player": "Dayann Methalie",
+   "off": "Nordi Mukiele"
+  },
+  {
+   "min": "90'+5'",
+   "side": "lfc",
+   "kind": "goal",
+   "player": "Bradley Barcola"
+  }
+ ],
+ "stats": [
+  {
+   "label": "Possession",
+   "lfc": 69.2,
+   "opp": 30.8,
+   "unit": "%"
+  },
+  {
+   "label": "Shots",
+   "lfc": 27,
+   "opp": 10,
+   "unit": ""
+  },
+  {
+   "label": "On target",
+   "lfc": 7,
+   "opp": 2,
+   "unit": ""
+  },
+  {
+   "label": "Corners",
+   "lfc": 10,
+   "opp": 2,
+   "unit": ""
+  },
+  {
+   "label": "Pass accuracy",
+   "lfc": 84,
+   "opp": 64,
+   "unit": "%"
+  },
+  {
+   "label": "Saves",
+   "lfc": 1,
+   "opp": 3,
+   "unit": ""
+  },
+  {
+   "label": "Fouls",
+   "lfc": 6,
+   "opp": 8,
+   "unit": ""
+  },
+  {
+   "label": "Offsides",
+   "lfc": 1,
+   "opp": 2,
+   "unit": ""
+  },
+  {
+   "label": "Yellow cards",
+   "lfc": 1,
+   "opp": 1,
+   "unit": ""
+  }
+ ],
+ "lineups": {
+  "lfc": {
+   "name": "Liverpool",
+   "formation": "4-2-3-1",
+   "xi": [
+    {
+     "no": "1",
+     "name": "Becker",
+     "full": "Alisson Becker",
+     "pos": "G",
+     "place": 1
+    },
+    {
+     "no": "4",
+     "name": "van Dijk",
+     "full": "Virgil van Dijk",
+     "pos": "CD-L",
+     "place": 6
+    },
+    {
+     "no": "5",
+     "name": "Jacquet",
+     "full": "Jérémy Jacquet",
+     "pos": "CD-R",
+     "place": 5
+    },
+    {
+     "no": "21",
+     "name": "Tsimikas",
+     "full": "Kostas Tsimikas",
+     "pos": "LB",
+     "place": 3,
+     "on": {
+      "no": "6",
+      "name": "Kerkez",
+      "full": "Milos Kerkez",
+      "at": "63'"
+     }
+    },
+    {
+     "no": "33",
+     "name": "Araujo",
+     "full": "Ronald Araujo",
+     "pos": "RB",
+     "place": 2,
+     "on": {
+      "no": "30",
+      "name": "Frimpong",
+      "full": "Jeremie Frimpong",
+      "at": "85'"
+     }
+    },
+    {
+     "no": "7",
+     "name": "Wirtz",
+     "full": "Florian Wirtz",
+     "pos": "AM",
+     "place": 10
+    },
+    {
+     "no": "42",
+     "name": "Nyoni",
+     "full": "Trey Nyoni",
+     "pos": "LM",
+     "place": 4,
+     "on": {
+      "no": "10",
+      "name": "Mac Allister",
+      "full": "Alexis Mac Allister",
+      "at": "63'"
+     }
+    },
+    {
+     "no": "8",
+     "name": "Szoboszlai",
+     "full": "Dominik Szoboszlai",
+     "pos": "RM",
+     "place": 8
+    },
+    {
+     "no": "9",
+     "name": "Isak",
+     "full": "Alexander Isak",
+     "pos": "F",
+     "place": 9
+    },
+    {
+     "no": "73",
+     "name": "Ngumoha",
+     "full": "Rio Ngumoha",
+     "pos": "AM-L",
+     "place": 11,
+     "on": {
+      "no": "29",
+      "name": "Barcola",
+      "full": "Bradley Barcola",
+      "at": "63'"
+     }
+    },
+    {
+     "no": "23",
+     "name": "Muñoz",
+     "full": "Víctor Muñoz",
+     "pos": "AM-R",
+     "place": 7,
+     "on": {
+      "no": "67",
+      "name": "Koumas",
+      "full": "Lewis Koumas",
+      "at": "78'"
+     }
+    }
+   ],
+   "subs": [
+    {
+     "no": "67",
+     "name": "Koumas",
+     "full": "Lewis Koumas",
+     "pos": "SUB",
+     "place": 0,
+     "came": {
+      "at": "78'",
+      "for": "Muñoz"
+     }
+    },
+    {
+     "no": "53",
+     "name": "McConnell",
+     "full": "James McConnell",
+     "pos": "SUB",
+     "place": 0
+    },
+    {
+     "no": "2",
+     "name": "Gomez",
+     "full": "Joe Gomez",
+     "pos": "SUB",
+     "place": 0
+    },
+    {
+     "no": "30",
+     "name": "Frimpong",
+     "full": "Jeremie Frimpong",
+     "pos": "SUB",
+     "place": 0,
+     "came": {
+      "at": "85'",
+      "for": "Araujo"
+     }
+    },
+    {
+     "no": "29",
+     "name": "Barcola",
+     "full": "Bradley Barcola",
+     "pos": "SUB",
+     "place": 0,
+     "came": {
+      "at": "63'",
+      "for": "Ngumoha"
+     }
+    },
+    {
+     "no": "10",
+     "name": "Mac Allister",
+     "full": "Alexis Mac Allister",
+     "pos": "SUB",
+     "place": 0,
+     "came": {
+      "at": "63'",
+      "for": "Nyoni"
+     }
+    },
+    {
+     "no": "14",
+     "name": "Chiesa",
+     "full": "Federico Chiesa",
+     "pos": "SUB",
+     "place": 0
+    },
+    {
+     "no": "6",
+     "name": "Kerkez",
+     "full": "Milos Kerkez",
+     "pos": "SUB",
+     "place": 0,
+     "came": {
+      "at": "63'",
+      "for": "Tsimikas"
+     }
+    },
+    {
+     "no": "25",
+     "name": "Mamardashvili",
+     "full": "Giorgi Mamardashvili",
+     "pos": "SUB",
+     "place": 0
+    }
+   ]
+  },
+  "opp": {
+   "name": "Sunderland",
+   "formation": "4-2-3-1",
+   "xi": [
+    {
+     "no": "22",
+     "name": "Roefs",
+     "full": "Robin Roefs",
+     "pos": "G",
+     "place": 1
+    },
+    {
+     "no": "13",
+     "name": "O'Nien",
+     "full": "Luke O'Nien",
+     "pos": "CD-L",
+     "place": 6
+    },
+    {
+     "no": "4",
+     "name": "Danso",
+     "full": "Kevin Danso",
+     "pos": "CD-R",
+     "place": 5
+    },
+    {
+     "no": "17",
+     "name": "Mandava",
+     "full": "Reinildo Mandava",
+     "pos": "LB",
+     "place": 3
+    },
+    {
+     "no": "20",
+     "name": "Mukiele",
+     "full": "Nordi Mukiele",
+     "pos": "RB",
+     "place": 2,
+     "on": {
+      "no": "6",
+      "name": "Methalie",
+      "full": "Dayann Methalie",
+      "at": "90'"
+     }
+    },
+    {
+     "no": "11",
+     "name": "Rigg",
+     "full": "Chris Rigg",
+     "pos": "AM",
+     "place": 10
+    },
+    {
+     "no": "27",
+     "name": "Sadiki",
+     "full": "Noah Sadiki",
+     "pos": "LM",
+     "place": 4
+    },
+    {
+     "no": "29",
+     "name": "Ahoka",
+     "full": "Jules Ahoka",
+     "pos": "RM",
+     "place": 8
+    },
+    {
+     "no": "18",
+     "name": "Isidor",
+     "full": "Wilson Isidor",
+     "pos": "F",
+     "place": 9
+    },
+    {
+     "no": "7",
+     "name": "Talbi",
+     "full": "Chemsdine Talbi",
+     "pos": "AM-L",
+     "place": 11,
+     "on": {
+      "no": "10",
+      "name": "Angulo",
+      "full": "Nilson Angulo",
+      "at": "74'"
+     }
+    },
+    {
+     "no": "32",
+     "name": "Hume",
+     "full": "Trai Hume",
+     "pos": "AM-R",
+     "place": 7
+    }
+   ],
+   "subs": [
+    {
+     "no": "39",
+     "name": "Fofana",
+     "full": "Malick Fofana",
+     "pos": "SUB",
+     "place": 0
+    },
+    {
+     "no": "77",
+     "name": "Proctor",
+     "full": "Tom Proctor",
+     "pos": "SUB",
+     "place": 0
+    },
+    {
+     "no": "10",
+     "name": "Angulo",
+     "full": "Nilson Angulo",
+     "pos": "SUB",
+     "place": 0,
+     "came": {
+      "at": "74'",
+      "for": "Talbi"
+     }
+    },
+    {
+     "no": "31",
+     "name": "Ellborg",
+     "full": "Melker Ellborg",
+     "pos": "SUB",
+     "place": 0
+    },
+    {
+     "no": "37",
+     "name": "Ta Bi",
+     "full": "Jocelin Ta Bi",
+     "pos": "SUB",
+     "place": 0
+    },
+    {
+     "no": "48",
+     "name": "Jones",
+     "full": "Jenson Arron Jones",
+     "pos": "SUB",
+     "place": 0
+    },
+    {
+     "no": "6",
+     "name": "Methalie",
+     "full": "Dayann Methalie",
+     "pos": "SUB",
+     "place": 0,
+     "came": {
+      "at": "90'",
+      "for": "Mukiele"
+     }
+    },
+    {
+     "no": "50",
+     "name": "Angulo",
+     "full": "Juan Angulo",
+     "pos": "SUB",
+     "place": 0
+    },
+    {
+     "no": "57",
+     "name": "Tutierov",
+     "full": "Tymur Tutierov",
+     "pos": "SUB",
+     "place": 0
+    }
+   ]
+  }
+ },
+ "story": "Liverpool beat Sunderland 2-1 at Anfield in the Premier League. Florian Wirtz gave Liverpool the lead in the 9th minute, set up by Víctor Muñoz. Wilson Isidor levelled for Sunderland in the 33rd minute from a Trai Hume assist, and the score was 1-1 at half-time. Bradley Barcola, who came off the bench for Rio Ngumoha in the 63rd minute, scored in the fifth minute of stoppage time at the end of the match to put Liverpool ahead. Liverpool had 27 shots to Sunderland's 10, with seven on target to two. They also had 69.2% of the possession and won 10 corners to Sunderland's two.",
+ "storyV": 7,
+ "storyChecked": true
+}

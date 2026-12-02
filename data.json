@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-02T20:00:54Z",
+  "updated": "2026-12-02T21:31:08Z",
   "venue": {
     "name": "Whiskey Girl",
     "address": "702 Fifth Ave (at G St), Gaslamp Quarter, San Diego, CA 92101",
     "map": "https://www.google.com/maps/search/?api=1&query=Whiskey+Girl+702+Fifth+Ave+San+Diego+CA"
   },
   "standing": {
-    "position": "4th",
+    "position": "3rd",
     "competition": "Premier League",
-    "record": "P12 W6 D4 L2 · 22 pts"
+    "record": "P13 W7 D4 L2 · 25 pts"
   },
   "squad": {
     "asof": "2026-10-15",
@@ -347,82 +347,126 @@
       {
         "pos": 1,
         "team": "Arsenal",
-        "p": 12,
-        "w": 9,
+        "p": 13,
+        "w": 10,
         "d": 2,
         "l": 1,
-        "gf": 19,
+        "gf": 20,
         "ga": 9,
-        "pts": 29
+        "pts": 32
       },
       {
         "pos": 2,
         "team": "Manchester City",
-        "p": 12,
-        "w": 7,
+        "p": 13,
+        "w": 8,
         "d": 2,
         "l": 3,
-        "gf": 24,
+        "gf": 26,
         "ga": 16,
-        "pts": 23
+        "pts": 26
       },
       {
         "pos": 3,
-        "team": "Brighton & Hove Albion",
-        "p": 12,
+        "team": "Liverpool",
+        "p": 13,
         "w": 7,
-        "d": 1,
-        "l": 4,
-        "gf": 26,
-        "ga": 10,
-        "pts": 22
+        "d": 4,
+        "l": 2,
+        "gf": 21,
+        "ga": 12,
+        "pts": 25
       },
       {
         "pos": 4,
-        "team": "Liverpool",
-        "p": 12,
-        "w": 6,
-        "d": 4,
-        "l": 2,
-        "gf": 19,
-        "ga": 11,
-        "pts": 22
+        "team": "Brighton & Hove Albion",
+        "p": 13,
+        "w": 7,
+        "d": 2,
+        "l": 4,
+        "gf": 26,
+        "ga": 10,
+        "pts": 23
       },
       {
         "pos": 5,
         "team": "AFC Bournemouth",
-        "p": 12,
+        "p": 13,
         "w": 6,
-        "d": 3,
+        "d": 4,
         "l": 3,
         "gf": 20,
         "ga": 15,
-        "pts": 21
+        "pts": 22
       },
       {
         "pos": 6,
         "team": "Brentford",
-        "p": 12,
+        "p": 13,
         "w": 5,
         "d": 5,
-        "l": 2,
+        "l": 3,
         "gf": 24,
-        "ga": 11,
+        "ga": 12,
         "pts": 20
       },
       {
         "pos": 7,
         "team": "Leeds United",
-        "p": 12,
+        "p": 13,
         "w": 5,
         "d": 5,
-        "l": 2,
+        "l": 3,
         "gf": 17,
-        "ga": 9,
+        "ga": 11,
         "pts": 20
       },
       {
         "pos": 8,
+        "team": "Everton",
+        "p": 13,
+        "w": 5,
+        "d": 5,
+        "l": 3,
+        "gf": 14,
+        "ga": 15,
+        "pts": 20
+      },
+      {
+        "pos": 9,
+        "team": "Chelsea",
+        "p": 13,
+        "w": 6,
+        "d": 1,
+        "l": 6,
+        "gf": 24,
+        "ga": 24,
+        "pts": 19
+      },
+      {
+        "pos": 10,
+        "team": "Newcastle United",
+        "p": 13,
+        "w": 5,
+        "d": 4,
+        "l": 4,
+        "gf": 17,
+        "ga": 18,
+        "pts": 19
+      },
+      {
+        "pos": 11,
+        "team": "Hull City",
+        "p": 13,
+        "w": 4,
+        "d": 6,
+        "l": 3,
+        "gf": 17,
+        "ga": 14,
+        "pts": 18
+      },
+      {
+        "pos": 12,
         "team": "Tottenham Hotspur",
         "p": 12,
         "w": 5,
@@ -433,58 +477,14 @@
         "pts": 18
       },
       {
-        "pos": 9,
-        "team": "Hull City",
-        "p": 12,
-        "w": 4,
-        "d": 5,
-        "l": 3,
-        "gf": 16,
-        "ga": 13,
-        "pts": 17
-      },
-      {
-        "pos": 10,
-        "team": "Everton",
-        "p": 12,
-        "w": 4,
-        "d": 5,
-        "l": 3,
-        "gf": 13,
-        "ga": 15,
-        "pts": 17
-      },
-      {
-        "pos": 11,
-        "team": "Chelsea",
-        "p": 12,
-        "w": 5,
-        "d": 1,
-        "l": 6,
-        "gf": 22,
-        "ga": 23,
-        "pts": 16
-      },
-      {
-        "pos": 12,
-        "team": "Newcastle United",
-        "p": 12,
-        "w": 4,
-        "d": 4,
-        "l": 4,
-        "gf": 16,
-        "ga": 18,
-        "pts": 16
-      },
-      {
         "pos": 13,
         "team": "Aston Villa",
-        "p": 12,
+        "p": 13,
         "w": 3,
         "d": 6,
-        "l": 3,
+        "l": 4,
         "gf": 16,
-        "ga": 19,
+        "ga": 20,
         "pts": 15
       },
       {
@@ -501,13 +501,13 @@
       {
         "pos": 15,
         "team": "Nottingham Forest",
-        "p": 12,
+        "p": 13,
         "w": 3,
-        "d": 3,
+        "d": 4,
         "l": 6,
-        "gf": 12,
-        "ga": 17,
-        "pts": 12
+        "gf": 13,
+        "ga": 18,
+        "pts": 13
       },
       {
         "pos": 16,
@@ -534,34 +534,34 @@
       {
         "pos": 18,
         "team": "Sunderland",
-        "p": 12,
+        "p": 13,
         "w": 2,
         "d": 3,
-        "l": 7,
-        "gf": 8,
-        "ga": 19,
+        "l": 8,
+        "gf": 9,
+        "ga": 21,
         "pts": 9
       },
       {
         "pos": 19,
         "team": "Manchester United",
-        "p": 12,
+        "p": 13,
         "w": 1,
         "d": 5,
-        "l": 6,
+        "l": 7,
         "gf": 14,
-        "ga": 27,
+        "ga": 28,
         "pts": 8
       },
       {
         "pos": 20,
         "team": "Crystal Palace",
-        "p": 12,
+        "p": 13,
         "w": 2,
         "d": 1,
-        "l": 9,
-        "gf": 14,
-        "ga": 30,
+        "l": 10,
+        "gf": 15,
+        "ga": 32,
         "pts": 7
       }
     ]
@@ -719,69 +719,17 @@
       "score": "1-1",
       "r": "D",
       "comp": "Premier League"
+    },
+    {
+      "date": "2026-12-02",
+      "opp": "Sunderland",
+      "ha": "H",
+      "score": "2-1",
+      "r": "W",
+      "comp": "Premier League"
     }
   ],
   "fixtures": [
-    {
-      "kickoff": "2026-12-02T19:30:00Z",
-      "opp": "Sunderland",
-      "ha": "H",
-      "comp": "Premier League",
-      "scope": "domestic",
-      "venueClosed": false,
-      "watchAt": "whiskeygirl",
-      "usLocked": false,
-      "us": "USA Network",
-      "usUrl": "https://www.nbcsports.com/pressbox/press-releases/fourth-place-liverpool-visit-chelsea-this-saturday-dec-5-at-7-30-a-m-et-on-peacock-and-nbcsn-headlining-nbc-sports-20-match-premier-league-slate-this-week",
-      "h2h": [
-        {
-          "date": "2026-07-25",
-          "ha": "H",
-          "score": "4-2",
-          "r": "W",
-          "comp": "Club Friendly"
-        },
-        {
-          "date": "2026-02-11",
-          "ha": "A",
-          "score": "1-0",
-          "r": "W",
-          "comp": "Premier League"
-        },
-        {
-          "date": "2025-12-03",
-          "ha": "H",
-          "score": "1-1",
-          "r": "D",
-          "comp": "Premier League"
-        },
-        {
-          "date": "2017-01-02",
-          "ha": "A",
-          "score": "2-2",
-          "r": "D",
-          "comp": "2016/2017 English Premier League"
-        },
-        {
-          "date": "2016-11-26",
-          "ha": "H",
-          "score": "2-0",
-          "r": "W",
-          "comp": "2016/2017 English Premier League"
-        }
-      ],
-      "ground": {
-        "name": "Anfield",
-        "city": "Liverpool",
-        "country": "England"
-      },
-      "oppKit": {
-        "id": "366",
-        "color": "eb172b",
-        "alt": "ffb6c1",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png"
-      }
-    },
     {
       "kickoff": "2026-12-05T12:30:00Z",
       "opp": "Chelsea",
@@ -1348,7 +1296,7 @@
     {
       "date": "2026-12-02",
       "source": "Liverpool Echo",
-      "title": "Liverpool vs Sunderland LIVE - Florian Wirtz goal, latest score and commentary stream",
+      "title": "Liverpool vs Sunderland LIVE - latest score, Florian Wirtz goal before Wilson Isidor equaliser",
       "summary": "Follow our live coverage as Liverpool take on Sunderland in the Premier League at Anfield on Wednesday evening",
       "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-sunderland-live-score-stream-34990752",
       "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35000804.ece/ALTERNATES/s615/0_imagemaker-2026-12-02T163833608.jpg",
@@ -1371,24 +1319,6 @@
       "url": "https://www.theguardian.com/football/2026/dec/01/premier-league-news-mikel-arteta-arsenal-referees-liverpool-chelsea-everton",
       "img": "https://i.guim.co.uk/img/media/2646148c8adf2d17711a242670c8c0ae3e237df8/500_0_2500_2000/master/2500.jpg?width=460&quality=85&auto=format&fit=max&s=977196a7d0df34d14d641578dcbd5cf8",
       "big": "https://i.guim.co.uk/img/media/2646148c8adf2d17711a242670c8c0ae3e237df8/500_0_2500_2000/master/2500.jpg?width=700&quality=85&auto=format&fit=max&s=f4b10a1b6280b3e3059ded255ce4e479"
-    },
-    {
-      "date": "2026-12-01",
-      "source": "Sky Sports",
-      "title": "PL Predictions: How will your team fare this midweek?",
-      "summary": "Our top tipster Lewis Jones, aka Jones Knows, provides his analysis and betting insight across the Premier League.",
-      "url": "https://www.skysports.com/football/news/11669/13618637/premier-league-predictions-jones-knows-best-bets-newcastle-vs-manchester-united-liverpool-vs-sunderland-and-more",
-      "img": "https://e0.365dm.com/26/10/768x432/skysports-premier-league-predictions_7385438.jpg?20261024123906",
-      "big": "https://e0.365dm.com/26/10/1600x900/skysports-premier-league-predictions_7385438.jpg?20261024123906"
-    },
-    {
-      "date": "2026-12-01",
-      "source": "Sky Sports",
-      "title": "PL talking points: Liverpool need consistency, can it get worse for Man Utd?",
-      "summary": "With a full round of Premier League fixtures coming up and all 10 games live on Sky Sports, here's the lowdown on why you should pick up the remote and tune in this midweek...",
-      "url": "https://www.skysports.com/football/news/11669/13618415/premier-league-talking-points-can-man-utd-get-worse-after-back-to-back-4-0-defeats-under-mauricio-pochettino",
-      "img": "https://e1.365dm.com/26/12/768x432/skysports-premier-league-talking-points_7422158.jpg?20261202083107",
-      "big": "https://e1.365dm.com/26/12/1600x900/skysports-premier-league-talking-points_7422158.jpg?20261202083107"
     },
     {
       "date": "2026-12-01",
@@ -1427,6 +1357,15 @@
       "big": "https://i.guim.co.uk/img/media/615baf7faca9a45b07f5edcbdef68a3d328eba02/994_255_5015_4012/master/5015.jpg?width=700&quality=85&auto=format&fit=max&s=6d71a672658a519d93566d7fa577b08f"
     },
     {
+      "date": "2026-11-29",
+      "source": "Sky Sports",
+      "title": "Liverpool held by Everton in lively derby",
+      "summary": "Liverpool had their recent winning momentum halted by rivals Everton in a lively 1-1 draw at the Hill Dickinson Stadium.",
+      "url": "https://www.skysports.com/football/everton-vs-liverpool/report/559557",
+      "img": "https://e1.365dm.com/26/11/768x432/skysports-premier-league-everton_7419433.jpg?20261129121426",
+      "big": "https://e1.365dm.com/26/11/1600x900/skysports-premier-league-everton_7419433.jpg?20261129121426"
+    },
+    {
       "date": "2026-11-28",
       "source": "BBC Sport",
       "title": "Work in progress but Liverpool find belief again with Iraola",
@@ -1443,6 +1382,15 @@
       "url": "https://www.bbc.co.uk/sport/football/articles/crgqxn1k283zo",
       "img": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/ae39/live/a021d870-e9ae-11f1-859a-37130cd3a1d7.jpg",
       "big": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/ae39/live/a021d870-e9ae-11f1-859a-37130cd3a1d7.jpg"
+    },
+    {
+      "date": "2026-11-26",
+      "source": "Sky Sports",
+      "title": "Yoro red card: Written reasons for overturned decision revealed",
+      "summary": "The Football Association has released the written reasons why Leny Yoro's red card for Manchester United at Liverpool was overturned - even though refereeing body Pro Ref said the…",
+      "url": "https://www.skysports.com/football/news/11669/13616792/leny-yoro-red-card-written-reasons-why-manchester-united-defenders-red-card-at-liverpool-was-overturned-published-by-the-fa",
+      "img": "https://e2.365dm.com/26/11/768x432/skysports-leny-yoro-alexander-isak_7415492.jpg?20261124170754",
+      "big": "https://e2.365dm.com/26/11/1600x900/skysports-leny-yoro-alexander-isak_7415492.jpg?20261124170754"
     },
     {
       "date": "2026-11-25",
