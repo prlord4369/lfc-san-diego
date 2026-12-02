@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T10:47:24Z",
+  "updated": "2026-12-02T12:16:24Z",
   "venue": {
     "name": "Whiskey Girl",
     "address": "702 Fifth Ave (at G St), Gaslamp Quarter, San Diego, CA 92101",
@@ -971,9 +971,9 @@
       "opp": "AFC Bournemouth",
       "ha": "H",
       "comp": "Carabao Cup QF",
+      "scope": "domestic",
       "tbc": false,
       "kickoff": "2026-12-16T20:00:00Z",
-      "scope": "domestic",
       "venueClosed": false,
       "watchAt": "whiskeygirl",
       "usLocked": false
@@ -1240,7 +1240,7 @@
       "pos": "FW",
       "status": "out",
       "issue": "Calf",
-      "detail": "He strained his calf on Netherlands duty and has missed the last three matches, including Wednesday's game against Sunderland. Iraola says he is progressing well but not yet ready, and a return date has not been confirmed.",
+      "detail": "He strained his calf on Netherlands duty and has missed recent matches. Iraola says he is progressing well but not ready for the Sunderland game, and no return date is set.",
       "reported": "2026-12-01",
       "source": "Liverpool FC",
       "url": "https://www.liverpoolfc.com/news/liverpool-sunderland-team-news-premier-league"
@@ -1250,57 +1250,47 @@
       "pos": "MF",
       "status": "out",
       "issue": "Heel",
-      "detail": "Persistent heel pain has kept him out since early November, and he has been given extra rest because his symptoms have not improved. No firm return date has been set.",
+      "detail": "Ongoing heel pain has kept him out since early November, and extra rest has been given because it has not improved. No firm return date has been set.",
       "reported": "2026-12-01",
       "source": "Liverpool FC",
       "url": "https://www.liverpoolfc.com/news/liverpool-sunderland-team-news-premier-league"
-    },
-    {
-      "player": "Wataru Endo",
-      "pos": "MF",
-      "status": "doubt",
-      "issue": "Fitness",
-      "detail": "He has a fitness concern and his availability for the Sunderland game is uncertain.",
-      "reported": "2026-12-01",
-      "source": "Liverpool.com",
-      "url": "https://www.liverpool.com/liverpool-fc-news/features/liverpool-sunderland-could-without-13-34996866"
     },
     {
       "player": "Hugo Ekitike",
       "pos": "FW",
       "status": "out",
       "issue": "Achilles",
-      "detail": "He is still recovering from a severe Achilles injury and has not yet returned to training. Iraola's stated target is a January 2027 return, though some reports suggest February instead.",
+      "detail": "He is still recovering from a severe Achilles injury and has not yet returned to training. Iraola's target is January 2027, though some reports suggest mid-February.",
       "reported": "2026-12-01",
       "source": "Liverpool.com",
-      "url": "https://www.liverpool.com/liverpool-fc-news/features/andoni-iraola-cody-gakpo-injury-34991344"
+      "url": "https://www.liverpool.com/liverpool-fc-news/features/liverpool-sunderland-could-without-13-34996866"
     },
     {
       "player": "Conor Bradley",
       "pos": "DF",
       "status": "out",
       "issue": "Knee",
-      "detail": "He is working back to full fitness after long-term knee surgery and has started group training. He is likely to play for the U21s before returning to senior contention.",
+      "detail": "He is back in team training after long-term knee surgery. He is expected to play for the U21s first, with a first-team return possible this month.",
       "reported": "2026-12-01",
-      "source": "Liverpool.com",
-      "url": "https://www.liverpool.com/liverpool-fc-news/features/andoni-iraola-cody-gakpo-injury-34991344"
+      "source": "This Is Anfield",
+      "url": "https://www.thisisanfield.com/2026/12/giovanni-leoni-conor-bradley-return-andoni-iraola-liverpool/"
     },
     {
       "player": "Giovanni Leoni",
       "pos": "DF",
       "status": "out",
       "issue": "ACL",
-      "detail": "He is back in team training after a long ACL rehabilitation, and Liverpool will manage his return carefully. He is likely to play for the U21s first, and Iraola has not ruled out a return before Christmas.",
+      "detail": "He is back in team training after a long ACL rehabilitation. He is expected to play for the U21s first, with a first-team return possible this month.",
       "reported": "2026-12-01",
-      "source": "Liverpool.com",
-      "url": "https://www.liverpool.com/liverpool-fc-news/features/liverpool-sunderland-could-without-13-34996866"
+      "source": "This Is Anfield",
+      "url": "https://www.thisisanfield.com/2026/12/giovanni-leoni-conor-bradley-return-andoni-iraola-liverpool/"
     },
     {
       "player": "Vitezslav Jaros",
       "pos": "GK",
       "status": "out",
       "issue": "Knee",
-      "detail": "He is still recovering from knee surgery after a serious injury on loan at Ajax, and he is listed as unavailable. He was not expected back until late 2026.",
+      "detail": "He is still recovering from knee surgery after a serious injury on loan at Ajax and is listed as unavailable. He is not expected back until late 2026.",
       "reported": "2026-12-01",
       "source": "This Is Anfield",
       "url": "https://www.thisisanfield.com/2026/12/liverpool-predicted-xi-vs-sunderland-team-news-suspension/"
@@ -2825,5 +2815,5 @@
     "headlinesFor": null,
     "checked": "2026-12-02"
   },
-  "fullUpdated": "2026-12-02T10:47:22Z"
+  "fullUpdated": "2026-12-02T12:16:22Z"
 }
