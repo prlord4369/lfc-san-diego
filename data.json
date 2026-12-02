@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T17:30:59Z",
+  "updated": "2026-12-02T20:00:54Z",
   "venue": {
     "name": "Whiskey Girl",
     "address": "702 Fifth Ave (at G St), Gaslamp Quarter, San Diego, CA 92101",
@@ -976,7 +976,55 @@
       "kickoff": "2026-12-16T20:00:00Z",
       "venueClosed": false,
       "watchAt": "whiskeygirl",
-      "usLocked": false
+      "usLocked": false,
+      "ground": {
+        "name": "Anfield",
+        "city": "Liverpool",
+        "country": "England"
+      },
+      "oppKit": {
+        "id": "349",
+        "color": "f42727",
+        "alt": "b57edc",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png"
+      },
+      "h2h": [
+        {
+          "date": "2026-09-20",
+          "ha": "A",
+          "score": "1-0",
+          "r": "W",
+          "comp": "Premier League"
+        },
+        {
+          "date": "2026-01-24",
+          "ha": "A",
+          "score": "2-3",
+          "r": "L",
+          "comp": "Premier League"
+        },
+        {
+          "date": "2025-08-15",
+          "ha": "H",
+          "score": "4-2",
+          "r": "W",
+          "comp": "Premier League"
+        },
+        {
+          "date": "2025-02-01",
+          "ha": "A",
+          "score": "2-0",
+          "r": "W",
+          "comp": "Premier League"
+        },
+        {
+          "date": "2024-09-21",
+          "ha": "H",
+          "score": "3-0",
+          "r": "W",
+          "comp": "Premier League"
+        }
+      ]
     },
     {
       "kickoff": "2026-12-19T17:30:00Z",
@@ -1300,18 +1348,20 @@
     {
       "date": "2026-12-02",
       "source": "Liverpool Echo",
+      "title": "Liverpool vs Sunderland LIVE - Florian Wirtz goal, latest score and commentary stream",
+      "summary": "Follow our live coverage as Liverpool take on Sunderland in the Premier League at Anfield on Wednesday evening",
+      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-sunderland-live-score-stream-34990752",
+      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35000804.ece/ALTERNATES/s615/0_imagemaker-2026-12-02T163833608.jpg",
+      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35000804.ece/ALTERNATES/s1200/0_imagemaker-2026-12-02T163833608.jpg"
+    },
+    {
+      "date": "2026-12-02",
+      "source": "Liverpool Echo",
       "title": "How Hugo Ekitike's return from Liverpool injury could solve Alexander Isak's biggest problem",
       "summary": "After the vast majority of 2026 on the sidelines, Hugo Ekititke is set to return in January ahead of the end of the Champions League group phase",
       "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/how-hugo-ekitikes-return-liverpool-35000072",
       "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35000847.ece/ALTERNATES/s615/0_GettyImages-2242365841.jpg",
       "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35000847.ece/ALTERNATES/s1200/0_GettyImages-2242365841.jpg"
-    },
-    {
-      "date": "2026-12-02",
-      "source": "Liverpool Echo",
-      "title": "Royal Mail release statement after Everton and Liverpool overlooked in controversial decision",
-      "summary": "Everton and Liverpool were not among the clubs included in the Royal Mail's new set of stamps featuring five of their rvials",
-      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/royal-mail-release-statement-after-34999443"
     },
     {
       "date": "2026-12-01",
