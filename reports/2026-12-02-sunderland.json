@@ -530,7 +530,18 @@
    ]
   }
  },
- "story": "Liverpool beat Sunderland 2-1 at Anfield in the Premier League. Florian Wirtz gave Liverpool the lead in the 9th minute, set up by Víctor Muñoz. Wilson Isidor levelled for Sunderland in the 33rd minute from a Trai Hume assist, and the score was 1-1 at half-time. Bradley Barcola, who came off the bench for Rio Ngumoha in the 63rd minute, scored in the fifth minute of stoppage time at the end of the match to put Liverpool ahead. Liverpool had 27 shots to Sunderland's 10, with seven on target to two. They also had 69.2% of the possession and won 10 corners to Sunderland's two.",
+ "story": "Liverpool beat Sunderland 2-1 at Anfield in the Premier League, a win that lifted them from fourth to third in the table. Florian Wirtz put Liverpool ahead in the 9th minute, set up by Víctor Muñoz. Sunderland levelled in the 33rd minute through Wilson Isidor, who scored from a Trai Hume assist, and the teams went into half-time at 1-1. Bradley Barcola, who had come off the bench for Rio Ngumoha in the 63rd minute, restored Liverpool's lead in stoppage time at the end of the match. Liverpool had 69.2% of possession and 27 shots to Sunderland's 10. Seven of those shots were on target, against two for Sunderland.",
  "storyV": 7,
- "storyChecked": true
+ "storyChecked": true,
+ "table": {
+  "comp": "Premier League",
+  "pos": 3,
+  "of": 20,
+  "pts": 25,
+  "played": 13,
+  "w": 7,
+  "d": 4,
+  "l": 2,
+  "before": 4
+ }
 }
