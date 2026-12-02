@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T23:30:46Z",
+  "updated": "2026-12-02T10:47:24Z",
   "venue": {
     "name": "Whiskey Girl",
     "address": "702 Fifth Ave (at G St), Gaslamp Quarter, San Diego, CA 92101",
@@ -337,10 +337,10 @@
         "espn": true
       }
     ],
-    "checked": "2026-12-01"
+    "checked": "2026-12-02"
   },
   "table": {
-    "asof": "2026-12-01",
+    "asof": "2026-12-02",
     "source": "Premier League",
     "url": "https://www.premierleague.com/en/tables",
     "rows": [
@@ -732,7 +732,7 @@
       "watchAt": "whiskeygirl",
       "usLocked": false,
       "us": "USA Network",
-      "usUrl": "https://www.nbcsports.com/soccer/news/premier-league-schedule-for-2026-27-season-released",
+      "usUrl": "https://www.nbcsports.com/pressbox/press-releases/fourth-place-liverpool-visit-chelsea-this-saturday-dec-5-at-7-30-a-m-et-on-peacock-and-nbcsn-headlining-nbc-sports-20-match-premier-league-slate-this-week",
       "h2h": [
         {
           "date": "2026-07-25",
@@ -792,7 +792,7 @@
       "watchAt": "shakespeares",
       "usLocked": false,
       "us": "NBCSN / Peacock",
-      "usUrl": "https://www.nbcsports.com/soccer/news/premier-league-schedule-for-2026-27-season-released",
+      "usUrl": "https://www.nbcsports.com/pressbox/press-releases/fourth-place-liverpool-visit-chelsea-this-saturday-dec-5-at-7-30-a-m-et-on-peacock-and-nbcsn-headlining-nbc-sports-20-match-premier-league-slate-this-week",
       "h2h": [
         {
           "date": "2026-10-28",
@@ -1239,73 +1239,93 @@
       "player": "Cody Gakpo",
       "pos": "FW",
       "status": "out",
-      "issue": "Muscle",
-      "detail": "He strained his soleus (calf) on Netherlands duty and has missed the last few games. Iraola said this type of injury usually takes two to three weeks, and Liverpool.com suggests a return could come around the Sunderland game.",
+      "issue": "Calf",
+      "detail": "He strained his calf on Netherlands duty and has missed the last three matches, including Wednesday's game against Sunderland. Iraola says he is progressing well but not yet ready, and a return date has not been confirmed.",
       "reported": "2026-12-01",
-      "source": "Liverpool.com",
-      "url": "https://www.liverpool.com/liverpool-fc-news/features/injury-latest-gakpo-gravenberch-sunderland-34984241"
+      "source": "Liverpool FC",
+      "url": "https://www.liverpoolfc.com/news/liverpool-sunderland-team-news-premier-league"
     },
     {
       "player": "Ryan Gravenberch",
       "pos": "MF",
       "status": "out",
       "issue": "Heel",
-      "detail": "Persistent heel pain is being managed day by day, and no firm return date has been set. He was absent for the Everton draw.",
+      "detail": "Persistent heel pain has kept him out since early November, and he has been given extra rest because his symptoms have not improved. No firm return date has been set.",
+      "reported": "2026-12-01",
+      "source": "Liverpool FC",
+      "url": "https://www.liverpoolfc.com/news/liverpool-sunderland-team-news-premier-league"
+    },
+    {
+      "player": "Wataru Endo",
+      "pos": "MF",
+      "status": "doubt",
+      "issue": "Fitness",
+      "detail": "He has a fitness concern and his availability for the Sunderland game is uncertain.",
       "reported": "2026-12-01",
       "source": "Liverpool.com",
-      "url": "https://www.liverpool.com/liverpool-fc-news/features/injury-latest-gakpo-gravenberch-sunderland-34984241"
+      "url": "https://www.liverpool.com/liverpool-fc-news/features/liverpool-sunderland-could-without-13-34996866"
     },
     {
       "player": "Hugo Ekitike",
       "pos": "FW",
       "status": "out",
       "issue": "Achilles",
-      "detail": "He is still recovering from an Achilles rupture and is on track to return sometime in January 2027.",
+      "detail": "He is still recovering from a severe Achilles injury and has not yet returned to training. Iraola's stated target is a January 2027 return, though some reports suggest February instead.",
       "reported": "2026-12-01",
       "source": "Liverpool.com",
-      "url": "https://www.liverpool.com/liverpool-fc-news/features/injury-latest-gakpo-gravenberch-sunderland-34984241"
+      "url": "https://www.liverpool.com/liverpool-fc-news/features/andoni-iraola-cody-gakpo-injury-34991344"
     },
     {
       "player": "Conor Bradley",
       "pos": "DF",
       "status": "out",
       "issue": "Knee",
-      "detail": "He is back in group training after knee surgery but is not yet ready for senior games. He may play for the U21s before returning to the first team.",
+      "detail": "He is working back to full fitness after long-term knee surgery and has started group training. He is likely to play for the U21s before returning to senior contention.",
       "reported": "2026-12-01",
       "source": "Liverpool.com",
-      "url": "https://www.liverpool.com/liverpool-fc-news/features/injury-latest-gakpo-gravenberch-sunderland-34984241"
+      "url": "https://www.liverpool.com/liverpool-fc-news/features/andoni-iraola-cody-gakpo-injury-34991344"
     },
     {
       "player": "Giovanni Leoni",
       "pos": "DF",
       "status": "out",
       "issue": "ACL",
-      "detail": "He is back in team training after a long ACL rehabilitation, but Liverpool will manage his return carefully. He may feature for the U21s first.",
+      "detail": "He is back in team training after a long ACL rehabilitation, and Liverpool will manage his return carefully. He is likely to play for the U21s first, and Iraola has not ruled out a return before Christmas.",
       "reported": "2026-12-01",
       "source": "Liverpool.com",
-      "url": "https://www.liverpool.com/liverpool-fc-news/features/injury-latest-gakpo-gravenberch-sunderland-34984241"
+      "url": "https://www.liverpool.com/liverpool-fc-news/features/liverpool-sunderland-could-without-13-34996866"
     },
     {
       "player": "Vitezslav Jaros",
       "pos": "GK",
       "status": "out",
       "issue": "Knee",
-      "detail": "He is listed as unavailable with a knee problem in the Everton team news, and no return date has been given.",
-      "reported": "2026-11-28",
+      "detail": "He is still recovering from knee surgery after a serious injury on loan at Ajax, and he is listed as unavailable. He was not expected back until late 2026.",
+      "reported": "2026-12-01",
       "source": "This Is Anfield",
-      "url": "https://www.thisisanfield.com/2026/11/liverpool-fc-team-news-vs-everton-available-squad/"
+      "url": "https://www.thisisanfield.com/2026/12/liverpool-predicted-xi-vs-sunderland-team-news-suspension/"
     }
   ],
   "news": [
     {
+      "date": "2026-12-02",
+      "source": "Liverpool Echo",
+      "title": "Liverpool take action on Rio Ngumoha after Bayern Munich 'hold fresh transfer talks'",
+      "summary": "Bayern Munich are doing everything in their power to sign Liverpool star Rio Ngumoha",
+      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-transfer-news-rio-ngumoha-34997528",
+      "amp": true,
+      "img": "https://i2-prod.liverpoolecho.co.uk/sport/football/football-news/article34997527.ece/ALTERNATES/s615/0_Everton-v-Liverpool-Premier-League-202627.jpg",
+      "big": "https://i2-prod.liverpoolecho.co.uk/sport/football/football-news/article34997527.ece/ALTERNATES/s1200/0_Everton-v-Liverpool-Premier-League-202627.jpg"
+    },
+    {
       "date": "2026-12-01",
       "source": "Liverpool Echo",
-      "title": "Hugo Ekitike's agent issues injury update after Liverpool recovery setback claim",
-      "summary": "A concerning update regarding Hugo Ekitike has been clarified with the Liverpool striker set to return in 2027",
-      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/hugo-ekitike-injury-recovery-timeline-34996699",
+      "title": "Andoni Iraola trials Liverpool rule change after Virgil van Dijk approved Jurgen Klopp tweak",
+      "summary": "Liverpool face Sunderland in the Premier League on Wednesday and the match will see Andoni Iraola implement an immediate change at Anfield",
+      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/andoni-iraola-liverpool-anfield-sunderland-34996915",
       "amp": true,
-      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article34344648.ece/ALTERNATES/s615/0_GettyImages-2286085987.jpg",
-      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article34344648.ece/ALTERNATES/s1200/0_GettyImages-2286085987.jpg"
+      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article34996949.ece/ALTERNATES/s615/0_GettyImages-2305877629.jpg",
+      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article34996949.ece/ALTERNATES/s1200/0_GettyImages-2305877629.jpg"
     },
     {
       "date": "2026-12-01",
@@ -1318,22 +1338,21 @@
     },
     {
       "date": "2026-12-01",
-      "source": "Liverpool Echo",
-      "title": "Steven Gerrard 'disappointed in Liverpool' after Everton draw as Curtis Jones regret revealed",
-      "summary": "The iconic former captain explained where the Reds fell short in their 1-1 draw at Hill Dickinson Stadium",
-      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/steven-gerrard-disappointed-liverpool-after-34990161",
-      "amp": true,
-      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article34995905.ece/ALTERNATES/s615/0_Steve.png",
-      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article34995905.ece/ALTERNATES/s1200/0_Steve.png"
-    },
-    {
-      "date": "2026-12-01",
       "source": "Sky Sports",
       "title": "PL Predictions: How will your team fare this midweek?",
       "summary": "Our top tipster Lewis Jones, aka Jones Knows, provides his analysis and betting insight across the Premier League.",
       "url": "https://www.skysports.com/football/news/11669/13618637/premier-league-predictions-jones-knows-best-bets-newcastle-vs-manchester-united-liverpool-vs-sunderland-and-more",
       "img": "https://e0.365dm.com/26/10/768x432/skysports-premier-league-predictions_7385438.jpg?20261024123906",
       "big": "https://e0.365dm.com/26/10/1600x900/skysports-premier-league-predictions_7385438.jpg?20261024123906"
+    },
+    {
+      "date": "2026-12-01",
+      "source": "Sky Sports",
+      "title": "PL talking points: Liverpool need consistency, can it get worse for Man Utd?",
+      "summary": "With a full round of Premier League fixtures coming up and all 10 games live on Sky Sports, here's the lowdown on why you should pick up the remote and tune in this midweek...",
+      "url": "https://www.skysports.com/football/news/11669/13618415/premier-league-talking-points-can-man-utd-get-worse-after-back-to-back-4-0-defeats-under-mauricio-pochettino",
+      "img": "https://e1.365dm.com/26/12/768x432/skysports-premier-league-talking-points_7422158.jpg?20261202083107",
+      "big": "https://e1.365dm.com/26/12/1600x900/skysports-premier-league-talking-points_7422158.jpg?20261202083107"
     },
     {
       "date": "2026-12-01",
@@ -1370,15 +1389,6 @@
       "url": "https://www.theguardian.com/football/live/2026/nov/29/everton-v-liverpool-premier-league-live",
       "img": "https://i.guim.co.uk/img/media/615baf7faca9a45b07f5edcbdef68a3d328eba02/994_255_5015_4012/master/5015.jpg?width=460&quality=85&auto=format&fit=max&s=a6a01a6c313cc6240135de408f6809bf",
       "big": "https://i.guim.co.uk/img/media/615baf7faca9a45b07f5edcbdef68a3d328eba02/994_255_5015_4012/master/5015.jpg?width=700&quality=85&auto=format&fit=max&s=6d71a672658a519d93566d7fa577b08f"
-    },
-    {
-      "date": "2026-11-29",
-      "source": "Sky Sports",
-      "title": "Liverpool held by Everton in lively derby",
-      "summary": "Liverpool had their recent winning momentum halted by rivals Everton in a lively 1-1 draw at the Hill Dickinson Stadium.",
-      "url": "https://www.skysports.com/football/everton-vs-liverpool/report/559557",
-      "img": "https://e1.365dm.com/26/11/768x432/skysports-premier-league-everton_7419433.jpg?20261129121426",
-      "big": "https://e1.365dm.com/26/11/1600x900/skysports-premier-league-everton_7419433.jpg?20261129121426"
     },
     {
       "date": "2026-11-28",
@@ -1435,7 +1445,7 @@
     }
   ],
   "clTable": {
-    "asof": "2026-12-01",
+    "asof": "2026-12-02",
     "source": "UEFA",
     "url": "https://www.uefa.com/uefachampionsleague/standings/",
     "rows": [
@@ -1925,7 +1935,7 @@
         "big": "assets/club/gallery/1nooFS74KndHa9YGcfERu2LT1jEcYoH0X-1600.jpg"
       }
     ],
-    "checked": "2026-12-01"
+    "checked": "2026-12-02"
   },
   "venues": {
     "whiskeygirl": {
@@ -2813,7 +2823,7 @@
     ],
     "headlines": [],
     "headlinesFor": null,
-    "checked": "2026-12-01"
+    "checked": "2026-12-02"
   },
-  "fullUpdated": "2026-12-01T01:54:20Z"
+  "fullUpdated": "2026-12-02T10:47:22Z"
 }
