@@ -230,6 +230,8 @@ a.cal-o:hover, button.cal-o:hover, .cal-o:focus-visible { border-color: var(--re
 .cal-o summary { cursor: pointer; list-style: none; }
 .cal-o summary::-webkit-details-marker { display: none; }
 .cal-o ol { margin: 10px 0 2px; padding-left: 20px; font: 400 .88rem/1.45 var(--font-body); }
+.cal-more { margin: 6px 0 2px 15px; font-size: .86rem; } .cal-more summary { cursor: pointer; color: var(--red); font-weight: 600; } .cal-more ol { margin: 6px 0; padding-left: 20px; line-height: 1.45; }
+.cal-dlg li + li { margin-top: 5px; } .cal-key { background: var(--chip-ok); border-radius: 6px; padding: 4px 7px; }
 .cal-dlg .cal-n { margin: 12px 0 0; font-size: .8rem; }
 @media (max-width: 720px) { .cal-dlg { max-width: 100%; width: 100%; margin: auto 0 0; border-radius: 18px 18px 0 0; border-bottom: 0; padding-bottom: calc(20px + env(safe-area-inset-bottom, 0px)); } }
 /* iPhone/iPad "Add to Home Screen" steps (Safari can't install from a button) */
@@ -1501,9 +1503,10 @@ a.fm-sq:hover { outline: 2px solid var(--fg); outline-offset: 1px; }
           <h3 id="cal-h">Add every game to your calendar</h3>
           <p>Subscribe once. New games and time, bar or TV changes show up by themselves, though it can take a day.</p>
           <a class="cal-o" id="cal-apple" href="webcal://www.lfcsandiego.com/fixtures.ics" hidden>Apple Calendar<small>iPhone, iPad or Mac</small></a>
-          <a class="cal-o" id="cal-google" href="https://calendar.google.com/calendar/r?cid=webcal%3A%2F%2Fwww.lfcsandiego.com%2Ffixtures.ics" target="_blank" rel="noopener">Google Calendar<small>Opens Google; choose Add</small></a>
-          <details class="cal-o" id="cal-gsteps" hidden><summary>Google Calendar<small>Set up once, on a computer</small></summary>
-            <ol><li>On a computer, open lfcsandiego.com and go to Fixtures &amp; results.</li><li>Choose Add to calendar, then Google Calendar, then Add.</li><li>On your phone, the games show up in Google Calendar (same Google account).</li></ol></details>
+          <a class="cal-o" id="cal-google" href="https://calendar.google.com/calendar/r?cid=webcal%3A%2F%2Fwww.lfcsandiego.com%2Ffixtures.ics" target="_blank" rel="noopener">Google Calendar<small>Opens Google; choose Add. Games can take a few minutes to appear.</small></a>
+          <details class="cal-more" id="cal-gphone" hidden><summary>Games not syncing on your phone?</summary><ol><li>On your phone, open the <b>Google Calendar</b> app, then ☰ and <b>Settings</b>.</li><li>Under the same Google account, tap <b>LFC San Diego fixtures</b> (tap <b>Show more</b> if you don't see it).</li><li class="cal-key">Turn on <b>Sync</b>. It can start off, and the games stay hidden until it's on.</li><li>Back in ☰, make sure its box is checked.</li></ol></details>
+          <details class="cal-o" id="cal-gsteps" hidden><summary>Google Calendar<small>Set up once: a computer, then this phone</small></summary>
+            <ol><li>On a computer, open lfcsandiego.com and go to Fixtures &amp; results.</li><li>Choose <b>Add to calendar</b>, <b>Google Calendar</b>, then <b>Add</b>. The games can take a few minutes to appear.</li><li>On your phone, open the <b>Google Calendar</b> app, then ☰ and <b>Settings</b>.</li><li>Under the same Google account, tap <b>LFC San Diego fixtures</b> (tap <b>Show more</b> if you don't see it).</li><li class="cal-key">Turn on <b>Sync</b>. It can start off, and the games stay hidden until it's on.</li><li>Back in ☰, make sure its box is checked.</li></ol></details>
           <a class="cal-o" href="https://outlook.live.com/calendar/0/addfromweb?url=https%3A%2F%2Fwww.lfcsandiego.com%2Ffixtures.ics&amp;name=LFC%20San%20Diego%20fixtures" target="_blank" rel="noopener">Outlook<small>Outlook.com accounts</small></a>
           <button type="button" class="cal-o" id="cal-copy"><span id="cal-copy-t">Copy the link</span><small>For any other calendar app</small></button>
           <p class="cal-n">Reminders are set in your own calendar.</p>
@@ -4149,7 +4152,7 @@ window.lfcCarouselMotion = function () {
   if (!dlg || !dlg.showModal) { if (btn) btn.parentNode.hidden = true; return; }
   var apple = /iP(hone|ad|od)|Macintosh/.test(navigator.userAgent), phone = window.matchMedia("(pointer: coarse)").matches;
   $("cal-apple").hidden = !apple;
-  $("cal-google").hidden = phone; $("cal-gsteps").hidden = !phone;
+  $("cal-google").hidden = $("cal-gphone").hidden = phone; $("cal-gsteps").hidden = !phone;
   btn.addEventListener("click", function () { $("cal-copy-t").textContent = "Copy the link"; dlg.showModal(); });
   $("cal-x").addEventListener("click", function () { dlg.close(); });
   dlg.addEventListener("click", function (e) {   // a tap outside closes it
