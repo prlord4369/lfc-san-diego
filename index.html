@@ -1045,10 +1045,11 @@ footer .wrap { padding-block: 22px; font-size: .8rem; color: var(--muted); displ
 .hn h3 a { color: inherit; text-decoration: none; }
 .hn h3 a:hover { color: var(--red); }
 /* Recent form's "All results →" (opens #results): under the rows; on phones only once "Show results" is open */
-.all-link.fm-all { display: block; text-align: right; margin-top: 10px; }
+.fm-links { display: flex; justify-content: flex-end; gap: 22px; margin-top: 10px; }
 @media (max-width: 720px) {
-  .all-link.fm-all { display: none; text-align: left; padding: 4px 0; }
-  .fm-rows.open + .all-link.fm-all { display: block; }
+  .fm-links { display: none; justify-content: space-between; }
+  .fm-rows.open + .fm-links { display: flex; }
+  .fm-links .all-link.fm-all { display: block; padding: 4px 0; }
   .matchday .wrap { grid-template-columns: minmax(0, 1fr); padding-block: 20px; }
   .all-link { display: none; }
   .all-btn { display: block; }
@@ -1224,6 +1225,59 @@ a.rp-tile:hover { border-color: var(--red); }
 }
 .top .nav a.two { flex-direction: column; align-items: flex-start; justify-content: center; line-height: 1.2; }
 .top .nav a.two small { display: block; font-size: .76rem; font-weight: 400; opacity: .8; margin-top: 2px; }
+/* ===== On this day (home page, under the previews; 2026-12-03) ===== */
+.otd { grid-column: 1 / -1; background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 12px 16px; min-width: 0; }
+.otd[hidden] { display: none; }
+#otd-hist { margin-top: 16px; max-width: 72ch; }   /* same card, top of the History page's The story tab */
+.otd-row { display: flex; gap: 16px; align-items: center; }
+.otd-row > div { min-width: 0; }
+.otd-cal { flex: none; width: 58px; text-align: center; border: 1px solid var(--line); border-radius: 8px; overflow: hidden; }
+.otd-cal i { display: block; font: 700 .75rem/22px var(--font-body, inherit); letter-spacing: .08em; text-transform: uppercase; background: #c8102e; color: #fff; }
+.otd-cal b { display: block; font: 800 2.1rem/42px var(--font-display); }
+.otd small { display: block; font-size: .75rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+.otd small em { font-style: normal; font-weight: 800; color: var(--red); }
+.otd.remember small em { color: inherit; }
+.otd.remember .otd-cal i { background: #6c6064; }
+.otd-more { margin-top: 10px; min-height: 36px; padding: 5px 16px; border: 1px solid var(--red); border-radius: 20px; background: none; color: var(--red); font: inherit; font-size: .85rem; font-weight: 700; cursor: pointer; }
+.otd-list { margin: 10px 0 0; padding: 0; list-style: none; }
+.otd-list li { display: grid; grid-template-columns: 96px 1fr; gap: 12px; padding: 7px 8px; border-top: 1px solid var(--line); font-size: .92rem; }
+.otd-list li.past { background: color-mix(in srgb, var(--fg) 7%, transparent); }
+.otd-list span { color: var(--muted); font-weight: 700; }
+/* ===== Season page (#season, 2026-12-03): league position line, season in numbers, player stats (reports/season.json) ===== */
+#season-view .pin-bar .sec-head { margin-bottom: 0; }
+#ss-pos { margin-top: 16px; }
+/* Competition buttons, one row for Season in numbers and one for Player stats (tr-chips look) */
+.ss-chips.tr-chips { border-bottom: 0; padding: 0 0 12px; }
+#ss-body { display: grid; gap: 18px; margin-top: 16px; }
+#ss-body > div { min-width: 0; }
+.ss-sub { color: var(--muted); font-size: .85rem; margin: -6px 0 12px; }
+#ss-nums .ss-sub { margin-top: 0; }
+#ss-chart { position: relative; touch-action: pan-y; }
+#ss-chart svg { display: block; width: 100%; overflow: visible; }
+#ss-chart text { fill: var(--muted); font: 500 12px var(--font-body); }
+#ss-chart text.now { fill: var(--fg); font-weight: 700; font-size: 14px; }
+.ss-key:not(:empty) { display: flex; flex-wrap: wrap; gap: 4px 16px; margin-top: 10px; font-size: .8rem; color: var(--muted); }
+.ss-key i { display: inline-block; width: 11px; height: 11px; border-radius: 2px; margin-right: 6px; vertical-align: -1px; }
+.ss-tip { position: absolute; pointer-events: none; background: var(--fg); color: var(--bg); font-size: .8rem; line-height: 1.35; padding: 6px 10px; border-radius: 6px; white-space: nowrap; }
+.ss-btn { display: block; margin-top: 12px; background: none; border: 1px solid var(--line); border-radius: 999px; padding: 8px 14px; font: 600 .8rem/1 var(--font-body); color: var(--fg); cursor: pointer; }
+.ss-btn:hover { border-color: var(--red); }
+.ss-grid { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 10px; }
+.ss-t { border: 1px solid var(--line); border-radius: 8px; padding: 11px 13px; min-width: 0; color: inherit; text-decoration: none; display: block; }
+a.ss-t:hover { border-color: var(--red); }
+.ss-t small { display: block; font-size: .7rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); line-height: 1.3; }
+.ss-t b { display: block; font: 800 1.8rem/1.15 var(--font-display); }
+.ss-t span { display: block; font-size: .82rem; line-height: 1.35; color: var(--muted); }
+.ss-tabs { margin: -6px 0 4px; }
+.ss-r { display: grid; grid-template-columns: 26px minmax(0, 1fr) 2.6em; align-items: center; column-gap: 8px; padding: 7px 0; border-top: 1px solid var(--line); }
+.ss-r:first-child { border-top: 0; }
+.ss-r i { font-style: normal; color: var(--muted); font-size: .85rem; }
+.ss-r b { font: 800 1.5rem/1 var(--font-display); text-align: right; }
+.ss-r em { font-style: normal; color: var(--muted); font-size: .82rem; }
+.ss-r a { color: inherit; text-decoration: none; }
+.ss-r a:hover { color: var(--red); }
+.ss-bar { grid-column: 2; height: 6px; border-radius: 0 4px 4px 0; background: var(--red); margin-top: 4px; }
+@media (max-width: 900px) { .ss-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 420px) { .ss-tabs button { padding-inline: 9px; font-size: .8rem; } }
 a.fm-row { color: inherit; text-decoration: none; }
 a.fm-row:hover .opp { color: var(--red); }
 .fm-head, .fm-row { grid-template-columns: 24px 48px minmax(0, 1fr) auto 3.2em 10px; }
@@ -1260,6 +1314,7 @@ a.fm-sq:hover { outline: 2px solid var(--fg); outline-offset: 1px; }
       <a href="#injury-list">Team updates</a>
       <a href="#fixtures">Fixtures &amp; results</a>
       <a href="#standings">Standings</a>
+      <a href="#season">Season stats</a>
       <a href="#squad">Squad (and Transfers)</a>
       <a href="#news">News</a>
       <a href="#history">History</a>
@@ -1369,7 +1424,7 @@ a.fm-sq:hover { outline: 2px solid var(--fg); outline-offset: 1px; }
     <div>
       <div class="fm-head label"><span></span><span>Date</span><span>Opponent</span><span>Comp</span><span>Score</span><span></span></div>
       <div class="fm-rows" id="fm-rows"></div>
-      <a class="all-link fm-all" href="#results">All results →</a>
+      <div class="fm-links"><a class="all-link fm-all" href="#season">Season stats →</a><a class="all-link fm-all" href="#results">All results →</a></div>
     </div>
   </div>
 </div>
@@ -1387,6 +1442,8 @@ a.fm-sq:hover { outline: 2px solid var(--fg); outline-offset: 1px; }
       <div id="hn-list"></div>
       <a class="all-btn" href="#news">See all news</a>
     </section>
+    <!-- On this day: one event of club history, from onthisday.json; hidden when nothing is near -->
+    <section class="otd" id="otd" aria-label="On this day" hidden></section>
   </div>
 </main>
 
@@ -1420,7 +1477,7 @@ a.fm-sq:hover { outline: 2px solid var(--fg); outline-offset: 1px; }
       <div role="tabpanel" id="fr-res" aria-labelledby="frt-res" hidden>
         <div class="rs-sum" id="rs-sum"></div>
         <div id="rs-list"></div>
-        <p class="note">This season's results, newest first. Scores are Liverpool's goals first.</p>
+        <p class="note">This season's results, newest first. Scores are Liverpool's goals first. <a href="#season">Season stats</a></p>
       </div>
     </section>
   </div>
@@ -1509,10 +1566,13 @@ a.fm-sq:hover { outline: 2px solid var(--fg); outline-offset: 1px; }
         <button type="button" role="tab" id="tab-story" aria-controls="pane-story" data-tab="story">The story</button>
         <button type="button" role="tab" id="tab-legends" aria-controls="pane-legends" data-tab="legends">Liverpool Legends</button>
         <button type="button" role="tab" id="tab-trophies" aria-controls="pane-trophies" data-tab="trophies">Trophy cabinet</button>
+        <!-- Finished seasons, reports/seasons.json; hidden until there is one -->
+        <button type="button" role="tab" id="tab-seasons" aria-controls="pane-seasons" data-tab="seasons" hidden>Season Stats</button>
       </div>
       </div>
       <div role="tabpanel" id="pane-story" aria-labelledby="tab-story">
-        <p class="hist-intro">How a row over rent in 1892 became one of the most famous football clubs in the world.</p>
+        <section class="otd" id="otd-hist" aria-label="On this day" hidden></section>
+    <p class="hist-intro">How a row over rent in 1892 became one of the most famous football clubs in the world.</p>
         <div class="dec-chips" id="story-chips"></div>
         <div class="story" id="story"></div>
       </div>
@@ -1520,6 +1580,13 @@ a.fm-sq:hover { outline: 2px solid var(--fg); outline-offset: 1px; }
         <p class="hist-intro">Some of the players who made Liverpool, decade by decade. Tap a name to read more.</p>
         <div class="dec-chips" id="dec-chips"></div>
         <div id="legends"></div>
+      </div>
+      <!-- The Season page's own sections (#ss-pos, #ss-body) are moved in here while this tab is open -->
+      <div role="tabpanel" id="pane-seasons" aria-labelledby="tab-seasons" hidden>
+        <p class="hist-intro">Finished seasons. Pick one to see its league position, numbers and player stats.</p>
+        <div class="tr-chips" id="ss-pick" role="group" aria-label="Season"></div>
+        <div id="ss-past"></div>
+        <p class="note">Counted from our match reports (ESPN match data). Own goals and shoot-out kicks aren't counted for players. A clean sheet goes to the goalkeeper who played the whole game.</p>
       </div>
       <div role="tabpanel" id="pane-trophies" aria-labelledby="tab-trophies" hidden>
         <div class="honours-total"><b id="major-total"></b><span>major trophies across the seven competitions below</span></div>
@@ -1531,6 +1598,21 @@ a.fm-sq:hover { outline: 2px solid var(--fg); outline-offset: 1px; }
         <p class="note">Honours as listed by Wikipedia's Liverpool F.C. records page, checked October 2026 (no major trophy in 2025–26). Years are the season or the final.</p>
         <p class="note">Trophy silhouettes made from drawings on Wikimedia Commons: European Cup (MacMoreno, public domain); FA Cup (CC0); Premier League, League Cup and UEFA Super Cup (MacMoreno, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>, simplified to silhouettes). UEFA Cup, Club World Cup, Second Division and Community Shield drawn for this site.</p>
       </div>
+    </section>
+  </div>
+</div>
+
+<!-- Season page: position line, season in numbers, player stats, from reports/season.json (address #season) -->
+<div class="squad-view" id="season-view" hidden>
+  <div class="wrap">
+    <section aria-labelledby="ss-h">
+      <div class="pin-bar">
+        <div class="sec-head"><h2 id="ss-h">Season stats</h2><span class="label" id="ss-year"></span></div>
+      </div>
+      <!-- League position: Premier League only, not filtered; the two sections under it have their own buttons -->
+      <div id="ss-pos"></div>
+      <div id="ss-body"></div>
+      <p class="note">Counted from our match reports (ESPN match data), so a new game is added once its report is out. Own goals and shoot-out kicks aren't counted for players. A clean sheet goes to the goalkeeper who played the whole game.</p>
     </section>
   </div>
 </div>
@@ -2917,6 +2999,7 @@ function render(data) {
                 "#fixtures": { el: document.getElementById("fixtures-view"), ok: true },
                 "#results": { el: document.getElementById("fixtures-view"), ok: true },   // same page, Results tab
                 "#news": { el: document.getElementById("news-view"), ok: true },
+                "#season": { el: document.getElementById("season-view"), ok: true },
                 "#report": { el: document.getElementById("report-view"), ok: true } };   // #report-<date>-<opponent>
   var route = function () {
     if (location.hash === "#table") { history.replaceState(null, "", "#standings"); }
@@ -2931,6 +3014,8 @@ function render(data) {
     // Two addresses (#fixtures, #results) share one page, so compare the page, not the address
     Object.keys(views).forEach(function (k) { views[k].el.hidden = !cur || views[k].el !== views[cur].el; });
     mainParts.forEach(function (el) { if (el) el.hidden = !!cur; });
+    if (cur === "#season") window.lfcSeason(data);
+    if (cur === "#history") window.lfcHistSeason();
     if (cur === "#standings") showTab("pl");   // every visit to Standings opens on the Premier League
     if (cur === "#squad" || cur === "#transfers") setSq(cur === "#transfers" ? "tr" : "team");   // menu: First team
     window.lfcPinBars();
@@ -2962,9 +3047,258 @@ function render(data) {
   var updText = "Updated " + fmt(upd, { month: "short", day: "numeric", hour: "numeric", minute: "2-digit" }) + " PT";
   document.getElementById("updated").textContent = updText;
   document.getElementById("news-upd").textContent = updText;
-  // Footer in once the page is drawn; a match report shows it itself once its own file has loaded
-  if (!/^#report-/.test(location.hash)) window.lfcFooterOn();
+  // Footer in once the page is drawn; a match report (and the Season page) shows it itself once its own file has loaded
+  if (!/^#(report-|season$)/.test(location.hash)) window.lfcFooterOn();
 }
+</script>
+
+<script>
+// On this day: onthisday.json is hand-kept (date, text, "remember" for a memorial). Shows today's event (San Diego's
+// date), else one from the next three days, else nothing. Memorials show on their own day only, and come first.
+(function () {
+  var boxes = [document.getElementById("otd"), document.getElementById("otd-hist")];   // home page and History (The story tab)
+  var today = new Intl.DateTimeFormat("en-CA", { timeZone: "America/Los_Angeles", year: "numeric", month: "2-digit", day: "2-digit" }).format(new Date());
+  fetch("onthisday.json", { cache: "no-cache" }).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }).then(function (j) {
+    var base = new Date(today + "T12:00:00Z"), e = null;
+    for (var n = 0; n < 4 && !e; n++) {
+      var day = new Date(base.getTime() + n * 864e5).toISOString().slice(0, 10);
+      var on = j.events.filter(function (x) { return x.date.slice(5) === day.slice(5) && (n === 0 || !x.remember); });
+      var mem = on.filter(function (x) { return x.remember; });
+      if (mem.length) on = mem;
+      if (on.length) e = on[+day.slice(0, 4) % on.length];   // several on one date take turns, a year each
+    }
+    if (!e) return;
+    var fd = function (d, o) { o.timeZone = "UTC"; return new Intl.DateTimeFormat("en-US", o).format(new Date(d + "T12:00:00Z")); };
+    var el = function (tag, cls, text, into) { var x = document.createElement(tag); if (cls) x.className = cls; if (text) x.textContent = text; if (into) into.appendChild(x); return x; };
+    boxes.forEach(function (box) {
+    var hist = box.id === "otd-hist";
+    if (hist && n > 1) return;   // History: on the day itself only, and no month list (owner, 2026-12-03)
+    var row = el("div", "otd-row", "", box), cal = el("div", "otd-cal", "", row), txt = el("div", "", "", row);
+    el("i", "", fd(e.date, { month: "short" }), cal); el("b", "", fd(e.date, { day: "numeric" }), cal);
+    var lab = el("small", "", (e.remember ? "We remember" : n > 1 ? "Coming up in Liverpool history" : "On this day") + " · ", txt);
+    el("em", "", e.date.slice(0, 4), lab);
+    txt.appendChild(document.createTextNode(e.text));
+    if (e.remember) box.classList.add("remember");
+    // "More from December": that month's other events, memorials left out; no button on a memorial day
+    var rest = e.remember || hist ? [] : j.events.filter(function (x) { return x !== e && !x.remember && x.date.slice(5, 7) === e.date.slice(5, 7); });
+    if (rest.length) {
+      rest.sort(function (a, b) { return a.date.slice(5) < b.date.slice(5) ? -1 : a.date.slice(5) > b.date.slice(5) ? 1 : a.date < b.date ? -1 : 1; });
+      var name = "More from " + fd(e.date, { month: "long" }), btn = el("button", "otd-more", name + " ▾", box), ul = el("ul", "otd-list", "", box);
+      btn.type = "button"; ul.id = box.id + "-list"; ul.hidden = true;
+      btn.setAttribute("aria-controls", ul.id); btn.setAttribute("aria-expanded", "false");
+      rest.forEach(function (x) { var past = x.date.slice(5, 7) === today.slice(5, 7) && x.date.slice(8) < today.slice(8), li = el("li", past ? "past" : "", "", ul); el("span", "", fd(x.date, { month: "short", day: "numeric", year: "numeric" }), li); el("div", "", x.text, li); });
+      btn.addEventListener("click", function () {
+        ul.hidden = !ul.hidden; btn.textContent = ul.hidden ? name + " ▾" : "Show less ▴"; btn.setAttribute("aria-expanded", String(!ul.hidden));
+      });
+    }
+    box.hidden = false;
+    });
+  }).catch(function () { /* nothing shown */ });
+})();
+</script>
+
+<script>
+// Season page (#season): reports/season.json, rebuilt by the update from the saved match reports
+(function () {
+  var fmtDay = function (k) { return new Intl.DateTimeFormat("en-US", { timeZone: "America/Los_Angeles", month: "short", day: "numeric" }).format(new Date(k)); };
+  var esc = function (s) { return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); };
+  var ord = function (n) { var s = ["th", "st", "nd", "rd"], v = n % 100; return n + (s[(v - 20) % 10] || s[v] || s[0]); };
+  var plain = function (s) { return String(s || "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase().trim(); };
+  var short = function (o) { return (window.lfcShort || {})[o] || o; };
+  var sc = function (g) { return g.score[0] + "–" + g.score[1]; };
+  var vs = function (g) { return (g.ha === "A" ? "at " : "v ") + short(g.opp); };
+  var key = function (c) { return /^premier/i.test(c) ? "pl" : /champions/i.test(c) ? "ucl" : /carabao|league cup|efl cup/i.test(c) ? "lc" : /fa cup/i.test(c) ? "fa" : "other"; };
+  var diff = function (g) { return g.score[0] - g.score[1]; };
+  var mark = function (m) { return String(m || "").replace(/'\+/, "+").replace(/'/g, "′"); };
+  var KINDS = [["goals", "Goals"], ["assists", "Assists"], ["sheets", "Clean sheets"], ["cards", "Cards"]], MANY = 8;
+  var ZONES = [[1, 4, "--europa", "Champions League"], [5, 5, "--uel", "Europa League"], [6, 6, "--ok", "Conference League"], [18, 20, "--bad", "Relegation"]];
+  var COMPS = [["all", "All", "All competitions"], ["pl", "PL", "Premier League"], ["ucl", "UCL", "Champions League"], ["lc", "Carabao", "Carabao Cup"], ["fa", "FA Cup", "FA Cup"]];
+  var body = document.getElementById("ss-body"), posBox = document.getElementById("ss-pos");
+  var S = null, got = {}, want = "", past = false, squad = {}, names = {}, comp = {}, kind = "goals", full = false, asList = false;
+
+  // This season on the Season page, or a finished one on the History page's Season Stats tab (key "2026-27"). Both use
+  // the same two boxes (#ss-pos, #ss-body), moved to whichever page is open.
+  window.lfcSeason = function (data) {
+    ((data.squad || {}).players || []).forEach(function (p) { squad[plain(p.name)] = p.name; });   // our spelling ("Araújo")
+    open("season.json", document.querySelector("#season-view section > .note"), true);
+  };
+  window.lfcPastSeason = function (key) { open("season-" + key + ".json", document.getElementById("ss-past"), false); };
+  function open(file, spot, now) {
+    comp = { num: "all", pl: "all" }; kind = "goals"; full = asList = false;   // every visit starts fresh
+    want = file; past = !now;
+    if (now) { spot.before(posBox, body); } else { spot.append(posBox, body); }
+    var use = function (j) {
+      if (want !== file) return;   // another season was picked meanwhile
+      S = j; names = {};
+      Object.keys(squad).forEach(function (k) { names[k] = squad[k]; });
+      Object.keys(j.names || {}).forEach(function (k) { names[plain(k)] = j.names[k]; });
+      draw();
+    };
+    var c = got[file];
+    if (c && Date.now() - c.at < 3e5) { use(c.j); return; }
+    if (c) use(c.j); else { S = null; posBox.innerHTML = ""; body.innerHTML = "<p class=\"rp-msg\">Loading the season…</p>"; }
+    fetch("reports/" + file, { cache: "no-cache" })
+      .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+      .then(function (j) { got[file] = { j: j, at: Date.now() }; use(j); window.lfcFooterOn(); })
+      .catch(function () {
+        if (!c && want === file) body.innerHTML = "<p class=\"rp-msg\">The season's numbers aren't available right now. <a href=\"#results\">See all results</a>.</p>";
+        window.lfcFooterOn();
+      });
+  }
+  var list = function (w) { return S.games.filter(function (g) { return comp[w] === "all" || key(g.comp) === comp[w]; }); };
+  // Each section's own competition buttons (w = "num" or "pl"), only competitions with games. Not class "filters":
+  // the fixtures filter script takes every .filters button
+  var chips = function (w, lab) {
+    return "<div class=\"tr-chips ss-chips\" data-w=\"" + w + "\" role=\"group\" aria-label=\"" + lab + ": competition\">" + COMPS.filter(function (c) {
+      return c[0] === "all" || S.games.some(function (g) { return key(g.comp) === c[0]; });
+    }).map(function (c) { return "<button type=\"button\" data-k=\"" + c[0] + "\" title=\"" + c[2] + "\">" + c[1] + "</button>"; }).join("") + "</div>";
+  };
+  var lit = function (w) {
+    body.querySelectorAll(".ss-chips[data-w=" + w + "] button").forEach(function (b) { b.setAttribute("aria-pressed", String(b.dataset.k === comp[w])); });
+  };
+
+  function draw() {
+    if (!past) document.getElementById("ss-year").textContent = S.season;
+    var pos = S.games.some(function (g) { return key(g.comp) === "pl" && g.pos; });
+    posBox.innerHTML = !pos ? "" : "<div class=\"rp-card\"><h3 class=\"rp-h\">Premier League position</h3><p class=\"ss-sub\" id=\"ss-psub\"></p><div id=\"ss-chart\"></div><div class=\"ss-key\" id=\"ss-key\"></div>" +
+      "<button type=\"button\" class=\"ss-btn\" id=\"ss-lbtn\" aria-controls=\"ss-list\"></button><div id=\"ss-list\"></div></div>";
+    if (pos) {
+      document.getElementById("ss-lbtn").addEventListener("click", function () { asList = !asList; posList(); });
+      posList(); chart();
+    }
+    filtered();
+    window.lfcPinBars();
+  }
+  function filtered() {
+    body.innerHTML = "<div class=\"rp-card\"><h3 class=\"rp-h\">Season in numbers</h3>" + chips("num", "Season in numbers") + "<div id=\"ss-nums\"></div></div>" +
+      "<div class=\"rp-card\"><h3 class=\"rp-h\">Player stats</h3>" + chips("pl", "Player stats") + "<div class=\"tabs ss-tabs\" role=\"tablist\" aria-label=\"Player stats\">" +
+        KINDS.map(function (k) { return "<button type=\"button\" role=\"tab\" aria-controls=\"ss-players\" data-k=\"" + k[0] + "\">" + k[1] + "</button>"; }).join("") +
+      "</div><div id=\"ss-players\" role=\"tabpanel\"></div></div>";
+    body.querySelectorAll(".ss-chips button").forEach(function (b) {
+      b.addEventListener("click", function () {
+        var w = b.parentNode.dataset.w;
+        comp[w] = b.dataset.k;
+        if (w === "num") nums(); else { full = false; players(); }
+      });
+    });
+    body.querySelectorAll(".ss-tabs button").forEach(function (b) { b.addEventListener("click", function () { kind = b.dataset.k; full = false; players(); }); });
+    nums(); players();
+  }
+  function nums() { lit("num"); document.getElementById("ss-nums").innerHTML = numbers(); }
+
+  // --- League position after each Premier League game (a game without one yet leaves a gap)
+  var plGames = function () { return S.games.filter(function (g) { return key(g.comp) === "pl"; }); };
+  function posList() {
+    var btn = document.getElementById("ss-lbtn");
+    btn.textContent = asList ? "Hide the list" : "Show as a list"; btn.setAttribute("aria-expanded", String(asList));
+    document.getElementById("ss-list").innerHTML = !asList ? "" : plGames().map(function (g, i) {
+      return "<div class=\"ss-r\" style=\"grid-template-columns:26px minmax(0,1fr) 4em\"><i>" + (i + 1) + "</i><a href=\"#report-" + esc(g.id) + "\">" + sc(g) + " " + esc(vs(g)) + " <em>" + fmtDay(g.kickoff) + "</em></a><b>" + (g.pos ? ord(g.pos) : "–") + "</b></div>";
+    }).reverse().join("");
+  }
+  function chart() {
+    var box = document.getElementById("ss-chart"); if (!box || !box.clientWidth) return;
+    var all = plGames(), n = all.length, P = [];
+    all.forEach(function (g, i) { if (g.pos) P.push({ g: g, i: i }); });
+    var last = P[P.length - 1], ps = P.map(function (p) { return p.g.pos; });
+    document.getElementById("ss-psub").textContent = "After each Premier League game. " + (past ? "Finished " : "Now ") + ord(last.g.pos) + ", best " + ord(Math.min.apply(null, ps)) + ", lowest " + ord(Math.max.apply(null, ps)) + ". Shaded bands are the European Tournament and relegation zones.";
+    var w = box.clientWidth, h = w < 500 ? 260 : 300, side = w >= 640, l = 40, r = side ? 178 : 48, t = 14, b = 28;
+    var X = function (i) { return n < 2 ? (l + w - r) / 2 : l + i * (w - l - r) / (n - 1); }, Y = function (p) { return t + (p - 1) * (h - t - b) / 19; };
+    var s = "<svg height=\"" + h + "\" viewBox=\"0 0 " + w + " " + h + "\" role=\"img\" aria-label=\"Liverpool's league position after each game, " + (past ? "finished " : "now ") + ord(last.g.pos) + "\">";
+    // The Standings page's zones; named beside the chart when there's room, else in the key under it
+    var row = (h - t - b) / 19;
+    ZONES.forEach(function (z) {
+      s += "<rect x=\"" + l + "\" y=\"" + (Y(z[0]) - row / 2) + "\" width=\"" + (w - l - r) + "\" height=\"" + (z[1] - z[0] + 1) * row + "\" fill=\"var(" + z[2] + ")\" opacity=\".16\"/>";
+      if (side) s += "<text x=\"" + (w - r + 10) + "\" y=\"" + ((z[0] === 1 ? Y(1.4) : Y((z[0] + z[1]) / 2)) + 4) + "\">" + z[3] + " zone</text>";
+    });
+    [1, 4, 10, 17, 20].forEach(function (p) { s += "<line x1=\"" + l + "\" x2=\"" + (w - r) + "\" y1=\"" + Y(p) + "\" y2=\"" + Y(p) + "\" stroke=\"var(--line)\"/><text x=\"" + (l - 8) + "\" y=\"" + (Y(p) + 4) + "\" text-anchor=\"end\">" + ord(p) + "</text>"; });
+    var step = Math.max(1, Math.ceil(n / (w < 500 ? 8 : 14)));
+    for (var i = 0; i < n; i += step) s += "<text x=\"" + X(i) + "\" y=\"" + (h - 6) + "\" text-anchor=\"middle\">" + (i + 1) + "</text>";
+    s += "<polyline fill=\"none\" stroke=\"var(--red)\" stroke-width=\"2\" stroke-linejoin=\"round\" points=\"" + P.map(function (p) { return X(p.i) + "," + Y(p.g.pos); }).join(" ") + "\"/>";
+    var dot = n > 20 && w < 500 ? 3 : 5;
+    P.forEach(function (p) { s += "<circle cx=\"" + X(p.i) + "\" cy=\"" + Y(p.g.pos) + "\" r=\"" + dot + "\" fill=\"var(--red)\" stroke=\"var(--surface)\" stroke-width=\"" + (dot > 3 ? 2 : 1) + "\"/>"; });
+    // Beside the last dot, or above it when the zone names are there
+    box.innerHTML = s + "<text class=\"now\"" + (side ? " text-anchor=\"" + (n < 2 ? "middle" : "end") + "\" x=\"" + (X(last.i) + 2) + "\" y=\"" + (Y(last.g.pos) < 34 ? Y(last.g.pos) + 22 : Y(last.g.pos) - 11) + "\">" :
+      " x=\"" + (X(last.i) + 11) + "\" y=\"" + (Y(last.g.pos) + 5) + "\">") + ord(last.g.pos) + "</text></svg><div class=\"ss-tip\" hidden></div>";
+    document.getElementById("ss-key").innerHTML = side ? "" : ZONES.map(function (z) { return "<span><i style=\"background:var(" + z[2] + ")\"></i>" + z[3] + " zone</span>"; }).join("");
+    var svg = box.firstChild, tip = box.lastChild;
+    var show = function (e) {
+      var x = e.clientX - svg.getBoundingClientRect().left, p = P.reduce(function (a, c) { return Math.abs(X(c.i) - x) < Math.abs(X(a.i) - x) ? c : a; });
+      tip.innerHTML = "<b>" + ord(p.g.pos) + "</b> · " + (+p.g.pts) + " pts<br>Game " + (p.i + 1) + ": " + sc(p.g) + " " + esc(vs(p.g));
+      tip.hidden = false;
+      tip.style.left = Math.max(0, Math.min(w - tip.offsetWidth, X(p.i) - tip.offsetWidth / 2)) + "px";
+      tip.style.top = (Y(p.g.pos) + 14) + "px";
+    };
+    svg.addEventListener("pointermove", show); svg.addEventListener("pointerdown", show);
+    svg.addEventListener("pointerleave", function () { tip.hidden = true; });
+  }
+  window.addEventListener("resize", function () { if (S && posBox.offsetParent) chart(); });
+
+  // --- Season in numbers
+  function numbers() {
+    var L = list("num"), n = function (a, r) { return L.filter(function (g) { return (!a || g.ha === a) && g.r === r; }).length; };
+    var rec = function (a) { return n(a, "W") + "–" + n(a, "D") + "–" + n(a, "L"); };
+    var sum = function (k) { return L.reduce(function (a, g) { return a + g.score[k]; }, 0); };
+    var most = function (sg) {
+      return L.filter(function (g) { return sg * diff(g) > 0; }).sort(function (a, b) { return sg * (diff(b) - diff(a)) || Math.max(b.score[0], b.score[1]) - Math.max(a.score[0], a.score[1]); })[0];
+    };
+    var run = 0, from = null, best = 0, bf, bt;
+    L.forEach(function (g) { if (g.r === "L") { run = 0; return; } if (!run++) from = g; if (run > best) { best = run; bf = from; bt = g; } });
+    // Won after trailing at any point (a shoot-out win counts)
+    var back = L.filter(function (g) {
+      var us = 0, them = 0, behind = false;
+      g.goals.forEach(function (e) { if (e.side === "lfc") us++; else them++; if (them > us) behind = true; });
+      return g.r === "W" && behind;
+    });
+    // The goal that won it, in the 85th minute or later
+    var ours = function (g) { return g.goals.filter(function (e) { return e.side === "lfc"; }); };
+    var late = L.map(function (g) {
+      if (diff(g) < 1) return null;
+      var w = ours(g)[g.score[1]];   // the goal that put Liverpool one past the opponent's final total
+      return w && parseInt(w.min, 10) >= 85 ? { g: g, e: w } : null;
+    }).filter(Boolean);
+    var none = past ? "None" : "None yet";
+    var games = function (k) { return k + (k === 1 ? " game" : " games"); };
+    var tile = function (lab, big, sub, g) {
+      var inside = "<small>" + lab + "</small><b>" + big + "</b><span>" + esc(sub) + "</span>";
+      return g ? "<a class=\"ss-t\" href=\"#report-" + esc(g.id) + "\" title=\"Match report\">" + inside + "</a>" : "<div class=\"ss-t\">" + inside + "</div>";
+    };
+    var bw = most(1), bl = most(-1), cs = L.filter(function (g) { return !g.score[1]; }).length;
+    return "<p class=\"ss-sub\">" + L.length + " played · " + n("", "W") + " won · " + n("", "D") + " drawn · " + n("", "L") + " lost</p><div class=\"ss-grid\">" +
+      tile("Home", rec("H"), "won–drawn–lost") + tile("Away", rec("A"), "won–drawn–lost") + tile("Goals", sum(0) + "–" + sum(1), "scored–conceded") +
+      tile("Clean sheets", cs, "games without conceding") +
+      (bw ? tile("Biggest win", sc(bw), vs(bw) + ", " + fmtDay(bw.kickoff), bw) : tile("Biggest win", "–", none)) +
+      (bl ? tile("Heaviest defeat", sc(bl), vs(bl) + ", " + fmtDay(bl.kickoff), bl) : tile("Heaviest defeat", "–", none)) +
+      tile("Longest unbeaten run", games(best), best ? fmtDay(bf.kickoff) + (bf === bt ? "" : " – " + fmtDay(bt.kickoff)) : "") +
+      tile(past ? "Unbeaten at the end" : "Unbeaten now", games(run), run ? "since " + fmtDay(from.kickoff) : "") +
+      tile("Won from behind", back.length, back.length ? back.map(function (g) { return short(g.opp); }).join(", ") : none, back.length === 1 ? back[0] : null) +
+      tile("Late winners", late.length, late.length ? late.map(function (x) { return short(x.g.opp) + " " + mark(x.e.min); }).join(", ") : "85th minute or later", late.length === 1 ? late[0].g : null) + "</div>";
+  }
+
+  // --- Player stats
+  function players() {
+    var m = {}, add = function (p, x) { if (!p) return; var q = names[plain(p)] || p; m[q] = m[q] || [0, 0]; m[q][x]++; };
+    lit("pl");
+    list("pl").forEach(function (g) {
+      if (kind === "cards") g.cards.forEach(function (c) { add(c[1], 0); if (c[0] === "red") add(c[1], 1); });
+      else if (kind === "sheets") { if (!g.score[1]) add(g.gk, 0); }
+      else g.goals.forEach(function (e) {
+        if (e.side !== "lfc" || e.kind === "og") return;
+        if (kind === "assists") add(e.a, 0); else { add(e.p, 0); if (e.kind === "pen") add(e.p, 1); }
+      });
+    });
+    var last = function (p) { return plain(p).split(" ").pop(); };
+    var R = Object.keys(m).map(function (p) { return [p, m[p][0], m[p][1]]; }).sort(function (a, b) { return b[1] - a[1] || last(a[0]).localeCompare(last(b[0])); });
+    body.querySelectorAll(".ss-tabs button").forEach(function (b) { b.setAttribute("aria-selected", String(b.dataset.k === kind)); });
+    var box = document.getElementById("ss-players");
+    box.innerHTML = (R.length ? "" : "<p class=\"note\">" + (past ? "None." : "None yet.") + "</p>") + (full ? R : R.slice(0, MANY)).map(function (r) {
+      var rank = R.filter(function (x) { return x[1] > r[1]; }).length + 1;
+      var extra = !r[2] ? "" : kind === "cards" ? " <em>" + r[2] + " red</em>" : " <em>" + r[2] + (r[2] === 1 ? " penalty" : " penalties") + "</em>";
+      return "<div class=\"ss-r\"><i>" + rank + "</i><span>" + esc(r[0]) + extra + "</span><b>" + r[1] + "</b><div class=\"ss-bar\" style=\"width:" + (100 * r[1] / R[0][1]) + "%\"></div></div>";
+    }).join("") + (R.length > MANY ? "<button type=\"button\" class=\"ss-btn\">" + (full ? "Show fewer" : "Show all " + R.length) + "</button>" : "");
+    var btn = box.querySelector(".ss-btn");
+    if (btn) btn.addEventListener("click", function () { full = !full; players(); });
+  }
+})();
 </script>
 
 <script>
@@ -3574,7 +3908,15 @@ window.lfcCarouselMotion = function () {
 
   // Tabs for this page only (the Standings tabs have their own)
   var tabs = [].slice.call(document.querySelectorAll("#history-view .tabs [role=tab]"));
+  var seasons = [], picked = "", shown = "story";
+  // Season Stats: the picked season (the newest until another is tapped), also drawn again when the page is reopened
+  window.lfcHistSeason = function () {
+    if (shown !== "seasons" || !picked) return;
+    document.querySelectorAll("#ss-pick button").forEach(function (b) { b.setAttribute("aria-pressed", String(b.dataset.s === picked)); });
+    window.lfcPastSeason(picked);
+  };
   var show = function (key) {
+    shown = key;
     tabs.forEach(function (b) {
       var on = b.dataset.tab === key;
       b.setAttribute("aria-selected", String(on)); b.tabIndex = on ? 0 : -1;
@@ -3583,16 +3925,26 @@ window.lfcCarouselMotion = function () {
       if (on && b.parentNode.scrollWidth > b.parentNode.clientWidth)
         b.parentNode.scrollLeft += b.getBoundingClientRect().left - b.parentNode.getBoundingClientRect().left - (b.parentNode.clientWidth - b.offsetWidth) / 2;
     });
+    window.lfcHistSeason();
   };
   tabs.forEach(function (b, i) {
     // The tabs stay pinned while reading, so a switch made further down starts the new tab from its top
     b.addEventListener("click", function () { show(b.dataset.tab); if (window.scrollY > 0) window.scrollTo(0, 0); });
     b.addEventListener("keydown", function (ev) {
       var d = ev.key === "ArrowRight" ? 1 : ev.key === "ArrowLeft" ? -1 : 0; if (!d) return;
-      var nb = tabs[(i + d + tabs.length) % tabs.length]; show(nb.dataset.tab); nb.focus();
+      var on = tabs.filter(function (x) { return !x.hidden; }), nb = on[(on.indexOf(b) + d + on.length) % on.length]; show(nb.dataset.tab); nb.focus();
     });
   });
   show("story");
+  fetch("reports/seasons.json", { cache: "no-cache" }).then(function (r) { return r.ok ? r.json() : []; }).then(function (j) {
+    seasons = j.filter(function (s) { return /^\d{4}-\d{2}$/.test(s.key); });
+    if (!seasons.length) return;
+    picked = seasons[0].key;
+    var box = document.getElementById("ss-pick");
+    box.innerHTML = seasons.map(function (s) { return "<button type='button' data-s='" + s.key + "'>" + e(s.season) + "</button>"; }).join("");
+    box.addEventListener("click", function (ev) { var b = ev.target.closest("button"); if (b) { picked = b.dataset.s; window.lfcHistSeason(); } });
+    document.getElementById("tab-seasons").hidden = false;
+  }).catch(function () { /* the tab stays hidden */ });
 
   // Chapter / decade buttons scroll within the page without changing the #history address
   // The tapped button lights up straight away and stays lit until the reader scrolls on (more than 40 px from where
