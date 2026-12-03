@@ -214,6 +214,7 @@ html { scroll-padding-top: calc(var(--header-h, 72px) + env(safe-area-inset-top,
   --dl-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 3v12M7 10l5 5 5-5M5 21h14'/%3E%3C/svg%3E"); }
 /* Fixtures calendar (2026-12-03): button above the Upcoming list, choices in a dialog (a sheet at the bottom on phones) */
 .cal-row { margin: 14px 0 2px; }
+@media (max-width: 720px) { .preview .cal-row { margin-top: 10px; } .preview .cal-btn { width: 100%; justify-content: center; padding: 12px 16px; } }
 .cal-btn { display: inline-flex; align-items: center; gap: 8px; border: 1.5px solid var(--red); background: none; color: var(--red); border-radius: 999px;
   padding: 9px 16px; font: 700 .88rem/1 var(--font-body); cursor: pointer; }
 .cal-btn svg { width: 18px; height: 18px; }
@@ -1464,6 +1465,7 @@ a.fm-sq:hover { outline: 2px solid var(--fg); outline-offset: 1px; }
       <div class="sec-head"><h2 id="hf-h">Upcoming games</h2><a class="all-link" href="#fixtures">All fixtures &amp; results →</a></div>
       <div id="hf-list"></div>
       <a class="all-btn" href="#fixtures">See all fixtures &amp; results</a>
+      <div class="cal-row"><button type="button" class="cal-btn" aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4M12 13v5M9.5 15.5h5"/></svg>Add to calendar</button></div>
     </section>
     <section class="preview" id="home-news" aria-labelledby="hn-h">
       <div class="sec-head"><h2 id="hn-h">News headlines</h2><a class="all-link" href="#news">All news →</a></div>
@@ -1497,20 +1499,7 @@ a.fm-sq:hover { outline: 2px solid var(--fg); outline-offset: 1px; }
       </div>
       </div>
       <div role="tabpanel" id="fr-up" aria-labelledby="frt-up">
-        <div class="cal-row"><button type="button" class="cal-btn" id="cal-btn" aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4M12 13v5M9.5 15.5h5"/></svg>Add to calendar</button></div>
-        <dialog class="cal-dlg" id="cal-dlg" aria-labelledby="cal-h">
-          <button type="button" class="x" id="cal-x" aria-label="Close">×</button>
-          <h3 id="cal-h">Add every game to your calendar</h3>
-          <p>Subscribe once. New games and time, bar or TV changes show up by themselves, though it can take a day.</p>
-          <a class="cal-o" id="cal-apple" href="webcal://www.lfcsandiego.com/fixtures.ics" hidden>Apple Calendar<small>iPhone, iPad or Mac</small></a>
-          <a class="cal-o" id="cal-google" href="https://calendar.google.com/calendar/r?cid=webcal%3A%2F%2Fwww.lfcsandiego.com%2Ffixtures.ics" target="_blank" rel="noopener">Google Calendar<small>Opens Google; choose Add. Games can take a few minutes to appear.</small></a>
-          <details class="cal-more" id="cal-gphone" hidden><summary>Games not syncing on your phone?</summary><ol><li>On your phone, open the <b>Google Calendar</b> app, then ☰ and <b>Settings</b>.</li><li>Under the same Google account, tap <b>LFC San Diego fixtures</b> (tap <b>Show more</b> if you don't see it).</li><li class="cal-key">Turn on <b>Sync</b>. It may default to off, and the games stay hidden until syncing is activated.</li><li>Back in ☰, make sure its box is checked.</li></ol></details>
-          <details class="cal-o" id="cal-gsteps" hidden><summary>Google Calendar<small>Set up once: a computer, then this phone</small></summary>
-            <ol><li>On a computer, open lfcsandiego.com and go to Fixtures &amp; results.</li><li>Choose <b>Add to calendar</b>, <b>Google Calendar</b>, then <b>Add</b>. The games can take a few minutes to appear.</li><li>On your phone, open the <b>Google Calendar</b> app, then ☰ and <b>Settings</b>.</li><li>Under the same Google account, tap <b>LFC San Diego fixtures</b> (tap <b>Show more</b> if you don't see it).</li><li class="cal-key">Turn on <b>Sync</b>. It may default to off, and the games stay hidden until syncing is activated.</li><li>Back in ☰, make sure its box is checked.</li></ol></details>
-          <a class="cal-o" href="https://outlook.live.com/calendar/0/addfromweb?url=https%3A%2F%2Fwww.lfcsandiego.com%2Ffixtures.ics&amp;name=LFC%20San%20Diego%20fixtures" target="_blank" rel="noopener">Outlook<small>Outlook.com accounts</small></a>
-          <button type="button" class="cal-o" id="cal-copy"><span id="cal-copy-t">Copy the link</span><small>For any other calendar app</small></button>
-          <p class="cal-n">Reminders are set in your own calendar.</p>
-        </dialog>
+        <div class="cal-row"><button type="button" class="cal-btn" aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4M12 13v5M9.5 15.5h5"/></svg>Add to calendar</button></div>
         <div id="fx-list"></div>        <button type="button" class="more" id="fx-more">Show full season</button>
         <div id="fx-notes"></div>
         <p class="note">Times are Pacific (San Diego). <b>TBC</b> means UK broadcasters haven't picked the slot yet, so the date or time may still move. US listings show the rights holder for each competition; the exact NBC / USA / NBCSN / Peacock or CBS / Paramount+ channel is set closer to the game.</p>
@@ -4144,16 +4133,30 @@ window.lfcCarouselMotion = function () {
 })();
 </script>
 <!-- Cloudflare Web Analytics (visitor counts; no cookies; dashboard: Cloudflare → Web Analytics → www.lfcsandiego.com) --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "2533c6cf2fe044c6987321a6c06e5215"}'></script><!-- End Cloudflare Web Analytics -->
+<!-- Fixtures calendar choices: outside the pages, as the home page and the Fixtures page both open it -->
+<dialog class="cal-dlg" id="cal-dlg" aria-labelledby="cal-h">
+  <button type="button" class="x" id="cal-x" aria-label="Close">×</button>
+  <h3 id="cal-h">Add every game to your calendar</h3>
+  <p>Subscribe once. New games and time, bar or TV changes show up by themselves, though it can take a day.</p>
+  <a class="cal-o" id="cal-apple" href="webcal://www.lfcsandiego.com/fixtures.ics" hidden>Apple Calendar<small>iPhone, iPad or Mac</small></a>
+  <a class="cal-o" id="cal-google" href="https://calendar.google.com/calendar/r?cid=webcal%3A%2F%2Fwww.lfcsandiego.com%2Ffixtures.ics" target="_blank" rel="noopener">Google Calendar<small>Opens Google; choose Add. Games can take a few minutes to appear.</small></a>
+  <details class="cal-more" id="cal-gphone" hidden><summary>Games not syncing on your phone?</summary><ol><li>On your phone, open the <b>Google Calendar</b> app, then ☰ and <b>Settings</b>.</li><li>Under the same Google account, tap <b>LFC San Diego fixtures</b> (tap <b>Show more</b> if you don't see it).</li><li class="cal-key">Turn on <b>Sync</b>. It may default to off, and the games stay hidden until syncing is activated.</li><li>Back in ☰, make sure its box is checked.</li></ol></details>
+  <details class="cal-o" id="cal-gsteps" hidden><summary>Google Calendar<small>Set up once: a computer, then this phone</small></summary>
+    <ol><li>On a computer, open lfcsandiego.com and go to Fixtures &amp; results.</li><li>Choose <b>Add to calendar</b>, <b>Google Calendar</b>, then <b>Add</b>. The games can take a few minutes to appear.</li><li>On your phone, open the <b>Google Calendar</b> app, then ☰ and <b>Settings</b>.</li><li>Under the same Google account, tap <b>LFC San Diego fixtures</b> (tap <b>Show more</b> if you don't see it).</li><li class="cal-key">Turn on <b>Sync</b>. It may default to off, and the games stay hidden until syncing is activated.</li><li>Back in ☰, make sure its box is checked.</li></ol></details>
+  <a class="cal-o" href="https://outlook.live.com/calendar/0/addfromweb?url=https%3A%2F%2Fwww.lfcsandiego.com%2Ffixtures.ics&amp;name=LFC%20San%20Diego%20fixtures" target="_blank" rel="noopener">Outlook<small>Outlook.com accounts</small></a>
+  <button type="button" class="cal-o" id="cal-copy"><span id="cal-copy-t">Copy the link</span><small>For any other calendar app</small></button>
+  <p class="cal-n">Reminders are set in your own calendar.</p>
+</dialog>
 <script>
 // Fixtures calendar: fixtures.ics is rebuilt by every update; the link is always the live site's (calendar services
 // can't get past the staging sign-in). Google can only add a calendar from a link on a computer.
 (function () {
-  var $ = function (i) { return document.getElementById(i); }, dlg = $("cal-dlg"), btn = $("cal-btn"), URL_ = "https://www.lfcsandiego.com/fixtures.ics";
-  if (!dlg || !dlg.showModal) { if (btn) btn.parentNode.hidden = true; return; }
+  var $ = function (i) { return document.getElementById(i); }, dlg = $("cal-dlg"), btns = [].slice.call(document.querySelectorAll(".cal-btn")), URL_ = "https://www.lfcsandiego.com/fixtures.ics";
+  if (!dlg || !dlg.showModal) { btns.forEach(function (b) { b.parentNode.hidden = true; }); return; }
   var apple = /iP(hone|ad|od)|Macintosh/.test(navigator.userAgent), phone = window.matchMedia("(pointer: coarse)").matches;
   $("cal-apple").hidden = !apple;
   $("cal-google").hidden = $("cal-gphone").hidden = phone; $("cal-gsteps").hidden = !phone;
-  btn.addEventListener("click", function () { $("cal-copy-t").textContent = "Copy the link"; dlg.showModal(); });
+  btns.forEach(function (b) { b.addEventListener("click", function () { $("cal-copy-t").textContent = "Copy the link"; dlg.showModal(); }); });
   $("cal-x").addEventListener("click", function () { dlg.close(); });
   dlg.addEventListener("click", function (e) {   // a tap outside closes it
     var r = dlg.getBoundingClientRect();
