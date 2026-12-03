@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T20:00:45Z",
+  "updated": "2026-12-03T23:22:17Z",
   "venue": {
     "name": "Whiskey Girl",
     "address": "702 Fifth Ave (at G St), Gaslamp Quarter, San Diego, CA 92101",
@@ -423,6 +423,17 @@
       },
       {
         "pos": 8,
+        "team": "Tottenham Hotspur",
+        "p": 13,
+        "w": 5,
+        "d": 4,
+        "l": 4,
+        "gf": 15,
+        "ga": 12,
+        "pts": 19
+      },
+      {
+        "pos": 9,
         "team": "Chelsea",
         "p": 13,
         "w": 6,
@@ -433,7 +444,7 @@
         "pts": 19
       },
       {
-        "pos": 9,
+        "pos": 10,
         "team": "Newcastle United",
         "p": 13,
         "w": 5,
@@ -444,7 +455,7 @@
         "pts": 19
       },
       {
-        "pos": 10,
+        "pos": 11,
         "team": "Hull City",
         "p": 13,
         "w": 4,
@@ -452,17 +463,6 @@
         "l": 3,
         "gf": 17,
         "ga": 14,
-        "pts": 18
-      },
-      {
-        "pos": 11,
-        "team": "Tottenham Hotspur",
-        "p": 12,
-        "w": 5,
-        "d": 3,
-        "l": 4,
-        "gf": 14,
-        "ga": 11,
         "pts": 18
       },
       {
@@ -511,6 +511,17 @@
       },
       {
         "pos": 16,
+        "team": "Fulham",
+        "p": 13,
+        "w": 2,
+        "d": 6,
+        "l": 5,
+        "gf": 13,
+        "ga": 16,
+        "pts": 12
+      },
+      {
+        "pos": 17,
         "team": "Ipswich Town",
         "p": 13,
         "w": 3,
@@ -519,17 +530,6 @@
         "gf": 17,
         "ga": 26,
         "pts": 12
-      },
-      {
-        "pos": 17,
-        "team": "Fulham",
-        "p": 12,
-        "w": 2,
-        "d": 5,
-        "l": 5,
-        "gf": 12,
-        "ga": 15,
-        "pts": 11
       },
       {
         "pos": 18,
@@ -1295,8 +1295,35 @@
   "news": [
     {
       "date": "2026-12-03",
+      "source": "BBC Sport",
+      "title": "Liverpool opener included mistake, Pro Ref tells Sunderland",
+      "summary": "Sunderland say Pro Ref has admitted there was a \"mistake\" in the build-up to Liverpool's opening goal in the Black Cats' 2-1 defeat at Anfield.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqd01y7zvdp1o",
+      "img": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/b27d/live/dfa1dff0-ef61-11f1-86a9-4990d1e92fdd.jpg",
+      "big": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/b27d/live/dfa1dff0-ef61-11f1-86a9-4990d1e92fdd.jpg"
+    },
+    {
+      "date": "2026-12-03",
+      "source": "Sky Sports",
+      "title": "PL Predictions: How will your team fare this weekend?",
+      "summary": "Our top tipster Lewis Jones, aka Jones Knows, provides his analysis and betting insight across the Premier League.",
+      "url": "https://www.skysports.com/football/news/11669/13619635/premier-league-predictions-jones-knows-best-bets-newcastle-vs-sunderland-tottenham-vs-arsenal-and-more",
+      "img": "https://e0.365dm.com/26/10/768x432/skysports-premier-league-predictions_7385438.jpg?20261024123906",
+      "big": "https://e0.365dm.com/26/10/1600x900/skysports-premier-league-predictions_7385438.jpg?20261024123906"
+    },
+    {
+      "date": "2026-12-03",
       "source": "Liverpool Echo",
-      "title": "Pro Ref chief gives definitive verdict on controversial Liverpool goal vs Sunderland",
+      "title": "Man City 'to lose appeal' as Liverpool await sanctions expected by government",
+      "summary": "Manchester City are 'likely' to lose their appeal against Premier League financial breaches, with UK government officials already 'scenario planning' for potential sanctions…",
+      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/man-city-to-lose-appeal-35007602",
+      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35007641.ece/ALTERNATES/s615/0_GettyImages-2306181948.jpg",
+      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35007641.ece/ALTERNATES/s1200/0_GettyImages-2306181948.jpg"
+    },
+    {
+      "date": "2026-12-03",
+      "source": "Liverpool Echo",
+      "title": "Pro Ref chief 'gives definitive verdict' on controversial Liverpool goal vs Sunderland",
       "summary": "Florian Wirtz's opening goal for Liverpool vs Sunderland was shrouded in controversy after claims that the ball had gone out of play earlier in the move",
       "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-goal-wirtz-ball-sunderland-35007537",
       "amp": true
@@ -1304,18 +1331,11 @@
     {
       "date": "2026-12-03",
       "source": "Sky Sports",
-      "title": "Sunderland say Pro Ref admitted 'mistake' in Liverpool opener",
-      "summary": "Sunderland say referees' chief Howard Webb has acknowledged a mistake by the assistant referee in the build-up to Liverpool's opener in their 2-1 win at Anfield on Wednesday.",
+      "title": "Pro Ref admits mistake in Liverpool opener vs Sunderland",
+      "summary": "Referees' chief Howard Webb has acknowledged a mistake by the assistant referee in the build-up to Liverpool's opener in their 2-1 win over Sunderland.",
       "url": "https://www.skysports.com/football/news/11669/13619727/sunderland-say-pro-ref-chief-howard-webb-acknowledged-mistake-in-build-up-to-florian-wirtzs-opener-for-liverpool",
       "img": "https://e1.365dm.com/26/12/768x432/skysports-liverpool-var-wirtz_7423305.png?20261203115536",
       "big": "https://e1.365dm.com/26/12/1600x900/skysports-liverpool-var-wirtz_7423305.png?20261203115536"
-    },
-    {
-      "date": "2026-12-03",
-      "source": "Liverpool Echo",
-      "title": "Luke Chambers signs new Liverpool contract as left-back transfer plan detailed",
-      "summary": "Liverpool defender Luke Chambers has signed a new contract at Anfield until 2029",
-      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/luke-chambers-signs-new-liverpool-35006346"
     },
     {
       "date": "2026-12-02",
@@ -1354,15 +1374,6 @@
       "big": "https://i.guim.co.uk/img/media/2646148c8adf2d17711a242670c8c0ae3e237df8/500_0_2500_2000/master/2500.jpg?width=700&quality=85&auto=format&fit=max&s=f4b10a1b6280b3e3059ded255ce4e479"
     },
     {
-      "date": "2026-12-01",
-      "source": "Sky Sports",
-      "title": "The Premier League Big Six is broken – so who belongs in it now?",
-      "summary": "Is the era of the Big Six over? For nearly two decades, Arsenal, Chelsea, Liverpool, Manchester City, Manchester United and Spurs dominated the Premier League's top positions.",
-      "url": "https://www.skysports.com/football/news/11669/13618664/is-the-big-six-era-over-in-the-premier-league-spurs-man-utd-chelsea-at-risk-as-aston-villa-rise-between-the-lines",
-      "img": "https://e0.365dm.com/26/12/768x432/skysports-between-the-lines_7421640.jpg?20261201174424",
-      "big": "https://e0.365dm.com/26/12/1600x900/skysports-between-the-lines_7421640.jpg?20261201174424"
-    },
-    {
       "date": "2026-11-30",
       "source": "The Guardian",
       "title": "Premier League: 10 talking points from the weekend’s action",
@@ -1388,15 +1399,6 @@
       "url": "https://www.bbc.co.uk/sport/football/articles/cmn4k7vdqx4vo",
       "img": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/ff56/live/93a2e1a0-ea73-11f1-a828-d384c0290f6b.jpg",
       "big": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/ff56/live/93a2e1a0-ea73-11f1-a828-d384c0290f6b.jpg"
-    },
-    {
-      "date": "2026-11-26",
-      "source": "BBC Sport",
-      "title": "What makes or breaks a high press?",
-      "summary": "A good high press has been the basis for some of the most successful sides in modern football, but what determines whether a press works or fails?",
-      "url": "https://www.bbc.co.uk/sport/football/articles/crgqxn1k283zo",
-      "img": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/ae39/live/a021d870-e9ae-11f1-859a-37130cd3a1d7.jpg",
-      "big": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/ae39/live/a021d870-e9ae-11f1-859a-37130cd3a1d7.jpg"
     }
   ],
   "outlets": [
@@ -2622,15 +2624,6 @@
       },
       {
         "window": "2026-06",
-        "date": "2026-08-06",
-        "name": "Mohamed Salah",
-        "dir": "out",
-        "type": "free",
-        "club": "Trabzonspor",
-        "src": "wiki"
-      },
-      {
-        "window": "2026-06",
         "date": "2026-07-01",
         "name": "Oakley Cannonier",
         "dir": "out",
@@ -2703,6 +2696,15 @@
         "dir": "out",
         "type": "undisclosed",
         "club": "Zemplín Michalovce",
+        "src": "wiki"
+      },
+      {
+        "window": "2026-06",
+        "date": "2026-08-06",
+        "name": "Mohamed Salah",
+        "dir": "out",
+        "type": "free",
+        "club": "Trabzonspor",
         "src": "wiki"
       },
       {

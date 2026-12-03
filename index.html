@@ -3413,7 +3413,7 @@ function render(data) {
   var esc = function (s) { return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); };
   var body = document.getElementById("rp-body"), pager = document.getElementById("rp-pager");
   var NAMES = { "Alisson Becker": "Alisson", "Gabriel Magalhães": "Gabriel" };
-  var mins = function (m) { return String(m || "").replace(/'\+/, "+").replace(/'/g, "′"); };
+  var mins = function (m) { return String(m || "").replace(/'\+/, "+").replace(/'/g, "′").replace(/[^\d+′]/g, ""); };   // digits, + and ′ only: it goes into the page as it is
   var minN = function (m) { var p = String(m).replace(/'/g, "").split("+"); return (+p[0] || 0) + (+p[1] || 0) / 100; };
   var ord = function (n) { var s = ["th", "st", "nd", "rd"], v = n % 100; return n + (s[(v - 20) % 10] || s[v] || s[0]); };
   var short = function (opp) { return (window.lfcShort || {})[opp] || opp; };
