@@ -1796,7 +1796,52 @@ function teamKey(name) {
     .replace(/&/g, "and").replace(/\b(a?fc|cf)\b/g, "").replace(/\s+/g, " ").trim();
 }
 
+// Premier League yellows this season, from reports/season.json: lg = league games in order, tot = yellows per player,
+// bans = bans still to be served. FA rule: 5 in the club's first 19 league games = 1 match, 10 in the first 32 = 2,
+// 15 by the last day = 3, served in league games only (check it each summer)
+window.lfcBookings = function (sn) {
+  var lg = (sn && Array.isArray(sn.games) ? sn.games : []).filter(function (g) { return g.comp === "Premier League"; })
+    .sort(function (a, b) { return a.kickoff < b.kickoff ? -1 : 1; }), tot = {}, bans = [];
+  lg.forEach(function (g, i) {
+    var off = {}, cards = g.cards || [];
+    cards.forEach(function (c) { if (c[0] === "red") off[c[1]] = 1; });
+    // A second yellow is a red: that game's yellows don't count towards these bans
+    cards.forEach(function (c) {
+      if (c[0] !== "yellow" || off[c[1]]) return;
+      var n = tot[c[1]] = (tot[c[1]] || 0) + 1, len = n === 5 && i < 19 ? 1 : n === 10 && i < 32 ? 2 : n === 15 ? 3 : 0;
+      var left = len - (lg.length - 1 - i);
+      if (left > 0) bans.push({ p: c[1], n: n, len: len, left: left, game: g });
+    });
+  });
+  return { lg: lg, tot: tot, bans: bans };
+};
+
 function render(data) {
+  // Yellow-card bans go into the injury list at once, without waiting for the daily search to find an article; a player
+  // it already lists isn't added twice
+  (function () {
+    var key = function (s) { return String(s || "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase().trim(); };
+    var bk = window.lfcBookings(data.season); data.injuries = data.injuries || [];
+    bk.bans.forEach(function (b) {
+      var name = key((data.season.names || {})[b.p] || b.p);
+      var sp = ((data.squad || {}).players || []).filter(function (p) { return key(p.name) === name; })[0];
+      var miss = (data.fixtures || []).filter(function (f) { return f.comp === "Premier League" && f.kickoff > bk.lg[bk.lg.length - 1].kickoff; })
+        .sort(function (x, y) { return x.kickoff < y.kickoff ? -1 : 1; }).slice(0, b.left);
+      if (!sp || !miss.length) return;   // left the club, or no league game left this season
+      var list = miss.map(function (f) { return f.opp; }).join(" and ").replace(/ and (?=.* and )/g, ", ");
+      var say = "Suspended after " + b.n + " Premier League yellow cards: misses " + list + " (league games only).";
+      var old = data.injuries.filter(function (i) { return key(i.player) === name; })[0];
+      if (!old) {
+        data.injuries.push({ player: sp.name, pos: sp.pos, status: "out", issue: "Suspension", suspension: "yellows", yellows: b.n, misses: list, detail: say,
+          reported: new Intl.DateTimeFormat("en-CA", { timeZone: "America/Los_Angeles" }).format(new Date(b.game.kickoff)) });
+      } else if (old.suspension === "yellows") {
+        old.status = "out"; old.yellows = b.n; old.misses = list;
+      } else {   // injured, or banned for something else too
+        old.status = "out"; old.detail = ((old.detail || "") + " " + say).trim();
+        if (!old.suspension) { old.issue = (old.issue ? old.issue + " · " : "") + "Suspended"; old.misses = list; }
+      }
+    });
+  })();
   var TZ = "America/Los_Angeles";
   var fmt = function (d, o) { return new Intl.DateTimeFormat("en-US", Object.assign({ timeZone: TZ }, o)).format(d); };
   var esc = function (s) { return String(s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); };
@@ -2632,7 +2677,7 @@ function render(data) {
           var no = shirt[key(i.player)];
           return "<div class=\"it " + st + "\" title=\"" + esc(i.player) + "\"><span class=\"it-no\">" + (no != null ? esc(no) : esc(i.pos || "")) + "</span>" +
             "<div class=\"it-tx\"><div class=\"it-nm\">" + esc(surname(i.player)) + (dated(i) && recent.indexOf(i.reported) >= 0 ? "<span class=\"it-new\" title=\"Reported today or yesterday\">Update</span>" : "") + "</div>" +
-            "<div class=\"it-is\">" + esc(i.pos || "") + " · " + (cardIcon(i) || esc(i.issue || "")) + "</div></div></div>";
+            "<div class=\"it-is\">" + esc(i.pos || "") + " · " + (cardIcon(i) || esc(i.issue || "")) + (i.misses ? " · misses " + esc(i.misses) : "") + "</div></div></div>";
         }).join("") + "</div></div>";
     }).join("");
     document.getElementById("inj-bans").innerHTML = bans();
@@ -2642,13 +2687,7 @@ function render(data) {
     function bans() {
       var sn = data.season; if (!sn || !Array.isArray(sn.games)) return "";
       var squad = {}; ((data.squad || {}).players || []).forEach(function (p) { squad[key(p.name)] = p; });
-      var lg = sn.games.filter(function (g) { return g.comp === "Premier League"; }), tot = {};
-      lg.forEach(function (g) {
-        var off = {}, cards = g.cards || [];
-        cards.forEach(function (c) { if (c[0] === "red") off[c[1]] = 1; });
-        // A second yellow is a red: that game's yellows don't count towards these bans
-        cards.forEach(function (c) { if (c[0] === "yellow" && !off[c[1]]) tot[c[1]] = (tot[c[1]] || 0) + 1; });
-      });
+      var bk = window.lfcBookings(sn), lg = bk.lg, tot = bk.tot;
       var note = "", tiles = "", n = 0;
       [[5, 19, "fifth", "one"], [10, 32, "tenth", "two"], [15, 38, "15th", "three"]].forEach(function (s) {
         var left = s[1] - lg.length; if (left <= 0) return;
