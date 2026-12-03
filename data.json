@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T17:30:46Z",
+  "updated": "2026-12-03T20:00:45Z",
   "venue": {
     "name": "Whiskey Girl",
     "address": "702 Fifth Ave (at G St), Gaslamp Quarter, San Diego, CA 92101",
@@ -1296,17 +1296,26 @@
     {
       "date": "2026-12-03",
       "source": "Liverpool Echo",
-      "title": "Luke Chambers signs new Liverpool contract as left-back transfer plan detailed",
-      "summary": "Liverpool defender Luke Chambers has signed a new contract at Anfield until 2029",
-      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/luke-chambers-signs-new-liverpool-35006346"
+      "title": "Pro Ref chief gives definitive verdict on controversial Liverpool goal vs Sunderland",
+      "summary": "Florian Wirtz's opening goal for Liverpool vs Sunderland was shrouded in controversy after claims that the ball had gone out of play earlier in the move",
+      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-goal-wirtz-ball-sunderland-35007537",
+      "amp": true
+    },
+    {
+      "date": "2026-12-03",
+      "source": "Sky Sports",
+      "title": "Sunderland say Pro Ref admitted 'mistake' in Liverpool opener",
+      "summary": "Sunderland say referees' chief Howard Webb has acknowledged a mistake by the assistant referee in the build-up to Liverpool's opener in their 2-1 win at Anfield on Wednesday.",
+      "url": "https://www.skysports.com/football/news/11669/13619727/sunderland-say-pro-ref-chief-howard-webb-acknowledged-mistake-in-build-up-to-florian-wirtzs-opener-for-liverpool",
+      "img": "https://e1.365dm.com/26/12/768x432/skysports-liverpool-var-wirtz_7423305.png?20261203115536",
+      "big": "https://e1.365dm.com/26/12/1600x900/skysports-liverpool-var-wirtz_7423305.png?20261203115536"
     },
     {
       "date": "2026-12-03",
       "source": "Liverpool Echo",
-      "title": "Virgil van Dijk rejects new contract claim as he makes 'outstanding' Bradley Barcola prediction",
-      "summary": "Virgil van Dijk has predicted Bradley Barcola to find his best form as the Liverpool captain delivers an update on his contract situation",
-      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/virgil-van-dijk-rejects-new-35003701",
-      "amp": true
+      "title": "Luke Chambers signs new Liverpool contract as left-back transfer plan detailed",
+      "summary": "Liverpool defender Luke Chambers has signed a new contract at Anfield until 2029",
+      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/luke-chambers-signs-new-liverpool-35006346"
     },
     {
       "date": "2026-12-02",
@@ -1370,15 +1379,6 @@
       "url": "https://www.theguardian.com/football/2026/nov/29/liverpool-everton-andoni-iraola-david-moyes-merseyside-derby-premier-league",
       "img": "https://i.guim.co.uk/img/media/699633f974ed7250ea75b91f933845ff2d4144f4/406_0_4565_3652/master/4565.jpg?width=460&quality=85&auto=format&fit=max&s=144b6984f794602433201b6219810cf3",
       "big": "https://i.guim.co.uk/img/media/699633f974ed7250ea75b91f933845ff2d4144f4/406_0_4565_3652/master/4565.jpg?width=700&quality=85&auto=format&fit=max&s=f39ecb89f53b87aa40819ee638552999"
-    },
-    {
-      "date": "2026-11-29",
-      "source": "Sky Sports",
-      "title": "Liverpool held by Everton in lively derby",
-      "summary": "Liverpool had their recent winning momentum halted by rivals Everton in a lively 1-1 draw at the Hill Dickinson Stadium.",
-      "url": "https://www.skysports.com/football/everton-vs-liverpool/report/559557",
-      "img": "https://e1.365dm.com/26/11/768x432/skysports-premier-league-everton_7419433.jpg?20261129121426",
-      "big": "https://e1.365dm.com/26/11/1600x900/skysports-premier-league-everton_7419433.jpg?20261129121426"
     },
     {
       "date": "2026-11-28",
