@@ -598,6 +598,10 @@ section { min-width: 0; scroll-margin-top: 16px; }
 .it-is { font-size: .78rem; color: var(--muted); }
 .it-new { display: inline-block; white-space: nowrap; font: 700 .58rem/1 var(--font-body); letter-spacing: .08em; text-transform: uppercase; color: var(--ok); background: var(--chip-ok); padding: 3px 5px; border-radius: 3px; margin-left: 5px; vertical-align: 2px; }
 .it .card { display: inline-block; width: 8px; height: 11px; border-radius: 1.5px; margin: 0 4px 0 2px; vertical-align: -1px; box-shadow: 0 0 0 .5px rgba(0,0,0,.25); }
+/* Suspension watch (2026-12-03): one league yellow from a ban */
+.it-h.ban4 { color: var(--fg); } .it-h.ban4 .n { background: #f5c518; color: #1c1517; }
+.it.ban4 .it-no { background: #f5c518; color: #1c1517; }
+.it-note { margin: 7px 0 0; font-size: .76rem; line-height: 1.45; color: var(--muted); }
 .it .card.red { background: #d71a28; } .it .card.yellow { background: #f5c518; }
 @media (max-width: 720px) {
   .it { padding: 7px 8px; gap: 8px; }
@@ -1406,6 +1410,8 @@ a.fm-sq:hover { outline: 2px solid var(--fg); outline-offset: 1px; }
       <div id="inj-tiles"></div>
       <button type="button" class="tn-toggle" id="tn-toggle" aria-expanded="false" aria-controls="inj-list">Show full write-ups</button>
       <ul class="inj" id="inj-list"></ul>
+      <!-- Suspension watch: below the write-ups, which are only about the players above -->
+      <div id="inj-bans"></div>
       <!-- Transfer window summary: shown only while a window is open; opens the Squad page's Transfers tab -->
       <a class="tw-sum" id="tw-sum" href="#transfers" hidden></a>
     </div>
@@ -1679,8 +1685,10 @@ if ("scrollRestoration" in history) history.scrollRestoration = "manual";
 // The match reports' index (reports/index.json, its own file; none yet = no report links) comes in alongside.
 Promise.all([
   fetch("data.json", { cache: "no-cache" }).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }),
-  fetch("reports/index.json", { cache: "no-cache" }).then(function (r) { return r.ok ? r.json() : []; }).catch(function () { return []; })
-]).then(function (x) { x[0].reports = Array.isArray(x[1]) ? x[1] : []; render(x[0]); })
+  fetch("reports/index.json", { cache: "no-cache" }).then(function (r) { return r.ok ? r.json() : []; }).catch(function () { return []; }),
+  // Yellow cards for the suspension watch (Team updates); loaded with the rest so the card doesn't grow afterwards
+  fetch("reports/season.json", { cache: "no-cache" }).then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; })
+]).then(function (x) { x[0].reports = Array.isArray(x[1]) ? x[1] : []; x[0].season = x[2]; render(x[0]); })
   .catch(function () { document.getElementById("next-title").textContent = "Couldn't load match data. Refresh to try again."; });
 
 // Live-score relay (Cloudflare Worker, see worker/live-score.js). Empty = no live score.
@@ -2627,6 +2635,37 @@ function render(data) {
             "<div class=\"it-is\">" + esc(i.pos || "") + " · " + (cardIcon(i) || esc(i.issue || "")) + "</div></div></div>";
         }).join("") + "</div></div>";
     }).join("");
+    document.getElementById("inj-bans").innerHTML = bans();
+
+    // Suspension watch (2026-12-03): squad players one Premier League yellow from a ban, from the saved match reports.
+    // FA rule: 5 in the club's first 19 league games, 10 in the first 32, 15 by the last day (check it each summer)
+    function bans() {
+      var sn = data.season; if (!sn || !Array.isArray(sn.games)) return "";
+      var squad = {}; ((data.squad || {}).players || []).forEach(function (p) { squad[key(p.name)] = p; });
+      var lg = sn.games.filter(function (g) { return g.comp === "Premier League"; }), tot = {};
+      lg.forEach(function (g) {
+        var off = {}, cards = g.cards || [];
+        cards.forEach(function (c) { if (c[0] === "red") off[c[1]] = 1; });
+        // A second yellow is a red: that game's yellows don't count towards these bans
+        cards.forEach(function (c) { if (c[0] === "yellow" && !off[c[1]]) tot[c[1]] = (tot[c[1]] || 0) + 1; });
+      });
+      var note = "", tiles = "", n = 0;
+      [[5, 19, "fifth", "one"], [10, 32, "tenth", "two"], [15, 38, "15th", "three"]].forEach(function (s) {
+        var left = s[1] - lg.length; if (left <= 0) return;
+        var who = Object.keys(tot).filter(function (p) { return tot[p] === s[0] - 1; })
+          .map(function (p) { return squad[key((sn.names || {})[p] || p)]; }).filter(Boolean)
+          .sort(function (a, b) { return surname(a.name) < surname(b.name) ? -1 : 1; });
+        if (!who.length) return;
+        n += who.length;
+        tiles += who.map(function (p) {
+          return "<div class=\"it ban4\" title=\"" + esc(p.name) + "\"><span class=\"it-no\">" + (p.no != null ? esc(p.no) : "") + "</span><div class=\"it-tx\"><div class=\"it-nm\">" +
+            esc(surname(p.name)) + "</div><div class=\"it-is\"><span class=\"card yellow\" role=\"img\" aria-label=\"yellow cards\"></span>" + (s[0] - 1) + " league yellows</div></div></div>";
+        }).join("");
+        note += (note ? " " : "Premier League only. ") + "A " + s[2] + " yellow " + (s[1] === 38 ? "this season" : "in the first " + s[1] + " league games") +
+          " means a " + s[3] + "-match ban (" + left + (left === 1 ? " game" : " games") + " to go).";
+      });
+      return n ? "<div class=\"it-grp\"><div class=\"it-h ban4\">One yellow from a ban <span class=\"n\">" + n + "</span></div><div class=\"it-list\">" + tiles + "</div><p class=\"it-note\">" + note + "</p></div>" : "";
+    }
   })();
   document.getElementById("inj-list").innerHTML = inj.map(function (i) {
     // Suspensions say why: a red card, or yellow cards built up over several matches
