@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T23:36:27Z",
+  "updated": "2026-12-03T12:16:26Z",
   "venue": {
     "name": "Whiskey Girl",
     "address": "702 Fifth Ave (at G St), Gaslamp Quarter, San Diego, CA 92101",
@@ -337,10 +337,10 @@
         "espn": true
       }
     ],
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   "table": {
-    "asof": "2026-12-02",
+    "asof": "2026-12-03",
     "source": "Premier League",
     "url": "https://www.premierleague.com/en/tables",
     "rows": [
@@ -919,9 +919,9 @@
       "opp": "AFC Bournemouth",
       "ha": "H",
       "comp": "Carabao Cup QF",
-      "scope": "domestic",
       "tbc": false,
       "kickoff": "2026-12-16T20:00:00Z",
+      "scope": "domestic",
       "venueClosed": false,
       "watchAt": "whiskeygirl",
       "usLocked": false,
@@ -1236,38 +1236,38 @@
       "pos": "FW",
       "status": "out",
       "issue": "Calf",
-      "detail": "He strained his calf on Netherlands duty and has missed recent matches. Iraola says he is progressing well but not ready for the Sunderland game, and no return date is set.",
-      "reported": "2026-12-01",
+      "detail": "He strained his calf on Netherlands duty and was not ready for the Sunderland game, per Iraola. No return date has been set.",
+      "reported": "2026-12-02",
       "source": "Liverpool FC",
-      "url": "https://www.liverpoolfc.com/news/liverpool-sunderland-team-news-premier-league"
+      "url": "https://www.liverpoolfc.com/news/liverpools-injury-list-suspensions-and-availability"
     },
     {
       "player": "Ryan Gravenberch",
       "pos": "MF",
       "status": "out",
       "issue": "Heel",
-      "detail": "Ongoing heel pain has kept him out since early November, and extra rest has been given because it has not improved. No firm return date has been set.",
-      "reported": "2026-12-01",
+      "detail": "Ongoing heel pain has kept him out since early November, and the club has given him extra rest. No firm return date has been set.",
+      "reported": "2026-12-02",
       "source": "Liverpool FC",
-      "url": "https://www.liverpoolfc.com/news/liverpool-sunderland-team-news-premier-league"
+      "url": "https://www.liverpoolfc.com/news/liverpools-injury-list-suspensions-and-availability"
     },
     {
       "player": "Hugo Ekitike",
       "pos": "FW",
       "status": "out",
       "issue": "Achilles",
-      "detail": "He is still recovering from a severe Achilles injury and has not yet returned to training. Iraola's target is January 2027, though some reports suggest mid-February.",
-      "reported": "2026-12-01",
+      "detail": "He is still recovering from a severe Achilles injury after a reported setback. Iraola's target was January 2027, but reports now suggest a return around mid-February.",
+      "reported": "2026-12-02",
       "source": "Liverpool.com",
-      "url": "https://www.liverpool.com/liverpool-fc-news/features/liverpool-sunderland-could-without-13-34996866"
+      "url": "https://www.liverpool.com/liverpool-fc-news/transfer-news/andoni-iraola-ekitike-injury-koumas-34995840"
     },
     {
       "player": "Conor Bradley",
       "pos": "DF",
       "status": "out",
       "issue": "Knee",
-      "detail": "He is back in team training after long-term knee surgery. He is expected to play for the U21s first, with a first-team return possible this month.",
-      "reported": "2026-12-01",
+      "detail": "He is back in team training after long-term knee surgery and is not yet available. He is expected to play U21 football first, with a first-team return possible this month.",
+      "reported": "2026-12-02",
       "source": "This Is Anfield",
       "url": "https://www.thisisanfield.com/2026/12/giovanni-leoni-conor-bradley-return-andoni-iraola-liverpool/"
     },
@@ -1276,8 +1276,8 @@
       "pos": "DF",
       "status": "out",
       "issue": "ACL",
-      "detail": "He is back in team training after a long ACL rehabilitation. He is expected to play for the U21s first, with a first-team return possible this month.",
-      "reported": "2026-12-01",
+      "detail": "He is back in team training after a long ACL rehabilitation and is not yet available for the first team. He is expected to play U21 football first, with a first-team return possible this month.",
+      "reported": "2026-12-02",
       "source": "This Is Anfield",
       "url": "https://www.thisisanfield.com/2026/12/giovanni-leoni-conor-bradley-return-andoni-iraola-liverpool/"
     },
@@ -1294,23 +1294,29 @@
   ],
   "news": [
     {
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "source": "Liverpool Echo",
-      "title": "Andoni Iraola faces uncomfortable Liverpool question as Bradley Barcola starts to change perception",
-      "summary": "The verdict from Paul Gorst as Liverpool beat Sunderland 2-1 at Anfield to go third in the Premier League table",
-      "url": "https://www.liverpoolecho.co.uk/sport/football/match-reports/andoni-iraola-faces-uncomfortable-liverpool-35000546",
-      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35001850.ece/ALTERNATES/s615/0_GettyImages-2307920863.jpg",
-      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35001850.ece/ALTERNATES/s1200/0_GettyImages-2307920863.jpg"
+      "title": "Virgil van Dijk rejects new contract claim as he makes 'outstanding' Bradley Barcola prediction",
+      "summary": "Virgil van Dijk has predicted Bradley Barcola to find his best form as the Liverpool captain delivers an update on his contract situation",
+      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/virgil-van-dijk-rejects-new-35003701",
+      "amp": true
+    },
+    {
+      "date": "2026-12-03",
+      "source": "Liverpool Echo",
+      "title": "Liverpool get clear VAR verdict over Florian Wirtz goal and Sunderland penalty claim",
+      "summary": "Liverpool enjoyed a late 2-1 win over Sunderland AFC in the Premier League on Wednesday evening, although some believe that Florian Wirtz's opener should not have stood",
+      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-sunderland-wirtz-var-szoboszlai-35003243",
+      "amp": true
     },
     {
       "date": "2026-12-02",
-      "source": "Liverpool Echo",
-      "title": "Andoni Iraola sends Bradley Barcola message after Liverpool winner and explains wild celebrations",
-      "summary": "Liverpool head coach Andoni Iraola has been speaking after the Premier League clash at home to Sunderland on Wednesday evening",
-      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/andoni-iraola-sends-bradley-barcola-35000466",
-      "amp": true,
-      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35001822.ece/ALTERNATES/s615/0_GettyImages-2307366432.jpg",
-      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35001822.ece/ALTERNATES/s1200/0_GettyImages-2307366432.jpg"
+      "source": "BBC Sport",
+      "title": "Barcola finally 'arrives' for Liverpool - but Sunderland fury at opener",
+      "summary": "Bradley Barcola is Liverpool's hero with last-gasp winner against Sunderland - but are the Black Cats right to be upset with the Reds' opening goal?",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm36gzl6g5p1o",
+      "img": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/5fa0/live/d4cb24f0-eef4-11f1-a094-5fdc692f3e33.jpg",
+      "big": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/5fa0/live/d4cb24f0-eef4-11f1-a094-5fdc692f3e33.jpg"
     },
     {
       "date": "2026-12-02",
@@ -1392,15 +1398,6 @@
       "url": "https://www.bbc.co.uk/sport/football/articles/crgqxn1k283zo",
       "img": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/ae39/live/a021d870-e9ae-11f1-859a-37130cd3a1d7.jpg",
       "big": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/ae39/live/a021d870-e9ae-11f1-859a-37130cd3a1d7.jpg"
-    },
-    {
-      "date": "2026-11-25",
-      "source": "BBC Sport",
-      "title": "'All coming together' - Isak repaying Liverpool faith",
-      "summary": "Alexander Isak's two goals against Club Brugge take his tally for the season to 10 as the striker continues to show why Liverpool last year paid £125m to bring him to the club.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cqm2l0gelkzxo",
-      "img": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/60ef/live/25c99400-e927-11f1-a094-5fdc692f3e33.jpg",
-      "big": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/60ef/live/25c99400-e927-11f1-a094-5fdc692f3e33.jpg"
     }
   ],
   "outlets": [
@@ -1430,7 +1427,7 @@
     }
   ],
   "clTable": {
-    "asof": "2026-12-02",
+    "asof": "2026-12-03",
     "source": "UEFA",
     "url": "https://www.uefa.com/uefachampionsleague/standings/",
     "rows": [
@@ -1920,7 +1917,7 @@
         "big": "assets/club/gallery/1nooFS74KndHa9YGcfERu2LT1jEcYoH0X-1600.jpg"
       }
     ],
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
   "venues": {
     "whiskeygirl": {
@@ -2808,7 +2805,7 @@
     ],
     "headlines": [],
     "headlinesFor": null,
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
   },
-  "fullUpdated": "2026-12-02T12:16:22Z"
+  "fullUpdated": "2026-12-03T12:16:24Z"
 }

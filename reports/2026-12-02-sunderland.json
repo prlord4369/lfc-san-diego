@@ -543,5 +543,13 @@
   "d": 4,
   "l": 2,
   "before": 4
- }
+ },
+ "links": [
+  {
+   "source": "Liverpool Echo",
+   "title": "Liverpool get clear VAR verdict over Florian Wirtz goal and Sunderland penalty claim",
+   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-sunderland-wirtz-var-szoboszlai-35003243",
+   "amp": true
+  }
+ ]
 }
