@@ -1882,7 +1882,37 @@ function render(data) {
     var url = TEAM_LINKS[teamKey(name)];
     return url ? "<a href=\"" + esc(url) + "\" target=\"_blank\" rel=\"noopener\">" + esc(name) + "</a>" : esc(name);
   };
-  var ptHour = function (d) { return Number(fmt(d, { hour: "numeric", hour12: false })) % 24; };
+  // Kick-off in the visitor's own time (owner, 2026-12-04): the banner's date and time follow the visitor's clock, labelled
+  // the zone's abbreviation for that date, standard or summer time ("PST" / "PDT", "EST" / "EDT", "GMT" / "BST", "CET",
+  // "AEDT"; owner) or, where
+  // browsers know none, "Tokyo time"; the small line under it gives the UK kick-off, and is left out for UK
+  // visitors (it would repeat). No San Diego time for visitors elsewhere (owner: not needed there).
+  // Visitors on Pacific time see it as before. ?tz=America/New_York in the address previews another zone.
+  // Test: window.lfcKickoff(date, zone) -> {day, time, small}.
+  var kickoffLines = window.lfcKickoff = function (d, zone) {
+    var at = function (z, o, loc) { return new Intl.DateTimeFormat(loc || "en-US", Object.assign({ timeZone: z }, o)).format(d); };
+    var uk = "UK kick-off " + at("Europe/London", { hour: "2-digit", minute: "2-digit" }, "en-GB");
+    var pt = { day: at(TZ, { weekday: "long", month: "long", day: "numeric" }), time: at(TZ, { hour: "numeric", minute: "2-digit", timeZoneName: "short" }), small: uk };   // "4:30 AM PST" / "PDT"
+    try {
+      zone = zone || new URLSearchParams(location.search).get("tz") || Intl.DateTimeFormat().resolvedOptions().timeZone;
+      var full = { year: "numeric", month: "numeric", day: "numeric", hour: "numeric", minute: "2-digit" };
+      if (!zone) return pt;
+      var day = at(zone, { weekday: "long", month: "long", day: "numeric" });
+      // Each English locale knows its own region's abbreviations (en-GB: BST, CET; en-AU: AEDT; en-IE: IST ...)
+      var name = "";
+      ["en-US", "en-GB", "en-AU", "en-IE", "en-IN", "en-ZA", "en-SG"].some(function (loc) {
+        var p = new Intl.DateTimeFormat(loc, { timeZone: zone, timeZoneName: "short" }).formatToParts(d)
+          .filter(function (x) { return x.type === "timeZoneName"; })[0];
+        return /^[A-Z]{2,5}$/.test(p && p.value) && (name = p.value);
+      });
+      // Same clock and a Pacific name (San Diego, Tijuana): as before. Phoenix shares the clock in summer but stays "MST"
+      if (at(zone, full) === at(TZ, full) && /^P[SD]T$/.test(name)) return pt;
+      name = name || zone.split("/").pop().replace(/_/g, " ") + " time";
+      var ukClock = at(zone, full) === at("Europe/London", full);
+      return { day: day, time: (ukClock ? at(zone, { hour: "2-digit", minute: "2-digit" }, "en-GB") : at(zone, { hour: "numeric", minute: "2-digit" })) + " " + name,
+        small: ukClock ? "" : uk };
+    } catch (e) { return pt; }
+  };  var ptHour = function (d) { return Number(fmt(d, { hour: "numeric", hour12: false })) % 24; };
   var now = Date.now();
   // Match reports (data.reports, saved by the update after each game), found by the game's date: Liverpool play
   // once a day at most. repHref gives the report's address, or "" when there's none (yet).
@@ -2015,9 +2045,10 @@ function render(data) {
     document.getElementById("next-title").innerHTML = home
       ? "Liverpool <span class=\"v\">v</span> " + esc(next.opp)
       : esc(next.opp) + " <span class=\"v\">v</span> Liverpool";
+    var ko = kickoffLines(next.d);
     document.getElementById("next-meta").innerHTML =
-      "<span><strong>" + fmt(next.d, { weekday: "long", month: "long", day: "numeric" }) + "</strong></span>" +
-      "<span><strong>" + fmt(next.d, { hour: "numeric", minute: "2-digit" }) + " PT</strong>" + (next.tbc ? " (TBC)" : "") + "</span>" +
+      "<span><strong>" + esc(ko.day) + "</strong></span>" +
+      "<span><strong>" + esc(ko.time) + "</strong>" + (next.tbc ? " (TBC)" : "") + "</span>" +
       "<span>" + groundText(next, home) + "</span>" +
       // Only claim the venue is showing it when the fixture is marked "atVenue": true (screening confirmed with the bar),
       // or an admin has moved it to another bar ("watchAt", e.g. Shakespeare's for an early kick-off; owner, 2026-11-25)
@@ -2027,8 +2058,8 @@ function render(data) {
     var tvLine = document.getElementById("next-tv");
     tvLine.innerHTML = usTV(next) ? "Watch on <strong>" + esc(usTV(next)) + "</strong>" : "";
     tvLine.hidden = !usTV(next);
-    document.getElementById("next-local").textContent = "UK kick-off " +
-      new Intl.DateTimeFormat("en-GB", { timeZone: "Europe/London", hour: "2-digit", minute: "2-digit" }).format(next.d);
+    document.getElementById("next-local").textContent = ko.small;
+    document.getElementById("next-local").hidden = !ko.small;
     heroKit(next);
     var cd = document.getElementById("countdown");
     var tick = function () {
