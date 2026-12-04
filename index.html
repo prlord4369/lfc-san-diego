@@ -1302,6 +1302,9 @@ a.ss-t:hover { border-color: var(--red); }
 .ss-r em { font-style: normal; color: var(--muted); font-size: .82rem; }
 .ss-r a { color: inherit; text-decoration: none; }
 .ss-r a:hover { color: var(--red); }
+/* "Show as a list": a game that left Liverpool in one of the chart's zones gets its position in a box of that zone's colour */
+#ss-list .ss-r b { justify-self: end; padding: 5px 7px; border-radius: 6px; }
+#ss-list .ss-r.zn b { background: color-mix(in srgb, var(--z) 16%, transparent); box-shadow: inset 0 -2px var(--z); }
 .ss-bar { grid-column: 2; height: 6px; border-radius: 0 4px 4px 0; background: var(--red); margin-top: 4px; }
 @media (max-width: 900px) { .ss-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 420px) { .ss-tabs button { padding-inline: 9px; font-size: .8rem; } }
@@ -3294,7 +3297,8 @@ function render(data) {
     var btn = document.getElementById("ss-lbtn");
     btn.textContent = asList ? "Hide the list" : "Show as a list"; btn.setAttribute("aria-expanded", String(asList));
     document.getElementById("ss-list").innerHTML = !asList ? "" : plGames().map(function (g, i) {
-      return "<div class=\"ss-r\" style=\"grid-template-columns:26px minmax(0,1fr) 4em\"><i>" + (i + 1) + "</i><a href=\"#report-" + esc(g.id) + "\">" + sc(g) + " " + esc(vs(g)) + " <em>" + fmtDay(g.kickoff) + "</em></a><b>" + (g.pos ? ord(g.pos) : "–") + "</b></div>";
+      var z = g.pos && ZONES.filter(function (z) { return g.pos >= z[0] && g.pos <= z[1]; })[0];
+      return "<div class=\"ss-r" + (z ? " zn\" title=\"" + z[3] + " zone" : "") + "\" style=\"grid-template-columns:26px minmax(0,1fr) 4em" + (z ? ";--z:var(" + z[2] + ")" : "") + "\"><i>" + (i + 1) + "</i><a href=\"#report-" + esc(g.id) + "\">" + sc(g) + " " + esc(vs(g)) + " <em>" + fmtDay(g.kickoff) + "</em></a><b>" + (g.pos ? ord(g.pos) : "–") + "</b></div>";
     }).reverse().join("");
   }
   function chart() {
