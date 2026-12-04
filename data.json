@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T23:30:48Z",
+  "updated": "2026-12-04T11:39:30Z",
   "venue": {
     "name": "Whiskey Girl",
     "address": "702 Fifth Ave (at G St), Gaslamp Quarter, San Diego, CA 92101",
@@ -337,10 +337,10 @@
         "espn": true
       }
     ],
-    "checked": "2026-12-03"
+    "checked": "2026-12-04"
   },
   "table": {
-    "asof": "2026-12-03",
+    "asof": "2026-12-04",
     "source": "Premier League",
     "url": "https://www.premierleague.com/en/tables",
     "rows": [
@@ -1294,6 +1294,33 @@
   ],
   "news": [
     {
+      "date": "2026-12-04",
+      "source": "Liverpool Echo",
+      "title": "Andoni Iraola Liverpool press conference - Milos Kerkez, Alexander Isak fitness news",
+      "summary": "Liverpool head coach Andoni Iraola will face the press from 9.30am this morning to preview Saturday's trip to Chelsea",
+      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/andoni-iraola-liverpool-press-conference-35008303",
+      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35008311.ece/ALTERNATES/s615/0_GettyImages-2291419063.jpg",
+      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35008311.ece/ALTERNATES/s1200/0_GettyImages-2291419063.jpg"
+    },
+    {
+      "date": "2026-12-04",
+      "source": "Liverpool Echo",
+      "title": "Andoni Iraola issues four-player Liverpool injury update as Giovanni Leoni plan takes shape",
+      "summary": "The Liverpool head coach was responding to reporters' questions on player availability and squad depth",
+      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/andoni-iraola-issues-four-player-35008912",
+      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35009094.ece/ALTERNATES/s615/0_Liverpool-v-Sunderland-Premier-League-Anfield.jpg",
+      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35009094.ece/ALTERNATES/s1200/0_Liverpool-v-Sunderland-Premier-League-Anfield.jpg"
+    },
+    {
+      "date": "2026-12-03",
+      "source": "The Guardian",
+      "title": "Premier League: 10 things to look out for this weekend",
+      "summary": "Alonso should unleash Estêvão, Bamford reveals ‘toxic’ Leeds lockout and will Everton’s wide men create a goal?",
+      "url": "https://www.theguardian.com/football/2026/dec/04/premier-league-10-things-to-look-out-for-this-weekend",
+      "img": "https://i.guim.co.uk/img/media/2d654162e17f793e94d8487d71be00aa011a623a/0_0_5000_4000/master/5000.jpg?width=460&quality=85&auto=format&fit=max&s=2fb84b4b89c5ca24823b1f4a68f8472f",
+      "big": "https://i.guim.co.uk/img/media/2d654162e17f793e94d8487d71be00aa011a623a/0_0_5000_4000/master/5000.jpg?width=700&quality=85&auto=format&fit=max&s=14a34fcf9800a9bc7233efbd840edf1e"
+    },
+    {
       "date": "2026-12-03",
       "source": "BBC Sport",
       "title": "Liverpool opener included mistake, Pro Ref tells Sunderland",
@@ -1310,23 +1337,6 @@
       "url": "https://www.skysports.com/football/news/11669/13619635/premier-league-predictions-jones-knows-best-bets-newcastle-vs-sunderland-tottenham-vs-arsenal-and-more",
       "img": "https://e0.365dm.com/26/10/768x432/skysports-premier-league-predictions_7385438.jpg?20261024123906",
       "big": "https://e0.365dm.com/26/10/1600x900/skysports-premier-league-predictions_7385438.jpg?20261024123906"
-    },
-    {
-      "date": "2026-12-03",
-      "source": "Liverpool Echo",
-      "title": "Man City 'to lose appeal' as Liverpool await sanctions expected by government",
-      "summary": "Manchester City are 'likely' to lose their appeal against Premier League financial breaches, with UK government officials already 'scenario planning' for potential sanctions…",
-      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/man-city-to-lose-appeal-35007602",
-      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35007641.ece/ALTERNATES/s615/0_GettyImages-2306181948.jpg",
-      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35007641.ece/ALTERNATES/s1200/0_GettyImages-2306181948.jpg"
-    },
-    {
-      "date": "2026-12-03",
-      "source": "Liverpool Echo",
-      "title": "Pro Ref chief 'gives definitive verdict' on controversial Liverpool goal vs Sunderland",
-      "summary": "Florian Wirtz's opening goal for Liverpool vs Sunderland was shrouded in controversy after claims that the ball had gone out of play earlier in the move",
-      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-goal-wirtz-ball-sunderland-35007537",
-      "amp": true
     },
     {
       "date": "2026-12-03",
@@ -1383,15 +1393,6 @@
       "big": "https://i.guim.co.uk/img/media/9566b6204d8cb3c1bd9bbe18a6eb142913226a99/0_0_5000_4000/master/5000.jpg?width=700&quality=85&auto=format&fit=max&s=5579258bf17df2181c62099cf9517f8a"
     },
     {
-      "date": "2026-11-29",
-      "source": "The Guardian",
-      "title": "Iraola frustrated by Liverpool’s lack of ‘sharpness’ in derby draw with Everton",
-      "summary": "Liverpool head coach says draw ‘not a good point for us’",
-      "url": "https://www.theguardian.com/football/2026/nov/29/liverpool-everton-andoni-iraola-david-moyes-merseyside-derby-premier-league",
-      "img": "https://i.guim.co.uk/img/media/699633f974ed7250ea75b91f933845ff2d4144f4/406_0_4565_3652/master/4565.jpg?width=460&quality=85&auto=format&fit=max&s=144b6984f794602433201b6219810cf3",
-      "big": "https://i.guim.co.uk/img/media/699633f974ed7250ea75b91f933845ff2d4144f4/406_0_4565_3652/master/4565.jpg?width=700&quality=85&auto=format&fit=max&s=f39ecb89f53b87aa40819ee638552999"
-    },
-    {
       "date": "2026-11-28",
       "source": "BBC Sport",
       "title": "Work in progress but Liverpool find belief again with Iraola",
@@ -1428,7 +1429,7 @@
     }
   ],
   "clTable": {
-    "asof": "2026-12-03",
+    "asof": "2026-12-04",
     "source": "UEFA",
     "url": "https://www.uefa.com/uefachampionsleague/standings/",
     "rows": [
@@ -1918,7 +1919,7 @@
         "big": "assets/club/gallery/1nooFS74KndHa9YGcfERu2LT1jEcYoH0X-1600.jpg"
       }
     ],
-    "checked": "2026-12-03"
+    "checked": "2026-12-04"
   },
   "venues": {
     "whiskeygirl": {
@@ -2806,7 +2807,7 @@
     ],
     "headlines": [],
     "headlinesFor": null,
-    "checked": "2026-12-03"
+    "checked": "2026-12-04"
   },
   "fullUpdated": "2026-12-03T12:16:24Z"
 }
