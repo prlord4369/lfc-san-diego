@@ -1897,7 +1897,9 @@ function render(data) {
   // Test: window.lfcKickoff(date, zone) -> {day, time, small}.
   var kickoffLines = window.lfcKickoff = function (d, zone) {
     var at = function (z, o, loc) { return new Intl.DateTimeFormat(loc || "en-US", Object.assign({ timeZone: z }, o)).format(d); };
-    var uk = "UK kick-off " + at("Europe/London", { hour: "2-digit", minute: "2-digit", timeZoneName: "short" }, "en-GB");   // "12:30 GMT" / "BST"
+        // GMT or BST worked out from London's clock (some browsers, e.g. Safari, label UK winter time "GMT+0")
+    var ukZone = at("Europe/London", { hour: "numeric", hourCycle: "h23" }) === new Intl.DateTimeFormat("en-US", { timeZone: "UTC", hour: "numeric", hourCycle: "h23" }).format(d) ? "GMT" : "BST";
+    var uk = "UK kick-off " + at("Europe/London", { hour: "2-digit", minute: "2-digit" }, "en-GB") + " " + ukZone;
     var pt = { day: at(TZ, { weekday: "long", month: "long", day: "numeric" }), time: at(TZ, { hour: "numeric", minute: "2-digit", timeZoneName: "short" }), small: uk };   // "4:30 AM PST" / "PDT"
     try {
       zone = zone || new URLSearchParams(location.search).get("tz") || Intl.DateTimeFormat().resolvedOptions().timeZone;
@@ -1913,8 +1915,9 @@ function render(data) {
       });
       // Same clock and a Pacific name (San Diego, Tijuana): as before. Phoenix shares the clock in summer but stays "MST"
       if (at(zone, full) === at(TZ, full) && /^P[SD]T$/.test(name)) return pt;
-      name = name || zone.split("/").pop().replace(/_/g, " ") + " time";
       var ukClock = at(zone, full) === at("Europe/London", full);
+      if (ukClock && /^Europe\/(London|Belfast|Jersey|Guernsey|Isle_of_Man)$/.test(zone)) name = ukZone;
+      name = name || zone.split("/").pop().replace(/_/g, " ") + " time";
       return { day: day, time: (ukClock ? at(zone, { hour: "2-digit", minute: "2-digit" }, "en-GB") : at(zone, { hour: "numeric", minute: "2-digit" })) + " " + name,
         small: ukClock ? "" : uk };
     } catch (e) { return pt; }
