@@ -2730,7 +2730,7 @@ function render(data) {
         note += (note ? " " : "Premier League only. ") + "A " + s[2] + " yellow " + (s[1] === 38 ? "this season" : "in the first " + s[1] + " league games") +
           " means a " + s[3] + "-match ban (" + left + (left === 1 ? " game" : " games") + " to go).";
       });
-      return n ? "<div class=\"it-grp\"><div class=\"it-h ban4\">One yellow from a ban <span class=\"n\">" + n + "</span></div><div class=\"it-list\">" + tiles + "</div><p class=\"it-note\">" + note + "</p></div>" : "";
+      return n ? "<div class=\"it-grp\"><div class=\"it-h ban4\">Yellow card watch <span class=\"n\">" + n + "</span></div><div class=\"it-list\">" + tiles + "</div><p class=\"it-note\">" + note + "</p></div>" : "";
     }
   })();
   document.getElementById("inj-list").innerHTML = inj.map(function (i) {
