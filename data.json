@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T19:39:45Z",
+  "updated": "2026-12-04T20:00:50Z",
   "venue": {
     "name": "Whiskey Girl",
     "address": "702 Fifth Ave (at G St), Gaslamp Quarter, San Diego, CA 92101",
@@ -927,7 +927,6 @@
       "opp": "AFC Bournemouth",
       "ha": "H",
       "comp": "Carabao Cup QF",
-      "tbc": true,
       "scope": "domestic",
       "kickoff": "2026-12-16T20:00:00Z",
       "venueClosed": false,
@@ -2819,8 +2818,8 @@
   },
   "fullUpdated": "2026-12-04T12:16:20Z",
   "health": {
-    "football-data.org": "2026-12-04T19:39:36Z",
-    "News feeds": "2026-12-04T19:39:42Z",
+    "football-data.org": "2026-12-04T20:00:42Z",
+    "News feeds": "2026-12-04T20:00:47Z",
     "Claude": "2026-12-04T18:43:12Z"
   }
 }

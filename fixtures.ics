@@ -52,18 +52,17 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-carabao-cup-qf-afc-bournemouth-h@lfcsandiego.com
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261217
-TRANSP:TRANSPARENT
-SUMMARY:Liverpool v AFC Bournemouth (time TBC)
+DTSTART:20261216T200000Z
+DTEND:20261216T220000Z
+SUMMARY:Liverpool v AFC Bournemouth
 LOCATION:Whiskey Girl\, 702 Fifth Ave (at G St)\, Gaslamp Quarter\, San Di
  ego\, CA 92101
-DESCRIPTION:Carabao Cup QF\, at Anfield\nKick-off time to be confirmed\nTi
- mes can change: https://www.lfcsandiego.com/
+DESCRIPTION:Carabao Cup QF\, at Anfield\nTimes can change: https://www.lfc
+ sandiego.com/
 URL:https://www.lfcsandiego.com/
-DTSTAMP:20261204T121623Z
-LAST-MODIFIED:20261204T121623Z
-SEQUENCE:1
+DTSTAMP:20261204T200050Z
+LAST-MODIFIED:20261204T200050Z
+SEQUENCE:2
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-premier-league-tottenham-hotspur-h@lfcsandiego.com
