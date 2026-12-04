@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T15:30:52Z",
+  "updated": "2026-12-04T17:30:53Z",
   "venue": {
     "name": "Whiskey Girl",
     "address": "702 Fifth Ave (at G St), Gaslamp Quarter, San Diego, CA 92101",
@@ -1296,6 +1296,25 @@
     {
       "date": "2026-12-04",
       "source": "Liverpool Echo",
+      "title": "Liverpool told who they can't be 'overly dependant' on ahead of transfer window",
+      "summary": "Liverpool head into this weekend's Premier League programme sitting third in the league table",
+      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-told-who-cant-overly-35012004",
+      "amp": true,
+      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35012041.ece/ALTERNATES/s615/0_GettyImages-2307489699.jpg",
+      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35012041.ece/ALTERNATES/s1200/0_GettyImages-2307489699.jpg"
+    },
+    {
+      "date": "2026-12-04",
+      "source": "The Guardian",
+      "title": "Van Dijk feels club museum visit helps players learn ‘good things and tragedy’ at Liverpool",
+      "summary": "Captain organised tour for entire first-team squad",
+      "url": "https://www.theguardian.com/football/2026/dec/04/virgil-van-dijk-club-museum-visit-helps-players-learn-liverpool",
+      "img": "https://i.guim.co.uk/img/media/e01fec63e4a782b64db5dce496b0ab43d8713d7a/504_0_5039_4031/master/5039.jpg?width=460&quality=85&auto=format&fit=max&s=4dd216563bbcb39df4f4579a519fb7fb",
+      "big": "https://i.guim.co.uk/img/media/e01fec63e4a782b64db5dce496b0ab43d8713d7a/504_0_5039_4031/master/5039.jpg?width=700&quality=85&auto=format&fit=max&s=5fd0ee46783e6919b514e500174af9af"
+    },
+    {
+      "date": "2026-12-04",
+      "source": "Liverpool Echo",
       "title": "Trey Nyoni signs new Liverpool contract until 2032 as transfer decision pays off",
       "summary": "Trey Nyoni has been rewarded for his progress with a new Liverpool contract until 2032",
       "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/trey-nyoni-signs-new-liverpool-35011211",
@@ -1310,23 +1329,6 @@
       "url": "https://www.skysports.com/football/news/11669/13619573/manchester-united-in-the-spotlight-again-and-two-massive-derbies-across-the-north-south-divide-premier-league-talking-points",
       "img": "https://e1.365dm.com/26/12/768x432/skysports-premier-league-talking-points_7423927.jpg?20261204092842",
       "big": "https://e1.365dm.com/26/12/1600x900/skysports-premier-league-talking-points_7423927.jpg?20261204092842"
-    },
-    {
-      "date": "2026-12-04",
-      "source": "Liverpool Echo",
-      "title": "Xabi Alonso was my first choice for Liverpool boss - here's what I think of Andoni Iraola",
-      "summary": "Xabi Alonso was linked with a move to Liverpool this summer in the wake of Arne Slot's exit, but opted to join Chelsea instead as Andoni Iraola took the reins at Anfield",
-      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/alonso-iraola-chelsea-liverpool-manager-35010338",
-      "amp": true
-    },
-    {
-      "date": "2026-12-04",
-      "source": "The Guardian",
-      "title": "Van Dijk feels club museum visit helps players learn ‘good things and tragedy’ at Liverpool",
-      "summary": "Captain organised tour for entire first-team squad",
-      "url": "https://www.theguardian.com/football/2026/dec/04/virgil-van-dijk-club-museum-visit-helps-players-learn-liverpool",
-      "img": "https://i.guim.co.uk/img/media/e01fec63e4a782b64db5dce496b0ab43d8713d7a/504_0_5039_4031/master/5039.jpg?width=460&quality=85&auto=format&fit=max&s=4dd216563bbcb39df4f4579a519fb7fb",
-      "big": "https://i.guim.co.uk/img/media/e01fec63e4a782b64db5dce496b0ab43d8713d7a/504_0_5039_4031/master/5039.jpg?width=700&quality=85&auto=format&fit=max&s=5fd0ee46783e6919b514e500174af9af"
     },
     {
       "date": "2026-12-03",
