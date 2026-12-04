@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T20:01:54Z",
+  "updated": "2026-12-04T22:42:50Z",
   "venue": {
     "name": "Whiskey Girl",
     "address": "702 Fifth Ave (at G St), Gaslamp Quarter, San Diego, CA 92101",
@@ -1302,30 +1302,30 @@
   "news": [
     {
       "date": "2026-12-04",
-      "source": "Liverpool Echo",
-      "title": "Isak, Gakpo, Gravenberch - Liverpool injury round-up as Andoni Iraola gets huge double boost",
-      "summary": "Liverpool travel to Stamford Bridge to face Chelsea on Saturday afternoon, with Andoni Iraola confirming his team news during Friday morning's press conference",
-      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-injury-news-latest-chelsea-35009653",
-      "amp": true
-    },
-    {
-      "date": "2026-12-04",
-      "source": "Liverpool Echo",
-      "title": "Liverpool told who they can't be 'overly dependant' on ahead of transfer window",
-      "summary": "Liverpool head into this weekend's Premier League programme sitting third in the league table",
-      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-told-who-cant-overly-35012004",
-      "amp": true,
-      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35012041.ece/ALTERNATES/s615/0_GettyImages-2307489699.jpg",
-      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35012041.ece/ALTERNATES/s1200/0_GettyImages-2307489699.jpg"
-    },
-    {
-      "date": "2026-12-04",
       "source": "The Guardian",
       "title": "Van Dijk feels club museum visit helps players learn ‘good things and tragedy’ at Liverpool",
       "summary": "Captain organised tour for entire first-team squad",
       "url": "https://www.theguardian.com/football/2026/dec/04/virgil-van-dijk-club-museum-visit-helps-players-learn-liverpool",
       "img": "https://i.guim.co.uk/img/media/e01fec63e4a782b64db5dce496b0ab43d8713d7a/504_0_5039_4031/master/5039.jpg?width=460&quality=85&auto=format&fit=max&s=4dd216563bbcb39df4f4579a519fb7fb",
       "big": "https://i.guim.co.uk/img/media/e01fec63e4a782b64db5dce496b0ab43d8713d7a/504_0_5039_4031/master/5039.jpg?width=700&quality=85&auto=format&fit=max&s=5fd0ee46783e6919b514e500174af9af"
+    },
+    {
+      "date": "2026-12-04",
+      "source": "Liverpool Echo",
+      "title": "Trent Alexander-Arnold wakes up to fresh news that Liverpool return might be only option",
+      "summary": "Trent Alexander-Arnold might be coming to the realisation that the grass isn't always greener on the other side.",
+      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/trent-alexander-arnold-liverpool-return-35013638",
+      "amp": true,
+      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35013642.ece/ALTERNATES/s615/0_GettyImages-2306537588.jpg",
+      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35013642.ece/ALTERNATES/s1200/0_GettyImages-2306537588.jpg"
+    },
+    {
+      "date": "2026-12-04",
+      "source": "Liverpool Echo",
+      "title": "Isak, Gakpo, Gravenberch - Liverpool injury round-up as Andoni Iraola gets huge double boost",
+      "summary": "Liverpool travel to Stamford Bridge to face Chelsea on Saturday afternoon, with Andoni Iraola confirming his team news during Friday morning's press conference",
+      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-injury-news-latest-chelsea-35009653",
+      "amp": true
     },
     {
       "date": "2026-12-04",
@@ -2818,8 +2818,8 @@
   },
   "fullUpdated": "2026-12-04T12:16:20Z",
   "health": {
-    "football-data.org": "2026-12-04T20:01:48Z",
-    "News feeds": "2026-12-04T20:01:52Z",
+    "football-data.org": "2026-12-04T22:42:41Z",
+    "News feeds": "2026-12-04T22:42:46Z",
     "Claude": "2026-12-04T18:43:12Z"
   }
 }
