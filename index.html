@@ -7,6 +7,12 @@
 // The Cloudflare Pages production copy isn't the live site: send its visitors to the domain, keeping any #section.
 // Only that exact host; staging.lfc-san-diego.pages.dev and local previews are left alone.
 if (location.hostname === "lfc-san-diego.pages.dev") location.replace("https://www.lfcsandiego.com/" + location.hash);
+// "PST" or "PDT" for a given moment (owner, 2026-12-04: every Pacific time on the site says which, not just "PT")
+function ptZone(d) {
+  var p = new Intl.DateTimeFormat("en-US", { timeZone: "America/Los_Angeles", timeZoneName: "short" }).formatToParts(new Date(d))
+    .filter(function (x) { return x.type === "timeZoneName"; })[0];
+  return p && /^P[SD]T$/.test(p.value) ? p.value : "PT";
+}
 </script>
 <style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}
 /* ===== History page (#history): Liverpool Legends by decade + Trophy cabinet ===== */
@@ -1891,7 +1897,7 @@ function render(data) {
   // Test: window.lfcKickoff(date, zone) -> {day, time, small}.
   var kickoffLines = window.lfcKickoff = function (d, zone) {
     var at = function (z, o, loc) { return new Intl.DateTimeFormat(loc || "en-US", Object.assign({ timeZone: z }, o)).format(d); };
-    var uk = "UK kick-off " + at("Europe/London", { hour: "2-digit", minute: "2-digit" }, "en-GB");
+    var uk = "UK kick-off " + at("Europe/London", { hour: "2-digit", minute: "2-digit", timeZoneName: "short" }, "en-GB");   // "12:30 GMT" / "BST"
     var pt = { day: at(TZ, { weekday: "long", month: "long", day: "numeric" }), time: at(TZ, { hour: "numeric", minute: "2-digit", timeZoneName: "short" }), small: uk };   // "4:30 AM PST" / "PDT"
     try {
       zone = zone || new URLSearchParams(location.search).get("tz") || Intl.DateTimeFormat().resolvedOptions().timeZone;
@@ -2316,7 +2322,7 @@ function render(data) {
     // hour after full time): Shakespeare's for an early kick-off set to it, otherwise the usual home, Whiskey Girl
     var v = next && awayFromHome(next) ? venueFor(next) : homeVenue;
     w.innerHTML = "<span class=\"label\">" + (v === homeVenue ? "Official Watch Headquarters"
-        : "Watch venue for " + esc(next.opp) + " · " + fmt(next.d, { weekday: "short", hour: "numeric", minute: "2-digit" }) + " PT") +
+        : "Watch venue for " + esc(next.opp) + " · " + fmt(next.d, { weekday: "short", hour: "numeric", minute: "2-digit" }) + " " + ptZone(next.d)) +
       "</span><b>" + esc(v.name) + "</b>" +
       "<p>" + esc(v.address) + "</p><p>" + esc(v.blurb || "Gaslamp Quarter, downtown San Diego. Come watch the Reds with us.") + "</p>" +
       venueMap(v) +
@@ -2343,7 +2349,7 @@ function render(data) {
       w.querySelectorAll(".vmap").forEach(function (el) { el.setAttribute("tabindex", "-1"); el.setAttribute("aria-hidden", "true"); });   // no directions to a closed bar
       w.insertAdjacentHTML("beforeend",
         "<div class=\"sash\" role=\"note\"><strong>Not open for this one</strong><span>" + esc(next.opp) + " · " +
-          fmt(next.d, { weekday: "short", month: "short", day: "numeric" }) + ", " + fmt(next.d, { hour: "numeric", minute: "2-digit" }) + " PT</span></div>");
+          fmt(next.d, { weekday: "short", month: "short", day: "numeric" }) + ", " + fmt(next.d, { hour: "numeric", minute: "2-digit" }) + " " + ptZone(next.d) + "</span></div>");
     }
   } else { w.hidden = true; }
 
@@ -2624,7 +2630,7 @@ function render(data) {
         "<span class=\"comp" + compChip(f.comp) + "\">" + esc(f.comp) + "</span>" + early + "</div>" +
         (usTV(f) ? "<div class=\"tv\"><span class=\"label\">Watch on:</span> " + esc(usTV(f)) + "</div>" : "") + "</div>" +
         (f.dateTbc ? "<div class=\"t\"><span class=\"mono\">" + weekOf(f) + "</span><small>Date TBC</small></div>"
-          : "<div class=\"t\"><span class=\"mono\">" + fmt(f.d, { hour: "numeric", minute: "2-digit" }) + "</span><small>" + (f.tbc ? "PT · TBC" : "PT") + "</small></div>") +
+          : "<div class=\"t\"><span class=\"mono\">" + fmt(f.d, { hour: "numeric", minute: "2-digit" }) + "</span><small>" + (f.tbc ? ptZone(f.d) + " · TBC" : ptZone(f.d)) + "</small></div>") +
         "</div>";
     });
     list.innerHTML = html || "<p class=\"note\">No upcoming " + (COMP_NAMES[filter] ? esc(COMP_NAMES[filter]) + " games" : "fixtures") + " right now.</p>";
@@ -2853,7 +2859,7 @@ function render(data) {
     }).concat(coming.map(function (f) {
       return "<tr><td class=\"rd\">" + esc(round(f.comp)) + "</td><td class=\"dt\">" + (f.dateTbc ? weekOf(f) : fmt(f.d, { month: "short", day: "numeric" })) + "</td>" +
         "<td class=\"tm\">" + (f.ha === "H" ? "v " : "@ ") + teamLink(f.opp) + "</td>" +
-        "<td class=\"res\">" + (f.dateTbc ? "Date TBC" : fmt(f.d, { hour: "numeric", minute: "2-digit" }) + " PT" + (f.tbc ? " (TBC)" : "")) + "</td></tr>";
+        "<td class=\"res\">" + (f.dateTbc ? "Date TBC" : fmt(f.d, { hour: "numeric", minute: "2-digit" }) + " " + ptZone(f.d) + (f.tbc ? " (TBC)" : "")) + "</td></tr>";
     })).reverse();  // newest first: the upcoming tie on top, then results from the latest round back
     var last = played[played.length - 1], tie = coming[0];
     var status = tie ? "<p class=\"cup-status alive\">Still in: next tie " + (tie.ha === "H" ? "v " : "@ ") + esc(tie.opp) + ", " +
@@ -3180,7 +3186,7 @@ function render(data) {
   if (nav0.type === "reload") window.scrollTo(0, 0);
 
   var upd = new Date(data.updated);
-  var updText = "Updated " + fmt(upd, { month: "short", day: "numeric", hour: "numeric", minute: "2-digit" }) + " PT";
+  var updText = "Updated " + fmt(upd, { month: "short", day: "numeric", hour: "numeric", minute: "2-digit" }) + " " + ptZone(upd);
   document.getElementById("updated").textContent = updText;
   document.getElementById("news-upd").textContent = updText;
   // Footer in once the page is drawn; a match report (and the Season page) shows it itself once its own file has loaded
@@ -3554,7 +3560,7 @@ function render(data) {
       (R.pens ? " · " + won + " win " + Math.max(R.pens.lfc, R.pens.opp) + "–" + Math.min(R.pens.lfc, R.pens.opp) + " on penalties" : "") +
       " · HT " + R.ht[hs] + "–" + R.ht[as];
     var html = "<div class=\"rp-hero\"><div class=\"rp-meta\"><span class=\"rp-tag\">" + esc(R.comp) + "</span><span>" +
-      fmt(ko, { weekday: "short", month: "short", day: "numeric", year: "numeric" }) + " · " + fmt(ko, { hour: "numeric", minute: "2-digit" }) + " PT</span>" +
+      fmt(ko, { weekday: "short", month: "short", day: "numeric", year: "numeric" }) + " · " + fmt(ko, { hour: "numeric", minute: "2-digit" }) + " " + ptZone(ko) + "</span>" +
       (g.name ? "<span>" + esc(g.name + (abroad ? ", " + [g.city, g.country].filter(Boolean).join(", ") : "")) + "</span>" : "") +
       (R.attendance ? "<span>Attendance " + Number(R.attendance).toLocaleString("en-US") + "</span>" : "") + "</div>" +
       "<div class=\"rp-sc\">" + team(hs) + "<div class=\"rp-mid\"><div class=\"rp-num\" aria-label=\"Score\">" + R.score[hs] + pk(hs) + "<i>–</i>" + R.score[as] + pk(as) + "</div>" +
@@ -3585,7 +3591,7 @@ function render(data) {
     } else if (nextFx) {
       var nd = new Date(nextFx.kickoff);
       tiles += "<a class=\"rp-tile nx\" href=\"#fixtures\"><small>Next up</small><b>" + (nextFx.ha === "H" ? "v " : "@ ") + esc(short(nextFx.opp)) + "</b>" +
-        "<span>" + fmt(nd, { weekday: "short", month: "short", day: "numeric" }) + " · " + fmt(nd, { hour: "numeric", minute: "2-digit" }) + " PT →</span></a>";
+        "<span>" + fmt(nd, { weekday: "short", month: "short", day: "numeric" }) + " · " + fmt(nd, { hour: "numeric", minute: "2-digit" }) + " " + ptZone(nd) + " →</span></a>";
     }
     if (tiles) html += "<div class=\"rp-means\">" + tiles + "</div>";
 
