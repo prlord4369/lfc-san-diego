@@ -373,6 +373,7 @@ a.cal-o:hover, button.cal-o:hover, .cal-o:focus-visible { border-color: var(--re
 /* Banner (owner, 2026-12-04, "B" from mockups/banner-meta/): the game (date, time; UK kick-off + stadium with a pin) above,
    how we watch it (the bar and the US TV channel) below a thin line, so the stadium doesn't read as the watch party's */
 .hero .local .pin { display: inline-flex; align-items: center; gap: 4px; }
+  @media (max-width: 720px) { .hero .local .dot { display: none; } .hero .local .pin { display: flex; align-items: flex-start; margin-top: 3px; } .hero .local .pin svg { flex: none; margin-top: 2px; } }
 .hero .local .pin svg { width: 12px; height: 12px; fill: none; stroke: currentColor; stroke-width: 2.2; }
 .hero .watchgrp { margin-top: 10px; padding-top: 9px; border-top: 1px solid rgba(255,255,255,.18); max-width: 560px;
   display: flex; flex-wrap: wrap; gap: 6px 12px; font-size: .92rem; }
@@ -2070,7 +2071,7 @@ function render(data) {
       "<span><strong>" + esc(ko.time) + "</strong>" + (next.tbc ? " (TBC)" : "") + "</span>";
     // Under it: UK kick-off (none for UK visitors) and the stadium; then, below a line, how we watch it: the bar and US TV
     var pin = "<span class=\"pin\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z\"/><circle cx=\"12\" cy=\"9.5\" r=\"2.5\"/></svg>" + groundText(next, home) + "</span>";
-    document.getElementById("next-local").innerHTML = (ko.small ? esc(ko.small) + " · " : "") + pin;
+    document.getElementById("next-local").innerHTML = (ko.small ? esc(ko.small) + "<span class=\"dot\"> · </span>" : "") + pin;
     var watchHtml =
       // Only claim the venue is showing it when the fixture is marked "atVenue": true (screening confirmed with the bar),
       // or an admin has moved it to another bar ("watchAt", e.g. Shakespeare's for an early kick-off; owner, 2026-11-25)
