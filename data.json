@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T11:39:30Z",
+  "updated": "2026-12-04T12:16:23Z",
   "venue": {
     "name": "Whiskey Girl",
     "address": "702 Fifth Ave (at G St), Gaslamp Quarter, San Diego, CA 92101",
@@ -919,9 +919,9 @@
       "opp": "AFC Bournemouth",
       "ha": "H",
       "comp": "Carabao Cup QF",
-      "tbc": false,
-      "kickoff": "2026-12-16T20:00:00Z",
+      "tbc": true,
       "scope": "domestic",
+      "kickoff": "2026-12-16T20:00:00Z",
       "venueClosed": false,
       "watchAt": "whiskeygirl",
       "usLocked": false,
@@ -1236,63 +1236,80 @@
       "pos": "FW",
       "status": "out",
       "issue": "Calf",
-      "detail": "He strained his calf on Netherlands duty and was not ready for the Sunderland game, per Iraola. No return date has been set.",
-      "reported": "2026-12-02",
-      "source": "Liverpool FC",
-      "url": "https://www.liverpoolfc.com/news/liverpools-injury-list-suspensions-and-availability"
+      "detail": "He strained his calf on Netherlands duty and missed the Sunderland game. Iraola said he was progressing well, and no return date has been confirmed before the Chelsea game.",
+      "reported": "2026-12-04",
+      "source": "Liverpool.com",
+      "url": "https://www.liverpool.com/liverpool-fc-news/features/injury-news-iraola-chelsea-kerkez-35008357"
     },
     {
       "player": "Ryan Gravenberch",
       "pos": "MF",
       "status": "out",
       "issue": "Heel",
-      "detail": "Ongoing heel pain has kept him out since early November, and the club has given him extra rest. No firm return date has been set.",
-      "reported": "2026-12-02",
-      "source": "Liverpool FC",
-      "url": "https://www.liverpoolfc.com/news/liverpools-injury-list-suspensions-and-availability"
+      "detail": "Heel pain has kept him out since just before the November international break, and he has had extra rest. There was no update on his fitness before Chelsea and no firm return date.",
+      "reported": "2026-12-04",
+      "source": "Liverpool.com",
+      "url": "https://www.liverpool.com/liverpool-fc-news/features/injury-news-iraola-chelsea-kerkez-35008357"
     },
     {
       "player": "Hugo Ekitike",
       "pos": "FW",
       "status": "out",
       "issue": "Achilles",
-      "detail": "He is still recovering from a severe Achilles injury after a reported setback. Iraola's target was January 2027, but reports now suggest a return around mid-February.",
-      "reported": "2026-12-02",
-      "source": "Liverpool.com",
-      "url": "https://www.liverpool.com/liverpool-fc-news/transfer-news/andoni-iraola-ekitike-injury-koumas-34995840"
+      "detail": "He is still recovering from his Achilles injury. Liverpool sources say there has been no setback, and he may be back for the final two Champions League league-phase games after U21 minutes.",
+      "reported": "2026-12-04",
+      "source": "This Is Anfield",
+      "url": "https://www.thisisanfield.com/2026/12/giovanni-leoni-injury-return-andoni-iraola-liverpool-friendly/"
     },
     {
       "player": "Conor Bradley",
       "pos": "DF",
       "status": "out",
       "issue": "Knee",
-      "detail": "He is back in team training after long-term knee surgery and is not yet available. He is expected to play U21 football first, with a first-team return possible this month.",
-      "reported": "2026-12-02",
-      "source": "This Is Anfield",
-      "url": "https://www.thisisanfield.com/2026/12/giovanni-leoni-conor-bradley-return-andoni-iraola-liverpool/"
+      "detail": "He is in the last part of his rehab after knee surgery and is training with the group. Iraola says he is close to match minutes, with U21 or closed-door games planned first.",
+      "reported": "2026-12-04",
+      "source": "Liverpool FC",
+      "url": "https://www.liverpoolfc.com/news/explained-next-steps-conor-bradley-giovanni-leoni-injury-recovery-liverpool-fc"
     },
     {
       "player": "Giovanni Leoni",
       "pos": "DF",
       "status": "out",
       "issue": "ACL",
-      "detail": "He is back in team training after a long ACL rehabilitation and is not yet available for the first team. He is expected to play U21 football first, with a first-team return possible this month.",
-      "reported": "2026-12-02",
-      "source": "This Is Anfield",
-      "url": "https://www.thisisanfield.com/2026/12/giovanni-leoni-conor-bradley-return-andoni-iraola-liverpool/"
+      "detail": "He played 45 minutes for the U21s on Wednesday, his first game in more than a year. Iraola plans more U21 or friendly minutes before any first-team return.",
+      "reported": "2026-12-04",
+      "source": "Liverpool FC",
+      "url": "https://www.liverpoolfc.com/news/explained-next-steps-conor-bradley-giovanni-leoni-injury-recovery-liverpool-fc"
     },
     {
       "player": "Vitezslav Jaros",
       "pos": "GK",
       "status": "out",
-      "issue": "Knee",
-      "detail": "He is still recovering from knee surgery after a serious injury on loan at Ajax and is listed as unavailable. He is not expected back until late 2026.",
-      "reported": "2026-12-01",
+      "issue": "ACL",
+      "detail": "He is recovering from a knee ligament injury suffered on loan at Ajax and is understood to be in the latter stages of rehab. No return date has been confirmed.",
+      "reported": "2026-12-04",
       "source": "This Is Anfield",
-      "url": "https://www.thisisanfield.com/2026/12/liverpool-predicted-xi-vs-sunderland-team-news-suspension/"
+      "url": "https://www.thisisanfield.com/2026/12/giovanni-leoni-injury-return-andoni-iraola-liverpool-friendly/"
     }
   ],
   "news": [
+    {
+      "date": "2026-12-04",
+      "source": "Liverpool Echo",
+      "title": "Inside Virgil van Dijk's Liverpool museum trip as skipper aims to inspire next generation",
+      "summary": "Virgil van Dijk opens up on why he took the Liverpool squad on a tour of the club's official museum last month",
+      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/inside-virgil-van-dijks-liverpool-35009819",
+      "amp": true
+    },
+    {
+      "date": "2026-12-04",
+      "source": "The Guardian",
+      "title": "Van Dijk feels club museum visit helps players learn ‘good things and tragedy’ at Liverpool",
+      "summary": "Captain organised tour for entire first-team squad",
+      "url": "https://www.theguardian.com/football/2026/dec/04/virgil-van-dijk-club-museum-visit-helps-players-learn-liverpool",
+      "img": "https://i.guim.co.uk/img/media/e01fec63e4a782b64db5dce496b0ab43d8713d7a/504_0_5039_4031/master/5039.jpg?width=460&quality=85&auto=format&fit=max&s=4dd216563bbcb39df4f4579a519fb7fb",
+      "big": "https://i.guim.co.uk/img/media/e01fec63e4a782b64db5dce496b0ab43d8713d7a/504_0_5039_4031/master/5039.jpg?width=700&quality=85&auto=format&fit=max&s=5fd0ee46783e6919b514e500174af9af"
+    },
     {
       "date": "2026-12-04",
       "source": "Liverpool Echo",
@@ -1301,15 +1318,6 @@
       "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/andoni-iraola-liverpool-press-conference-35008303",
       "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35008311.ece/ALTERNATES/s615/0_GettyImages-2291419063.jpg",
       "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35008311.ece/ALTERNATES/s1200/0_GettyImages-2291419063.jpg"
-    },
-    {
-      "date": "2026-12-04",
-      "source": "Liverpool Echo",
-      "title": "Andoni Iraola issues four-player Liverpool injury update as Giovanni Leoni plan takes shape",
-      "summary": "The Liverpool head coach was responding to reporters' questions on player availability and squad depth",
-      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/andoni-iraola-issues-four-player-35008912",
-      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35009094.ece/ALTERNATES/s615/0_Liverpool-v-Sunderland-Premier-League-Anfield.jpg",
-      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35009094.ece/ALTERNATES/s1200/0_Liverpool-v-Sunderland-Premier-League-Anfield.jpg"
     },
     {
       "date": "2026-12-03",
@@ -1382,15 +1390,6 @@
       "url": "https://www.theguardian.com/football/2026/dec/01/premier-league-news-mikel-arteta-arsenal-referees-liverpool-chelsea-everton",
       "img": "https://i.guim.co.uk/img/media/2646148c8adf2d17711a242670c8c0ae3e237df8/500_0_2500_2000/master/2500.jpg?width=460&quality=85&auto=format&fit=max&s=977196a7d0df34d14d641578dcbd5cf8",
       "big": "https://i.guim.co.uk/img/media/2646148c8adf2d17711a242670c8c0ae3e237df8/500_0_2500_2000/master/2500.jpg?width=700&quality=85&auto=format&fit=max&s=f4b10a1b6280b3e3059ded255ce4e479"
-    },
-    {
-      "date": "2026-11-30",
-      "source": "The Guardian",
-      "title": "Premier League: 10 talking points from the weekend’s action",
-      "summary": "Manchester City’s new midfield clicks into gear, Brentford race away from United and Bradley Barcola struggles",
-      "url": "https://www.theguardian.com/football/2026/nov/30/premier-league-10-talking-points-from-the-weekend-action",
-      "img": "https://i.guim.co.uk/img/media/9566b6204d8cb3c1bd9bbe18a6eb142913226a99/0_0_5000_4000/master/5000.jpg?width=460&quality=85&auto=format&fit=max&s=ec845b7cf67efd0270f2dc1891a462ad",
-      "big": "https://i.guim.co.uk/img/media/9566b6204d8cb3c1bd9bbe18a6eb142913226a99/0_0_5000_4000/master/5000.jpg?width=700&quality=85&auto=format&fit=max&s=5579258bf17df2181c62099cf9517f8a"
     },
     {
       "date": "2026-11-28",
@@ -2809,5 +2808,5 @@
     "headlinesFor": null,
     "checked": "2026-12-04"
   },
-  "fullUpdated": "2026-12-03T12:16:24Z"
+  "fullUpdated": "2026-12-04T12:16:20Z"
 }
