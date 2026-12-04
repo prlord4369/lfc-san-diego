@@ -370,6 +370,16 @@ a.cal-o:hover, button.cal-o:hover, .cal-o:focus-visible { border-color: var(--re
 /* US viewing: its own line between the date line and the UK kick-off, small like the latter */
 .hero .tv { margin-top: 6px; font-size: .82rem; opacity: .8; }
 .hero .tv strong { font-weight: 700; }
+/* Banner (owner, 2026-12-04, "B" from mockups/banner-meta/): the game (date, time; UK kick-off + stadium with a pin) above,
+   how we watch it (the bar and the US TV channel) below a thin line, so the stadium doesn't read as the watch party's */
+.hero .local .pin { display: inline-flex; align-items: center; gap: 4px; }
+.hero .local .pin svg { width: 12px; height: 12px; fill: none; stroke: currentColor; stroke-width: 2.2; }
+.hero .watchgrp { margin-top: 10px; padding-top: 9px; border-top: 1px solid rgba(255,255,255,.18); max-width: 560px;
+  display: flex; flex-wrap: wrap; gap: 6px 12px; font-size: .92rem; }
+.hero .watchgrp strong { font-weight: 700; }
+  .hero .watchgrp > * + span::before { content: "|"; margin-right: 12px; opacity: .55; }
+  @media (max-width: 720px) { .hero .watchgrp > * + span::before { content: none; } }
+.hero .watchgrp a { color: inherit; }
 /* Past meetings with the next opponent (fixture "h2h" from the daily update): last 5 as squares, newest first, a tally,
    and "Details" opening the games inside the banner. Nothing shows when ESPN lists no meetings. */
 .h2h { margin-top: 12px; padding-top: 10px; border-top: 1px solid rgba(255,255,255,.22); max-width: 560px; }
@@ -1421,8 +1431,8 @@ a.fm-sq:hover { outline: 2px solid var(--fg); outline-offset: 1px; }
       <div class="label" id="next-label">Next match</div>
       <h1 id="next-title">Liverpool <span class="v">v</span> —</h1>
       <div class="meta" id="next-meta"></div>
-      <div class="tv" id="next-tv" hidden></div>
       <div class="local" id="next-local"></div>
+      <div class="watchgrp" id="next-tv" hidden></div>
       <div class="h2h" id="next-h2h" hidden></div>
     </div>
     <div class="countdown" id="countdown" aria-label="Time to kickoff"></div>
@@ -2057,18 +2067,19 @@ function render(data) {
     var ko = kickoffLines(next.d);
     document.getElementById("next-meta").innerHTML =
       "<span><strong>" + esc(ko.day) + "</strong></span>" +
-      "<span><strong>" + esc(ko.time) + "</strong>" + (next.tbc ? " (TBC)" : "") + "</span>" +
-      "<span>" + groundText(next, home) + "</span>" +
+      "<span><strong>" + esc(ko.time) + "</strong>" + (next.tbc ? " (TBC)" : "") + "</span>";
+    // Under it: UK kick-off (none for UK visitors) and the stadium; then, below a line, how we watch it: the bar and US TV
+    var pin = "<span class=\"pin\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z\"/><circle cx=\"12\" cy=\"9.5\" r=\"2.5\"/></svg>" + groundText(next, home) + "</span>";
+    document.getElementById("next-local").innerHTML = (ko.small ? esc(ko.small) + " · " : "") + pin;
+    var watchHtml =
       // Only claim the venue is showing it when the fixture is marked "atVenue": true (screening confirmed with the bar),
       // or an admin has moved it to another bar ("watchAt", e.g. Shakespeare's for an early kick-off; owner, 2026-11-25)
       (homeVenue && (next.atVenue || awayFromHome(next)) && next.venueClosed !== true
         ? "<span>Watch with us at <a href=\"#watch\"><strong>" + esc(venueFor(next).name) + "</strong></a></span>" : "") +
       (homeVenue && next.venueClosed === true ? "<span class=\"novenue\">Bar will not be open</span>" : "");
     var tvLine = document.getElementById("next-tv");
-    tvLine.innerHTML = usTV(next) ? "Watch on <strong>" + esc(usTV(next)) + "</strong>" : "";
-    tvLine.hidden = !usTV(next);
-    document.getElementById("next-local").textContent = ko.small;
-    document.getElementById("next-local").hidden = !ko.small;
+    tvLine.innerHTML = watchHtml + (usTV(next) ? "<span>" + "Watch on " + "<strong>" + esc(usTV(next)) + "</strong></span>" : "");
+    tvLine.hidden = !tvLine.innerHTML;
     heroKit(next);
     var cd = document.getElementById("countdown");
     var tick = function () {
