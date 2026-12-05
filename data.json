@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T23:30:47Z",
+  "updated": "2026-12-05T02:23:25Z",
   "venue": {
     "name": "Whiskey Girl",
     "address": "702 Fifth Ave (at G St), Gaslamp Quarter, San Diego, CA 92101",
@@ -345,10 +345,10 @@
         "espn": true
       }
     ],
-    "checked": "2026-12-04"
+    "checked": "2026-12-05"
   },
   "table": {
-    "asof": "2026-12-04",
+    "asof": "2026-12-05",
     "source": "Premier League",
     "url": "https://www.premierleague.com/en/tables",
     "rows": [
@@ -1436,7 +1436,7 @@
     }
   ],
   "clTable": {
-    "asof": "2026-12-04",
+    "asof": "2026-12-05",
     "source": "UEFA",
     "url": "https://www.uefa.com/uefachampionsleague/standings/",
     "rows": [
@@ -1926,7 +1926,7 @@
         "big": "assets/club/gallery/1nooFS74KndHa9YGcfERu2LT1jEcYoH0X-1600.jpg"
       }
     ],
-    "checked": "2026-12-04"
+    "checked": "2026-12-05"
   },
   "venues": {
     "whiskeygirl": {
@@ -2814,12 +2814,12 @@
     ],
     "headlines": [],
     "headlinesFor": null,
-    "checked": "2026-12-04"
+    "checked": "2026-12-05"
   },
   "fullUpdated": "2026-12-04T12:16:20Z",
   "health": {
-    "football-data.org": "2026-12-04T23:30:40Z",
-    "News feeds": "2026-12-04T23:30:45Z",
+    "football-data.org": "2026-12-05T02:23:15Z",
+    "News feeds": "2026-12-05T02:23:22Z",
     "Claude": "2026-12-04T18:43:12Z"
   }
 }
