@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T20:01:00Z",
+  "updated": "2026-12-05T22:27:36Z",
   "venue": {
     "name": "Whiskey Girl",
     "address": "702 Fifth Ave (at G St), Gaslamp Quarter, San Diego, CA 92101",
@@ -370,8 +370,8 @@
         "w": 8,
         "d": 3,
         "l": 3,
-        "gf": 26,
-        "ga": 16,
+        "gf": 27,
+        "ga": 17,
         "pts": 27
       },
       {
@@ -414,8 +414,8 @@
         "w": 5,
         "d": 7,
         "l": 2,
-        "gf": 25,
-        "ga": 12,
+        "gf": 26,
+        "ga": 13,
         "pts": 22
       },
       {
@@ -1338,8 +1338,8 @@
       "title": "Chelsea make Liverpool pay after Barcola sees red in dominant victory",
       "summary": "Xabi Alonso is remembered at Liverpool as a player who always made the right decision.",
       "url": "https://www.theguardian.com/football/2026/dec/05/chelsea-liverpool-premier-league-match-report",
-      "img": "https://i.guim.co.uk/img/media/602b3a54240ae69df9312dceb525d9b497a52aae/938_0_6816_5452/master/6816.jpg?width=460&quality=85&auto=format&fit=max&s=01219a5e466e2456cca3d8658776cc71",
-      "big": "https://i.guim.co.uk/img/media/602b3a54240ae69df9312dceb525d9b497a52aae/938_0_6816_5452/master/6816.jpg?width=700&quality=85&auto=format&fit=max&s=8386a55d38c75b8bf098b693d2c6ad86"
+      "img": "https://i.guim.co.uk/img/media/9dd605753f23574dfdee1fcc1f8ff9a6d57cc806/110_0_4318_3455/master/4318.jpg?width=460&quality=85&auto=format&fit=max&s=5ce4050957eaa7e799d67f5a9e8e8b27",
+      "big": "https://i.guim.co.uk/img/media/9dd605753f23574dfdee1fcc1f8ff9a6d57cc806/110_0_4318_3455/master/4318.jpg?width=700&quality=85&auto=format&fit=max&s=0c0ca02cdc36b828e9c79e1c7f77c9c6"
     },
     {
       "date": "2026-12-05",
@@ -2814,8 +2814,8 @@
   },
   "fullUpdated": "2026-12-05T12:16:15Z",
   "health": {
-    "football-data.org": "2026-12-05T20:00:49Z",
-    "News feeds": "2026-12-05T20:00:57Z",
+    "football-data.org": "2026-12-05T22:27:30Z",
+    "News feeds": "2026-12-05T22:27:35Z",
     "Claude": "2026-12-05T12:16:15Z"
   }
 }
