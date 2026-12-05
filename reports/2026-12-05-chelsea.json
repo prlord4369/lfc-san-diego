@@ -1,0 +1,626 @@
+{
+ "id": "2026-12-05-chelsea",
+ "espn": "401879213",
+ "league": "eng.1",
+ "comp": "Premier League",
+ "kickoff": "2026-12-05T12:30:00Z",
+ "ha": "A",
+ "opp": "Chelsea",
+ "oppAbbr": "CHE",
+ "oppLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
+ "ground": {
+  "name": "Stamford Bridge",
+  "city": "London",
+  "country": "England"
+ },
+ "score": {
+  "lfc": 0,
+  "opp": 3
+ },
+ "r": "L",
+ "ht": {
+  "lfc": 0,
+  "opp": 1
+ },
+ "aet": false,
+ "events": [
+  {
+   "min": "13'",
+   "side": "lfc",
+   "kind": "yellow",
+   "player": "Ronald Araujo"
+  },
+  {
+   "min": "17'",
+   "side": "opp",
+   "kind": "goal",
+   "player": "Moisés Caicedo",
+   "assist": "Pedro Neto"
+  },
+  {
+   "min": "27'",
+   "side": "opp",
+   "kind": "yellow",
+   "player": "Levi Colwill"
+  },
+  {
+   "min": "32'",
+   "side": "opp",
+   "kind": "yellow",
+   "player": "Cole Palmer"
+  },
+  {
+   "min": "33'",
+   "side": "lfc",
+   "kind": "yellow",
+   "player": "Alexis Mac Allister"
+  },
+  {
+   "min": "51'",
+   "side": "lfc",
+   "kind": "yellow",
+   "player": "Bradley Barcola"
+  },
+  {
+   "min": "60'",
+   "side": "lfc",
+   "kind": "red",
+   "player": "Bradley Barcola"
+  },
+  {
+   "min": "61'",
+   "side": "opp",
+   "kind": "sub",
+   "player": "Emmanuel Emegha",
+   "off": "Danny Welbeck"
+  },
+  {
+   "min": "64'",
+   "side": "lfc",
+   "kind": "sub",
+   "player": "Trey Nyoni",
+   "off": "Alexis Mac Allister"
+  },
+  {
+   "min": "64'",
+   "side": "lfc",
+   "kind": "sub",
+   "player": "Lewis Koumas",
+   "off": "Alexander Isak"
+  },
+  {
+   "min": "73'",
+   "side": "opp",
+   "kind": "sub",
+   "player": "Malo Gusto",
+   "off": "Marco Palestra"
+  },
+  {
+   "min": "82'",
+   "side": "opp",
+   "kind": "goal",
+   "player": "Emmanuel Emegha"
+  },
+  {
+   "min": "83'",
+   "side": "lfc",
+   "kind": "sub",
+   "player": "Joe Gomez",
+   "off": "Ronald Araujo"
+  },
+  {
+   "min": "83'",
+   "side": "opp",
+   "kind": "sub",
+   "player": "Estêvão",
+   "off": "Cole Palmer"
+  },
+  {
+   "min": "83'",
+   "side": "opp",
+   "kind": "sub",
+   "player": "Valentín Barco",
+   "off": "Pedro Neto"
+  },
+  {
+   "min": "83'",
+   "side": "lfc",
+   "kind": "sub",
+   "player": "Rio Ngumoha",
+   "off": "Florian Wirtz"
+  },
+  {
+   "min": "85'",
+   "side": "opp",
+   "kind": "yellow",
+   "player": "Emiliano Martínez"
+  },
+  {
+   "min": "85'",
+   "side": "opp",
+   "kind": "yellow",
+   "player": "Emmanuel Emegha"
+  },
+  {
+   "min": "86'",
+   "side": "lfc",
+   "kind": "yellow",
+   "player": "Víctor Muñoz"
+  },
+  {
+   "min": "87'",
+   "side": "opp",
+   "kind": "goal",
+   "player": "Estêvão",
+   "assist": "Moisés Caicedo"
+  },
+  {
+   "min": "90'+1'",
+   "side": "lfc",
+   "kind": "sub",
+   "player": "James McConnell",
+   "off": "Dominik Szoboszlai"
+  }
+ ],
+ "stats": [
+  {
+   "label": "Possession",
+   "lfc": 46.0,
+   "opp": 54.0,
+   "unit": "%"
+  },
+  {
+   "label": "Shots",
+   "lfc": 9,
+   "opp": 23,
+   "unit": ""
+  },
+  {
+   "label": "On target",
+   "lfc": 2,
+   "opp": 10,
+   "unit": ""
+  },
+  {
+   "label": "Corners",
+   "lfc": 3,
+   "opp": 7,
+   "unit": ""
+  },
+  {
+   "label": "Pass accuracy",
+   "lfc": 81,
+   "opp": 84,
+   "unit": "%"
+  },
+  {
+   "label": "Saves",
+   "lfc": 7,
+   "opp": 2,
+   "unit": ""
+  },
+  {
+   "label": "Fouls",
+   "lfc": 13,
+   "opp": 13,
+   "unit": ""
+  },
+  {
+   "label": "Offsides",
+   "lfc": 2,
+   "opp": 1,
+   "unit": ""
+  },
+  {
+   "label": "Yellow cards",
+   "lfc": 3,
+   "opp": 4,
+   "unit": ""
+  },
+  {
+   "label": "Red cards",
+   "lfc": 1,
+   "opp": 0,
+   "unit": ""
+  }
+ ],
+ "lineups": {
+  "opp": {
+   "name": "Chelsea",
+   "formation": "4-2-3-1",
+   "xi": [
+    {
+     "no": "1",
+     "name": "Martínez",
+     "full": "Emiliano Martínez",
+     "pos": "G",
+     "place": 1
+    },
+    {
+     "no": "6",
+     "name": "Colwill",
+     "full": "Levi Colwill",
+     "pos": "CD-L",
+     "place": 6
+    },
+    {
+     "no": "34",
+     "name": "Acheampong",
+     "full": "Josh Acheampong",
+     "pos": "CD-R",
+     "place": 5
+    },
+    {
+     "no": "29",
+     "name": "Chavarría",
+     "full": "Pep Chavarría",
+     "pos": "LB",
+     "place": 3
+    },
+    {
+     "no": "2",
+     "name": "Palestra",
+     "full": "Marco Palestra",
+     "pos": "RB",
+     "place": 2,
+     "on": {
+      "no": "27",
+      "name": "Gusto",
+      "full": "Malo Gusto",
+      "at": "73'"
+     }
+    },
+    {
+     "no": "17",
+     "name": "Rogers",
+     "full": "Morgan Rogers",
+     "pos": "AM",
+     "place": 10
+    },
+    {
+     "no": "45",
+     "name": "Lavia",
+     "full": "Romeo Lavia",
+     "pos": "LM",
+     "place": 4
+    },
+    {
+     "no": "25",
+     "name": "Caicedo",
+     "full": "Moisés Caicedo",
+     "pos": "RM",
+     "place": 8
+    },
+    {
+     "no": "18",
+     "name": "Welbeck",
+     "full": "Danny Welbeck",
+     "pos": "F",
+     "place": 9,
+     "on": {
+      "no": "22",
+      "name": "Emegha",
+      "full": "Emmanuel Emegha",
+      "at": "61'"
+     }
+    },
+    {
+     "no": "7",
+     "name": "Neto",
+     "full": "Pedro Neto",
+     "pos": "AM-L",
+     "place": 11,
+     "on": {
+      "no": "4",
+      "name": "Barco",
+      "full": "Valentín Barco",
+      "at": "83'"
+     }
+    },
+    {
+     "no": "10",
+     "name": "Palmer",
+     "full": "Cole Palmer",
+     "pos": "AM-R",
+     "place": 7,
+     "on": {
+      "no": "41",
+      "name": "Estêvão",
+      "full": "Estêvão",
+      "at": "83'"
+     }
+    }
+   ],
+   "subs": [
+    {
+     "no": "4",
+     "name": "Barco",
+     "full": "Valentín Barco",
+     "pos": "SUB",
+     "place": 0,
+     "came": {
+      "at": "83'",
+      "for": "Neto"
+     }
+    },
+    {
+     "no": "39",
+     "name": "Penders",
+     "full": "Mike Penders",
+     "pos": "SUB",
+     "place": 0
+    },
+    {
+     "no": "11",
+     "name": "Gittens",
+     "full": "Jamie Gittens",
+     "pos": "SUB",
+     "place": 0
+    },
+    {
+     "no": "22",
+     "name": "Emegha",
+     "full": "Emmanuel Emegha",
+     "pos": "SUB",
+     "place": 0,
+     "came": {
+      "at": "61'",
+      "for": "Welbeck"
+     }
+    },
+    {
+     "no": "41",
+     "name": "Estêvão",
+     "full": "Estêvão",
+     "pos": "SUB",
+     "place": 0,
+     "came": {
+      "at": "83'",
+      "for": "Palmer"
+     }
+    },
+    {
+     "no": "14",
+     "name": "Henderson",
+     "full": "Jordan Henderson",
+     "pos": "SUB",
+     "place": 0
+    },
+    {
+     "no": "23",
+     "name": "Quenda",
+     "full": "Geovany Quenda",
+     "pos": "SUB",
+     "place": 0
+    },
+    {
+     "no": "27",
+     "name": "Gusto",
+     "full": "Malo Gusto",
+     "pos": "SUB",
+     "place": 0,
+     "came": {
+      "at": "73'",
+      "for": "Palestra"
+     }
+    },
+    {
+     "no": "3",
+     "name": "Fofana",
+     "full": "Wesley Fofana",
+     "pos": "SUB",
+     "place": 0
+    }
+   ]
+  },
+  "lfc": {
+   "name": "Liverpool",
+   "formation": "4-2-3-1",
+   "xi": [
+    {
+     "no": "1",
+     "name": "Becker",
+     "full": "Alisson Becker",
+     "pos": "G",
+     "place": 1
+    },
+    {
+     "no": "4",
+     "name": "van Dijk",
+     "full": "Virgil van Dijk",
+     "pos": "CD-L",
+     "place": 6
+    },
+    {
+     "no": "5",
+     "name": "Jacquet",
+     "full": "Jérémy Jacquet",
+     "pos": "CD-R",
+     "place": 5
+    },
+    {
+     "no": "6",
+     "name": "Kerkez",
+     "full": "Milos Kerkez",
+     "pos": "LB",
+     "place": 3
+    },
+    {
+     "no": "33",
+     "name": "Araujo",
+     "full": "Ronald Araujo",
+     "pos": "RB",
+     "place": 2,
+     "on": {
+      "no": "2",
+      "name": "Gomez",
+      "full": "Joe Gomez",
+      "at": "83'"
+     }
+    },
+    {
+     "no": "7",
+     "name": "Wirtz",
+     "full": "Florian Wirtz",
+     "pos": "AM",
+     "place": 10,
+     "on": {
+      "no": "73",
+      "name": "Ngumoha",
+      "full": "Rio Ngumoha",
+      "at": "83'"
+     }
+    },
+    {
+     "no": "8",
+     "name": "Szoboszlai",
+     "full": "Dominik Szoboszlai",
+     "pos": "LM",
+     "place": 4,
+     "on": {
+      "no": "53",
+      "name": "McConnell",
+      "full": "James McConnell",
+      "at": "90'+1'"
+     }
+    },
+    {
+     "no": "10",
+     "name": "Mac Allister",
+     "full": "Alexis Mac Allister",
+     "pos": "RM",
+     "place": 8,
+     "on": {
+      "no": "42",
+      "name": "Nyoni",
+      "full": "Trey Nyoni",
+      "at": "64'"
+     }
+    },
+    {
+     "no": "9",
+     "name": "Isak",
+     "full": "Alexander Isak",
+     "pos": "F",
+     "place": 9,
+     "on": {
+      "no": "67",
+      "name": "Koumas",
+      "full": "Lewis Koumas",
+      "at": "64'"
+     }
+    },
+    {
+     "no": "29",
+     "name": "Barcola",
+     "full": "Bradley Barcola",
+     "pos": "AM-L",
+     "place": 11
+    },
+    {
+     "no": "23",
+     "name": "Muñoz",
+     "full": "Víctor Muñoz",
+     "pos": "AM-R",
+     "place": 7
+    }
+   ],
+   "subs": [
+    {
+     "no": "42",
+     "name": "Nyoni",
+     "full": "Trey Nyoni",
+     "pos": "SUB",
+     "place": 0,
+     "came": {
+      "at": "64'",
+      "for": "Mac Allister"
+     }
+    },
+    {
+     "no": "21",
+     "name": "Tsimikas",
+     "full": "Kostas Tsimikas",
+     "pos": "SUB",
+     "place": 0
+    },
+    {
+     "no": "73",
+     "name": "Ngumoha",
+     "full": "Rio Ngumoha",
+     "pos": "SUB",
+     "place": 0,
+     "came": {
+      "at": "83'",
+      "for": "Wirtz"
+     }
+    },
+    {
+     "no": "53",
+     "name": "McConnell",
+     "full": "James McConnell",
+     "pos": "SUB",
+     "place": 0,
+     "came": {
+      "at": "90'+1'",
+      "for": "Szoboszlai"
+     }
+    },
+    {
+     "no": "25",
+     "name": "Mamardashvili",
+     "full": "Giorgi Mamardashvili",
+     "pos": "SUB",
+     "place": 0
+    },
+    {
+     "no": "14",
+     "name": "Chiesa",
+     "full": "Federico Chiesa",
+     "pos": "SUB",
+     "place": 0
+    },
+    {
+     "no": "67",
+     "name": "Koumas",
+     "full": "Lewis Koumas",
+     "pos": "SUB",
+     "place": 0,
+     "came": {
+      "at": "64'",
+      "for": "Isak"
+     }
+    },
+    {
+     "no": "2",
+     "name": "Gomez",
+     "full": "Joe Gomez",
+     "pos": "SUB",
+     "place": 0,
+     "came": {
+      "at": "83'",
+      "for": "Araujo"
+     }
+    },
+    {
+     "no": "44",
+     "name": "Chambers",
+     "full": "Luke Chambers",
+     "pos": "SUB",
+     "place": 0
+    }
+   ]
+  }
+ },
+ "attendance": 39619,
+ "links": [
+  {
+   "source": "The Guardian",
+   "title": "Chelsea 3-0 Liverpool: Premier League – live",
+   "url": "https://www.theguardian.com/football/live/2026/dec/05/chelsea-v-liverpool-premier-league-live-score-updates"
+  }
+ ],
+ "story": "Liverpool lost 3-0 to Chelsea at Stamford Bridge in the Premier League. Moisés Caicedo put Chelsea ahead in the 17th minute from a Pedro Neto assist, and it stayed 1-0 to Chelsea at half-time. Liverpool's Bradley Barcola was sent off in the 60th minute. Emmanuel Emegha, who had come off the bench for Danny Welbeck in the 61st minute, made it 2-0 in the 82nd minute. Estêvão, who also came off the bench, replacing Cole Palmer in the 83rd minute, scored the third in the 87th minute, set up by Caicedo. Chelsea had 23 shots to Liverpool's nine and 10 on target to two, while Liverpool made seven saves.",
+ "storyV": 7,
+ "storyChecked": true
+}

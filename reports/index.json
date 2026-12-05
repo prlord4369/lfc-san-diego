@@ -331,5 +331,18 @@
   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
   "card": true,
   "pos": "3rd in the PL"
+ },
+ {
+  "id": "2026-12-05-chelsea",
+  "date": "2026-12-05",
+  "kickoff": "2026-12-05T12:30:00Z",
+  "comp": "Premier League",
+  "opp": "Chelsea",
+  "ha": "A",
+  "score": "0-3",
+  "r": "L",
+  "scorers": [],
+  "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
+  "card": true
  }
 ]
