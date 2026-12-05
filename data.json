@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T04:40:48Z",
+  "updated": "2026-12-05T12:16:21Z",
   "venue": {
     "name": "Whiskey Girl",
     "address": "702 Fifth Ave (at G St), Gaslamp Quarter, San Diego, CA 92101",
@@ -1243,63 +1243,89 @@
       "pos": "FW",
       "status": "out",
       "issue": "Calf",
-      "detail": "He strained his calf on Netherlands duty and missed the Sunderland game. Iraola said he was progressing well, and no return date has been confirmed before the Chelsea game.",
+      "detail": "Missed the Sunderland win after a calf problem picked up on Netherlands duty. He is expected to miss the Chelsea game too, with no return date confirmed.",
       "reported": "2026-12-04",
-      "source": "Liverpool.com",
-      "url": "https://www.liverpool.com/liverpool-fc-news/features/injury-news-iraola-chelsea-kerkez-35008357"
+      "source": "Liverpool FC",
+      "url": "https://www.liverpoolfc.com/news/chelsea-v-liverpool-team-news-3"
     },
     {
       "player": "Ryan Gravenberch",
       "pos": "MF",
       "status": "out",
       "issue": "Heel",
-      "detail": "Heel pain has kept him out since just before the November international break, and he has had extra rest. There was no update on his fitness before Chelsea and no firm return date.",
+      "detail": "Ongoing heel problem has kept him out for six straight matches, and he has been given extra rest. He is expected to miss Chelsea, with no firm return date.",
       "reported": "2026-12-04",
-      "source": "Liverpool.com",
-      "url": "https://www.liverpool.com/liverpool-fc-news/features/injury-news-iraola-chelsea-kerkez-35008357"
+      "source": "Liverpool FC",
+      "url": "https://www.liverpoolfc.com/news/chelsea-v-liverpool-team-news-3"
     },
     {
       "player": "Hugo Ekitike",
       "pos": "FW",
       "status": "out",
       "issue": "Achilles",
-      "detail": "He is still recovering from his Achilles injury. Liverpool sources say there has been no setback, and he may be back for the final two Champions League league-phase games after U21 minutes.",
+      "detail": "Still sidelined while recovering from his Achilles injury. No return date has been given.",
       "reported": "2026-12-04",
-      "source": "This Is Anfield",
-      "url": "https://www.thisisanfield.com/2026/12/giovanni-leoni-injury-return-andoni-iraola-liverpool-friendly/"
+      "source": "Liverpool FC",
+      "url": "https://www.liverpoolfc.com/news/chelsea-v-liverpool-team-news-3"
     },
     {
       "player": "Conor Bradley",
       "pos": "DF",
       "status": "out",
       "issue": "Knee",
-      "detail": "He is in the last part of his rehab after knee surgery and is training with the group. Iraola says he is close to match minutes, with U21 or closed-door games planned first.",
+      "detail": "He is in the last part of his rehab after knee surgery and training with the group. He is close to match minutes, with U21 or closed-door games planned first.",
       "reported": "2026-12-04",
       "source": "Liverpool FC",
-      "url": "https://www.liverpoolfc.com/news/explained-next-steps-conor-bradley-giovanni-leoni-injury-recovery-liverpool-fc"
+      "url": "https://www.liverpoolfc.com/news/chelsea-v-liverpool-team-news-3"
     },
     {
       "player": "Giovanni Leoni",
       "pos": "DF",
       "status": "out",
       "issue": "ACL",
-      "detail": "He played 45 minutes for the U21s on Wednesday, his first game in more than a year. Iraola plans more U21 or friendly minutes before any first-team return.",
+      "detail": "He played 45 minutes for the U21s after more than a year out with an ACL injury. Iraola plans more U21 or friendly minutes before any first-team return.",
       "reported": "2026-12-04",
-      "source": "Liverpool FC",
-      "url": "https://www.liverpoolfc.com/news/explained-next-steps-conor-bradley-giovanni-leoni-injury-recovery-liverpool-fc"
+      "source": "Liverpool.com",
+      "url": "https://www.liverpool.com/liverpool-fc-news/features/liverpool-injury-news-latest-alexander-35013348"
     },
     {
       "player": "Vitezslav Jaros",
       "pos": "GK",
       "status": "out",
-      "issue": "ACL",
-      "detail": "He is recovering from a knee ligament injury suffered on loan at Ajax and is understood to be in the latter stages of rehab. No return date has been confirmed.",
+      "issue": "Knee ligament",
+      "detail": "Unavailable after a knee ligament injury suffered on loan at Ajax. No return date has been confirmed.",
       "reported": "2026-12-04",
       "source": "This Is Anfield",
-      "url": "https://www.thisisanfield.com/2026/12/giovanni-leoni-injury-return-andoni-iraola-liverpool-friendly/"
+      "url": "https://www.thisisanfield.com/2026/12/liverpool-fc-team-news-vs-chelsea-injuries-suspensions-available-squad-2/"
     }
   ],
   "news": [
+    {
+      "date": "2026-12-04",
+      "source": "Liverpool Echo",
+      "title": "'I lost myself, my confidence, my happiness and my love for football since Liverpool exit'",
+      "summary": "Steven Gerrard's cousin, Bobby Duncan was on the verge of a breakthrough at Jurgen Klopp's Liverpool but has now been without a club for three years",
+      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/i-lost-myself-confidence-happiness-35003803",
+      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35003932.ece/ALTERNATES/s615/0_Liverpool-v-Olympique-Lyonnais-Pre-Season-Friendly.jpg",
+      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35003932.ece/ALTERNATES/s1200/0_Liverpool-v-Olympique-Lyonnais-Pre-Season-Friendly.jpg"
+    },
+    {
+      "date": "2026-12-04",
+      "source": "BBC Sport",
+      "title": "From Anfield to Harvard: Origi on Liverpool and life after football",
+      "summary": "Divock Origi has swapped football for Harvard. BBC Sport sits down with the former Liverpool forward.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cjy5x9rw9k59o",
+      "img": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/6482/live/a354dec0-ef26-11f1-9997-39ed46de714d.jpg",
+      "big": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/6482/live/a354dec0-ef26-11f1-9997-39ed46de714d.jpg"
+    },
+    {
+      "date": "2026-12-04",
+      "source": "Liverpool Echo",
+      "title": "Andoni Iraola salutes Liverpool captain Virgil van Dijk for his help behind the scenes",
+      "summary": "Andoni Iraola says Liverpool captain Virgil van Dijk has bee a big help behind the scenes at Anfield",
+      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/andoni-iraola-salutes-liverpool-captain-35012665",
+      "amp": true
+    },
     {
       "date": "2026-12-04",
       "source": "The Guardian",
@@ -1308,24 +1334,6 @@
       "url": "https://www.theguardian.com/football/2026/dec/04/virgil-van-dijk-club-museum-visit-helps-players-learn-liverpool",
       "img": "https://i.guim.co.uk/img/media/e01fec63e4a782b64db5dce496b0ab43d8713d7a/504_0_5039_4031/master/5039.jpg?width=460&quality=85&auto=format&fit=max&s=4dd216563bbcb39df4f4579a519fb7fb",
       "big": "https://i.guim.co.uk/img/media/e01fec63e4a782b64db5dce496b0ab43d8713d7a/504_0_5039_4031/master/5039.jpg?width=700&quality=85&auto=format&fit=max&s=5fd0ee46783e6919b514e500174af9af"
-    },
-    {
-      "date": "2026-12-04",
-      "source": "Liverpool Echo",
-      "title": "Trent Alexander-Arnold wakes up to fresh news that Liverpool return might be only option",
-      "summary": "Trent Alexander-Arnold might be coming to the realisation that the grass isn't always greener on the other side.",
-      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/trent-alexander-arnold-liverpool-return-35013638",
-      "amp": true,
-      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35013642.ece/ALTERNATES/s615/0_GettyImages-2306537588.jpg",
-      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35013642.ece/ALTERNATES/s1200/0_GettyImages-2306537588.jpg"
-    },
-    {
-      "date": "2026-12-04",
-      "source": "Liverpool Echo",
-      "title": "Isak, Gakpo, Gravenberch - Liverpool injury round-up as Andoni Iraola gets huge double boost",
-      "summary": "Liverpool travel to Stamford Bridge to face Chelsea on Saturday afternoon, with Andoni Iraola confirming his team news during Friday morning's press conference",
-      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-injury-news-latest-chelsea-35009653",
-      "amp": true
     },
     {
       "date": "2026-12-04",
@@ -1398,15 +1406,6 @@
       "url": "https://www.theguardian.com/football/2026/dec/01/premier-league-news-mikel-arteta-arsenal-referees-liverpool-chelsea-everton",
       "img": "https://i.guim.co.uk/img/media/2646148c8adf2d17711a242670c8c0ae3e237df8/500_0_2500_2000/master/2500.jpg?width=460&quality=85&auto=format&fit=max&s=977196a7d0df34d14d641578dcbd5cf8",
       "big": "https://i.guim.co.uk/img/media/2646148c8adf2d17711a242670c8c0ae3e237df8/500_0_2500_2000/master/2500.jpg?width=700&quality=85&auto=format&fit=max&s=f4b10a1b6280b3e3059ded255ce4e479"
-    },
-    {
-      "date": "2026-11-28",
-      "source": "BBC Sport",
-      "title": "Work in progress but Liverpool find belief again with Iraola",
-      "summary": "With the attack finally firing and Liverpool looking more solid at the back, Andoni Iraola has got the fans believing again. Just in time for derby day.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmn4k7vdqx4vo",
-      "img": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/ff56/live/93a2e1a0-ea73-11f1-a828-d384c0290f6b.jpg",
-      "big": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/ff56/live/93a2e1a0-ea73-11f1-a828-d384c0290f6b.jpg"
     }
   ],
   "outlets": [
@@ -2816,10 +2815,10 @@
     "headlinesFor": null,
     "checked": "2026-12-05"
   },
-  "fullUpdated": "2026-12-04T12:16:20Z",
+  "fullUpdated": "2026-12-05T12:16:15Z",
   "health": {
-    "football-data.org": "2026-12-05T04:40:43Z",
-    "News feeds": "2026-12-05T04:40:46Z",
-    "Claude": "2026-12-04T18:43:12Z"
+    "football-data.org": "2026-12-05T12:15:40Z",
+    "News feeds": "2026-12-05T12:15:45Z",
+    "Claude": "2026-12-05T12:16:15Z"
   }
 }
