@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T15:31:04Z",
+  "updated": "2026-12-05T17:31:00Z",
   "venue": {
     "name": "Whiskey Girl",
     "address": "702 Fifth Ave (at G St), Gaslamp Quarter, San Diego, CA 92101",
@@ -388,13 +388,13 @@
       {
         "pos": 4,
         "team": "Brighton & Hove Albion",
-        "p": 13,
+        "p": 14,
         "w": 7,
-        "d": 2,
+        "d": 3,
         "l": 4,
         "gf": 26,
         "ga": 10,
-        "pts": 23
+        "pts": 24
       },
       {
         "pos": 5,
@@ -403,23 +403,12 @@
         "w": 6,
         "d": 5,
         "l": 3,
-        "gf": 18,
-        "ga": 11,
+        "gf": 19,
+        "ga": 12,
         "pts": 23
       },
       {
         "pos": 6,
-        "team": "AFC Bournemouth",
-        "p": 14,
-        "w": 6,
-        "d": 5,
-        "l": 3,
-        "gf": 20,
-        "ga": 15,
-        "pts": 23
-      },
-      {
-        "pos": 7,
         "team": "Chelsea",
         "p": 14,
         "w": 7,
@@ -427,6 +416,17 @@
         "l": 6,
         "gf": 27,
         "ga": 24,
+        "pts": 22
+      },
+      {
+        "pos": 7,
+        "team": "AFC Bournemouth",
+        "p": 14,
+        "w": 6,
+        "d": 4,
+        "l": 4,
+        "gf": 20,
+        "ga": 17,
         "pts": 22
       },
       {
@@ -444,12 +444,12 @@
         "pos": 9,
         "team": "Hull City",
         "p": 14,
-        "w": 4,
-        "d": 7,
+        "w": 5,
+        "d": 6,
         "l": 3,
-        "gf": 17,
+        "gf": 19,
         "ga": 14,
-        "pts": 19
+        "pts": 21
       },
       {
         "pos": 10,
@@ -478,11 +478,11 @@
         "team": "Aston Villa",
         "p": 14,
         "w": 4,
-        "d": 6,
-        "l": 4,
-        "gf": 18,
-        "ga": 21,
-        "pts": 18
+        "d": 7,
+        "l": 3,
+        "gf": 21,
+        "ga": 23,
+        "pts": 19
       },
       {
         "pos": 13,
@@ -500,22 +500,22 @@
         "team": "Coventry City",
         "p": 14,
         "w": 5,
-        "d": 1,
-        "l": 8,
+        "d": 0,
+        "l": 9,
         "gf": 15,
-        "ga": 24,
-        "pts": 16
+        "ga": 27,
+        "pts": 15
       },
       {
         "pos": 15,
         "team": "Nottingham Forest",
-        "p": 13,
+        "p": 14,
         "w": 3,
-        "d": 4,
+        "d": 5,
         "l": 6,
         "gf": 13,
         "ga": 18,
-        "pts": 13
+        "pts": 14
       },
       {
         "pos": 16,
@@ -535,20 +535,20 @@
         "w": 3,
         "d": 3,
         "l": 8,
-        "gf": 17,
-        "ga": 27,
+        "gf": 18,
+        "ga": 28,
         "pts": 12
       },
       {
         "pos": 18,
-        "team": "Crystal Palace",
+        "team": "Manchester United",
         "p": 14,
-        "w": 3,
-        "d": 1,
-        "l": 10,
-        "gf": 16,
-        "ga": 32,
-        "pts": 10
+        "w": 2,
+        "d": 5,
+        "l": 7,
+        "gf": 18,
+        "ga": 29,
+        "pts": 11
       },
       {
         "pos": 19,
@@ -563,14 +563,14 @@
       },
       {
         "pos": 20,
-        "team": "Manchester United",
+        "team": "Crystal Palace",
         "p": 14,
-        "w": 1,
-        "d": 6,
-        "l": 7,
-        "gf": 15,
-        "ga": 29,
-        "pts": 9
+        "w": 2,
+        "d": 2,
+        "l": 10,
+        "gf": 18,
+        "ga": 35,
+        "pts": 8
       }
     ]
   },
@@ -935,7 +935,57 @@
       "scope": "domestic",
       "venueClosed": false,
       "watchAt": "whiskeygirl",
-      "usLocked": false
+      "usLocked": false,
+      "ground": {
+        "name": "Anfield",
+        "city": "Liverpool",
+        "country": "England"
+      },
+      "oppKit": {
+        "id": "367",
+        "color": "ffffff",
+        "alt": "0b1426",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png"
+      },
+      "h2h": [
+        {
+          "date": "2026-09-15",
+          "ha": "H",
+          "score": "3-1",
+          "r": "W",
+          "comp": "Carabao Cup",
+          "round": "Third Round"
+        },
+        {
+          "date": "2026-03-15",
+          "ha": "H",
+          "score": "1-1",
+          "r": "D",
+          "comp": "Premier League"
+        },
+        {
+          "date": "2025-12-20",
+          "ha": "A",
+          "score": "2-1",
+          "r": "W",
+          "comp": "Premier League"
+        },
+        {
+          "date": "2025-04-27",
+          "ha": "H",
+          "score": "5-1",
+          "r": "W",
+          "comp": "Premier League"
+        },
+        {
+          "date": "2025-02-06",
+          "ha": "H",
+          "score": "4-0",
+          "r": "W",
+          "comp": "Carabao Cup",
+          "round": "Semifinals"
+        }
+      ]
     },
     {
       "kickoff": "2026-12-26T17:30:00Z",
@@ -1248,12 +1298,30 @@
   "news": [
     {
       "date": "2026-12-05",
+      "source": "BBC Sport",
+      "title": "Lethargic Liverpool struggle to maintain Iraola intensity",
+      "summary": "After Liverpool deliver their worst half of the season in the 3-0 defeat at Chelsea, this week has been a reality check for Andoni Iraola's \"leggy\" side.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqx2w4jwkvv1o",
+      "img": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/64f9/live/2630b010-f0c3-11f1-9105-71ad8febac3b.jpg",
+      "big": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/64f9/live/2630b010-f0c3-11f1-9105-71ad8febac3b.jpg"
+    },
+    {
+      "date": "2026-12-05",
       "source": "Liverpool Echo",
-      "title": "What bewildered Andoni Iraola did midway through first half summed up awful Liverpool",
-      "summary": "Ian Doyle with the main talking point from Liverpool's Premier League clash at Chelsea on Saturday afternoon",
-      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/what-bewildered-andoni-iraola-midway-35014561",
-      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35015456.ece/ALTERNATES/s615/0_GettyImages-2307723932.jpg",
-      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35015456.ece/ALTERNATES/s1200/0_GettyImages-2307723932.jpg"
+      "title": "Andoni Iraola reacts to Bradley Barcola Chelsea red card as Liverpool boss demands consistency",
+      "summary": "Andoni Iraola reflects on Bradley Barcola's red card as Liverpool are beaten 3-0 by Chelsea at Stamford Bridge",
+      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/andoni-iraola-reacts-bradley-barcola-35014865",
+      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35015910.ece/ALTERNATES/s615/0_iraola.jpg",
+      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35015910.ece/ALTERNATES/s1200/0_iraola.jpg"
+    },
+    {
+      "date": "2026-12-05",
+      "source": "Liverpool Echo",
+      "title": "Andoni Iraola's Liverpool take huge backward step as Bradley Barcola has to be questioned",
+      "summary": "Verdict from Stamford Bridge as 10-man Liverpool are beaten 3-0 by Chelsea in the Premier League",
+      "url": "https://www.liverpoolecho.co.uk/sport/football/match-reports/andoni-iraolas-liverpool-take-huge-35014784",
+      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35015791.ece/ALTERNATES/s615/0_GettyImages-2308386454.jpg",
+      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35015791.ece/ALTERNATES/s1200/0_GettyImages-2308386454.jpg"
     },
     {
       "date": "2026-12-05",
@@ -1263,15 +1331,6 @@
       "url": "https://www.theguardian.com/football/2026/dec/05/chelsea-liverpool-premier-league-match-report",
       "img": "https://i.guim.co.uk/img/media/602b3a54240ae69df9312dceb525d9b497a52aae/938_0_6816_5452/master/6816.jpg?width=460&quality=85&auto=format&fit=max&s=01219a5e466e2456cca3d8658776cc71",
       "big": "https://i.guim.co.uk/img/media/602b3a54240ae69df9312dceb525d9b497a52aae/938_0_6816_5452/master/6816.jpg?width=700&quality=85&auto=format&fit=max&s=8386a55d38c75b8bf098b693d2c6ad86"
-    },
-    {
-      "date": "2026-12-05",
-      "source": "Liverpool Echo",
-      "title": "Liverpool player ratings as red carded Bradley Barcola 3/10 in dreadful defeat at Chelsea",
-      "summary": "Ian Doyle with the Liverpool player ratings and scores from the Premier League clash at Chelsea on Saturday afternoon",
-      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-player-ratings-red-carded-35014532",
-      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35015330.ece/ALTERNATES/s615/0_GettyImages-2307728441.jpg",
-      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35015330.ece/ALTERNATES/s1200/0_GettyImages-2307728441.jpg"
     },
     {
       "date": "2026-12-05",
@@ -1344,15 +1403,6 @@
       "url": "https://www.bbc.co.uk/sport/football/articles/cm36gzl6g5p1o",
       "img": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/5fa0/live/d4cb24f0-eef4-11f1-a094-5fdc692f3e33.jpg",
       "big": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/5fa0/live/d4cb24f0-eef4-11f1-a094-5fdc692f3e33.jpg"
-    },
-    {
-      "date": "2026-12-02",
-      "source": "The Guardian",
-      "title": "Bradley Barcola’s first league goal lifts Liverpool to late win over Sunderland",
-      "summary": "The first Premier League goal of Bradley Barcola’s Liverpool career sent Andoni Iraola soaring into the Anfield sky and Sunderland to the depths of despair.",
-      "url": "https://www.theguardian.com/football/2026/dec/02/liverpool-sunderland-premier-league-match-report",
-      "img": "https://i.guim.co.uk/img/media/9f6a89df57b6843a0d39714e51fe3377724dee82/624_290_3315_2652/master/3315.jpg?width=460&quality=85&auto=format&fit=max&s=662611492ddaf837670892d3b9a1fb2e",
-      "big": "https://i.guim.co.uk/img/media/9f6a89df57b6843a0d39714e51fe3377724dee82/624_290_3315_2652/master/3315.jpg?width=700&quality=85&auto=format&fit=max&s=b913fff0792d2a1127df79941a9ac67f"
     }
   ],
   "outlets": [
@@ -2764,8 +2814,8 @@
   },
   "fullUpdated": "2026-12-05T12:16:15Z",
   "health": {
-    "football-data.org": "2026-12-05T15:30:42Z",
-    "News feeds": "2026-12-05T15:30:48Z",
+    "football-data.org": "2026-12-05T17:30:51Z",
+    "News feeds": "2026-12-05T17:30:58Z",
     "Claude": "2026-12-05T12:16:15Z"
   }
 }
