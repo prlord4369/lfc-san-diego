@@ -1857,7 +1857,22 @@ window.lfcBookings = function (sn) {
       if (left > 0) bans.push({ p: c[1], n: n, len: len, left: left, game: g });
     });
   });
-  return { lg: lg, tot: tot, bans: bans };
+  // Red cards (2026-12-05, owner: Barcola's second yellow v Chelsea wasn't shown as a ban): a second yellow = 1 match, a
+  // straight red at least 1 (1-3 by offence, so "length to be confirmed"); served in the next domestic games (league and
+  // English cups, not Europe). A ban is still to be served while fewer domestic games than its length have been played since
+  var dom = function (g) { return !/champions|europa|conference|uefa/i.test(g.comp || ""); };
+  var all = (sn && Array.isArray(sn.games) ? sn.games : []).filter(dom).sort(function (a, b) { return a.kickoff < b.kickoff ? -1 : 1; });
+  var reds = [];
+  all.forEach(function (g, i) {
+    var cards = g.cards || [], yel = {};
+    cards.forEach(function (c) { if (c[0] === "yellow") yel[c[1]] = 1; });
+    cards.forEach(function (c) {
+      if (c[0] !== "red") return;
+      var second = !!yel[c[1]], left = 1 - (all.length - 1 - i);
+      if (left > 0) reds.push({ p: c[1], second: second, left: left, game: g });
+    });
+  });
+  return { lg: lg, tot: tot, bans: bans, reds: reds };
 };
 
 function render(data) {
@@ -1883,6 +1898,26 @@ function render(data) {
       } else {   // injured, or banned for something else too
         old.status = "out"; old.detail = ((old.detail || "") + " " + say).trim();
         if (!old.suspension) { old.issue = (old.issue ? old.issue + " · " : "") + "Suspended"; old.misses = list; }
+      }
+    });
+    bk.reds.forEach(function (b) {
+      var name = key((data.season.names || {})[b.p] || b.p);
+      var sp = ((data.squad || {}).players || []).filter(function (p) { return key(p.name) === name; })[0];
+      var miss = (data.fixtures || []).filter(function (f) { return f.scope === "domestic" && f.kickoff > b.game.kickoff && !f.dateTbc; })
+        .sort(function (x, y) { return x.kickoff < y.kickoff ? -1 : 1; }).slice(0, b.left);
+      if (!sp || !miss.length) return;
+      var list = miss.map(function (f) { return f.opp; }).join(" and ");
+      var vs = b.game.opp ? " v " + b.game.opp : "";
+      var say = b.second ? "Sent off for a second yellow card" + vs + ": a one-match ban, misses " + list + "."
+        : "Sent off (straight red card)" + vs + ": misses " + list + "; the ban can run to three games depending on the offence (length to be confirmed).";
+      var old = data.injuries.filter(function (i) { return key(i.player) === name; })[0];
+      if (old && old.suspension === "red") return;   // the daily search already has it, with its length
+      if (!old) {
+        data.injuries.push({ player: sp.name, pos: sp.pos, status: "out", issue: "Suspension", suspension: "red", misses: list, detail: say,
+          reported: new Intl.DateTimeFormat("en-CA", { timeZone: "America/Los_Angeles" }).format(new Date(b.game.kickoff)) });
+      } else {
+        old.status = "out"; old.detail = ((old.detail || "") + " " + say).trim();
+        if (!old.suspension) { old.issue = (old.issue ? old.issue + " · " : "") + "Suspended"; old.suspension = "red"; old.misses = list; }
       }
     });
   })();
