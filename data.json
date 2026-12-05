@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T14:30:57Z",
+  "updated": "2026-12-05T15:31:04Z",
   "venue": {
     "name": "Whiskey Girl",
     "address": "702 Fifth Ave (at G St), Gaslamp Quarter, San Diego, CA 92101",
@@ -398,17 +398,28 @@
       },
       {
         "pos": 5,
-        "team": "AFC Bournemouth",
-        "p": 13,
+        "team": "Leeds United",
+        "p": 14,
         "w": 6,
-        "d": 4,
+        "d": 5,
         "l": 3,
-        "gf": 20,
-        "ga": 15,
-        "pts": 22
+        "gf": 18,
+        "ga": 11,
+        "pts": 23
       },
       {
         "pos": 6,
+        "team": "AFC Bournemouth",
+        "p": 14,
+        "w": 6,
+        "d": 5,
+        "l": 3,
+        "gf": 20,
+        "ga": 15,
+        "pts": 23
+      },
+      {
+        "pos": 7,
         "team": "Chelsea",
         "p": 14,
         "w": 7,
@@ -419,7 +430,7 @@
         "pts": 22
       },
       {
-        "pos": 7,
+        "pos": 8,
         "team": "Brentford",
         "p": 13,
         "w": 5,
@@ -430,18 +441,18 @@
         "pts": 21
       },
       {
-        "pos": 8,
-        "team": "Leeds United",
-        "p": 13,
-        "w": 5,
-        "d": 5,
+        "pos": 9,
+        "team": "Hull City",
+        "p": 14,
+        "w": 4,
+        "d": 7,
         "l": 3,
         "gf": 17,
-        "ga": 11,
-        "pts": 20
+        "ga": 14,
+        "pts": 19
       },
       {
-        "pos": 9,
+        "pos": 10,
         "team": "Tottenham Hotspur",
         "p": 13,
         "w": 5,
@@ -452,7 +463,7 @@
         "pts": 19
       },
       {
-        "pos": 10,
+        "pos": 11,
         "team": "Newcastle United",
         "p": 13,
         "w": 5,
@@ -463,25 +474,14 @@
         "pts": 19
       },
       {
-        "pos": 11,
-        "team": "Hull City",
-        "p": 13,
-        "w": 4,
-        "d": 6,
-        "l": 3,
-        "gf": 17,
-        "ga": 14,
-        "pts": 18
-      },
-      {
         "pos": 12,
         "team": "Aston Villa",
-        "p": 13,
+        "p": 14,
         "w": 4,
         "d": 6,
-        "l": 3,
+        "l": 4,
         "gf": 18,
-        "ga": 20,
+        "ga": 21,
         "pts": 18
       },
       {
@@ -498,13 +498,13 @@
       {
         "pos": 14,
         "team": "Coventry City",
-        "p": 13,
+        "p": 14,
         "w": 5,
-        "d": 0,
+        "d": 1,
         "l": 8,
         "gf": 15,
         "ga": 24,
-        "pts": 15
+        "pts": 16
       },
       {
         "pos": 15,
@@ -531,16 +531,27 @@
       {
         "pos": 17,
         "team": "Ipswich Town",
-        "p": 13,
+        "p": 14,
         "w": 3,
         "d": 3,
-        "l": 7,
+        "l": 8,
         "gf": 17,
-        "ga": 26,
+        "ga": 27,
         "pts": 12
       },
       {
         "pos": 18,
+        "team": "Crystal Palace",
+        "p": 14,
+        "w": 3,
+        "d": 1,
+        "l": 10,
+        "gf": 16,
+        "ga": 32,
+        "pts": 10
+      },
+      {
+        "pos": 19,
         "team": "Sunderland",
         "p": 13,
         "w": 2,
@@ -551,26 +562,15 @@
         "pts": 9
       },
       {
-        "pos": 19,
+        "pos": 20,
         "team": "Manchester United",
-        "p": 13,
+        "p": 14,
         "w": 1,
-        "d": 5,
+        "d": 6,
         "l": 7,
         "gf": 15,
         "ga": 29,
-        "pts": 8
-      },
-      {
-        "pos": 20,
-        "team": "Crystal Palace",
-        "p": 13,
-        "w": 2,
-        "d": 1,
-        "l": 10,
-        "gf": 15,
-        "ga": 32,
-        "pts": 7
+        "pts": 9
       }
     ]
   },
@@ -1247,13 +1247,40 @@
   ],
   "news": [
     {
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "source": "Liverpool Echo",
-      "title": "'I lost myself, my confidence, my happiness and my love for football since Liverpool exit'",
-      "summary": "Steven Gerrard's cousin, Bobby Duncan was on the verge of a breakthrough at Jurgen Klopp's Liverpool but has now been without a club for three years",
-      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/i-lost-myself-confidence-happiness-35003803",
-      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35003932.ece/ALTERNATES/s615/0_Liverpool-v-Olympique-Lyonnais-Pre-Season-Friendly.jpg",
-      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35003932.ece/ALTERNATES/s1200/0_Liverpool-v-Olympique-Lyonnais-Pre-Season-Friendly.jpg"
+      "title": "What bewildered Andoni Iraola did midway through first half summed up awful Liverpool",
+      "summary": "Ian Doyle with the main talking point from Liverpool's Premier League clash at Chelsea on Saturday afternoon",
+      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/what-bewildered-andoni-iraola-midway-35014561",
+      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35015456.ece/ALTERNATES/s615/0_GettyImages-2307723932.jpg",
+      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35015456.ece/ALTERNATES/s1200/0_GettyImages-2307723932.jpg"
+    },
+    {
+      "date": "2026-12-05",
+      "source": "The Guardian",
+      "title": "Chelsea make Liverpool pay after Barcola sees red in dominant victory",
+      "summary": "Xabi Alonso is remembered at Liverpool as a player who always made the right decision.",
+      "url": "https://www.theguardian.com/football/2026/dec/05/chelsea-liverpool-premier-league-match-report",
+      "img": "https://i.guim.co.uk/img/media/602b3a54240ae69df9312dceb525d9b497a52aae/938_0_6816_5452/master/6816.jpg?width=460&quality=85&auto=format&fit=max&s=01219a5e466e2456cca3d8658776cc71",
+      "big": "https://i.guim.co.uk/img/media/602b3a54240ae69df9312dceb525d9b497a52aae/938_0_6816_5452/master/6816.jpg?width=700&quality=85&auto=format&fit=max&s=8386a55d38c75b8bf098b693d2c6ad86"
+    },
+    {
+      "date": "2026-12-05",
+      "source": "Liverpool Echo",
+      "title": "Liverpool player ratings as red carded Bradley Barcola 3/10 in dreadful defeat at Chelsea",
+      "summary": "Ian Doyle with the Liverpool player ratings and scores from the Premier League clash at Chelsea on Saturday afternoon",
+      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-player-ratings-red-carded-35014532",
+      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35015330.ece/ALTERNATES/s615/0_GettyImages-2307728441.jpg",
+      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35015330.ece/ALTERNATES/s1200/0_GettyImages-2307728441.jpg"
+    },
+    {
+      "date": "2026-12-05",
+      "source": "Sky Sports",
+      "title": "Chelsea thrash Liverpool after Barcola is sent off",
+      "summary": "Chelsea thrashed 10-man Liverpool 3-0 as they made it back-to-back Premier League home wins under Xabi Alonso for the first time in style.",
+      "url": "https://www.skysports.com/football/chelsea-vs-liverpool/report/559577",
+      "img": "https://e0.365dm.com/26/12/768x432/skysports-moises-caicedo-chelsea_7424889.jpg?20261205130308",
+      "big": "https://e0.365dm.com/26/12/1600x900/skysports-moises-caicedo-chelsea_7424889.jpg?20261205130308"
     },
     {
       "date": "2026-12-04",
@@ -1263,14 +1290,6 @@
       "url": "https://www.bbc.co.uk/sport/football/articles/cjy5x9rw9k59o",
       "img": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/6482/live/a354dec0-ef26-11f1-9997-39ed46de714d.jpg",
       "big": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/6482/live/a354dec0-ef26-11f1-9997-39ed46de714d.jpg"
-    },
-    {
-      "date": "2026-12-04",
-      "source": "Liverpool Echo",
-      "title": "Andoni Iraola salutes Liverpool captain Virgil van Dijk for his help behind the scenes",
-      "summary": "Andoni Iraola says Liverpool captain Virgil van Dijk has bee a big help behind the scenes at Anfield",
-      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/andoni-iraola-salutes-liverpool-captain-35012665",
-      "amp": true
     },
     {
       "date": "2026-12-04",
@@ -1328,30 +1347,12 @@
     },
     {
       "date": "2026-12-02",
-      "source": "Sky Sports",
-      "title": "Barcola bags 95th-minute winner for Liverpool to sink Sunderland",
-      "summary": "Bradley Barcola’s first Premier League goal proved to be a 95th-minute winner for Liverpool as they edged to a 2-1 victory over a stubborn Sunderland side at Anfield.",
-      "url": "https://www.skysports.com/football/liverpool-vs-sunderland/report/559570",
-      "img": "https://e1.365dm.com/26/12/768x432/skysports-bradley-barcola-premier-league_7422760.jpg?20261202213211",
-      "big": "https://e1.365dm.com/26/12/1600x900/skysports-bradley-barcola-premier-league_7422760.jpg?20261202213211"
-    },
-    {
-      "date": "2026-12-02",
       "source": "The Guardian",
       "title": "Bradley Barcola’s first league goal lifts Liverpool to late win over Sunderland",
       "summary": "The first Premier League goal of Bradley Barcola’s Liverpool career sent Andoni Iraola soaring into the Anfield sky and Sunderland to the depths of despair.",
       "url": "https://www.theguardian.com/football/2026/dec/02/liverpool-sunderland-premier-league-match-report",
       "img": "https://i.guim.co.uk/img/media/9f6a89df57b6843a0d39714e51fe3377724dee82/624_290_3315_2652/master/3315.jpg?width=460&quality=85&auto=format&fit=max&s=662611492ddaf837670892d3b9a1fb2e",
       "big": "https://i.guim.co.uk/img/media/9f6a89df57b6843a0d39714e51fe3377724dee82/624_290_3315_2652/master/3315.jpg?width=700&quality=85&auto=format&fit=max&s=b913fff0792d2a1127df79941a9ac67f"
-    },
-    {
-      "date": "2026-12-01",
-      "source": "The Guardian",
-      "title": "Premier League news: Arteta insists Arsenal are ‘owed a lot’ over referee decisions",
-      "summary": "Manager points to several calls that have gone against Arsenal, while Xabi Alonso is wary of relegation scrap",
-      "url": "https://www.theguardian.com/football/2026/dec/01/premier-league-news-mikel-arteta-arsenal-referees-liverpool-chelsea-everton",
-      "img": "https://i.guim.co.uk/img/media/2646148c8adf2d17711a242670c8c0ae3e237df8/500_0_2500_2000/master/2500.jpg?width=460&quality=85&auto=format&fit=max&s=977196a7d0df34d14d641578dcbd5cf8",
-      "big": "https://i.guim.co.uk/img/media/2646148c8adf2d17711a242670c8c0ae3e237df8/500_0_2500_2000/master/2500.jpg?width=700&quality=85&auto=format&fit=max&s=f4b10a1b6280b3e3059ded255ce4e479"
     }
   ],
   "outlets": [
@@ -2763,8 +2764,8 @@
   },
   "fullUpdated": "2026-12-05T12:16:15Z",
   "health": {
-    "football-data.org": "2026-12-05T14:30:39Z",
-    "News feeds": "2026-12-05T14:30:43Z",
+    "football-data.org": "2026-12-05T15:30:42Z",
+    "News feeds": "2026-12-05T15:30:48Z",
     "Claude": "2026-12-05T12:16:15Z"
   }
 }
