@@ -33,6 +33,8 @@ function ptZone(d) {
 @media (prefers-reduced-motion: no-preference) {
   #table-view .slide-l { animation: tab-in-l .22s ease-out; }
   #table-view .slide-r { animation: tab-in-r .22s ease-out; }
+  #season-view .slide-l { animation: tab-in-l .22s ease-out; }
+  #season-view .slide-r { animation: tab-in-r .22s ease-out; }
 }
 @keyframes tab-in-l { from { opacity: 0; transform: translateX(28px); } to { opacity: 1; transform: none; } }
 @keyframes tab-in-r { from { opacity: 0; transform: translateX(-28px); } to { opacity: 1; transform: none; } }
@@ -3329,6 +3331,10 @@ function render(data) {
     pickBox.innerHTML = P.map(function (s) {
       return "<a href=\"#season\" data-s=\"" + esc(s.key) + "\"" + (s.key === picked ? " class=\"on\" aria-current=\"true\"" : "") + ">" + esc(s.season) + "</a>";
     }).join("");
+    // Phones: the pill row scrolls sideways; keep the picked season in view (centred)
+    var on = pickBox.querySelector(".on");
+    if (on && !pickBox.hidden && pickBox.scrollWidth > pickBox.clientWidth)
+      pickBox.scrollLeft += on.getBoundingClientRect().left - pickBox.getBoundingClientRect().left - (pickBox.clientWidth - on.offsetWidth) / 2;
     window.lfcPinBars();
   }
   var show = function () {
@@ -3345,6 +3351,28 @@ function render(data) {
     if (a.dataset.s === picked) return;
     picked = a.dataset.s; seasonTabs(); show();
   });
+  // Swipe left / right (phones, tablets): Current season → 2025/26 → 2024/25 … and back, no wrap-around (owner,
+  // 2026-12-06). Same rules as the Standings swipe: clearly sideways, not starting in something that scrolls sideways.
+  var seasonView = document.getElementById("season-view"), sx = null, sy = 0;
+  var sideways = function (el) {
+    for (; el && el !== seasonView; el = el.parentElement) if (el.scrollWidth > el.clientWidth + 1 && /auto|scroll/.test(getComputedStyle(el).overflowX)) return true;
+    return false;
+  };
+  seasonView.addEventListener("touchstart", function (e) {
+    sx = e.touches.length === 1 && !tabsBox.hidden && !sideways(e.target) ? e.touches[0].clientX : null;
+    sy = e.touches[0].clientY;
+  }, { passive: true });
+  seasonView.addEventListener("touchend", function (e) {
+    if (sx === null) return;
+    var t = e.changedTouches[0], dx = t.clientX - sx, dy = t.clientY - sy;
+    sx = null;
+    if (Math.abs(dx) < 60 || Math.abs(dx) < 2 * Math.abs(dy)) return;
+    var keys = [""].concat(prior().map(function (s) { return s.key; }));
+    var next = keys[keys.indexOf(mode === "past" ? picked : "") + (dx < 0 ? 1 : -1)];
+    if (next === undefined) return;
+    mode = next ? "past" : "now"; picked = next; seasonTabs(); show();
+    [posBox, body].forEach(function (el) { el.classList.remove("slide-l", "slide-r"); void el.offsetWidth; el.classList.add(dx < 0 ? "slide-l" : "slide-r"); });
+  }, { passive: true });
 
   // The Season page (#season); every visit starts on the current season
   window.lfcSeason = function (data) {
