@@ -1336,6 +1336,20 @@ a.rp-tile:hover { border-color: var(--red); }
 #ss-chart text.now { fill: var(--fg); font-weight: 700; font-size: 14px; }
 .ss-key:not(:empty) { display: flex; flex-wrap: wrap; gap: 4px 16px; margin-top: 10px; font-size: .8rem; color: var(--muted); }
 .ss-key i { display: inline-block; width: 11px; height: 11px; border-radius: 2px; margin-right: 6px; vertical-align: -1px; }
+.ss-cmp { align-items: center; padding: 0 0 10px; }
+.ss-cmp > span:first-child { flex: none; font-size: .8rem; color: var(--muted); margin-right: 2px; }
+.ss-cmp .star { color: var(--gold); }
+button[aria-pressed="true"] .star { color: inherit; }
+.ss-key .star { color: var(--gold); margin-right: 4px; }
+.ss-vs:not([hidden]) { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin: 0 0 12px; }
+.ss-vs div { border: 1px solid var(--line); border-radius: 8px; padding: 8px 12px; font-size: .85rem; }
+.ss-vs small { display: block; color: var(--muted); font-size: .75rem; margin-bottom: 2px; }
+.ss-vs b { font-size: 1.15rem; }
+.ss-vs .d.up { color: var(--ok); } .ss-vs .d.dn { color: var(--bad); }
+.ss-key i.ln { width: 18px; height: 0; border-radius: 0; border-top: 2px solid var(--red); vertical-align: 3px; }
+.ss-key i.ln.ghost { border-top: 2px dashed var(--fg); opacity: .5; }
+#ss-chart text.ghost { fill: var(--muted); font-weight: 600; }
+.ss-tip .gh { opacity: .75; }
 .ss-tip { position: absolute; pointer-events: none; background: var(--fg); color: var(--bg); font-size: .8rem; line-height: 1.35; padding: 6px 10px; border-radius: 6px; white-space: nowrap; }
 .ss-btn { display: block; margin-top: 12px; background: none; border: 1px solid var(--line); border-radius: 999px; padding: 8px 14px; font: 600 .8rem/1 var(--font-body); color: var(--fg); cursor: pointer; }
 .ss-btn:hover { border-color: var(--red); }
@@ -3533,7 +3547,7 @@ function render(data) {
       .then(function (j) { finished = (Array.isArray(j) ? j : []).filter(function (s) { return /^\d{4}-\d{2}$/.test(s.key); }); seasonTabs(); if (S) draw(); });
   };
   function open(file) {
-    comp = { num: "all", pl: "all" }; kind = "goals"; full = asList = false;   // every visit starts fresh
+    comp = { num: "all", pl: "all" }; kind = "goals"; full = asList = false; cmpKey = "";   // every visit starts fresh (Compare with: None)
     want = file;
     var use = function (j) {
       if (want !== file) return;   // another season was picked meanwhile
@@ -3571,11 +3585,21 @@ function render(data) {
     document.getElementById("ss-year").textContent = S.season;
     if (want === "season.json") seasonTabs();
     var pos = S.games.some(function (g) { return key(g.comp) === "pl" && g.pos; });
-    posBox.innerHTML = !pos ? "" : "<div class=\"rp-card\"><h3 class=\"rp-h\">Premier League position</h3><p class=\"ss-sub\" id=\"ss-psub\"></p><div id=\"ss-chart\"></div><div class=\"ss-key\" id=\"ss-key\"></div>" +
+    posBox.innerHTML = !pos ? "" : "<div class=\"rp-card\"><h3 class=\"rp-h\">Premier League position</h3><p class=\"ss-sub\" id=\"ss-psub\"></p><div class=\"tr-chips ss-chips ss-cmp\" id=\"ss-cmp\" role=\"group\" aria-label=\"Compare with\" hidden></div><div class=\"ss-vs\" id=\"ss-vs\" hidden></div><div id=\"ss-chart\"></div><div class=\"ss-key\" id=\"ss-key\"></div>" +
       "<button type=\"button\" class=\"ss-btn\" id=\"ss-lbtn\" aria-controls=\"ss-list\"></button><div id=\"ss-list\"></div></div>";
     if (pos) {
       document.getElementById("ss-lbtn").addEventListener("click", function () { asList = !asList; posList(); });
       posList(); chart();
+      document.getElementById("ss-cmp").addEventListener("click", function (ev) {
+        var b = ev.target.closest("button[data-k]"); if (!b || b.dataset.k === cmpKey) return;
+        cmpKey = b.dataset.k; cmpRow();
+        if (!cmpKey) { chart(); return; }
+        var k = cmpKey;
+        cmpLoad(k).then(function () { if (cmpKey === k) chart(); }).catch(function () { if (cmpKey === k) { cmpKey = ""; cmpRow(); chart(); } });
+      });
+      // Current season: fetch the prior seasons now, so the champions' stars show and a comparison draws at once
+      cmpRow();
+      if (want === "season.json") Promise.all(prior().map(function (s) { return cmpLoad(s.key).catch(function () {}); })).then(function () { if (want === "season.json") { cmpRow(); chart(); } });
     }
     filtered();
     window.lfcPinBars();
@@ -3607,38 +3631,84 @@ function render(data) {
       return "<div class=\"ss-r" + (z ? " zn\" title=\"" + z[3] + " zone" : "") + "\" style=\"grid-template-columns:26px minmax(0,1fr) 4em" + (z ? ";--z:var(" + z[2] + ")" : "") + "\"><i>" + (i + 1) + "</i>" + (reps[g.id] ? "<a href=\"#report-" + esc(g.id) + "\">" : "<span>") + sc(g) + " " + esc(vs(g)) + " <em>" + fmtDay(g.kickoff) + "</em>" + (reps[g.id] ? "</a>" : "</span>") + "<b>" + (g.pos ? ord(g.pos) : "–") + "</b></div>";
     }).reverse().join("");
   }
+  // --- Compare with a past season (owner, 2026-12-06, from mockups/season-compare/): Current season only, a past season's
+  // league positions as a faint dashed line, and points after the same number of games. Starts on None every visit.
+  var cmpKey = "";
+  var ghostOf = function (k) { var c = k && got["season-" + k + ".json"]; return c ? c.j.games.filter(function (g) { return key(g.comp) === "pl" && g.pos; }) : null; };
+  var champ = function (k) { var G = ghostOf(k); return !!G && G.length >= 38 && G[G.length - 1].pos === 1; };
+  var cmpLoad = function (k) {
+    var file = "season-" + k + ".json";
+    if (got[file]) return Promise.resolve();
+    return fetch("reports/" + file, { cache: "no-cache" }).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+      .then(function (j) { got[file] = { j: j, at: Date.now() }; });
+  };
+  function cmpRow() {
+    var box = document.getElementById("ss-cmp"); if (!box) return;
+    var P = want === "season.json" ? prior() : [];
+    box.hidden = !P.length;
+    box.innerHTML = "<span>Compare with</span>" + [{ key: "", season: "None" }].concat(P).map(function (s) {
+      return "<button type=\"button\" data-k=\"" + esc(s.key) + "\" aria-pressed=\"" + (s.key === cmpKey) + "\">" + esc(s.season) +
+        (champ(s.key) ? " <span class=\"star\" title=\"Champions\">★</span>" : "") + "</button>";
+    }).join("");
+  }
   function chart() {
     var box = document.getElementById("ss-chart"); if (!box || !box.clientWidth) return;
     var all = plGames(), n = all.length, P = [];
     all.forEach(function (g, i) { if (g.pos) P.push({ g: g, i: i }); });
     var last = P[P.length - 1], ps = P.map(function (p) { return p.g.pos; });
-    document.getElementById("ss-psub").textContent = "After each Premier League game. " + (past ? "Finished " : "Now ") + ord(last.g.pos) + ", best " + ord(Math.min.apply(null, ps)) + ", lowest " + ord(Math.max.apply(null, ps)) + ". Shaded bands are the European Tournament and relegation zones.";
+    var G = want === "season.json" && cmpKey ? ghostOf(cmpKey) : null, gl = G ? got["season-" + cmpKey + ".json"].j.season : "";
+    var N = G ? Math.max(n, G.length) : n;
+    document.getElementById("ss-psub").textContent = "Updated after each Premier League game.";
+    // Points after the same number of games
+    var vsBox = document.getElementById("ss-vs"), then = G && G[last.i];
+    vsBox.hidden = !then;
+    if (then) {
+      var d = last.g.pts - then.pts, k = last.i + 1;
+      vsBox.innerHTML = "<div><small>This season · " + k + (k === 1 ? " game" : " games") + "</small><b>" + last.g.pts + " pts</b> <span>" + ord(last.g.pos) + "</span></div>" +
+        "<div><small>" + esc(gl) + " · " + k + (k === 1 ? " game" : " games") + "</small><b>" + then.pts + " pts</b> <span>" + ord(then.pos) + " · </span><span class=\"d" + (d > 0 ? " up" : d < 0 ? " dn" : "") + "\">" +
+        (d > 0 ? d + " fewer than now" : d < 0 ? (-d) + " more than now" : "same as now") + "</span></div>";
+    }
     var w = box.clientWidth, h = w < 500 ? 260 : 300, side = w >= 640, l = 40, r = side ? 178 : 48, t = 14, b = 28;
-    var X = function (i) { return n < 2 ? (l + w - r) / 2 : l + i * (w - l - r) / (n - 1); }, Y = function (p) { return t + (p - 1) * (h - t - b) / 19; };
-    var s = "<svg height=\"" + h + "\" viewBox=\"0 0 " + w + " " + h + "\" role=\"img\" aria-label=\"Liverpool's league position after each game, " + (past ? "finished " : "now ") + ord(last.g.pos) + "\">";
+    var X = function (i) { return N < 2 ? (l + w - r) / 2 : l + i * (w - l - r) / (N - 1); }, Y = function (p) { return t + (p - 1) * (h - t - b) / 19; };
+    var s = "<svg height=\"" + h + "\" viewBox=\"0 0 " + w + " " + h + "\" role=\"img\" aria-label=\"Liverpool's league position after each game, " + (past ? "finished " : "now ") + ord(last.g.pos) +
+      (G ? "; " + gl + " finished " + ord(G[G.length - 1].pos) : "") + "\">";
     // The Standings page's zones; named beside the chart when there's room, else in the key under it
     var row = (h - t - b) / 19;
     ZONES.forEach(function (z) {
       s += "<rect x=\"" + l + "\" y=\"" + (Y(z[0]) - row / 2) + "\" width=\"" + (w - l - r) + "\" height=\"" + (z[1] - z[0] + 1) * row + "\" fill=\"var(" + z[2] + ")\" opacity=\".16\"/>";
-      if (side) s += "<text x=\"" + (w - r + 10) + "\" y=\"" + ((z[0] === 1 ? Y(1.4) : Y((z[0] + z[1]) / 2)) + 4) + "\">" + z[3] + " zone</text>";
+      if (side) s += "<text x=\"" + (w - r + 22) + "\" y=\"" + ((z[0] === 1 ? Y(1.4) : Y((z[0] + z[1]) / 2)) + 4) + "\">" + z[3] + " zone</text>";
     });
     [1, 4, 10, 17, 20].forEach(function (p) { s += "<line x1=\"" + l + "\" x2=\"" + (w - r) + "\" y1=\"" + Y(p) + "\" y2=\"" + Y(p) + "\" stroke=\"var(--line)\"/><text x=\"" + (l - 8) + "\" y=\"" + (Y(p) + 4) + "\" text-anchor=\"end\">" + ord(p) + "</text>"; });
-    var step = Math.max(1, Math.ceil(n / (w < 500 ? 8 : 14)));
-    for (var i = 0; i < n; i += step) s += "<text x=\"" + X(i) + "\" y=\"" + (h - 6) + "\" text-anchor=\"middle\">" + (i + 1) + "</text>";
+    var step = Math.max(1, Math.ceil(N / (w < 500 ? 8 : 14)));
+    for (var i = 0; i < N; i += step) s += "<text x=\"" + X(i) + "\" y=\"" + (h - 6) + "\" text-anchor=\"middle\">" + (i + 1) + "</text>";
+    if (G) {
+      var gEnd = G[G.length - 1], gi = G.length - 1;
+      s += "<polyline class=\"ghost\" fill=\"none\" stroke=\"var(--fg)\" stroke-width=\"2\" stroke-dasharray=\"5 4\" opacity=\".45\" stroke-linejoin=\"round\" points=\"" +
+        G.map(function (g, j) { return X(j) + "," + Y(g.pos); }).join(" ") + "\"/>" +
+        "<text class=\"now ghost\" text-anchor=\"end\" x=\"" + (X(gi) - 4) + "\" y=\"" + (gEnd.pos >= 17 ? Y(gEnd.pos) - 10 : Y(gEnd.pos) + 20) + "\">" + ord(gEnd.pos) + "</text>";
+    }
     s += "<polyline fill=\"none\" stroke=\"var(--red)\" stroke-width=\"2\" stroke-linejoin=\"round\" points=\"" + P.map(function (p) { return X(p.i) + "," + Y(p.g.pos); }).join(" ") + "\"/>";
-    var dot = n > 20 && w < 500 ? 3 : 5;
+    var dot = N > 20 && w < 500 ? 3 : 5;
     P.forEach(function (p) { s += "<circle cx=\"" + X(p.i) + "\" cy=\"" + Y(p.g.pos) + "\" r=\"" + dot + "\" fill=\"var(--red)\" stroke=\"var(--surface)\" stroke-width=\"" + (dot > 3 ? 2 : 1) + "\"/>"; });
-    // Beside the last dot, or above it when the zone names are there
-    box.innerHTML = s + "<text class=\"now\"" + (side ? " text-anchor=\"" + (n < 2 ? "middle" : "end") + "\" x=\"" + (X(last.i) + 2) + "\" y=\"" + (Y(last.g.pos) < 34 ? Y(last.g.pos) + 22 : Y(last.g.pos) - 11) + "\">" :
+    // Beside the last dot, or above it when the zone names (or a comparison line ahead) are there
+    var above = side || !!G;
+    box.innerHTML = s + "<text class=\"now\"" + (above ? " text-anchor=\"" + (N < 2 ? "middle" : "end") + "\" x=\"" + (X(last.i) - 4) + "\" y=\"" + (Y(last.g.pos) < 34 ? Y(last.g.pos) + 22 : Y(last.g.pos) - 11) + "\">" :
       " x=\"" + (X(last.i) + 11) + "\" y=\"" + (Y(last.g.pos) + 5) + "\">") + ord(last.g.pos) + "</text></svg><div class=\"ss-tip\" hidden></div>";
-    document.getElementById("ss-key").innerHTML = side ? "" : ZONES.map(function (z) { return "<span><i style=\"background:var(" + z[2] + ")\"></i>" + z[3] + " zone</span>"; }).join("");
+    document.getElementById("ss-key").innerHTML = (G ? "<span><i class=\"ln\"></i>This season</span><span><i class=\"ln ghost\"></i>" + esc(gl) + (champ(cmpKey) ? " (champions)" : "") + "</span>" : "") +
+      (side ? "" : ZONES.map(function (z) { return "<span><i style=\"background:var(" + z[2] + ")\"></i>" + z[3] + " zone</span>"; }).join("")) +
+      (want === "season.json" && prior().some(function (s) { return champ(s.key); }) ? "<span><b class=\"star\">★</b> Premier League champions</span>" : "");
     var svg = box.firstChild, tip = box.lastChild;
     var show = function (e) {
-      var x = e.clientX - svg.getBoundingClientRect().left, p = P.reduce(function (a, c) { return Math.abs(X(c.i) - x) < Math.abs(X(a.i) - x) ? c : a; });
-      tip.innerHTML = "<b>" + ord(p.g.pos) + "</b> · " + (+p.g.pts) + " pts<br>Game " + (p.i + 1) + ": " + sc(p.g) + " " + esc(vs(p.g));
+      var x = e.clientX - svg.getBoundingClientRect().left;
+      var j = Math.max(0, Math.min(N - 1, Math.round(N < 2 ? 0 : (x - l) / ((w - l - r) / (N - 1)))));
+      if (!G) j = P.reduce(function (a, c) { return Math.abs(X(c.i) - x) < Math.abs(X(a.i) - x) ? c : a; }).i;
+      var a = all[j] && all[j].pos ? all[j] : null, c = G && G[j];
+      if (!a && !c) { tip.hidden = true; return; }
+      tip.innerHTML = (a ? "<b>" + ord(a.pos) + "</b> · " + (+a.pts) + " pts<br>Game " + (j + 1) + ": " + sc(a) + " " + esc(vs(a)) : "Game " + (j + 1)) +
+        (c ? "<br><span class=\"gh\">" + esc(gl) + ": " + ord(c.pos) + " · " + (+c.pts) + " pts</span>" : "");
       tip.hidden = false;
-      tip.style.left = Math.max(0, Math.min(w - tip.offsetWidth, X(p.i) - tip.offsetWidth / 2)) + "px";
-      tip.style.top = (Y(p.g.pos) + 14) + "px";
+      tip.style.left = Math.max(0, Math.min(w - tip.offsetWidth, X(j) - tip.offsetWidth / 2)) + "px";
+      tip.style.top = (Y(a ? a.pos : c.pos) + 14) + "px";
     };
     svg.addEventListener("pointermove", show); svg.addEventListener("pointerdown", show);
     svg.addEventListener("pointerleave", function () { tip.hidden = true; });
