@@ -2308,7 +2308,10 @@ function render(data) {
     // played count is behind the team's record on the scoreboard) is added; games in progress are added at their current
     // score. Teams that will have played fewer than Liverpool get their next game's day ("Sun"), from the next 3 days.
     var ltOpen = false, ltFinal = false, ltHtml = "", ltLater = null, ltBusy = false;
-    var ESPN_PL = "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard", ESPN_LFC = "364";
+    // Premier League, and the Champions League while it's in its league phase (owner, 2026-12-06: 36 clubs, 8 games each;
+    // a team that has played all 8 is past it, so no table in the knockouts)
+    var ltLeague = /^Premier/i.test(next.comp) ? "eng.1" : /^Champions League$/i.test(next.comp) ? "uefa.champions" : "";
+    var ESPN_SB = "https://site.api.espn.com/apis/site/v2/sports/soccer/" + ltLeague + "/scoreboard", ESPN_LFC = "364";
     var ordinal = function (n) { var s = ["th", "st", "nd", "rd"], v = n % 100; return n + (s[(v - 20) % 10] || s[v] || s[0]); };
     var etDay = function (plus) {   // ESPN's scoreboard days are US Eastern dates
       return new Intl.DateTimeFormat("en-CA", { timeZone: "America/New_York", year: "numeric", month: "2-digit", day: "2-digit" })
@@ -2321,7 +2324,8 @@ function render(data) {
         var s = {}; (e.stats || []).forEach(function (x) { s[x.name] = x.value; });
         rows[e.team.id] = { id: e.team.id, name: e.team.displayName, p: +s.gamesPlayed || 0, pts: +s.points || 0, gd: +s.pointDifferential || 0, gf: +s.pointsFor || 0 };
       });
-      if (!rows[ESPN_LFC] || Object.keys(rows).length < 20) return "";
+      if (!rows[ESPN_LFC] || Object.keys(rows).length < 18) return "";
+      if (ltLeague === "uefa.champions" && rows[ESPN_LFC].p >= 8) return "";   // league phase over
       var add = function (r, f, a) { r.p++; r.gd += f - a; r.gf += f; r.pts += f > a ? 3 : f === a ? 1 : 0; };
       var order = function () {
         list = Object.keys(rows).map(function (k) { return rows[k]; }).sort(function (a, b) { return b.pts - a.pts || b.gd - a.gd || b.gf - a.gf; });
@@ -2384,7 +2388,8 @@ function render(data) {
       return "<button type=\"button\" class=\"lt-pill\" aria-expanded=\"" + ltOpen + "\" aria-controls=\"lt-mini\">" + (ltFinal ? "Table now" : "Live table") + ": <b>" + ordinal(us.pos) + "</b> " + mv(us) +
         " · " + us.pts + " pts <span aria-hidden=\"true\">" + (ltOpen ? "▴" : "▾") + "</span></button>" +
         "<div class=\"lt-mini\" id=\"lt-mini\"" + (ltOpen ? "" : " hidden") + "><div class=\"lt-r hd\"><span></span><span></span><span>Team</span><span></span><span>P</span><span>GD</span><span>Pts</span></div>" +
-        rowsHtml + "<div class=\"lt-foot\">Scores from games in progress, from ESPN · outlined tag: still to play</div></div>";
+        rowsHtml + "<div class=\"lt-foot\">" + (ltLeague === "uefa.champions" ? "Top 8 go to the round of 16, 9th–24th to the play-offs · " : "") +
+        "Scores from games in progress, from ESPN · outlined tag: still to play</div></div>";
     };
     var ltWire = function (box) {
       var b = box.querySelector(".lt-pill"); if (!b) return;
@@ -2400,8 +2405,8 @@ function render(data) {
       if (ltBusy) return;
       ltBusy = true;
       var later = ltLater ? Promise.resolve(ltLater)
-        : Promise.all([1, 2, 3].map(function (n) { return getJson(ESPN_PL + "?dates=" + etDay(n)).catch(function () { return {}; }); }));
-      Promise.all([getJson("https://site.api.espn.com/apis/v2/sports/soccer/eng.1/standings"), getJson(ESPN_PL + "?dates=" + etDay(0)), later])
+        : Promise.all([1, 2, 3].map(function (n) { return getJson(ESPN_SB + "?dates=" + etDay(n)).catch(function () { return {}; }); }));
+      Promise.all([getJson("https://site.api.espn.com/apis/v2/sports/soccer/" + ltLeague + "/standings"), getJson(ESPN_SB + "?dates=" + etDay(0)), later])
         .then(function (a) {
           ltLater = a[2];
           ltHtml = ltBuild(a[0], a[1], a[2]);
@@ -2455,8 +2460,8 @@ function render(data) {
         document.getElementById("next-label").innerHTML = (s.live ? "<span class=\"live-dot\" aria-hidden=\"true\"></span>Live · "
           : s.status === "FINISHED" ? "Final score · " : "") + derbyText + esc(next.comp);
         cd.setAttribute("aria-label", "Score");
-        // Live table under the score, Premier League only, from kick-off until the banner moves on
-        var useLt = /^Premier/i.test(next.comp) && (s.live || s.status === "PAUSED" || s.status === "FINISHED");
+        // Live table under the score (Premier League, Champions League league phase), from kick-off until the banner moves on
+        var useLt = !!ltLeague && (s.live || s.status === "PAUSED" || s.status === "FINISHED");
         if (useLt && ltFinal !== (s.status === "FINISHED")) { ltFinal = s.status === "FINISHED"; ltHtml = ""; }
         // Team badge when the relay supplies one; the abbreviation otherwise (or if the image fails to load)
         var side = function (t) {
