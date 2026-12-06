@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T17:30:48Z",
+  "updated": "2026-12-06T20:00:51Z",
   "venue": {
     "name": "Whiskey Girl",
     "address": "702 Fifth Ave (at G St), Gaslamp Quarter, San Diego, CA 92101",
@@ -357,11 +357,11 @@
         "team": "Arsenal",
         "p": 14,
         "w": 9,
-        "d": 3,
-        "l": 2,
-        "gf": 20,
+        "d": 4,
+        "l": 1,
+        "gf": 21,
         "ga": 11,
-        "pts": 30
+        "pts": 31
       },
       {
         "pos": 2,
@@ -420,17 +420,6 @@
       },
       {
         "pos": 7,
-        "team": "Tottenham Hotspur",
-        "p": 14,
-        "w": 6,
-        "d": 4,
-        "l": 4,
-        "gf": 16,
-        "ga": 12,
-        "pts": 22
-      },
-      {
-        "pos": 8,
         "team": "Chelsea",
         "p": 14,
         "w": 7,
@@ -441,7 +430,7 @@
         "pts": 22
       },
       {
-        "pos": 9,
+        "pos": 8,
         "team": "AFC Bournemouth",
         "p": 14,
         "w": 6,
@@ -452,7 +441,7 @@
         "pts": 22
       },
       {
-        "pos": 10,
+        "pos": 9,
         "team": "Hull City",
         "p": 14,
         "w": 5,
@@ -461,6 +450,17 @@
         "gf": 19,
         "ga": 14,
         "pts": 21
+      },
+      {
+        "pos": 10,
+        "team": "Tottenham Hotspur",
+        "p": 14,
+        "w": 5,
+        "d": 5,
+        "l": 4,
+        "gf": 16,
+        "ga": 13,
+        "pts": 20
       },
       {
         "pos": 11,
@@ -1328,20 +1328,20 @@
     {
       "date": "2026-12-06",
       "source": "Liverpool Echo",
+      "title": "Liverpool January transfer move now clear and £172m missed targets have proven it",
+      "summary": "Liverpool were overpowered in midfield against Chelsea and it has underlined what must happen in the January transfer window",
+      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-january-transfer-move-now-35018734",
+      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35018905.ece/ALTERNATES/s615/0_GettyImages-2307858334.jpg",
+      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35018905.ece/ALTERNATES/s1200/0_GettyImages-2307858334.jpg"
+    },
+    {
+      "date": "2026-12-06",
+      "source": "Liverpool Echo",
       "title": "Virgil van Dijk plans Bradley Barcola talks as Liverpool captain admits there's 'no excuse'",
       "summary": "Liverpool captain Virgil van Dijk has spoken after the dismal Premier League defeat at Chelsea on Saturday afternoon",
       "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/virgil-van-dijk-plans-bradley-35017699",
       "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35017993.ece/ALTERNATES/s615/0_imagemaker-2026-12-06T121148798.jpg",
       "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35017993.ece/ALTERNATES/s1200/0_imagemaker-2026-12-06T121148798.jpg"
-    },
-    {
-      "date": "2026-12-06",
-      "source": "Liverpool Echo",
-      "title": "Bradley Barcola faces threat of second Liverpool ban as Ronald Araujo suspension worry grows",
-      "summary": "Liverpool winger Bradley Barcola could serve another one-match ban as selection headache grows for Andoni Iraola",
-      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/bradley-barcola-faces-threat-second-35017620",
-      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35017680.ece/ALTERNATES/s615/0_GettyImages-2307733108.jpg",
-      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35017680.ece/ALTERNATES/s1200/0_GettyImages-2307733108.jpg"
     },
     {
       "date": "2026-12-05",
@@ -2843,8 +2843,8 @@
   },
   "fullUpdated": "2026-12-06T12:16:13Z",
   "health": {
-    "football-data.org": "2026-12-06T17:30:39Z",
-    "News feeds": "2026-12-06T17:30:44Z",
+    "football-data.org": "2026-12-06T20:00:40Z",
+    "News feeds": "2026-12-06T20:00:45Z",
     "Claude": "2026-12-06T12:16:13Z"
   }
 }
