@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T04:15:37Z",
+  "updated": "2026-12-06T12:16:14Z",
   "venue": {
     "name": "Whiskey Girl",
     "address": "702 Fifth Ave (at G St), Gaslamp Quarter, San Diego, CA 92101",
@@ -873,8 +873,8 @@
       "opp": "AFC Bournemouth",
       "ha": "H",
       "comp": "Carabao Cup QF",
-      "scope": "domestic",
       "kickoff": "2026-12-16T20:00:00Z",
+      "scope": "domestic",
       "venueClosed": false,
       "watchAt": "whiskeygirl",
       "usLocked": false,
@@ -1239,63 +1239,110 @@
       "pos": "FW",
       "status": "out",
       "issue": "Calf",
-      "detail": "Missed the Sunderland win after a calf problem picked up on Netherlands duty. He is expected to miss the Chelsea game too, with no return date confirmed.",
-      "reported": "2026-12-04",
+      "detail": "A calf problem picked up on Netherlands duty kept him out of the Sunderland win and the Chelsea defeat. No return date has been confirmed.",
       "source": "Liverpool FC",
-      "url": "https://www.liverpoolfc.com/news/chelsea-v-liverpool-team-news-3"
+      "url": "https://www.liverpoolfc.com/news/chelsea-v-liverpool-team-news-3",
+      "reported": "2026-12-04"
     },
     {
       "player": "Ryan Gravenberch",
       "pos": "MF",
       "status": "out",
       "issue": "Heel",
-      "detail": "Ongoing heel problem has kept him out for six straight matches, and he has been given extra rest. He is expected to miss Chelsea, with no firm return date.",
-      "reported": "2026-12-04",
+      "detail": "He has not appeared since late October because of an ongoing heel problem, and he has been given extra rest. No firm return date has been set.",
       "source": "Liverpool FC",
-      "url": "https://www.liverpoolfc.com/news/chelsea-v-liverpool-team-news-3"
+      "url": "https://www.liverpoolfc.com/news/liverpools-injury-list-suspensions-and-availability",
+      "reported": "2026-12-05"
     },
     {
       "player": "Hugo Ekitike",
       "pos": "FW",
       "status": "out",
       "issue": "Achilles",
-      "detail": "Still sidelined while recovering from his Achilles injury. No return date has been given.",
-      "reported": "2026-12-04",
-      "source": "Liverpool FC",
-      "url": "https://www.liverpoolfc.com/news/chelsea-v-liverpool-team-news-3"
+      "detail": "He is still sidelined while recovering from his Achilles rupture. He is not expected back until 2027.",
+      "source": "This Is Anfield",
+      "url": "https://www.thisisanfield.com/2026/12/liverpool-fc-team-news-vs-chelsea-injuries-suspensions-available-squad-2/",
+      "reported": "2026-12-05"
     },
     {
       "player": "Conor Bradley",
       "pos": "DF",
       "status": "out",
       "issue": "Knee",
-      "detail": "He is in the last part of his rehab after knee surgery and training with the group. He is close to match minutes, with U21 or closed-door games planned first.",
-      "reported": "2026-12-04",
+      "detail": "He is in the final stage of rehab after knee surgery and is close to playing minutes. He will first play U21 or friendly games.",
       "source": "Liverpool FC",
-      "url": "https://www.liverpoolfc.com/news/chelsea-v-liverpool-team-news-3"
+      "url": "https://www.liverpoolfc.com/news/liverpools-injury-list-suspensions-and-availability",
+      "reported": "2026-12-05"
     },
     {
       "player": "Giovanni Leoni",
       "pos": "DF",
       "status": "out",
       "issue": "ACL",
-      "detail": "He played 45 minutes for the U21s after more than a year out with an ACL injury. Iraola plans more U21 or friendly minutes before any first-team return.",
-      "reported": "2026-12-04",
-      "source": "Liverpool.com",
-      "url": "https://www.liverpool.com/liverpool-fc-news/features/liverpool-injury-news-latest-alexander-35013348"
+      "detail": "He played 45 minutes for the U21s after more than a year out, and he is still unavailable for the first team. More U21 or friendly minutes are planned first.",
+      "source": "Liverpool FC",
+      "url": "https://www.liverpoolfc.com/news/liverpools-injury-list-suspensions-and-availability",
+      "reported": "2026-12-05"
     },
     {
       "player": "Vitezslav Jaros",
       "pos": "GK",
       "status": "out",
-      "issue": "Knee ligament",
-      "detail": "Unavailable after a knee ligament injury suffered on loan at Ajax. No return date has been confirmed.",
-      "reported": "2026-12-04",
+      "issue": "Knee",
+      "detail": "He is unavailable with a knee problem. He is not expected to return until 2027.",
       "source": "This Is Anfield",
-      "url": "https://www.thisisanfield.com/2026/12/liverpool-fc-team-news-vs-chelsea-injuries-suspensions-available-squad-2/"
+      "url": "https://www.thisisanfield.com/2026/12/liverpool-fc-team-news-vs-chelsea-injuries-suspensions-available-squad-2/",
+      "reported": "2026-12-05"
+    },
+    {
+      "player": "Bradley Barcola",
+      "pos": "FW",
+      "status": "out",
+      "issue": "Suspension",
+      "detail": "He was sent off for two yellow cards at Chelsea and will miss the Leeds game on December 12. He is also one booking away from another ban.",
+      "source": "Liverpool FC",
+      "url": "https://www.liverpoolfc.com/news/liverpools-injury-list-suspensions-and-availability",
+      "reported": "2026-12-05",
+      "suspension": "red",
+      "banFrom": "2026-12-05",
+      "banGames": 1,
+      "banComp": "domestic"
+    },
+    {
+      "player": "Alexis Mac Allister",
+      "pos": "MF",
+      "status": "out",
+      "issue": "Suspension",
+      "detail": "He picked up his fifth Premier League yellow card at Chelsea and will miss the Leeds game on December 12.",
+      "source": "Liverpool FC",
+      "url": "https://www.liverpoolfc.com/news/liverpools-injury-list-suspensions-and-availability",
+      "reported": "2026-12-05",
+      "suspension": "yellows",
+      "yellows": 5,
+      "banFrom": "2026-12-05",
+      "banGames": 1,
+      "banComp": "domestic"
     }
   ],
   "news": [
+    {
+      "date": "2026-12-06",
+      "source": "Liverpool Echo",
+      "title": "Bradley Barcola faces threat of second Liverpool ban as Ronald Araujo suspension worry grows",
+      "summary": "Liverpool winger Bradley Barcola could serve another one-match ban as selection headache grows for Andoni Iraola",
+      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/bradley-barcola-faces-threat-second-35017620",
+      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35017680.ece/ALTERNATES/s615/0_GettyImages-2307733108.jpg",
+      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35017680.ece/ALTERNATES/s1200/0_GettyImages-2307733108.jpg"
+    },
+    {
+      "date": "2026-12-06",
+      "source": "Liverpool Echo",
+      "title": "National media react as 'lucky' Liverpool title hopes dismissed with 'flabby midfield' blasted",
+      "summary": "How the national media reacted to Liverpool's pathetic Premier League loss at Chelsea on Saturday afternoon",
+      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/national-media-react-lucky-liverpool-35017525",
+      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35017566.ece/ALTERNATES/s615/0_GettyImages-2307825272.jpg",
+      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35017566.ece/ALTERNATES/s1200/0_GettyImages-2307825272.jpg"
+    },
     {
       "date": "2026-12-05",
       "source": "The Guardian",
@@ -1313,24 +1360,6 @@
       "url": "https://www.bbc.co.uk/sport/football/articles/cqx2w4jwkvv1o",
       "img": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/5282/live/3094cc90-f103-11f1-99b6-a35a62fa4264.jpg",
       "big": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/5282/live/3094cc90-f103-11f1-99b6-a35a62fa4264.jpg"
-    },
-    {
-      "date": "2026-12-05",
-      "source": "Liverpool Echo",
-      "title": "Andoni Iraola reacts to Bradley Barcola Chelsea red card as Liverpool boss demands consistency",
-      "summary": "Andoni Iraola reflects on Bradley Barcola's red card as Liverpool are beaten 3-0 by Chelsea at Stamford Bridge",
-      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/andoni-iraola-reacts-bradley-barcola-35014865",
-      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35015910.ece/ALTERNATES/s615/0_iraola.jpg",
-      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35015910.ece/ALTERNATES/s1200/0_iraola.jpg"
-    },
-    {
-      "date": "2026-12-05",
-      "source": "Liverpool Echo",
-      "title": "Andoni Iraola's Liverpool take huge backward step as Bradley Barcola has to be questioned",
-      "summary": "Verdict from Stamford Bridge as 10-man Liverpool are beaten 3-0 by Chelsea in the Premier League",
-      "url": "https://www.liverpoolecho.co.uk/sport/football/match-reports/andoni-iraolas-liverpool-take-huge-35014784",
-      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35015791.ece/ALTERNATES/s615/0_GettyImages-2308386454.jpg",
-      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35015791.ece/ALTERNATES/s1200/0_GettyImages-2308386454.jpg"
     },
     {
       "date": "2026-12-05",
@@ -2812,10 +2841,10 @@
     "headlinesFor": null,
     "checked": "2026-12-06"
   },
-  "fullUpdated": "2026-12-05T12:16:15Z",
+  "fullUpdated": "2026-12-06T12:16:13Z",
   "health": {
-    "football-data.org": "2026-12-06T04:15:28Z",
-    "News feeds": "2026-12-06T04:15:34Z",
-    "Claude": "2026-12-05T12:16:15Z"
+    "football-data.org": "2026-12-06T12:15:41Z",
+    "News feeds": "2026-12-06T12:15:44Z",
+    "Claude": "2026-12-06T12:16:13Z"
   }
 }
