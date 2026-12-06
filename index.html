@@ -1290,6 +1290,8 @@ a.rp-tile:hover { border-color: var(--red); }
 /* ===== Season page (#season, 2026-12-03): league position line, season in numbers, player stats (reports/season.json) ===== */
 #season-view .pin-bar .sec-head { margin-bottom: 0; }
 #ss-pos { margin-top: 16px; }
+#ss-pick { position: static; margin-top: 0; }
+#ss-tabs[hidden], #ss-pick[hidden] { display: none; }
 /* Competition buttons, one row for Season in numbers and one for Player stats (tr-chips look) */
 .ss-chips.tr-chips { border-bottom: 0; padding: 0 0 12px; }
 #ss-body { display: grid; gap: 18px; margin-top: 16px; }
@@ -1616,8 +1618,6 @@ a.fm-sq:hover { outline: 2px solid var(--fg); outline-offset: 1px; }
         <button type="button" role="tab" id="tab-story" aria-controls="pane-story" data-tab="story">The story</button>
         <button type="button" role="tab" id="tab-legends" aria-controls="pane-legends" data-tab="legends">Liverpool Legends</button>
         <button type="button" role="tab" id="tab-trophies" aria-controls="pane-trophies" data-tab="trophies">Trophy cabinet</button>
-        <!-- Finished seasons, reports/seasons.json; hidden until there is one -->
-        <button type="button" role="tab" id="tab-seasons" aria-controls="pane-seasons" data-tab="seasons" hidden>Season Stats</button>
       </div>
       </div>
       <div role="tabpanel" id="pane-story" aria-labelledby="tab-story">
@@ -1630,13 +1630,6 @@ a.fm-sq:hover { outline: 2px solid var(--fg); outline-offset: 1px; }
         <p class="hist-intro">Some of the players who made Liverpool, decade by decade. Tap a name to read more.</p>
         <div class="dec-chips" id="dec-chips"></div>
         <div id="legends"></div>
-      </div>
-      <!-- The Season page's own sections (#ss-pos, #ss-body) are moved in here while this tab is open -->
-      <div role="tabpanel" id="pane-seasons" aria-labelledby="tab-seasons" hidden>
-        <p class="hist-intro">Finished seasons. Pick one to see its league position, numbers and player stats.</p>
-        <div class="tr-chips" id="ss-pick" role="group" aria-label="Season"></div>
-        <div id="ss-past"></div>
-        <p class="note">Counted from our match reports (ESPN match data). Own goals and shoot-out kicks aren't counted for players. A clean sheet goes to the goalkeeper who played the whole game.</p>
       </div>
       <div role="tabpanel" id="pane-trophies" aria-labelledby="tab-trophies" hidden>
         <div class="honours-total"><b id="major-total"></b><span>major trophies across the seven competitions below</span></div>
@@ -1658,6 +1651,12 @@ a.fm-sq:hover { outline: 2px solid var(--fg); outline-offset: 1px; }
     <section aria-labelledby="ss-h">
       <div class="pin-bar">
         <div class="sec-head"><h2 id="ss-h">Season stats</h2><span class="label" id="ss-year"></span></div>
+        <!-- Shown once a season has finished (reports/seasons.json); the pills only on Prior seasons, newest first -->
+        <div class="tabs" id="ss-tabs" role="tablist" aria-label="Season" hidden>
+          <button type="button" role="tab" data-t="now">Current season</button>
+          <button type="button" role="tab" data-t="past">Prior seasons</button>
+        </div>
+        <div class="dec-chips" id="ss-pick" role="group" aria-label="Prior season" hidden></div>
       </div>
       <!-- League position: Premier League only, not filtered; the two sections under it have their own buttons -->
       <div id="ss-pos"></div>
@@ -2408,7 +2407,12 @@ function render(data) {
   var SHORT_NAMES = { "Brighton & Hove Albion": "Brighton", "Tottenham Hotspur": "Spurs", "Wolverhampton Wanderers": "Wolves",
     "Manchester United": "Man Utd", "Manchester City": "Man City", "Nottingham Forest": "Nott'm Forest", "West Ham United": "West Ham",
     "Newcastle United": "Newcastle", "Leeds United": "Leeds", "West Bromwich Albion": "West Brom", "Sheffield United": "Sheffield Utd",
-    "Crystal Palace": "Palace" };
+    "Crystal Palace": "Palace",
+    // Added 2026-12-06 with the prior seasons (ESPN's names)
+    "AFC Bournemouth": "Bournemouth", "Leicester City": "Leicester", "Atlético Madrid": "Atlético", "Paris Saint-Germain": "PSG",
+    "Internazionale": "Inter", "Ajax Amsterdam": "Ajax", "Bayer Leverkusen": "Leverkusen", "Eintracht Frankfurt": "Frankfurt",
+    "FC Midtjylland": "Midtjylland", "FC Porto": "Porto", "LASK Linz": "LASK", "Union St.-Gilloise": "Union SG",
+    "Preston North End": "Preston", "Accrington Stanley": "Accrington", "Plymouth Argyle": "Plymouth", "Shrewsbury Town": "Shrewsbury" };
   window.lfcShort = SHORT_NAMES;   // the match report pages use the same short names
   var compTag = function (c) {
     var t = /^Premier/.test(c) ? ["", "PL"] : /^Champions/.test(c) ? ["ucl", "UCL"] : /^(Carabao|League Cup)/.test(c) ? ["cup", "Carabao"]
@@ -3207,7 +3211,6 @@ function render(data) {
     Object.keys(views).forEach(function (k) { views[k].el.hidden = !cur || views[k].el !== views[cur].el; });
     mainParts.forEach(function (el) { if (el) el.hidden = !!cur; });
     if (cur === "#season") window.lfcSeason(data);
-    if (cur === "#history") window.lfcHistSeason();
     if (cur === "#standings") showTab("pl");   // every visit to Standings opens on the Premier League
     if (cur === "#squad" || cur === "#transfers") setSq(cur === "#transfers" ? "tr" : "team");   // menu: First team
     window.lfcPinBars();
@@ -3299,26 +3302,62 @@ function render(data) {
   var short = function (o) { return (window.lfcShort || {})[o] || o; };
   var sc = function (g) { return g.score[0] + "–" + g.score[1]; };
   var vs = function (g) { return (g.ha === "A" ? "at " : "v ") + short(g.opp); };
-  var key = function (c) { return /^premier/i.test(c) ? "pl" : /champions/i.test(c) ? "ucl" : /carabao|league cup|efl cup/i.test(c) ? "lc" : /fa cup/i.test(c) ? "fa" : "other"; };
+  var key = function (c) { return /^premier/i.test(c) ? "pl" : /champions/i.test(c) ? "ucl" : /europa/i.test(c) ? "uel" : /carabao|league cup|efl cup/i.test(c) ? "lc" : /fa cup/i.test(c) ? "fa" : "other"; };
   var diff = function (g) { return g.score[0] - g.score[1]; };
   var mark = function (m) { return String(m || "").replace(/'\+/, "+").replace(/'/g, "′"); };
   var KINDS = [["goals", "Goals"], ["assists", "Assists"], ["sheets", "Clean sheets"], ["cards", "Cards"]], MANY = 8;
   var ZONES = [[1, 4, "--europa", "Champions League"], [5, 5, "--uel", "Europa League"], [6, 6, "--ok", "Conference League"], [18, 20, "--bad", "Relegation"]];
-  var COMPS = [["all", "All", "All competitions"], ["pl", "PL", "Premier League"], ["ucl", "UCL", "Champions League"], ["lc", "Carabao", "Carabao Cup"], ["fa", "FA Cup", "FA Cup"]];
+  var COMPS = [["all", "All", "All competitions"], ["pl", "PL", "Premier League"], ["ucl", "UCL", "Champions League"], ["uel", "UEL", "Europa League"], ["lc", "Carabao", "Carabao Cup"], ["fa", "FA Cup", "FA Cup"]];
   var body = document.getElementById("ss-body"), posBox = document.getElementById("ss-pos");
   var S = null, got = {}, want = "", past = false, squad = {}, names = {}, comp = {}, kind = "goals", full = false, asList = false;
+  var finished = null, mode = "now", picked = "", reps = {};
+  var tabsBox = document.getElementById("ss-tabs"), pickBox = document.getElementById("ss-pick");
 
-  // This season on the Season page, or a finished one on the History page's Season Stats tab (key "2026-27"). Both use
-  // the same two boxes (#ss-pos, #ss-body), moved to whichever page is open.
+  // "Current season" = season.json; "Prior seasons" = one pill per finished season (season-2026-27.json, key "2026-27"),
+  // newest first. Over the summer season.json is still the season just finished, so it isn't a prior one yet.
+  var prior = function () {
+    var cur = got["season.json"] && got["season.json"].j.season;
+    return (finished || []).filter(function (s) { return s.season !== cur; });
+  };
+  function seasonTabs() {
+    var P = prior();
+    if (!P.length) mode = "now";
+    if (mode === "past" && !P.some(function (s) { return s.key === picked; })) picked = P[0].key;
+    tabsBox.hidden = !P.length;
+    tabsBox.querySelectorAll("button").forEach(function (b) { var on = b.dataset.t === mode; b.setAttribute("aria-selected", String(on)); b.tabIndex = on ? 0 : -1; });
+    pickBox.hidden = mode !== "past";
+    pickBox.innerHTML = P.map(function (s) {
+      return "<a href=\"#season\" data-s=\"" + esc(s.key) + "\"" + (s.key === picked ? " class=\"on\" aria-current=\"true\"" : "") + ">" + esc(s.season) + "</a>";
+    }).join("");
+    window.lfcPinBars();
+  }
+  var show = function () {
+    open(mode === "past" ? "season-" + picked + ".json" : "season.json");
+    if (window.scrollY > 0) window.scrollTo(0, 0);
+  };
+  tabsBox.addEventListener("click", function (ev) {
+    var b = ev.target.closest("button"); if (!b || b.dataset.t === mode) return;
+    mode = b.dataset.t; picked = mode === "past" ? prior()[0].key : ""; seasonTabs(); show();
+  });
+  pickBox.addEventListener("click", function (ev) {
+    var a = ev.target.closest("a[data-s]"); if (!a) return;
+    ev.preventDefault();
+    if (a.dataset.s === picked) return;
+    picked = a.dataset.s; seasonTabs(); show();
+  });
+
+  // The Season page (#season); every visit starts on the current season
   window.lfcSeason = function (data) {
     ((data.squad || {}).players || []).forEach(function (p) { squad[plain(p.name)] = p.name; });   // our spelling ("Araújo")
-    open("season.json", document.querySelector("#season-view section > .note"), true);
+    reps = {}; (data.reports || []).forEach(function (r) { reps[r.id] = 1; });
+    mode = "now"; picked = ""; seasonTabs(); show();
+    if (!finished) fetch("reports/seasons.json", { cache: "no-cache" })
+      .then(function (r) { return r.ok ? r.json() : []; }).catch(function () { return []; })
+      .then(function (j) { finished = (Array.isArray(j) ? j : []).filter(function (s) { return /^\d{4}-\d{2}$/.test(s.key); }); seasonTabs(); if (S) draw(); });
   };
-  window.lfcPastSeason = function (key) { open("season-" + key + ".json", document.getElementById("ss-past"), false); };
-  function open(file, spot, now) {
+  function open(file) {
     comp = { num: "all", pl: "all" }; kind = "goals"; full = asList = false;   // every visit starts fresh
-    want = file; past = !now;
-    if (now) { spot.before(posBox, body); } else { spot.append(posBox, body); }
+    want = file;
     var use = function (j) {
       if (want !== file) return;   // another season was picked meanwhile
       S = j; names = {};
@@ -3350,7 +3389,10 @@ function render(data) {
   };
 
   function draw() {
-    if (!past) document.getElementById("ss-year").textContent = S.season;
+    // Past tense ("Finished 3rd") for a finished season, incl. this one over the summer
+    past = (finished || []).some(function (s) { return s.season === S.season; });
+    document.getElementById("ss-year").textContent = S.season;
+    if (want === "season.json") seasonTabs();
     var pos = S.games.some(function (g) { return key(g.comp) === "pl" && g.pos; });
     posBox.innerHTML = !pos ? "" : "<div class=\"rp-card\"><h3 class=\"rp-h\">Premier League position</h3><p class=\"ss-sub\" id=\"ss-psub\"></p><div id=\"ss-chart\"></div><div class=\"ss-key\" id=\"ss-key\"></div>" +
       "<button type=\"button\" class=\"ss-btn\" id=\"ss-lbtn\" aria-controls=\"ss-list\"></button><div id=\"ss-list\"></div></div>";
@@ -3385,7 +3427,7 @@ function render(data) {
     btn.textContent = asList ? "Hide the list" : "Show as a list"; btn.setAttribute("aria-expanded", String(asList));
     document.getElementById("ss-list").innerHTML = !asList ? "" : plGames().map(function (g, i) {
       var z = g.pos && ZONES.filter(function (z) { return g.pos >= z[0] && g.pos <= z[1]; })[0];
-      return "<div class=\"ss-r" + (z ? " zn\" title=\"" + z[3] + " zone" : "") + "\" style=\"grid-template-columns:26px minmax(0,1fr) 4em" + (z ? ";--z:var(" + z[2] + ")" : "") + "\"><i>" + (i + 1) + "</i><a href=\"#report-" + esc(g.id) + "\">" + sc(g) + " " + esc(vs(g)) + " <em>" + fmtDay(g.kickoff) + "</em></a><b>" + (g.pos ? ord(g.pos) : "–") + "</b></div>";
+      return "<div class=\"ss-r" + (z ? " zn\" title=\"" + z[3] + " zone" : "") + "\" style=\"grid-template-columns:26px minmax(0,1fr) 4em" + (z ? ";--z:var(" + z[2] + ")" : "") + "\"><i>" + (i + 1) + "</i>" + (reps[g.id] ? "<a href=\"#report-" + esc(g.id) + "\">" : "<span>") + sc(g) + " " + esc(vs(g)) + " <em>" + fmtDay(g.kickoff) + "</em>" + (reps[g.id] ? "</a>" : "</span>") + "<b>" + (g.pos ? ord(g.pos) : "–") + "</b></div>";
     }).reverse().join("");
   }
   function chart() {
@@ -3453,7 +3495,7 @@ function render(data) {
     var games = function (k) { return k + (k === 1 ? " game" : " games"); };
     var tile = function (lab, big, sub, g) {
       var inside = "<small>" + lab + "</small><b>" + big + "</b><span>" + esc(sub) + "</span>";
-      return g ? "<a class=\"ss-t\" href=\"#report-" + esc(g.id) + "\" title=\"Match report\">" + inside + "</a>" : "<div class=\"ss-t\">" + inside + "</div>";
+      return g && reps[g.id] ? "<a class=\"ss-t\" href=\"#report-" + esc(g.id) + "\" title=\"Match report\">" + inside + "</a>" : "<div class=\"ss-t\">" + inside + "</div>";
     };
     var bw = most(1), bl = most(-1), cs = L.filter(function (g) { return !g.score[1]; }).length;
     return "<p class=\"ss-sub\">" + L.length + " played · " + n("", "W") + " won · " + n("", "D") + " drawn · " + n("", "L") + " lost</p><div class=\"ss-grid\">" +
@@ -4101,15 +4143,7 @@ window.lfcCarouselMotion = function () {
 
   // Tabs for this page only (the Standings tabs have their own)
   var tabs = [].slice.call(document.querySelectorAll("#history-view .tabs [role=tab]"));
-  var seasons = [], picked = "", shown = "story";
-  // Season Stats: the picked season (the newest until another is tapped), also drawn again when the page is reopened
-  window.lfcHistSeason = function () {
-    if (shown !== "seasons" || !picked) return;
-    document.querySelectorAll("#ss-pick button").forEach(function (b) { b.setAttribute("aria-pressed", String(b.dataset.s === picked)); });
-    window.lfcPastSeason(picked);
-  };
   var show = function (key) {
-    shown = key;
     tabs.forEach(function (b) {
       var on = b.dataset.tab === key;
       b.setAttribute("aria-selected", String(on)); b.tabIndex = on ? 0 : -1;
@@ -4118,7 +4152,6 @@ window.lfcCarouselMotion = function () {
       if (on && b.parentNode.scrollWidth > b.parentNode.clientWidth)
         b.parentNode.scrollLeft += b.getBoundingClientRect().left - b.parentNode.getBoundingClientRect().left - (b.parentNode.clientWidth - b.offsetWidth) / 2;
     });
-    window.lfcHistSeason();
   };
   tabs.forEach(function (b, i) {
     // The tabs stay pinned while reading, so a switch made further down starts the new tab from its top
@@ -4129,15 +4162,6 @@ window.lfcCarouselMotion = function () {
     });
   });
   show("story");
-  fetch("reports/seasons.json", { cache: "no-cache" }).then(function (r) { return r.ok ? r.json() : []; }).then(function (j) {
-    seasons = j.filter(function (s) { return /^\d{4}-\d{2}$/.test(s.key); });
-    if (!seasons.length) return;
-    picked = seasons[0].key;
-    var box = document.getElementById("ss-pick");
-    box.innerHTML = seasons.map(function (s) { return "<button type='button' data-s='" + s.key + "'>" + e(s.season) + "</button>"; }).join("");
-    box.addEventListener("click", function (ev) { var b = ev.target.closest("button"); if (b) { picked = b.dataset.s; window.lfcHistSeason(); } });
-    document.getElementById("tab-seasons").hidden = false;
-  }).catch(function () { /* the tab stays hidden */ });
 
   // Chapter / decade buttons scroll within the page without changing the #history address
   // The tapped button lights up straight away and stays lit until the reader scrolls on (more than 40 px from where
