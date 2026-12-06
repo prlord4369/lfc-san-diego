@@ -364,6 +364,36 @@ a.cal-o:hover, button.cal-o:hover, .cal-o:focus-visible { border-color: var(--re
 .scoreline .evs .card.yellow { background: #f5c518; }
 .scoreline .evs .card.red { background: #d71a28; }
 .scoreline .evs .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+/* Live table (2026-12-06, owner chose "A" from mockups/live-table/): during a Premier League game, a pill under the score
+   ("Live table: 2nd ▲1 · 28 pts") that opens the five places around Liverpool, with today's other scores */
+.scoreline .lt { grid-column: 1 / -1; margin-top: 12px; }
+.countdown .lt div { text-align: left; min-width: 0; }   /* not the countdown boxes' centring and width */
+/* Computers: the banner's columns line up at the bottom, so opening the table pushed the match title down; while the
+   live table is there the title stays at the top instead (owner, 2026-12-06) */
+@media (min-width: 721px) { .hero .wrap:has(#lt-live) > div:not(.countdown) { align-self: start; } }
+.lt-pill { all: unset; box-sizing: border-box; cursor: pointer; display: inline-flex; align-items: center; gap: 7px; background: rgba(255,255,255,.14);
+  border: 1px solid rgba(255,255,255,.35); border-radius: 999px; padding: 7px 14px; font: 600 .85rem/1 var(--font-body); color: #fff; }
+.lt-pill:hover, .lt-pill:focus-visible { background: rgba(255,255,255,.24); }
+.lt-pill b { font: 800 1.05rem/1 var(--font-display); letter-spacing: .02em; }
+.lt .up { color: #9dffbf; font-weight: 700; }
+.lt .dn { color: #ffc2c2; font-weight: 700; }
+.lt .eq { opacity: .5; }
+.lt-mini { margin: 10px auto 0; max-width: 440px; background: rgba(0,0,0,.2); border-radius: 10px; padding: 6px 4px; font-size: .82rem; text-align: left; }
+.lt-mini[hidden] { display: none; }
+.lt-r { display: grid; grid-template-columns: 22px 20px minmax(0,1fr) auto 22px 30px 26px; gap: 5px; align-items: center; padding: 5px 8px; border-radius: 6px; }
+.lt-r.hd { font-size: .64rem; text-transform: uppercase; letter-spacing: .06em; opacity: .7; padding-block: 2px 4px; }
+.lt-r.hd span:nth-child(n+5) { text-align: right; }
+.lt-r.us { background: rgba(255,255,255,.18); font-weight: 700; }
+.lt-r .p { font: 800 1rem/1 var(--font-display); text-align: right; }
+.lt-r .mv { font-size: .68rem; text-align: center; }
+.lt-r .t { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.lt-r .lt-n { text-align: right; font-variant-numeric: tabular-nums; opacity: .85; }
+.lt-r .lt-n.pts { opacity: 1; font-weight: 700; }
+.lt-r .lt-n.short { opacity: 1; text-decoration: underline dotted; text-underline-offset: 3px; }
+.lt-tag { font: 700 .66rem/1 var(--font-body); background: #fff; color: #c8102e; border-radius: 4px; padding: 3px 5px; white-space: nowrap; }
+.lt-tag.ft { background: rgba(255,255,255,.3); color: #fff; }
+.lt-tag.later { background: transparent; color: #fff; border: 1px solid rgba(255,255,255,.6); padding: 2px 5px; }
+.lt-foot { font-size: .68rem; opacity: .75; padding: 6px 8px 2px; }
 .live-dot { display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: currentColor; margin-right: 7px; vertical-align: 1px; }
 @media (prefers-reduced-motion: no-preference) { .live-dot { animation: pulse 1.4s ease-in-out infinite; } }
 @keyframes pulse { 50% { opacity: .25; } }
@@ -2273,6 +2303,115 @@ function render(data) {
       }
       return repButtonHtml();
     };
+    // Live table (Premier League games only): ESPN's table (finished games) plus today's games from ESPN's scoreboard, both
+    // read straight from the browser (ESPN allows it; no relay needed). A finished game the table hasn't counted yet (its
+    // played count is behind the team's record on the scoreboard) is added; games in progress are added at their current
+    // score. Teams that will have played fewer than Liverpool get their next game's day ("Sun"), from the next 3 days.
+    var ltOpen = false, ltFinal = false, ltHtml = "", ltLater = null, ltBusy = false;
+    var ESPN_PL = "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard", ESPN_LFC = "364";
+    var ordinal = function (n) { var s = ["th", "st", "nd", "rd"], v = n % 100; return n + (s[(v - 20) % 10] || s[v] || s[0]); };
+    var etDay = function (plus) {   // ESPN's scoreboard days are US Eastern dates
+      return new Intl.DateTimeFormat("en-CA", { timeZone: "America/New_York", year: "numeric", month: "2-digit", day: "2-digit" })
+        .format(new Date(Date.now() + plus * 864e5)).replace(/-/g, "");
+    };
+    var getJson = function (u) { return fetch(u, { cache: "no-store" }).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }); };
+    var ltBuild = function (st, today, later) {
+      var rows = {}, list = [];
+      ((((st.children || [])[0] || {}).standings || {}).entries || []).forEach(function (e) {
+        var s = {}; (e.stats || []).forEach(function (x) { s[x.name] = x.value; });
+        rows[e.team.id] = { id: e.team.id, name: e.team.displayName, p: +s.gamesPlayed || 0, pts: +s.points || 0, gd: +s.pointDifferential || 0, gf: +s.pointsFor || 0 };
+      });
+      if (!rows[ESPN_LFC] || Object.keys(rows).length < 20) return "";
+      var add = function (r, f, a) { r.p++; r.gd += f - a; r.gf += f; r.pts += f > a ? 3 : f === a ? 1 : 0; };
+      var order = function () {
+        list = Object.keys(rows).map(function (k) { return rows[k]; }).sort(function (a, b) { return b.pts - a.pts || b.gd - a.gd || b.gf - a.gf; });
+        list.forEach(function (r, i) { r.pos = i + 1; });
+      };
+      var games = ((today || {}).events || []).map(function (ev) {
+        var c = (ev.competitions || [])[0] || {}, t = (c.status || {}).type || {};
+        var sides = (c.competitors || []).map(function (x) {
+          var rec = String(((x.records || [])[0] || {}).summary || "").split("-").map(Number);
+          return { id: (x.team || {}).id, score: +x.score || 0, rec: rec.length === 3 && rec.every(isFinite) ? rec[0] + rec[1] + rec[2] : null };
+        });
+        return { state: t.state, ht: t.name === "STATUS_HALFTIME", clock: (c.status || {}).displayClock || "", date: ev.date, sides: sides };
+      }).filter(function (g) { return g.sides.length === 2 && rows[g.sides[0].id] && rows[g.sides[1].id]; });
+      var tag = {};
+      // Finished today but not yet in ESPN's table
+      games.forEach(function (g) {
+        if (g.state !== "post") return;
+        var a = g.sides[0], b = g.sides[1];
+        if (a.rec !== null && rows[a.id].p < a.rec) { add(rows[a.id], a.score, b.score); add(rows[b.id], b.score, a.score); }
+        tag[a.id] = { c: "ft", t: "FT " + a.score + "–" + b.score }; tag[b.id] = { c: "ft", t: "FT " + b.score + "–" + a.score };
+      });
+      order();
+      list.forEach(function (r) { r.was = r.pos; });
+      // In progress, at the current score
+      games.forEach(function (g) {
+        var a = g.sides[0], b = g.sides[1];
+        if (g.state === "in") {
+          add(rows[a.id], a.score, b.score); add(rows[b.id], b.score, a.score);
+          var m = g.ht ? " HT" : "";
+          tag[a.id] = { c: "", t: a.score + "–" + b.score + m }; tag[b.id] = { c: "", t: b.score + "–" + a.score + m };
+        } else if (g.state === "pre") {
+          var at = new Date(g.date).toLocaleTimeString([], { hour: "numeric", minute: "2-digit" });
+          [a, b].forEach(function (x) { tag[x.id] = tag[x.id] || { c: "later", t: at, still: true }; });
+        }
+      });
+      order();
+      var us = rows[ESPN_LFC];
+      // Still to play this round: fewer games than Liverpool; the day of their next game if it's within 3 days
+      (later || []).forEach(function (day) {
+        ((day || {}).events || []).forEach(function (ev) {
+          if (new Date(ev.date) < Date.now()) return;
+          var d = new Date(ev.date).toLocaleDateString([], { weekday: "short" });
+          (((ev.competitions || [])[0] || {}).competitors || []).forEach(function (x) {
+            var id = (x.team || {}).id;
+            if (rows[id] && !tag[id] && rows[id].p < us.p) tag[id] = { c: "later", t: d, still: true };
+          });
+        });
+      });
+      var mv = function (r) { var d = r.was - r.pos; return d > 0 ? "<span class=\"up\">▲" + d + "</span>" : d < 0 ? "<span class=\"dn\">▼" + (-d) + "</span>" : "<span class=\"eq\">–</span>"; };
+      var gd = function (n) { return n > 0 ? "+" + n : String(n); };
+      var first = Math.max(0, Math.min(list.length - 5, us.pos - 3));
+      var short = function (n) { return (window.lfcShort || {})[n] || n; };
+      var rowsHtml = list.slice(first, first + 5).map(function (r) {
+        var tg = r.id !== ESPN_LFC && tag[r.id];
+        return "<div class=\"lt-r" + (r.id === ESPN_LFC ? " us" : "") + "\"><span class=\"p\">" + r.pos + "</span><span class=\"mv\">" + mv(r) + "</span>" +
+          "<span class=\"t\">" + esc(short(r.name)) + "</span><span>" + (tg ? "<span class=\"lt-tag " + tg.c + "\"" + (tg.still ? " title=\"Still to play\"" : "") + ">" + esc(tg.t) + "</span>" : "") + "</span>" +
+          "<span class=\"lt-n" + (r.p < us.p ? " short" : "") + "\"" + (r.p < us.p ? " title=\"Fewer games played\"" : "") + ">" + r.p + "</span>" +
+          "<span class=\"lt-n\">" + gd(r.gd) + "</span><span class=\"lt-n pts\">" + r.pts + "</span></div>";
+      }).join("");
+      return "<button type=\"button\" class=\"lt-pill\" aria-expanded=\"" + ltOpen + "\" aria-controls=\"lt-mini\">" + (ltFinal ? "Table now" : "Live table") + ": <b>" + ordinal(us.pos) + "</b> " + mv(us) +
+        " · " + us.pts + " pts <span aria-hidden=\"true\">" + (ltOpen ? "▴" : "▾") + "</span></button>" +
+        "<div class=\"lt-mini\" id=\"lt-mini\"" + (ltOpen ? "" : " hidden") + "><div class=\"lt-r hd\"><span></span><span></span><span>Team</span><span></span><span>P</span><span>GD</span><span>Pts</span></div>" +
+        rowsHtml + "<div class=\"lt-foot\">Scores from games in progress, from ESPN · outlined tag: still to play</div></div>";
+    };
+    var ltWire = function (box) {
+      var b = box.querySelector(".lt-pill"); if (!b) return;
+      b.onclick = function () {
+        ltOpen = !ltOpen;
+        box.querySelector(".lt-mini").hidden = !ltOpen;
+        b.setAttribute("aria-expanded", String(ltOpen));
+        b.lastElementChild.textContent = ltOpen ? "▴" : "▾";
+        ltHtml = box.innerHTML;   // the next 30-second redraw keeps it open / closed
+      };
+    };
+    var liveTable = function () {
+      if (ltBusy) return;
+      ltBusy = true;
+      var later = ltLater ? Promise.resolve(ltLater)
+        : Promise.all([1, 2, 3].map(function (n) { return getJson(ESPN_PL + "?dates=" + etDay(n)).catch(function () { return {}; }); }));
+      Promise.all([getJson("https://site.api.espn.com/apis/v2/sports/soccer/eng.1/standings"), getJson(ESPN_PL + "?dates=" + etDay(0)), later])
+        .then(function (a) {
+          ltLater = a[2];
+          ltHtml = ltBuild(a[0], a[1], a[2]);
+          var box = document.getElementById("lt-live");
+          if (box) { box.innerHTML = ltHtml; box.hidden = !ltHtml; ltWire(box); }
+        })
+        .catch(function () { /* keep whatever is shown */ })
+        .then(function () { ltBusy = false; });
+    };
+
     // More than 15 minutes before kick-off only the line-ups can change, so ask every 2 minutes, then every 30 seconds
     var lastAsk = 0;
     var pollLive = function () {
@@ -2316,6 +2455,9 @@ function render(data) {
         document.getElementById("next-label").innerHTML = (s.live ? "<span class=\"live-dot\" aria-hidden=\"true\"></span>Live · "
           : s.status === "FINISHED" ? "Final score · " : "") + derbyText + esc(next.comp);
         cd.setAttribute("aria-label", "Score");
+        // Live table under the score, Premier League only, from kick-off until the banner moves on
+        var useLt = /^Premier/i.test(next.comp) && (s.live || s.status === "PAUSED" || s.status === "FINISHED");
+        if (useLt && ltFinal !== (s.status === "FINISHED")) { ltFinal = s.status === "FINISHED"; ltHtml = ""; }
         // Team badge when the relay supplies one; the abbreviation otherwise (or if the image fails to load)
         var side = function (t) {
           var abbr = esc(t.tla || t.name);
@@ -2326,10 +2468,12 @@ function render(data) {
         };
         cd.innerHTML = "<div class=\"scoreline\" role=\"status\">" + side(s.home) +
           "<span class=\"sc\">" + esc(s.home.score) + pk(pens && pens.home) + "<i>–</i>" + esc(s.away.score) + pk(pens && pens.away) + "</span>" + side(s.away) +
-          "<span class=\"st\">" + esc(state) + "</span>" + matchEvents(s.events) + (s.status === "FINISHED" ? repButton() : "") + "</div>";
+          "<span class=\"st\">" + esc(state) + "</span>" + matchEvents(s.events) + (s.status === "FINISHED" ? repButton() : "") +
+          (useLt ? "<div class=\"lt\" id=\"lt-live\"" + (ltHtml ? "" : " hidden") + ">" + ltHtml + "</div>" : "") + "</div>";
         cd.querySelectorAll("img.crest").forEach(function (img) {
           img.addEventListener("error", function () { img.replaceWith(document.createTextNode(img.dataset.abbr)); });
         });
+        if (useLt) { ltWire(document.getElementById("lt-live")); liveTable(); }
       }).catch(function () { /* keep showing whatever is on screen */ });
     };
     pollLive(); setInterval(pollLive, 30000);
