@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T15:30:51Z",
+  "updated": "2026-12-07T17:30:49Z",
   "venue": {
     "name": "Whiskey Girl",
     "address": "702 Fifth Ave (at G St), Gaslamp Quarter, San Diego, CA 92101",
@@ -1327,30 +1327,31 @@
   "news": [
     {
       "date": "2026-12-07",
+      "source": "The Guardian",
+      "title": "Consortium including Amazon founder Jeff Bezos approved to buy 38% stake in Liverpool",
+      "summary": "Deal gives new investors an option for full takeover",
+      "url": "https://www.theguardian.com/football/2026/dec/07/liverpool-premier-league-amazon-stake-jeff-bezos-amit-bhatia",
+      "img": "https://i.guim.co.uk/img/media/cc66d9fe7934f5467c442e53947402b9aff8f76d/458_0_4583_3667/master/4583.jpg?width=460&quality=85&auto=format&fit=max&s=01170c9933edb998d97560c32db2d3b5",
+      "big": "https://i.guim.co.uk/img/media/cc66d9fe7934f5467c442e53947402b9aff8f76d/458_0_4583_3667/master/4583.jpg?width=700&quality=85&auto=format&fit=max&s=c9b5bdb2ac5735c1c5872341714ad30e"
+    },
+    {
+      "date": "2026-12-07",
+      "source": "Liverpool Echo",
+      "title": "Jeff Bezos' staggering net worth as Liverpool complete £2billion investment deal",
+      "summary": "Jeff Bezos is the second richest man in the world and could be set to pump more of his wealth into Liverpool after an update from the Independent Football Regulator",
+      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/jeff-bezos-net-worth-liverpool-35022719",
+      "amp": true,
+      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article34483522.ece/ALTERNATES/s615/0_Lauren-Sanchez-BezosJeff-Bezos.jpg",
+      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article34483522.ece/ALTERNATES/s1200/0_Lauren-Sanchez-BezosJeff-Bezos.jpg"
+    },
+    {
+      "date": "2026-12-07",
       "source": "Liverpool Echo",
       "title": "Andoni Iraola now has to take Champions League gamble to help lethargic Liverpool",
       "summary": "Andoni Iraola needs to give some of his Liverpool players a breather - is Wednesday's Champions League visit from Porto the ideal time?",
       "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/andoni-iraola-now-take-champions-35021316",
       "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35022305.ece/ALTERNATES/s615/0_GettyImages-2307382065jpgGaspafotosMB-MediaGetty-Images.jpg",
       "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35022305.ece/ALTERNATES/s1200/0_GettyImages-2307382065jpgGaspafotosMB-MediaGetty-Images.jpg"
-    },
-    {
-      "date": "2026-12-07",
-      "source": "The Guardian",
-      "title": "Consortium including Amazon founder Jeff Bezos approved to buy 38% stake in Liverpool",
-      "summary": "Premier League and independent regulator ratify deal",
-      "url": "https://www.theguardian.com/football/2026/dec/07/liverpool-premier-league-amazon-stake-jeff-bezos-amit-bhatia",
-      "img": "https://i.guim.co.uk/img/media/d727cf4e838a4ff33abf58b39d0d675fffee724c/0_883_4315_3452/master/4315.jpg?width=460&quality=85&auto=format&fit=max&s=254cc5923321b6088368d9aa7362ad45",
-      "big": "https://i.guim.co.uk/img/media/d727cf4e838a4ff33abf58b39d0d675fffee724c/0_883_4315_3452/master/4315.jpg?width=700&quality=85&auto=format&fit=max&s=9bed3d0adb5eec61c8615d364ddbaf93"
-    },
-    {
-      "date": "2026-12-07",
-      "source": "Liverpool Echo",
-      "title": "Liverpool were held to ransom over £123m Bradley Barcola and Alexander Isak doesn't need rest",
-      "summary": "The first part of John Aldridge's ECHO column assesses the 3-0 defeat at Chelsea and reflects on Bradley Barcola and Alexander Isak's respective contributions",
-      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-were-held-ransom-over-35022149",
-      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35022510.ece/ALTERNATES/s615/0_premium-canvas-1796654624645.png",
-      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35022510.ece/ALTERNATES/s1200/0_premium-canvas-1796654624645.png"
     },
     {
       "date": "2026-12-07",
@@ -2843,8 +2844,8 @@
   },
   "fullUpdated": "2026-12-07T12:16:24Z",
   "health": {
-    "football-data.org": "2026-12-07T15:30:42Z",
-    "News feeds": "2026-12-07T15:30:47Z",
+    "football-data.org": "2026-12-07T17:30:39Z",
+    "News feeds": "2026-12-07T17:30:46Z",
     "Claude": "2026-12-07T12:16:24Z"
   }
 }
