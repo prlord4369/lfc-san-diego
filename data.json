@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T04:31:37Z",
+  "updated": "2026-12-07T12:16:27Z",
   "venue": {
     "name": "Whiskey Girl",
     "address": "702 Fifth Ave (at G St), Gaslamp Quarter, San Diego, CA 92101",
@@ -873,8 +873,8 @@
       "opp": "AFC Bournemouth",
       "ha": "H",
       "comp": "Carabao Cup QF",
-      "kickoff": "2026-12-16T20:00:00Z",
       "scope": "domestic",
+      "kickoff": "2026-12-16T20:00:00Z",
       "venueClosed": false,
       "watchAt": "whiskeygirl",
       "usLocked": false,
@@ -1239,17 +1239,17 @@
       "pos": "FW",
       "status": "out",
       "issue": "Calf",
-      "detail": "A calf problem picked up on Netherlands duty kept him out of the Sunderland win and the Chelsea defeat. No return date has been confirmed.",
-      "source": "Liverpool FC",
-      "url": "https://www.liverpoolfc.com/news/chelsea-v-liverpool-team-news-3",
-      "reported": "2026-12-04"
+      "detail": "He has missed the Sunderland and Chelsea games after a problem picked up on Netherlands duty; some reports say foot rather than calf. Iraola says it is not long-term, and Liverpool.com lists a possible return against Leeds on December 12.",
+      "source": "Liverpool.com",
+      "url": "https://www.liverpool.com/liverpool-fc-news/features/injury-news-return-dates-porto-35020257",
+      "reported": "2026-12-07"
     },
     {
       "player": "Ryan Gravenberch",
       "pos": "MF",
       "status": "out",
       "issue": "Heel",
-      "detail": "He has not appeared since late October because of an ongoing heel problem, and he has been given extra rest. No firm return date has been set.",
+      "detail": "He has not played since late October because of a persistent heel problem, and Liverpool gave him extra rest. No firm return date has been set.",
       "source": "Liverpool FC",
       "url": "https://www.liverpoolfc.com/news/liverpools-injury-list-suspensions-and-availability",
       "reported": "2026-12-05"
@@ -1259,7 +1259,7 @@
       "pos": "FW",
       "status": "out",
       "issue": "Achilles",
-      "detail": "He is still sidelined while recovering from his Achilles rupture. He is not expected back until 2027.",
+      "detail": "He is still rehabbing from his Achilles rupture and is not expected back until 2027.",
       "source": "This Is Anfield",
       "url": "https://www.thisisanfield.com/2026/12/liverpool-fc-team-news-vs-chelsea-injuries-suspensions-available-squad-2/",
       "reported": "2026-12-05"
@@ -1269,7 +1269,7 @@
       "pos": "DF",
       "status": "out",
       "issue": "Knee",
-      "detail": "He is in the final stage of rehab after knee surgery and is close to playing minutes. He will first play U21 or friendly games.",
+      "detail": "He is in the last stage of rehab after knee surgery and is close to playing minutes, starting with U21 or friendly games first.",
       "source": "Liverpool FC",
       "url": "https://www.liverpoolfc.com/news/liverpools-injury-list-suspensions-and-availability",
       "reported": "2026-12-05"
@@ -1279,7 +1279,7 @@
       "pos": "DF",
       "status": "out",
       "issue": "ACL",
-      "detail": "He played 45 minutes for the U21s after more than a year out, and he is still unavailable for the first team. More U21 or friendly minutes are planned first.",
+      "detail": "He played 45 minutes for the U21s on December 2 after more than a year out. He is not yet available for the first team and needs more U21 or friendly minutes first.",
       "source": "Liverpool FC",
       "url": "https://www.liverpoolfc.com/news/liverpools-injury-list-suspensions-and-availability",
       "reported": "2026-12-05"
@@ -1289,7 +1289,7 @@
       "pos": "GK",
       "status": "out",
       "issue": "Knee",
-      "detail": "He is unavailable with a knee problem. He is not expected to return until 2027.",
+      "detail": "He is still unavailable after knee surgery and is not expected back until 2027.",
       "source": "This Is Anfield",
       "url": "https://www.thisisanfield.com/2026/12/liverpool-fc-team-news-vs-chelsea-injuries-suspensions-available-squad-2/",
       "reported": "2026-12-05"
@@ -1299,7 +1299,7 @@
       "pos": "FW",
       "status": "out",
       "issue": "Suspension",
-      "detail": "He was sent off for two yellow cards at Chelsea and will miss the Leeds game on December 12. He is also one booking away from another ban.",
+      "detail": "He was sent off at Chelsea for two bookings and misses the Leeds game on December 12. He is also one booking away from another ban.",
       "source": "Liverpool FC",
       "url": "https://www.liverpoolfc.com/news/liverpools-injury-list-suspensions-and-availability",
       "reported": "2026-12-05",
@@ -1313,7 +1313,7 @@
       "pos": "MF",
       "status": "out",
       "issue": "Suspension",
-      "detail": "He picked up his fifth Premier League yellow card at Chelsea and will miss the Leeds game on December 12.",
+      "detail": "He picked up his fifth Premier League yellow card at Chelsea and misses the Leeds game on December 12.",
       "source": "Liverpool FC",
       "url": "https://www.liverpoolfc.com/news/liverpools-injury-list-suspensions-and-availability",
       "reported": "2026-12-05",
@@ -1326,22 +1326,40 @@
   ],
   "news": [
     {
-      "date": "2026-12-06",
+      "date": "2026-12-07",
       "source": "Liverpool Echo",
-      "title": "Liverpool January transfer move now clear and £172m missed targets have proven it",
-      "summary": "Liverpool were overpowered in midfield against Chelsea and it has underlined what must happen in the January transfer window",
-      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-january-transfer-move-now-35018734",
-      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35018905.ece/ALTERNATES/s615/0_GettyImages-2307858334.jpg",
-      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35018905.ece/ALTERNATES/s1200/0_GettyImages-2307858334.jpg"
+      "title": "Liverpool FC formally complete £2billion investment deal",
+      "summary": "Amit Bhatia's 1892 consortium, which purchased a stake worth around £2billion in Liverpool FC back in August, has now received formal approval",
+      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/breaking-liverpool-fc-formally-complete-35021040",
+      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article34870067.ece/ALTERNATES/s615/0_GettyImages-2302672801.jpg",
+      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article34870067.ece/ALTERNATES/s1200/0_GettyImages-2302672801.jpg"
     },
     {
-      "date": "2026-12-06",
+      "date": "2026-12-07",
+      "source": "BBC Sport",
+      "title": "Bezos consortium wins approval to buy Liverpool stake",
+      "summary": "A consortium including Amazon founder Jeff Bezos and Facebook co-founder Eduardo Saverin wins approval from regulators to buy a stake in Liverpool.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmy0e1yrx3n5o",
+      "img": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/c842/live/9c3010e0-f22a-11f1-9783-c7064e7ae82a.jpg",
+      "big": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/c842/live/9c3010e0-f22a-11f1-9783-c7064e7ae82a.jpg"
+    },
+    {
+      "date": "2026-12-07",
       "source": "Liverpool Echo",
-      "title": "Virgil van Dijk plans Bradley Barcola talks as Liverpool captain admits there's 'no excuse'",
-      "summary": "Liverpool captain Virgil van Dijk has spoken after the dismal Premier League defeat at Chelsea on Saturday afternoon",
-      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/virgil-van-dijk-plans-bradley-35017699",
-      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35017993.ece/ALTERNATES/s615/0_imagemaker-2026-12-06T121148798.jpg",
-      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35017993.ece/ALTERNATES/s1200/0_imagemaker-2026-12-06T121148798.jpg"
+      "title": "FA Cup third round draw time and ball numbers as Everton and Liverpool discover fate",
+      "summary": "The draw for the third round of the FA Cup takes place on Monday eveinng",
+      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/fa-cup-draw-everton-liverpool-35020819",
+      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35020834.ece/ALTERNATES/s615/0_GettyImages-2308527569.jpg",
+      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35020834.ece/ALTERNATES/s1200/0_GettyImages-2308527569.jpg"
+    },
+    {
+      "date": "2026-12-07",
+      "source": "The Guardian",
+      "title": "Premier League: 10 talking points from the weekend’s action",
+      "summary": "Manchester United win after standoff with fans, City stay stuck in purgatory and Sunderland fans’ derby joy is soured",
+      "url": "https://www.theguardian.com/football/2026/dec/07/premier-league-10-talking-points-from-the-weekends-action",
+      "img": "https://i.guim.co.uk/img/media/24d257f3e9648980fc0029d10f515803934f0863/0_0_5000_4000/master/5000.jpg?width=460&quality=85&auto=format&fit=max&s=f954ab6140228ad49d8be8c10ac5e910",
+      "big": "https://i.guim.co.uk/img/media/24d257f3e9648980fc0029d10f515803934f0863/0_0_5000_4000/master/5000.jpg?width=700&quality=85&auto=format&fit=max&s=e89e18c480f9e3a4ccf73e1a1485486c"
     },
     {
       "date": "2026-12-05",
@@ -1399,15 +1417,6 @@
     },
     {
       "date": "2026-12-03",
-      "source": "The Guardian",
-      "title": "Premier League: 10 things to look out for this weekend",
-      "summary": "Alonso should unleash Estêvão, Bamford reveals ‘toxic’ Leeds lockout and will Everton’s wide men create a goal?",
-      "url": "https://www.theguardian.com/football/2026/dec/04/premier-league-10-things-to-look-out-for-this-weekend",
-      "img": "https://i.guim.co.uk/img/media/2d654162e17f793e94d8487d71be00aa011a623a/0_0_5000_4000/master/5000.jpg?width=460&quality=85&auto=format&fit=max&s=2fb84b4b89c5ca24823b1f4a68f8472f",
-      "big": "https://i.guim.co.uk/img/media/2d654162e17f793e94d8487d71be00aa011a623a/0_0_5000_4000/master/5000.jpg?width=700&quality=85&auto=format&fit=max&s=14a34fcf9800a9bc7233efbd840edf1e"
-    },
-    {
-      "date": "2026-12-03",
       "source": "BBC Sport",
       "title": "Liverpool opener included mistake, Pro Ref tells Sunderland",
       "summary": "Sunderland say Pro Ref has admitted there was a \"mistake\" in the build-up to Liverpool's opening goal in the Black Cats' 2-1 defeat at Anfield.",
@@ -1423,15 +1432,6 @@
       "url": "https://www.skysports.com/football/news/11669/13619727/sunderland-say-pro-ref-chief-howard-webb-acknowledged-mistake-in-build-up-to-florian-wirtzs-opener-for-liverpool",
       "img": "https://e1.365dm.com/26/12/768x432/skysports-liverpool-var-wirtz_7423305.png?20261203115536",
       "big": "https://e1.365dm.com/26/12/1600x900/skysports-liverpool-var-wirtz_7423305.png?20261203115536"
-    },
-    {
-      "date": "2026-12-02",
-      "source": "BBC Sport",
-      "title": "Barcola finally 'arrives' for Liverpool - but Sunderland fury at opener",
-      "summary": "Bradley Barcola is Liverpool's hero with last-gasp winner against Sunderland - but are the Black Cats right to be upset with the Reds' opening goal?",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cm36gzl6g5p1o",
-      "img": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/5fa0/live/d4cb24f0-eef4-11f1-a094-5fdc692f3e33.jpg",
-      "big": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/5fa0/live/d4cb24f0-eef4-11f1-a094-5fdc692f3e33.jpg"
     }
   ],
   "outlets": [
@@ -2841,10 +2841,10 @@
     "headlinesFor": null,
     "checked": "2026-12-07"
   },
-  "fullUpdated": "2026-12-06T12:16:13Z",
+  "fullUpdated": "2026-12-07T12:16:24Z",
   "health": {
-    "football-data.org": "2026-12-07T04:31:32Z",
-    "News feeds": "2026-12-07T04:31:34Z",
-    "Claude": "2026-12-06T12:16:13Z"
+    "football-data.org": "2026-12-07T12:15:40Z",
+    "News feeds": "2026-12-07T12:15:45Z",
+    "Claude": "2026-12-07T12:16:24Z"
   }
 }
