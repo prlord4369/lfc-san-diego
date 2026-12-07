@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T17:30:49Z",
+  "updated": "2026-12-07T17:34:50Z",
   "venue": {
     "name": "Whiskey Girl",
     "address": "702 Fifth Ave (at G St), Gaslamp Quarter, San Diego, CA 92101",
@@ -1346,15 +1346,6 @@
     },
     {
       "date": "2026-12-07",
-      "source": "Liverpool Echo",
-      "title": "Andoni Iraola now has to take Champions League gamble to help lethargic Liverpool",
-      "summary": "Andoni Iraola needs to give some of his Liverpool players a breather - is Wednesday's Champions League visit from Porto the ideal time?",
-      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/andoni-iraola-now-take-champions-35021316",
-      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35022305.ece/ALTERNATES/s615/0_GettyImages-2307382065jpgGaspafotosMB-MediaGetty-Images.jpg",
-      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35022305.ece/ALTERNATES/s1200/0_GettyImages-2307382065jpgGaspafotosMB-MediaGetty-Images.jpg"
-    },
-    {
-      "date": "2026-12-07",
       "source": "Sky Sports",
       "title": "Liverpool's Bezos deal: All the key questions answered",
       "summary": "A consortium including the world's third richest person, Amazon founder Jeff Bezos, has been approved by regulators to buy close to 40 per cent of Liverpool from owners Fenway…",
@@ -1379,6 +1370,16 @@
       "url": "https://www.theguardian.com/football/2026/dec/07/premier-league-10-talking-points-from-the-weekends-action",
       "img": "https://i.guim.co.uk/img/media/24d257f3e9648980fc0029d10f515803934f0863/0_0_5000_4000/master/5000.jpg?width=460&quality=85&auto=format&fit=max&s=f954ab6140228ad49d8be8c10ac5e910",
       "big": "https://i.guim.co.uk/img/media/24d257f3e9648980fc0029d10f515803934f0863/0_0_5000_4000/master/5000.jpg?width=700&quality=85&auto=format&fit=max&s=e89e18c480f9e3a4ccf73e1a1485486c"
+    },
+    {
+      "date": "2026-12-05",
+      "source": "Liverpool Echo",
+      "title": "Andoni Iraola refuses to give Liverpool players excuses after dismal Chelsea defeat",
+      "summary": "Andoni Iraola refuses to make excuses after his Liverpool team slump to a 3-0 loss to Chelsea",
+      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/andoni-iraola-refuses-give-liverpool-35015820",
+      "amp": true,
+      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35016197.ece/ALTERNATES/s615/0_GettyImages-2308380145.jpg",
+      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35016197.ece/ALTERNATES/s1200/0_GettyImages-2308380145.jpg"
     },
     {
       "date": "2026-12-05",
@@ -2844,8 +2845,8 @@
   },
   "fullUpdated": "2026-12-07T12:16:24Z",
   "health": {
-    "football-data.org": "2026-12-07T17:30:39Z",
-    "News feeds": "2026-12-07T17:30:46Z",
+    "football-data.org": "2026-12-07T17:34:41Z",
+    "News feeds": "2026-12-07T17:34:48Z",
     "Claude": "2026-12-07T12:16:24Z"
   }
 }
