@@ -2027,15 +2027,18 @@ function render(data) {
     bk.reds.forEach(function (b) {
       var name = key((data.season.names || {})[b.p] || b.p);
       var sp = ((data.squad || {}).players || []).filter(function (p) { return key(p.name) === name; })[0];
+      var old = data.injuries.filter(function (i) { return key(i.player) === name; })[0];
+      var known = old && old.suspension === "red";   // the daily search already has it, with its length
+      var left = known && old.banGames > 0 ? old.banGames : b.left;
       var miss = (data.fixtures || []).filter(function (f) { return f.scope === "domestic" && f.kickoff > b.game.kickoff && !f.dateTbc; })
-        .sort(function (x, y) { return x.kickoff < y.kickoff ? -1 : 1; }).slice(0, b.left);
+        .sort(function (x, y) { return x.kickoff < y.kickoff ? -1 : 1; }).slice(0, left);
       if (!sp || !miss.length) return;
-      var list = miss.map(function (f) { return f.opp; }).join(" and ");
+      var list = miss.map(function (f) { return f.opp; }).join(" and ").replace(/ and (?=.* and )/g, ", ");
+      // Its tile still names the games, as for a yellow-card ban (owner, 2026-12-07: Barcola's didn't)
+      if (known) { if (!old.misses) old.misses = list; return; }
       var vs = b.game.opp ? " v " + b.game.opp : "";
       var say = b.second ? "Sent off for a second yellow card" + vs + ": a one-match ban, misses " + list + "."
         : "Sent off (straight red card)" + vs + ": misses " + list + "; the ban can run to three games depending on the offence (length to be confirmed).";
-      var old = data.injuries.filter(function (i) { return key(i.player) === name; })[0];
-      if (old && old.suspension === "red") return;   // the daily search already has it, with its length
       if (!old) {
         data.injuries.push({ player: sp.name, pos: sp.pos, status: "out", issue: "Suspension", suspension: "red", misses: list, detail: say,
           reported: new Intl.DateTimeFormat("en-CA", { timeZone: "America/Los_Angeles" }).format(new Date(b.game.kickoff)) });
