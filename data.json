@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T01:56:48Z",
+  "updated": "2026-12-08T04:35:36Z",
   "venue": {
     "name": "Whiskey Girl",
     "address": "702 Fifth Ave (at G St), Gaslamp Quarter, San Diego, CA 92101",
@@ -820,6 +820,8 @@
       "venueClosed": false,
       "watchAt": "whiskeygirl",
       "usLocked": false,
+      "us": "USA Network",
+      "usUrl": "https://worldsoccertalk.com/premier-league-tv-schedule/",
       "h2h": [
         {
           "date": "2026-08-02",
@@ -867,9 +869,7 @@
         "color": "ffffff",
         "alt": "ffcd00",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png"
-      },
-      "us": "USA Network",
-      "usUrl": "https://worldsoccertalk.com/premier-league-tv-schedule/"
+      }
     },
     {
       "opp": "AFC Bournemouth",
@@ -2847,8 +2847,8 @@
   },
   "fullUpdated": "2026-12-08T01:56:45Z",
   "health": {
-    "football-data.org": "2026-12-08T01:56:07Z",
-    "News feeds": "2026-12-08T01:56:11Z",
+    "football-data.org": "2026-12-08T04:35:29Z",
+    "News feeds": "2026-12-08T04:35:34Z",
     "Claude": "2026-12-08T01:56:45Z"
   }
 }
