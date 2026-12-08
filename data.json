@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T06:43:25Z",
+  "updated": "2026-12-08T12:16:15Z",
   "venue": {
     "name": "Whiskey Girl",
     "address": "702 Fifth Ave (at G St), Gaslamp Quarter, San Diego, CA 92101",
@@ -1328,24 +1328,22 @@
   ],
   "news": [
     {
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "source": "Liverpool Echo",
-      "title": "Liverpool told Bradley Barcola is 'soft' and still suffering from the same problem",
-      "summary": "Former Arsenal midfielder Emmanuel Petit has said he 'isn't surprised' Barcola has shown a lack of composure since his £123m move from PSG",
-      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-told-bradley-barcola-soft-35020971",
-      "amp": true,
-      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35021228.ece/ALTERNATES/s615/0_Chelsea-FC-v-Liverpool-Premier-League-202627.jpg",
-      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35021228.ece/ALTERNATES/s1200/0_Chelsea-FC-v-Liverpool-Premier-League-202627.jpg"
+      "title": "UEFA release Diogo Jota statement after 'blocking' agreed tribute between Liverpool and Porto",
+      "summary": "UEFA have confirmed that Diogo Jota will be honoured by his two former clubs Liverpool and Porto before their Champions League clash",
+      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-porto-diogo-jota-uefa-35025441",
+      "amp": true
     },
     {
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "source": "Liverpool Echo",
-      "title": "Liverpool businessman launches football agency after raising £500,000 for causes including LFC Foundation",
-      "summary": "A local businessman who has helped raise around £500,000 for the LFC Foundation launches brand new football agency",
-      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-businessman-launches-football-agency-35022988",
+      "title": "Liverpool have option to secure £56m transfer next summer with terms already agreed",
+      "summary": "A new report suggests Jarell Quansah is \"increasingly likely\" to return to England from Germany with Liverpool holding an option to bring back the Bayer Leverkusen defender",
+      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-option-secure-56m-transfer-35024939",
       "amp": true,
-      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article32756643.ece/ALTERNATES/s615/1_Matt-Parish-LFC-Foundation-Ian-Rush-John-Morley-Legacie-John-Thomson-and-Gavin-Curries-Legacie-at-the-event.jpg",
-      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article32756643.ece/ALTERNATES/s1200/1_Matt-Parish-LFC-Foundation-Ian-Rush-John-Morley-Legacie-John-Thomson-and-Gavin-Curries-Legacie-at-the-event.jpg"
+      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35024989.ece/ALTERNATES/s615/0_GettyImages-2307019831.jpg",
+      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35024989.ece/ALTERNATES/s1200/0_GettyImages-2307019831.jpg"
     },
     {
       "date": "2026-12-07",
@@ -2845,10 +2843,10 @@
     "headlinesFor": null,
     "checked": "2026-12-08"
   },
-  "fullUpdated": "2026-12-08T01:56:45Z",
+  "fullUpdated": "2026-12-08T12:16:13Z",
   "health": {
-    "football-data.org": "2026-12-08T06:43:17Z",
-    "News feeds": "2026-12-08T06:43:22Z",
-    "Claude": "2026-12-08T01:56:45Z"
+    "football-data.org": "2026-12-08T12:15:40Z",
+    "News feeds": "2026-12-08T12:15:44Z",
+    "Claude": "2026-12-08T12:16:13Z"
   }
 }
