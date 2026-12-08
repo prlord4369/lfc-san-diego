@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T23:30:47Z",
+  "updated": "2026-12-08T01:56:48Z",
   "venue": {
     "name": "Whiskey Girl",
     "address": "702 Fifth Ave (at G St), Gaslamp Quarter, San Diego, CA 92101",
@@ -345,10 +345,10 @@
         "espn": true
       }
     ],
-    "checked": "2026-12-07"
+    "checked": "2026-12-08"
   },
   "table": {
-    "asof": "2026-12-07",
+    "asof": "2026-12-08",
     "source": "Premier League",
     "url": "https://www.premierleague.com/en/tables",
     "rows": [
@@ -867,7 +867,9 @@
         "color": "ffffff",
         "alt": "ffcd00",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png"
-      }
+      },
+      "us": "USA Network",
+      "usUrl": "https://worldsoccertalk.com/premier-league-tv-schedule/"
     },
     {
       "opp": "AFC Bournemouth",
@@ -1239,17 +1241,17 @@
       "pos": "FW",
       "status": "out",
       "issue": "Calf",
-      "detail": "He has missed the Sunderland and Chelsea games after a problem picked up on Netherlands duty; some reports say foot rather than calf. Iraola says it is not long-term, and Liverpool.com lists a possible return against Leeds on December 12.",
-      "source": "Liverpool.com",
-      "url": "https://www.liverpool.com/liverpool-fc-news/features/injury-news-return-dates-porto-35020257",
-      "reported": "2026-12-07"
+      "detail": "He picked up a soleus (calf) muscle problem on Netherlands duty and has missed the Sunderland and Chelsea games. Iraola says he is progressing well but has not given a firm return date.",
+      "source": "Liverpool FC",
+      "url": "https://www.liverpoolfc.com/news/chelsea-v-liverpool-team-news-3",
+      "reported": "2026-12-04"
     },
     {
       "player": "Ryan Gravenberch",
       "pos": "MF",
       "status": "out",
       "issue": "Heel",
-      "detail": "He has not played since late October because of a persistent heel problem, and Liverpool gave him extra rest. No firm return date has been set.",
+      "detail": "He has not played since late October because of a persistent heel problem, and Liverpool have given him extra rest. No firm return date has been set.",
       "source": "Liverpool FC",
       "url": "https://www.liverpoolfc.com/news/liverpools-injury-list-suspensions-and-availability",
       "reported": "2026-12-05"
@@ -1259,7 +1261,7 @@
       "pos": "FW",
       "status": "out",
       "issue": "Achilles",
-      "detail": "He is still rehabbing from his Achilles rupture and is not expected back until 2027.",
+      "detail": "He is still recovering from his Achilles rupture and is not expected back until 2027.",
       "source": "This Is Anfield",
       "url": "https://www.thisisanfield.com/2026/12/liverpool-fc-team-news-vs-chelsea-injuries-suspensions-available-squad-2/",
       "reported": "2026-12-05"
@@ -1269,7 +1271,7 @@
       "pos": "DF",
       "status": "out",
       "issue": "Knee",
-      "detail": "He is in the last stage of rehab after knee surgery and is close to playing minutes, starting with U21 or friendly games first.",
+      "detail": "He is in the last stage of rehab after knee surgery and is close to playing minutes, with U21 or friendly games coming first.",
       "source": "Liverpool FC",
       "url": "https://www.liverpoolfc.com/news/liverpools-injury-list-suspensions-and-availability",
       "reported": "2026-12-05"
@@ -1299,9 +1301,9 @@
       "pos": "FW",
       "status": "out",
       "issue": "Suspension",
-      "detail": "He was sent off at Chelsea for two bookings and misses the Leeds game on December 12. He is also one booking away from another ban.",
+      "detail": "He was sent off at Chelsea after two bookings and misses the Leeds game on December 12. He is also on four league yellow cards, so one more booking would bring another ban.",
       "source": "Liverpool FC",
-      "url": "https://www.liverpoolfc.com/news/liverpools-injury-list-suspensions-and-availability",
+      "url": "https://www.liverpoolfc.com/news/bradley-barcola-and-alexis-mac-allister-suspended-for-liverpool-v-leeds",
       "reported": "2026-12-05",
       "suspension": "red",
       "banFrom": "2026-12-05",
@@ -1315,7 +1317,7 @@
       "issue": "Suspension",
       "detail": "He picked up his fifth Premier League yellow card at Chelsea and misses the Leeds game on December 12.",
       "source": "Liverpool FC",
-      "url": "https://www.liverpoolfc.com/news/liverpools-injury-list-suspensions-and-availability",
+      "url": "https://www.liverpoolfc.com/news/bradley-barcola-and-alexis-mac-allister-suspended-for-liverpool-v-leeds",
       "reported": "2026-12-05",
       "suspension": "yellows",
       "yellows": 5,
@@ -1463,7 +1465,7 @@
     }
   ],
   "clTable": {
-    "asof": "2026-12-07",
+    "asof": "2026-12-08",
     "source": "UEFA",
     "url": "https://www.uefa.com/uefachampionsleague/standings/",
     "rows": [
@@ -1953,7 +1955,7 @@
         "big": "assets/club/gallery/1nooFS74KndHa9YGcfERu2LT1jEcYoH0X-1600.jpg"
       }
     ],
-    "checked": "2026-12-07"
+    "checked": "2026-12-08"
   },
   "venues": {
     "whiskeygirl": {
@@ -2841,12 +2843,12 @@
     ],
     "headlines": [],
     "headlinesFor": null,
-    "checked": "2026-12-07"
+    "checked": "2026-12-08"
   },
-  "fullUpdated": "2026-12-07T12:16:24Z",
+  "fullUpdated": "2026-12-08T01:56:45Z",
   "health": {
-    "football-data.org": "2026-12-07T23:30:40Z",
-    "News feeds": "2026-12-07T23:30:44Z",
-    "Claude": "2026-12-07T12:16:24Z"
+    "football-data.org": "2026-12-08T01:56:07Z",
+    "News feeds": "2026-12-08T01:56:11Z",
+    "Claude": "2026-12-08T01:56:45Z"
   }
 }
