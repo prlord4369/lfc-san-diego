@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T17:30:45Z",
+  "updated": "2026-12-08T20:00:50Z",
   "venue": {
     "name": "Whiskey Girl",
     "address": "702 Fifth Ave (at G St), Gaslamp Quarter, San Diego, CA 92101",
@@ -1329,6 +1329,25 @@
   "news": [
     {
       "date": "2026-12-08",
+      "source": "The Guardian",
+      "title": "‘We need to always remember Diogo’: Alisson’s Jota pledge before Anfield tribute",
+      "summary": "Liverpool and Porto to pay tribute before Champions League match",
+      "url": "https://www.theguardian.com/football/2026/dec/08/we-need-to-always-remember-diogo-alissons-jota-pledge-before-anfield-tribute",
+      "img": "https://i.guim.co.uk/img/media/43f0935fc1ab25f48a6f8fde0333285c1c6c8918/316_0_4785_3828/master/4785.jpg?width=460&quality=85&auto=format&fit=max&s=bff7d61e45e403777d5106e07af801f5",
+      "big": "https://i.guim.co.uk/img/media/43f0935fc1ab25f48a6f8fde0333285c1c6c8918/316_0_4785_3828/master/4785.jpg?width=700&quality=85&auto=format&fit=max&s=b3fb9ef5659ef6cafafdfc7168f12bc3"
+    },
+    {
+      "date": "2026-12-08",
+      "source": "Liverpool Echo",
+      "title": "Gakpo, Gravenberch, Frimpong, Barcola - Liverpool injury and suspension news before Porto and Leeds",
+      "summary": "The latest Liverpool injury and suspension news ahead of the home double header against Porto in the Champions League and Leeds United in the Premier League",
+      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/gakpo-gravenberch-frimpong-barcola-liverpool-35028416",
+      "amp": true,
+      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35028613.ece/ALTERNATES/s615/0_GettyImages-2308867878.jpg",
+      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35028613.ece/ALTERNATES/s1200/0_GettyImages-2308867878.jpg"
+    },
+    {
+      "date": "2026-12-08",
       "source": "Liverpool Echo",
       "title": "Conor Coady reduced to tears as supporters pay emotional tribute to ex-Everton and Liverpool star",
       "summary": "Former Everton and Liverpool star Conor Coady announced his retirement from football at the start of November",
@@ -1336,14 +1355,6 @@
       "amp": true,
       "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35025669.ece/ALTERNATES/s615/0_Conor-Coady-1.jpg",
       "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35025669.ece/ALTERNATES/s1200/0_Conor-Coady-1.jpg"
-    },
-    {
-      "date": "2026-12-08",
-      "source": "Liverpool Echo",
-      "title": "UEFA release Diogo Jota statement after 'blocking' agreed tribute between Liverpool and Porto",
-      "summary": "UEFA have confirmed that Diogo Jota will be honoured by his two former clubs Liverpool and Porto before their Champions League clash",
-      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-porto-diogo-jota-uefa-35025441",
-      "amp": true
     },
     {
       "date": "2026-12-07",
@@ -1398,15 +1409,6 @@
       "url": "https://www.bbc.co.uk/sport/football/articles/cqx2w4jwkvv1o",
       "img": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/5282/live/3094cc90-f103-11f1-99b6-a35a62fa4264.jpg",
       "big": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/5282/live/3094cc90-f103-11f1-99b6-a35a62fa4264.jpg"
-    },
-    {
-      "date": "2026-12-05",
-      "source": "The Guardian",
-      "title": "Chelsea make Liverpool pay after Barcola sees red in dominant victory",
-      "summary": "Xabi Alonso is remembered at Liverpool as a player who always made the right decision.",
-      "url": "https://www.theguardian.com/football/2026/dec/05/chelsea-liverpool-premier-league-match-report",
-      "img": "https://i.guim.co.uk/img/media/9dd605753f23574dfdee1fcc1f8ff9a6d57cc806/110_0_4318_3455/master/4318.jpg?width=460&quality=85&auto=format&fit=max&s=5ce4050957eaa7e799d67f5a9e8e8b27",
-      "big": "https://i.guim.co.uk/img/media/9dd605753f23574dfdee1fcc1f8ff9a6d57cc806/110_0_4318_3455/master/4318.jpg?width=700&quality=85&auto=format&fit=max&s=0c0ca02cdc36b828e9c79e1c7f77c9c6"
     },
     {
       "date": "2026-12-05",
@@ -2845,8 +2847,8 @@
   },
   "fullUpdated": "2026-12-08T12:16:13Z",
   "health": {
-    "football-data.org": "2026-12-08T17:30:39Z",
-    "News feeds": "2026-12-08T17:30:44Z",
+    "football-data.org": "2026-12-08T20:00:41Z",
+    "News feeds": "2026-12-08T20:00:49Z",
     "Claude": "2026-12-08T12:16:13Z"
   }
 }
