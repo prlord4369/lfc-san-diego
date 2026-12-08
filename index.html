@@ -885,6 +885,62 @@ footer .wrap { padding-block: 22px; font-size: .8rem; color: var(--muted); displ
 @media (prefers-reduced-motion: no-preference) {
   .countdown .n { transition: opacity .3s; }
 }
+/* "The clock" banner (2026-12-08, owner chose option 4 from mockups/banner-designs/): one centred column, the teams
+   small with their crests, the countdown huge in the middle, the details underneath. During the game the score takes
+   the countdown's place, with a ring round the minute filling up over the 90 (120 after extra time) minutes and each
+   side's goals and cards beside its number. Colours, Liver Bird, faded crest and derby stamp as before. */
+.hero .wrap { grid-template-columns: minmax(0, 1fr); justify-items: center; text-align: center; gap: 0; padding-block: 26px 24px; }
+.hero .wrap > div:not(.countdown) { display: contents; }
+.hero #next-label { order: 1; }
+.hero h1 { order: 2; font-size: clamp(1.45rem, 4.6vw, 2.2rem); margin-top: 10px; display: flex; flex-wrap: wrap; align-items: center;
+  justify-content: center; gap: 4px 12px; line-height: 1.05; }
+.hero h1 .v { padding-inline: 0; }
+.hero h1 .tc { width: 1.45em; height: 1.45em; border-radius: 50%; background: #fff; display: grid; place-items: center; flex: none;
+  box-shadow: 0 1px 4px rgba(0,0,0,.25); }
+.hero h1 .tc img { width: 72%; height: 72%; object-fit: contain; }
+.hero .countdown { order: 3; gap: clamp(2px, 1.2vw, 10px); margin: 8px 0 0; align-items: flex-start; justify-content: center; }
+.hero .countdown > div:not(.scoreline) { min-width: 0; }
+.hero .countdown .n { font-size: clamp(4.4rem, 19vw, 9.4rem); line-height: .86; letter-spacing: -.01em; }
+.hero .countdown .cs { font: 800 clamp(3.2rem, 14vw, 7rem)/1 var(--font-display); opacity: .35; }
+.hero .countdown .u { display: block; margin-top: 6px; letter-spacing: .26em; }
+.hero .meta { order: 4; justify-content: center; margin-top: 16px; }
+.hero .local { order: 5; }
+.hero .watchgrp { order: 6; justify-content: center; margin-inline: auto; }
+.hero .h2h { order: 7; margin-inline: auto; width: 100%; }
+.hero .h2h-row { justify-content: center; }
+.hero .h2h-list { text-align: left; }
+@media (max-width: 720px) {
+  .hero .local .pin { justify-content: center; }
+  .hero.derby .label { padding-inline: 88px; }   /* clear of the stamp on both sides, so it stays centred */
+  .hero.derby h1 { padding-inline: 0; margin-top: 20px; }
+}
+/* Live: the score in the countdown's place, a ring round the minute between the two numbers */
+.hero .scoreline { grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); gap: 6px 26px; width: min(100%, 900px); }
+.hero .scoreline .sc { grid-column: 2; grid-row: 1; display: flex; align-items: center; gap: clamp(12px, 3vw, 26px);
+  font-size: clamp(5rem, 24vw, 10rem); line-height: .86; margin-bottom: 16px; }
+.hero .scoreline .sc .pens { font-size: .3em; vertical-align: .9em; }
+.hero .scoreline .evs { display: contents; }
+.hero .scoreline .evs ul { grid-row: 1; align-self: center; font-size: .88rem; }
+.hero .scoreline .evs ul:first-child { grid-column: 1; text-align: right; }
+.hero .scoreline .evs ul + ul { grid-column: 3; text-align: left; }
+.hero .scoreline .evs li { font-size: .86rem; }
+.hero .scoreline .st, .hero .scoreline .lt, .hero .scoreline .rp-go { grid-column: 1 / -1; justify-self: center; }
+.hero .scoreline .st { margin-top: 10px; }
+.hero .scoreline .st.vh { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; margin: 0; }
+.ring { position: relative; width: 92px; height: 92px; flex: none; }
+.ring svg { position: absolute; inset: 0; width: 100%; height: 100%; transform: rotate(-90deg); }
+.ring .rt { position: absolute; inset: 0; display: grid; place-items: center; font: 800 1.9rem/1 var(--font-display); font-variant-numeric: tabular-nums; }
+.ring .rl { position: absolute; left: -20px; right: -20px; top: calc(100% + 6px); font: 700 .64rem/1 var(--font-body); letter-spacing: .2em;
+  text-transform: uppercase; white-space: nowrap; }
+.ring .rl .live-dot { margin-right: 5px; }
+@media (max-width: 720px) {
+  .hero .scoreline { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 6px 18px; }
+  .hero .scoreline .sc { grid-column: 1 / -1; justify-content: center; margin-bottom: 18px; }
+  .hero .scoreline .evs ul { grid-row: 2; align-self: start; }
+  .hero .scoreline .evs ul + ul { grid-column: 2; }
+  .ring { width: 66px; height: 66px; }
+  .ring .rt { font-size: 1.45rem; }
+}
 </style>
 
 <style>
@@ -959,7 +1015,7 @@ footer .wrap { padding-block: 22px; font-size: .8rem; color: var(--muted); displ
 /* Same for the next-match banner and Recent form until data.json has filled them (computers: phones have them
    below the first screen). Only while empty, so a banner without past meetings isn't left with spare room. */
 @media (min-width: 821px) {
-  .hero:has(#next-meta:empty) { min-height: 266px; }
+  .hero:has(#next-meta:empty) { min-height: 395px; }   /* "the clock" banner (2026-12-08): 395 px without past meetings, 439 with */
   .form:has(#fm-sqs:empty) { min-height: 348px; }
 }
 /* 1. Hover lift: computers only (phones have no hover), and not for people who ask for less motion */
@@ -2224,9 +2280,14 @@ function render(data) {
     document.getElementById("next-label").innerHTML = "Next match · " + derbyText + esc(next.comp);
     document.getElementById("derby-stamp").toggleAttribute("hidden", !derby);   // an <svg> has no .hidden property
     document.getElementById("top").classList.toggle("derby", derby);
+    // Both crests beside the names (ESPN's, as in the live score) when the update has the opponent's (oppKit.logo);
+    // a crest that fails to load is simply left out
+    var oppLogo = next.oppKit && /^https:\/\/a\.espncdn\.com\//.test(next.oppKit.logo || "") ? next.oppKit.logo : "";
+    var tc = function (src) { return oppLogo ? "<span class=\"tc\"><img src=\"" + esc(src) + "\" alt=\"\" onerror=\"this.parentNode.remove()\"></span>" : ""; };
+    var lfcTc = tc("https://a.espncdn.com/i/teamlogos/soccer/500/364.png"), oppTc = tc(oppLogo);
     document.getElementById("next-title").innerHTML = home
-      ? "Liverpool <span class=\"v\">v</span> " + esc(next.opp)
-      : esc(next.opp) + " <span class=\"v\">v</span> Liverpool";
+      ? lfcTc + "Liverpool <span class=\"v\">v</span> " + esc(next.opp) + oppTc
+      : oppTc + esc(next.opp) + " <span class=\"v\">v</span> Liverpool" + lfcTc;
     var ko = kickoffLines(next.d);
     document.getElementById("next-meta").innerHTML =
       "<span><strong>" + esc(ko.day) + "</strong></span>" +
@@ -2248,9 +2309,9 @@ function render(data) {
     var tick = function () {
       var ms = Math.max(0, next.d - Date.now());
       var dd = Math.floor(ms / 864e5), hh = Math.floor(ms / 36e5) % 24, mm = Math.floor(ms / 6e4) % 60;
-      cd.innerHTML = [[dd, "days"], [hh, "hrs"], [mm, "min"]].map(function (p) {
+      cd.innerHTML = [[dd, "days"], [hh, "hours"], [mm, "minutes"]].map(function (p) {
         return "<div><span class=\"n\">" + String(p[0]).padStart(2, "0") + "</span><span class=\"u\">" + p[1] + "</span></div>";
-      }).join("");
+      }).join("<span class=\"cs\" aria-hidden=\"true\">:</span>");
     };
     var showingScore = false;
     tick(); setInterval(function () { if (!showingScore) tick(); }, 30000);
@@ -2559,21 +2620,24 @@ function render(data) {
         // Live table under the score (Premier League, Champions League league phase), from kick-off until the banner moves on
         var useLt = !!ltLeague && (s.live || s.status === "PAUSED" || s.status === "FINISHED");
         if (useLt && ltFinal !== (s.status === "FINISHED")) { ltFinal = s.status === "FINISHED"; ltHtml = ""; }
-        // Team badge when the relay supplies one; the abbreviation otherwise (or if the image fails to load)
-        var side = function (t) {
-          var abbr = esc(t.tla || t.name);
-          return t.crest
-            ? "<span class=\"tla\"><img class=\"crest\" src=\"" + esc(t.crest) + "\" alt=\"" + esc(t.name) + "\" title=\"" + esc(t.name) + "\"" +
-              " data-abbr=\"" + abbr + "\"></span>"
-            : "<span class=\"tla\">" + abbr + "</span>";
-        };
-        cd.innerHTML = "<div class=\"scoreline\" role=\"status\">" + side(s.home) +
-          "<span class=\"sc\">" + esc(s.home.score) + pk(pens && pens.home) + "<i>–</i>" + esc(s.away.score) + pk(pens && pens.away) + "</span>" + side(s.away) +
-          "<span class=\"st\">" + esc(state) + "</span>" + matchEvents(s.events) + (s.status === "FINISHED" ? repButton() : "") +
+        // The ring between the two numbers (option 4, 2026-12-08): the minute, filling up over 90 minutes (120 once
+        // extra time starts); "HT" at half-time, "FT" at full time, "Pens" in a shoot-out. The crests are in the title.
+        var mNow = parseInt(s.minute, 10) || 0;
+        var frac = s.status === "FINISHED" ? 1 : s.status === "PAUSED" && mNow < 50 ? .5 : pens ? 1
+          : mNow ? Math.min(1, mNow / (mNow > 90 ? 120 : 90)) : Math.min(1, (Date.now() - new Date(s.kickoff)) / (105 * 60e3));
+        var ringTxt = s.status === "FINISHED" ? "FT" : s.status === "PAUSED" ? (mNow > 90 ? "ET" : "HT") : pens ? "Pens"
+          : mNow ? mNow + "′" : (Date.now() - new Date(s.kickoff) < 50 * 60e3 ? "1H" : "2H");
+        var C = 2 * Math.PI * 40;
+        var ring = "<span class=\"ring\" aria-hidden=\"true\"><svg viewBox=\"0 0 92 92\"><circle cx=\"46\" cy=\"46\" r=\"40\" fill=\"none\" stroke=\"rgba(255,255,255,.2)\" stroke-width=\"6\"/>" +
+          "<circle cx=\"46\" cy=\"46\" r=\"40\" fill=\"none\" stroke=\"#fff\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-dasharray=\"" + (C * frac).toFixed(1) + " " + C.toFixed(1) + "\"/></svg>" +
+          "<span class=\"rt\">" + esc(ringTxt) + "</span>" + (s.live ? "<span class=\"rl\"><span class=\"live-dot\"></span>Live</span>" : "") + "</span>";
+        // The words under it are shown only when they say more than the ring (half-time, full time, shoot-out, no
+        // minute); otherwise kept for screen readers only
+        var stHide = s.live && mNow && !pens && s.status !== "PAUSED";
+        cd.innerHTML = "<div class=\"scoreline\" role=\"status\">" +
+          "<span class=\"sc\"><span>" + esc(s.home.score) + pk(pens && pens.home) + "</span>" + ring + "<span>" + esc(s.away.score) + pk(pens && pens.away) + "</span></span>" +
+          "<span class=\"st" + (stHide ? " vh" : "") + "\">" + esc(state) + "</span>" + matchEvents(s.events) + (s.status === "FINISHED" ? repButton() : "") +
           (useLt ? "<div class=\"lt\" id=\"lt-live\"" + (ltHtml ? "" : " hidden") + ">" + ltHtml + "</div>" : "") + "</div>";
-        cd.querySelectorAll("img.crest").forEach(function (img) {
-          img.addEventListener("error", function () { img.replaceWith(document.createTextNode(img.dataset.abbr)); });
-        });
         if (useLt) { ltWire(document.getElementById("lt-live")); liveTable(); }
       }).catch(function () { /* keep showing whatever is on screen */ });
     };
