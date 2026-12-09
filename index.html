@@ -3050,6 +3050,14 @@ function render(data) {
     more.hidden = rows.length <= 10;
     more.textContent = showAll ? "Show next 10 only" : "Show all " + rows.length + " fixtures";
     document.querySelectorAll(".filters button").forEach(function (b) { b.setAttribute("aria-pressed", String(b.dataset.f === filter)); });
+    // Hand-typed notes (data.fixtureNotes) follow the filter (owner, 2026-12-09): a note whose opening words name a
+    // competition ("FA Cup third round: …", "Champions League knockout dates …") shows under All and that
+    // competition only; any other note shows under every filter. {comp, text} entries are also accepted.
+    document.getElementById("fx-notes").innerHTML = (data.fixtureNotes || []).map(function (n) {
+      var text = typeof n === "string" ? n : (n && n.text) || "";
+      var k = compKey(typeof n === "string" ? n.split(/[:(,]/)[0] : n && n.comp);
+      return text && (k === "other" || filter === "all" || k === filter) ? "<p class=\"note\">" + esc(text) + "</p>" : "";
+    }).join("");
   }
   document.querySelectorAll(".filters button").forEach(function (b) {
     b.addEventListener("click", function () {
@@ -3131,7 +3139,6 @@ function render(data) {
     });
   };
   renderFixtures();
-  document.getElementById("fx-notes").innerHTML = (data.fixtureNotes || []).map(function (n) { return "<p class=\"note\">" + esc(n) + "</p>"; }).join("");
 
   // Injuries
   var order = { out: 0, doubt: 1, back: 2 }, names = { out: "Out", doubt: "Doubtful", back: "Returning" };
