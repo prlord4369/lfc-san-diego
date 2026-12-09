@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T17:30:45Z",
+  "updated": "2026-12-09T20:00:47Z",
   "venue": {
     "name": "Whiskey Girl",
     "address": "702 Fifth Ave (at G St), Gaslamp Quarter, San Diego, CA 92101",
@@ -1341,6 +1341,14 @@
     {
       "date": "2026-12-09",
       "source": "Liverpool Echo",
+      "title": "Diogo Jota car crash: Everything police said about what caused fatal motorway accident",
+      "summary": "Liverpool and Porto are expected to pay tribute to Diogo Jota when their Champions League clash gets underway at Anfield on Wednesday evening",
+      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-diogo-jota-death-porto-35034249",
+      "amp": true
+    },
+    {
+      "date": "2026-12-09",
+      "source": "Liverpool Echo",
       "title": "Jamie Carragher confesses to privately messaging referee to try and influence Liverpool decisions",
       "summary": "Jamie Carragher has admitted that he once texted a Premier League referee during his Liverpool career in an attempt to win the official's favour",
       "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/jamie-carragher-referee-liverpool-var-35031610",
@@ -1356,16 +1364,6 @@
       "url": "https://www.theguardian.com/football/2026/dec/09/liverpool-celtic-dubai-super-cup-1986",
       "img": "https://i.guim.co.uk/img/media/34abff27ac0d072f020d5669a6efcb0e2351b49b/0_31_1326_1061/master/1326.jpg?width=460&quality=85&auto=format&fit=max&s=c849b7b645afffdd9d57e65bbe02095d",
       "big": "https://i.guim.co.uk/img/media/34abff27ac0d072f020d5669a6efcb0e2351b49b/0_31_1326_1061/master/1326.jpg?width=700&quality=85&auto=format&fit=max&s=b1be283e29f4d8640b6d82294bb48a14"
-    },
-    {
-      "date": "2026-12-08",
-      "source": "Liverpool Echo",
-      "title": "Rio Ngumoha given firm Liverpool contract advice as £56m transfer reunion questioned",
-      "summary": "Didi Hamann has had some words of advice for Rio Ngumoha and Liverpool's recruitment team",
-      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/rio-ngumoha-given-firm-liverpool-35026087",
-      "amp": true,
-      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article34951069.ece/ALTERNATES/s615/1_GettyImages-2305887978.jpg",
-      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article34951069.ece/ALTERNATES/s1200/1_GettyImages-2305887978.jpg"
     },
     {
       "date": "2026-12-08",
@@ -2858,8 +2856,8 @@
   },
   "fullUpdated": "2026-12-09T12:16:22Z",
   "health": {
-    "football-data.org": "2026-12-09T17:30:40Z",
-    "News feeds": "2026-12-09T17:30:43Z",
+    "football-data.org": "2026-12-09T20:00:41Z",
+    "News feeds": "2026-12-09T20:00:45Z",
     "Claude": "2026-12-09T12:16:22Z"
   }
 }
