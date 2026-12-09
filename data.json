@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T12:16:24Z",
+  "updated": "2026-12-09T15:30:48Z",
   "venue": {
     "name": "Whiskey Girl",
     "address": "702 Fifth Ave (at G St), Gaslamp Quarter, San Diego, CA 92101",
@@ -1341,9 +1341,19 @@
   "news": [
     {
       "date": "2026-12-09",
+      "source": "Liverpool Echo",
+      "title": "Jamie Carragher confesses to privately messaging referee to try and influence Liverpool decisions",
+      "summary": "Jamie Carragher has admitted that he once texted a Premier League referee during his Liverpool career in an attempt to win the official's favour",
+      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/jamie-carragher-referee-liverpool-var-35031610",
+      "amp": true,
+      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35031527.ece/ALTERNATES/s615/0_Screenshot-2026-12-09-114936.png",
+      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35031527.ece/ALTERNATES/s1200/0_Screenshot-2026-12-09-114936.png"
+    },
+    {
+      "date": "2026-12-09",
       "source": "The Guardian",
-      "title": "‘We could get drunk on the plane’: Forty years on from Liverpool v Celtic in the Dubai Super Cup",
-      "summary": "Former players reflect on the 40th anniversary of one of the stranger mid-season meetings in the Middle East",
+      "title": "‘We could get drunk on the plane’: forty years on from Liverpool v Celtic in the Dubai Super Cup",
+      "summary": "Former players reflect on the 40th anniversary of a strange and anarchic mid-season meeting in the Middle East",
       "url": "https://www.theguardian.com/football/2026/dec/09/liverpool-celtic-dubai-super-cup-1986",
       "img": "https://i.guim.co.uk/img/media/34abff27ac0d072f020d5669a6efcb0e2351b49b/0_31_1326_1061/master/1326.jpg?width=460&quality=85&auto=format&fit=max&s=c849b7b645afffdd9d57e65bbe02095d",
       "big": "https://i.guim.co.uk/img/media/34abff27ac0d072f020d5669a6efcb0e2351b49b/0_31_1326_1061/master/1326.jpg?width=700&quality=85&auto=format&fit=max&s=b1be283e29f4d8640b6d82294bb48a14"
@@ -1375,16 +1385,6 @@
       "url": "https://www.theguardian.com/football/2026/dec/08/we-need-to-always-remember-diogo-alissons-jota-pledge-before-anfield-tribute",
       "img": "https://i.guim.co.uk/img/media/43f0935fc1ab25f48a6f8fde0333285c1c6c8918/316_0_4785_3828/master/4785.jpg?width=460&quality=85&auto=format&fit=max&s=bff7d61e45e403777d5106e07af801f5",
       "big": "https://i.guim.co.uk/img/media/43f0935fc1ab25f48a6f8fde0333285c1c6c8918/316_0_4785_3828/master/4785.jpg?width=700&quality=85&auto=format&fit=max&s=b3fb9ef5659ef6cafafdfc7168f12bc3"
-    },
-    {
-      "date": "2026-12-08",
-      "source": "Liverpool Echo",
-      "title": "Gakpo, Gravenberch, Frimpong, Barcola - Liverpool injury and suspension news before Porto and Leeds",
-      "summary": "The latest Liverpool injury and suspension news ahead of the home double header against Porto in the Champions League and Leeds United in the Premier League",
-      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/gakpo-gravenberch-frimpong-barcola-liverpool-35028416",
-      "amp": true,
-      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35028613.ece/ALTERNATES/s615/0_GettyImages-2308867878.jpg",
-      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35028613.ece/ALTERNATES/s1200/0_GettyImages-2308867878.jpg"
     },
     {
       "date": "2026-12-07",
@@ -2859,8 +2859,8 @@
   },
   "fullUpdated": "2026-12-09T12:16:22Z",
   "health": {
-    "football-data.org": "2026-12-09T12:15:39Z",
-    "News feeds": "2026-12-09T12:15:44Z",
+    "football-data.org": "2026-12-09T15:30:40Z",
+    "News feeds": "2026-12-09T15:30:46Z",
     "Claude": "2026-12-09T12:16:22Z"
   }
 }
