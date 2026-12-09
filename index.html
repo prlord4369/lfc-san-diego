@@ -394,6 +394,11 @@ a.cal-o:hover, button.cal-o:hover, .cal-o:focus-visible { border-color: var(--re
 .lt-tag.ft { background: rgba(255,255,255,.3); color: #fff; }
 .lt-tag.later { background: transparent; color: #fff; border: 1px solid rgba(255,255,255,.6); padding: 2px 5px; }
 .lt-foot { font-size: .68rem; opacity: .75; padding: 6px 8px 2px; }
+.lt-mini.all .lt-rows { max-height: min(360px, 55vh); overflow-y: auto; overscroll-behavior: contain; }
+.lt-r.cut { box-shadow: inset 0 -1px 0 rgba(255,255,255,.45); border-radius: 0; }
+.lt-all { display: block; margin: 6px auto 0; background: none; border: 1px solid rgba(255,255,255,.35); border-radius: 999px;
+  color: #fff; font: 600 .74rem/1 var(--font-body); padding: 6px 12px; cursor: pointer; }
+.lt-all:hover, .lt-all:focus-visible { background: rgba(255,255,255,.16); }
 .live-dot { display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: currentColor; margin-right: 7px; vertical-align: 1px; }
 @media (prefers-reduced-motion: no-preference) { .live-dot { animation: pulse 1.4s ease-in-out infinite; } }
 @keyframes pulse { 50% { opacity: .25; } }
@@ -2512,7 +2517,8 @@ function render(data) {
     // read straight from the browser (ESPN allows it; no relay needed). A finished game the table hasn't counted yet (its
     // played count is behind the team's record on the scoreboard) is added; games in progress are added at their current
     // score. Teams that will have played fewer than Liverpool get their next game's day ("Sun"), from the next 3 days.
-    var ltOpen = false, ltFinal = false, ltHtml = "", ltLater = null, ltBusy = false;
+    // ltAll: the whole table instead of the 5 around Liverpool (owner, 2026-12-09); ltArgs: the last answers, to redraw
+    var ltOpen = false, ltFinal = false, ltHtml = "", ltLater = null, ltBusy = false, ltAll = false, ltArgs = null;
     // Premier League, and the Champions League while it's in its league phase (owner, 2026-12-06: 36 clubs, 8 games each;
     // a team that has played all 8 is past it, so no table in the knockouts)
     var ltLeague = /^Premier/i.test(next.comp) ? "eng.1" : /^Champions League$/i.test(next.comp) ? "uefa.champions" : "";
@@ -2581,19 +2587,23 @@ function render(data) {
       });
       var mv = function (r) { var d = r.was - r.pos; return d > 0 ? "<span class=\"up\">▲" + d + "</span>" : d < 0 ? "<span class=\"dn\">▼" + (-d) + "</span>" : "<span class=\"eq\">–</span>"; };
       var gd = function (n) { return n > 0 ? "+" + n : String(n); };
-      var first = Math.max(0, Math.min(list.length - 5, us.pos - 3));
+      var first = ltAll ? 0 : Math.max(0, Math.min(list.length - 5, us.pos - 3));
       var short = function (n) { return (window.lfcShort || {})[n] || n; };
-      var rowsHtml = list.slice(first, first + 5).map(function (r) {
+      // Full table: a line under the last place of each zone (as on the Standings page)
+      var cuts = ltLeague === "uefa.champions" ? [8, 24] : [4, 5, 6, list.length - 3];
+      var rowsHtml = list.slice(first, ltAll ? list.length : first + 5).map(function (r) {
         var tg = r.id !== ESPN_LFC && tag[r.id];
-        return "<div class=\"lt-r" + (r.id === ESPN_LFC ? " us" : "") + "\"><span class=\"p\">" + r.pos + "</span><span class=\"mv\">" + mv(r) + "</span>" +
+        return "<div class=\"lt-r" + (r.id === ESPN_LFC ? " us" : "") + (ltAll && cuts.indexOf(r.pos) >= 0 ? " cut" : "") + "\"><span class=\"p\">" + r.pos + "</span><span class=\"mv\">" + mv(r) + "</span>" +
           "<span class=\"t\">" + esc(short(r.name)) + "</span><span>" + (tg ? "<span class=\"lt-tag " + tg.c + "\"" + (tg.still ? " title=\"Still to play\"" : "") + ">" + esc(tg.t) + "</span>" : "") + "</span>" +
           "<span class=\"lt-n" + (r.p < us.p ? " short" : "") + "\"" + (r.p < us.p ? " title=\"Fewer games played\"" : "") + ">" + r.p + "</span>" +
           "<span class=\"lt-n\">" + gd(r.gd) + "</span><span class=\"lt-n pts\">" + r.pts + "</span></div>";
       }).join("");
       return "<button type=\"button\" class=\"lt-pill\" aria-expanded=\"" + ltOpen + "\" aria-controls=\"lt-mini\">" + (ltFinal ? "Table now" : "Live table") + ": <b>" + ordinal(us.pos) + "</b> " + mv(us) +
         " · " + us.pts + " pts <span aria-hidden=\"true\">" + (ltOpen ? "▴" : "▾") + "</span></button>" +
-        "<div class=\"lt-mini\" id=\"lt-mini\"" + (ltOpen ? "" : " hidden") + "><div class=\"lt-r hd\"><span></span><span></span><span>Team</span><span></span><span>P</span><span>GD</span><span>Pts</span></div>" +
-        rowsHtml + "<div class=\"lt-foot\">" + (ltLeague === "uefa.champions" ? "Top 8 go to the round of 16, 9th–24th to the play-offs · " : "") +
+        "<div class=\"lt-mini" + (ltAll ? " all" : "") + "\" id=\"lt-mini\"" + (ltOpen ? "" : " hidden") + "><div class=\"lt-r hd\"><span></span><span></span><span>Team</span><span></span><span>P</span><span>GD</span><span>Pts</span></div>" +
+        "<div class=\"lt-rows\">" + rowsHtml + "</div>" +
+        "<button type=\"button\" class=\"lt-all\" aria-expanded=\"" + ltAll + "\">" + (ltAll ? "Show the 5 around Liverpool ▴" : "Full table (" + list.length + ") ▾") + "</button>" +
+        "<div class=\"lt-foot\">" + (ltLeague === "uefa.champions" ? "Top 8 go to the round of 16, 9th–24th to the play-offs · " : "") +
         "Scores from games in progress, from ESPN · outlined tag: still to play</div></div>";
     };
     var ltWire = function (box) {
@@ -2605,6 +2615,17 @@ function render(data) {
         b.lastElementChild.textContent = ltOpen ? "▴" : "▾";
         ltHtml = box.innerHTML;   // the next 30-second redraw keeps it open / closed
       };
+      var all = box.querySelector(".lt-all");
+      if (all) all.onclick = function () {
+        ltAll = !ltAll;
+        if (!ltArgs) return;
+        ltHtml = ltBuild.apply(null, ltArgs);
+        box.innerHTML = ltHtml; ltWire(box);
+        var rs = box.querySelector(".lt-rows"), me = rs && rs.querySelector(".lt-r.us");
+        // Open on Liverpool's row, a little below the top of the box
+        if (ltAll && me) rs.scrollTop = Math.max(0, me.offsetTop - rs.offsetTop - rs.clientHeight / 2 + me.offsetHeight / 2);
+        var nb = box.querySelector(".lt-all"); if (nb) nb.focus();
+      };
     };
     var liveTable = function () {
       if (ltBusy) return;
@@ -2613,10 +2634,14 @@ function render(data) {
         : Promise.all([1, 2, 3].map(function (n) { return getJson(ESPN_SB + "?dates=" + etDay(n)).catch(function () { return {}; }); }));
       Promise.all([getJson("https://site.api.espn.com/apis/v2/sports/soccer/" + ltLeague + "/standings"), getJson(ESPN_SB + "?dates=" + etDay(0)), later])
         .then(function (a) {
-          ltLater = a[2];
+          ltLater = a[2]; ltArgs = a;
           ltHtml = ltBuild(a[0], a[1], a[2]);
           var box = document.getElementById("lt-live");
-          if (box) { box.innerHTML = ltHtml; box.hidden = !ltHtml; ltWire(box); }
+          if (box) {
+            var old = box.querySelector(".lt-rows"), top = old ? old.scrollTop : 0;   // keep the full table's scroll place
+            box.innerHTML = ltHtml; box.hidden = !ltHtml; ltWire(box);
+            var rs = box.querySelector(".lt-rows"); if (rs) rs.scrollTop = top;
+          }
         })
         .catch(function () { /* keep whatever is shown */ })
         .then(function () { ltBusy = false; });
