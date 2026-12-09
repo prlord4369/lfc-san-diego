@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T20:00:47Z",
+  "updated": "2026-12-09T22:01:01Z",
   "venue": {
     "name": "Whiskey Girl",
     "address": "702 Fifth Ave (at G St), Gaslamp Quarter, San Diego, CA 92101",
@@ -743,74 +743,17 @@
       "score": "0-3",
       "r": "L",
       "comp": "Premier League"
+    },
+    {
+      "date": "2026-12-09",
+      "opp": "FC Porto",
+      "ha": "H",
+      "score": "1-2",
+      "r": "L",
+      "comp": "Champions League"
     }
   ],
   "fixtures": [
-    {
-      "kickoff": "2026-12-09T20:00:00Z",
-      "opp": "FC Porto",
-      "ha": "H",
-      "comp": "Champions League",
-      "scope": "international",
-      "venueClosed": false,
-      "watchAt": "whiskeygirl",
-      "usLocked": false,
-      "us": "Paramount+",
-      "usUrl": "https://worldsoccertalk.com/champions-league-tv-schedule/",
-      "h2h": [
-        {
-          "date": "2021-11-24",
-          "ha": "H",
-          "score": "2-0",
-          "r": "W",
-          "comp": "Champions League",
-          "round": "Group Stage"
-        },
-        {
-          "date": "2021-09-28",
-          "ha": "A",
-          "score": "5-1",
-          "r": "W",
-          "comp": "Champions League",
-          "round": "Group Stage"
-        },
-        {
-          "date": "2019-04-17",
-          "ha": "A",
-          "score": "4-1",
-          "r": "W",
-          "comp": "Champions League",
-          "round": "Quarterfinals"
-        },
-        {
-          "date": "2019-04-09",
-          "ha": "H",
-          "score": "2-0",
-          "r": "W",
-          "comp": "Champions League",
-          "round": "Quarterfinals"
-        },
-        {
-          "date": "2018-03-06",
-          "ha": "H",
-          "score": "0-0",
-          "r": "D",
-          "comp": "Champions League",
-          "round": "Round of 16"
-        }
-      ],
-      "ground": {
-        "name": "Anfield",
-        "city": "Liverpool",
-        "country": "England"
-      },
-      "oppKit": {
-        "id": "437",
-        "color": "0000dd",
-        "alt": "ffa000",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/437.png"
-      }
-    },
     {
       "kickoff": "2026-12-12T15:00:00Z",
       "opp": "Leeds United",
@@ -1248,16 +1191,6 @@
   ],
   "injuries": [
     {
-      "player": "Cody Gakpo",
-      "pos": "FW",
-      "status": "doubt",
-      "issue": "Calf",
-      "detail": "He has trained with the squad after a calf muscle problem picked up on Netherlands duty, and could be available for the Champions League game against Porto. He has missed the last two games.",
-      "source": "Liverpool FC",
-      "url": "https://www.liverpoolfc.com/news/liverpool-v-fc-porto-team-news-champions-league",
-      "reported": "2026-12-08"
-    },
-    {
       "player": "Ryan Gravenberch",
       "pos": "MF",
       "status": "out",
@@ -1306,38 +1239,19 @@
       "source": "This Is Anfield",
       "url": "https://www.thisisanfield.com/2026/12/liverpool-fc-team-news-vs-chelsea-injuries-suspensions-available-squad-2/",
       "reported": "2026-12-05"
-    },
-    {
-      "player": "Bradley Barcola",
-      "pos": "FW",
-      "status": "out",
-      "issue": "Suspension",
-      "detail": "He was sent off at Chelsea after two bookings and misses the Leeds game on December 12. He also has four league yellow cards.",
-      "source": "Liverpool FC",
-      "url": "https://www.liverpoolfc.com/news/bradley-barcola-and-alexis-mac-allister-suspended-for-liverpool-v-leeds",
-      "reported": "2026-12-05",
-      "suspension": "red",
-      "banFrom": "2026-12-05",
-      "banGames": 1,
-      "banComp": "domestic"
-    },
-    {
-      "player": "Alexis Mac Allister",
-      "pos": "MF",
-      "status": "out",
-      "issue": "Suspension",
-      "detail": "He picked up his fifth Premier League yellow card at Chelsea and misses the Leeds game on December 12.",
-      "source": "Liverpool FC",
-      "url": "https://www.liverpoolfc.com/news/bradley-barcola-and-alexis-mac-allister-suspended-for-liverpool-v-leeds",
-      "reported": "2026-12-05",
-      "suspension": "yellows",
-      "yellows": 5,
-      "banFrom": "2026-12-05",
-      "banGames": 1,
-      "banComp": "domestic"
     }
   ],
   "news": [
+    {
+      "date": "2026-12-09",
+      "source": "Liverpool Echo",
+      "title": "Liverpool and Porto pay classy Diogo Jota gesture as family watch on at Anfield",
+      "summary": "Liverpool and FC Porto have paid tribute to Diogo Jota ahead of tonight's Champions League clash at Anfield",
+      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-porto-diogo-jota-tribute-35034379",
+      "amp": true,
+      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35034477.ece/ALTERNATES/s615/0_GettyImages-2309060362.jpg",
+      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35034477.ece/ALTERNATES/s1200/0_GettyImages-2309060362.jpg"
+    },
     {
       "date": "2026-12-09",
       "source": "Liverpool Echo",
@@ -1345,16 +1259,6 @@
       "summary": "Liverpool and Porto are expected to pay tribute to Diogo Jota when their Champions League clash gets underway at Anfield on Wednesday evening",
       "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-diogo-jota-death-porto-35034249",
       "amp": true
-    },
-    {
-      "date": "2026-12-09",
-      "source": "Liverpool Echo",
-      "title": "Jamie Carragher confesses to privately messaging referee to try and influence Liverpool decisions",
-      "summary": "Jamie Carragher has admitted that he once texted a Premier League referee during his Liverpool career in an attempt to win the official's favour",
-      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/jamie-carragher-referee-liverpool-var-35031610",
-      "amp": true,
-      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35031527.ece/ALTERNATES/s615/0_Screenshot-2026-12-09-114936.png",
-      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35031527.ece/ALTERNATES/s1200/0_Screenshot-2026-12-09-114936.png"
     },
     {
       "date": "2026-12-09",
@@ -2856,8 +2760,8 @@
   },
   "fullUpdated": "2026-12-09T12:16:22Z",
   "health": {
-    "football-data.org": "2026-12-09T20:00:41Z",
-    "News feeds": "2026-12-09T20:00:45Z",
+    "football-data.org": "2026-12-09T22:00:42Z",
+    "News feeds": "2026-12-09T22:00:46Z",
     "Claude": "2026-12-09T12:16:22Z"
   }
 }

@@ -345,5 +345,21 @@
   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
   "card": true,
   "pos": "3rd in the PL"
+ },
+ {
+  "id": "2026-12-09-fc-porto",
+  "date": "2026-12-09",
+  "kickoff": "2026-12-09T20:00:00Z",
+  "comp": "Champions League",
+  "opp": "FC Porto",
+  "ha": "H",
+  "score": "1-2",
+  "r": "L",
+  "scorers": [
+   "Wirtz"
+  ],
+  "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/437.png",
+  "card": true,
+  "pos": "6th in the UCL"
  }
 ]
