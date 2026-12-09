@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T23:30:59Z",
+  "updated": "2026-12-09T01:26:53Z",
   "venue": {
     "name": "Whiskey Girl",
     "address": "702 Fifth Ave (at G St), Gaslamp Quarter, San Diego, CA 92101",
@@ -345,10 +345,10 @@
         "espn": true
       }
     ],
-    "checked": "2026-12-08"
+    "checked": "2026-12-09"
   },
   "table": {
-    "asof": "2026-12-08",
+    "asof": "2026-12-09",
     "source": "Premier League",
     "url": "https://www.premierleague.com/en/tables",
     "rows": [
@@ -1329,6 +1329,16 @@
   "news": [
     {
       "date": "2026-12-08",
+      "source": "Liverpool Echo",
+      "title": "Rio Ngumoha given firm Liverpool contract advice as £56m transfer reunion questioned",
+      "summary": "Didi Hamann has had some words of advice for Rio Ngumoha and Liverpool's recruitment team",
+      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/rio-ngumoha-given-firm-liverpool-35026087",
+      "amp": true,
+      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article34951069.ece/ALTERNATES/s615/1_GettyImages-2305887978.jpg",
+      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article34951069.ece/ALTERNATES/s1200/1_GettyImages-2305887978.jpg"
+    },
+    {
+      "date": "2026-12-08",
       "source": "Sky Sports",
       "title": "Papers: Liverpool 'increasingly likely' to re-sign defender",
       "summary": "The top stories and transfer rumours from Wednesday's newspapers...",
@@ -1354,16 +1364,6 @@
       "amp": true,
       "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35028613.ece/ALTERNATES/s615/0_GettyImages-2308867878.jpg",
       "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35028613.ece/ALTERNATES/s1200/0_GettyImages-2308867878.jpg"
-    },
-    {
-      "date": "2026-12-08",
-      "source": "Liverpool Echo",
-      "title": "Conor Coady reduced to tears as supporters pay emotional tribute to ex-Everton and Liverpool star",
-      "summary": "Former Everton and Liverpool star Conor Coady announced his retirement from football at the start of November",
-      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/conor-coady-reduced-tears-supporters-35025687",
-      "amp": true,
-      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35025669.ece/ALTERNATES/s615/0_Conor-Coady-1.jpg",
-      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35025669.ece/ALTERNATES/s1200/0_Conor-Coady-1.jpg"
     },
     {
       "date": "2026-12-07",
@@ -1465,7 +1465,7 @@
     }
   ],
   "clTable": {
-    "asof": "2026-12-08",
+    "asof": "2026-12-09",
     "source": "UEFA",
     "url": "https://www.uefa.com/uefachampionsleague/standings/",
     "rows": [
@@ -1955,7 +1955,7 @@
         "big": "assets/club/gallery/1nooFS74KndHa9YGcfERu2LT1jEcYoH0X-1600.jpg"
       }
     ],
-    "checked": "2026-12-08"
+    "checked": "2026-12-09"
   },
   "venues": {
     "whiskeygirl": {
@@ -2843,12 +2843,12 @@
     ],
     "headlines": [],
     "headlinesFor": null,
-    "checked": "2026-12-08"
+    "checked": "2026-12-09"
   },
   "fullUpdated": "2026-12-08T12:16:13Z",
   "health": {
-    "football-data.org": "2026-12-08T23:30:53Z",
-    "News feeds": "2026-12-08T23:30:57Z",
+    "football-data.org": "2026-12-09T01:26:50Z",
+    "News feeds": "2026-12-09T01:26:51Z",
     "Claude": "2026-12-08T12:16:13Z"
   }
 }
