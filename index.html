@@ -3613,7 +3613,10 @@ function render(data) {
     if (location.hash === "#injury-list" && window.lfcOpenInjuries) window.lfcOpenInjuries();
     var rep = /^#report-(\d{4}-\d{2}-\d{2}-[a-z0-9-]+)$/.exec(location.hash);
     var rvw = /^#review-(\d{4}-\d{2})$/.exec(location.hash);
-    var cur = rep ? "#report" : rvw ? "#review" : views[location.hash] && views[location.hash].ok ? location.hash : "";
+    // #standings-cl / -pl / -lc / -fa: Standings opened on that tab (owner, 2026-12-09: the match report's
+    // Champions League position tile opened the Premier League table)
+    var stTab = /^#standings-(pl|cl|lc|fa)$/.exec(location.hash);
+    var cur = rep ? "#report" : rvw ? "#review" : stTab ? "#standings" : views[location.hash] && views[location.hash].ok ? location.hash : "";
     if (rep) window.lfcReport(rep[1], data);
     if (rvw) window.lfcReview(rvw[1], data);
     var rc = document.getElementById("rc-band");
@@ -3623,7 +3626,7 @@ function render(data) {
     mainParts.forEach(function (el) { if (el) el.hidden = !!cur; });
     if (!cur && window.lfcFitHome) window.lfcFitHome();
     if (cur === "#season") window.lfcSeason(data);
-    if (cur === "#standings") showTab("pl");   // every visit to Standings opens on the Premier League
+    if (cur === "#standings") showTab(stTab ? stTab[1] : "pl");   // every visit opens on the Premier League, unless the address names a tab
     if (cur === "#squad" || cur === "#transfers") setSq(cur === "#transfers" ? "tr" : "team");   // menu: First team
     window.lfcPinBars();
     // A subpage, or "#top" (the site name), starts at the very top so the header bar shows.
@@ -4366,13 +4369,15 @@ function render(data) {
       var move = T.before == null || T.before === T.pos ? (T.before == null ? "after " + T.played + " games" : "no change")
         : (T.before > T.pos ? "up from " : "down from ") + ord(T.before);
       var got = R.r === "W" ? "+3 today" : R.r === "D" ? "+1 today" : "no points today";
-      tiles += "<a class=\"rp-tile\" href=\"#standings\"><small>" + (T.comp === "Champions League" ? "UCL · league phase" : esc(T.comp)) + "</small><b>" + ord(T.pos) + "</b> <em>" + move + "</em></a>" +
+      tiles += "<a class=\"rp-tile\" href=\"#standings-" + (T.comp === "Champions League" ? "cl" : "pl") + "\"><small>" + (T.comp === "Champions League" ? "UCL · league phase" : esc(T.comp)) + "</small><b>" + ord(T.pos) + "</b> <em>" + move + "</em></a>" +
         "<div class=\"rp-tile\"><small>Points</small><b>" + T.pts + "</b> <em>" + got + "</em></div>" +
         "<div class=\"rp-tile\"><small>Record</small><b>" + T.w + "-" + T.d + "-" + T.l + "</b> <em>W-D-L · " + T.played + " games</em></div>";
     } else if (!/^(Premier|Champions)/.test(R.comp)) {
       var final = /final$/i.test(R.comp) && !/(quarter|semi)/i.test(R.comp);
       var out = R.r === "W" ? (final ? "Winners" : "Through") : "Knocked out";
-      tiles += "<div class=\"rp-tile\"><small>" + esc(R.comp) + "</small><b>" + out + "</b>" + (R.pens ? " <em>on penalties</em>" : !final && R.r === "W" ? " <em>to the next round</em>" : "") + "</div>";
+      var cupTab = /fa cup/i.test(R.comp) ? "fa" : /carabao|league cup/i.test(R.comp) ? "lc" : "";   // its Standings tab
+      tiles += (cupTab ? "<a class=\"rp-tile\" href=\"#standings-" + cupTab + "\">" : "<div class=\"rp-tile\">") + "<small>" + esc(R.comp) + "</small><b>" + out + "</b>" +
+        (R.pens ? " <em>on penalties</em>" : !final && R.r === "W" ? " <em>to the next round</em>" : "") + (cupTab ? "</a>" : "</div>");
     }
     var later = (data.results || []).filter(function (r) { return r.date > R.id.slice(0, 10); }).sort(function (a, b) { return a.date < b.date ? -1 : 1; })[0];
     var nextFx = (data.fixtures || []).filter(function (f) { return !f.dateTbc && f.kickoff > R.kickoff; })[0];
