@@ -605,7 +605,7 @@
   "l": 1,
   "before": 8
  },
- "story": "Liverpool lost 3-0 to Manchester City at Anfield, a defeat that dropped them from eighth to ninth in the Premier League. The match was goalless at half-time, and Liverpool were reduced to 10 men when Ryan Gravenberch was sent off in the 62nd minute. Erling Haaland put City ahead in the 65th minute. Three minutes later Jérémy Doku, who had come off the bench for Iliman Ndiaye in the 56th minute, made it 2-0 to City from an Elliot Anderson assist. Rayan Cherki made it 3-0 in the 78th minute, set up by Josko Gvardiol, who had come off the bench for Nico O'Reilly in the 66th minute. Liverpool had 35.4% of the possession and six shots on target, and City made six saves to Liverpool's one.",
- "storyV": 7,
+ "story": "Liverpool lost 3-0 to Manchester City at Anfield, a defeat that dropped them from eighth to ninth in the Premier League. The match was goalless at half-time, and Ryan Gravenberch was sent off in the 62nd minute. Erling Haaland put City ahead in the 65th minute. Jérémy Doku, who had come off the bench for Iliman Ndiaye, made it 2-0 in the 68th minute with an assist from Elliot Anderson. Rayan Cherki added the third in the 78th minute, set up by Josko Gvardiol, who had replaced Nico O'Reilly in the 66th minute. All three City goals came in the 16 minutes after the red card, which is when the game slipped away from Liverpool. Liverpool put six of their 13 shots on target, but City's goalkeeper made six saves, so none of those chances became goals.",
+ "storyV": 8,
  "storyChecked": true
 }
