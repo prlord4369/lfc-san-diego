@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T22:01:01Z",
+  "updated": "2026-12-09T22:52:39Z",
   "venue": {
     "name": "Whiskey Girl",
     "address": "702 Fifth Ave (at G St), Gaslamp Quarter, San Diego, CA 92101",
@@ -1244,6 +1244,34 @@
   "news": [
     {
       "date": "2026-12-09",
+      "source": "The Guardian",
+      "title": "Sainz stuns Liverpool as Porto earn late Champions League win on night for Jota",
+      "summary": "Porto may have needed a slice of luck to create a slice of history at Anfield, but that will be of no consolation to Andoni Iraola after Liverpool suffered a second defeat in…",
+      "url": "https://www.theguardian.com/football/2026/dec/09/liverpool-porto-champions-league-match-report",
+      "img": "https://i.guim.co.uk/img/media/3491e8541cb9bdc5044634b853f8b69dae8df15c/0_0_2133_1706/master/2133.jpg?width=460&quality=85&auto=format&fit=max&s=3eb779cdc5eefe5ced32b4d650cbdb8e",
+      "big": "https://i.guim.co.uk/img/media/3491e8541cb9bdc5044634b853f8b69dae8df15c/0_0_2133_1706/master/2133.jpg?width=700&quality=85&auto=format&fit=max&s=fda98eba3ea51ce3f876eea4dc8ac91a"
+    },
+    {
+      "date": "2026-12-09",
+      "source": "Liverpool Echo",
+      "title": "Liverpool 'will demand' huge compensation over Man City charges as figure revealed",
+      "summary": "Liverpool, Arsenal, Manchester United and Tottenham Hotspur are reportedly preparing to demand £150m each from Manchester City if the club lose their appeal against the Premier…",
+      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-will-demand-huge-compensation-35034692",
+      "amp": true,
+      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35034695.ece/ALTERNATES/s615/0_GettyImages-1390814832.jpg",
+      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35034695.ece/ALTERNATES/s1200/0_GettyImages-1390814832.jpg"
+    },
+    {
+      "date": "2026-12-09",
+      "source": "Sky Sports",
+      "title": "Liverpool stunned at Anfield as Porto complete late comeback win",
+      "summary": "Liverpool suffered a late collapse as they were beaten 2-1 by Porto at Anfield despite leading the game with little over 10 minutes to go.",
+      "url": "https://www.skysports.com/football/liverpool-vs-fc-porto/report/577700",
+      "img": "https://e0.365dm.com/26/12/768x432/skysports-porto-liverpool-champions-league_7429245.jpg?20261209215933",
+      "big": "https://e0.365dm.com/26/12/1600x900/skysports-porto-liverpool-champions-league_7429245.jpg?20261209215933"
+    },
+    {
+      "date": "2026-12-09",
       "source": "Liverpool Echo",
       "title": "Liverpool and Porto pay classy Diogo Jota gesture as family watch on at Anfield",
       "summary": "Liverpool and FC Porto have paid tribute to Diogo Jota ahead of tonight's Champions League clash at Anfield",
@@ -1251,14 +1279,6 @@
       "amp": true,
       "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35034477.ece/ALTERNATES/s615/0_GettyImages-2309060362.jpg",
       "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35034477.ece/ALTERNATES/s1200/0_GettyImages-2309060362.jpg"
-    },
-    {
-      "date": "2026-12-09",
-      "source": "Liverpool Echo",
-      "title": "Diogo Jota car crash: Everything police said about what caused fatal motorway accident",
-      "summary": "Liverpool and Porto are expected to pay tribute to Diogo Jota when their Champions League clash gets underway at Anfield on Wednesday evening",
-      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-diogo-jota-death-porto-35034249",
-      "amp": true
     },
     {
       "date": "2026-12-09",
@@ -1315,15 +1335,6 @@
       "big": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/c842/live/9c3010e0-f22a-11f1-9783-c7064e7ae82a.jpg"
     },
     {
-      "date": "2026-12-07",
-      "source": "The Guardian",
-      "title": "Premier League: 10 talking points from the weekend’s action",
-      "summary": "Manchester United win after standoff with fans, City stay stuck in purgatory and Sunderland fans’ derby joy is soured",
-      "url": "https://www.theguardian.com/football/2026/dec/07/premier-league-10-talking-points-from-the-weekends-action",
-      "img": "https://i.guim.co.uk/img/media/24d257f3e9648980fc0029d10f515803934f0863/0_0_5000_4000/master/5000.jpg?width=460&quality=85&auto=format&fit=max&s=f954ab6140228ad49d8be8c10ac5e910",
-      "big": "https://i.guim.co.uk/img/media/24d257f3e9648980fc0029d10f515803934f0863/0_0_5000_4000/master/5000.jpg?width=700&quality=85&auto=format&fit=max&s=e89e18c480f9e3a4ccf73e1a1485486c"
-    },
-    {
       "date": "2026-12-05",
       "source": "BBC Sport",
       "title": "Lethargic Liverpool struggle to maintain Iraola intensity",
@@ -1331,15 +1342,6 @@
       "url": "https://www.bbc.co.uk/sport/football/articles/cqx2w4jwkvv1o",
       "img": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/5282/live/3094cc90-f103-11f1-99b6-a35a62fa4264.jpg",
       "big": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/5282/live/3094cc90-f103-11f1-99b6-a35a62fa4264.jpg"
-    },
-    {
-      "date": "2026-12-05",
-      "source": "Sky Sports",
-      "title": "Chelsea thrash Liverpool after Barcola is sent off",
-      "summary": "Chelsea thrashed 10-man Liverpool 3-0 as they made it back-to-back Premier League home wins under Xabi Alonso for the first time in style.",
-      "url": "https://www.skysports.com/football/chelsea-vs-liverpool/report/559577",
-      "img": "https://e0.365dm.com/26/12/768x432/skysports-moises-caicedo-chelsea_7424889.jpg?20261205130308",
-      "big": "https://e0.365dm.com/26/12/1600x900/skysports-moises-caicedo-chelsea_7424889.jpg?20261205130308"
     },
     {
       "date": "2026-12-04",
@@ -1384,23 +1386,23 @@
     "rows": [
       {
         "pos": 1,
+        "team": "Real Madrid",
+        "p": 6,
+        "w": 6,
+        "d": 0,
+        "l": 0,
+        "gf": 22,
+        "ga": 10,
+        "pts": 18
+      },
+      {
+        "pos": 2,
         "team": "Barcelona",
         "p": 6,
         "w": 5,
         "d": 0,
         "l": 1,
         "gf": 20,
-        "ga": 8,
-        "pts": 15
-      },
-      {
-        "pos": 2,
-        "team": "Real Madrid",
-        "p": 5,
-        "w": 5,
-        "d": 0,
-        "l": 0,
-        "gf": 18,
         "ga": 8,
         "pts": 15
       },
@@ -1418,46 +1420,46 @@
       {
         "pos": 4,
         "team": "Como 1907",
-        "p": 5,
+        "p": 6,
         "w": 4,
-        "d": 0,
+        "d": 1,
         "l": 1,
         "gf": 20,
         "ga": 6,
-        "pts": 12
+        "pts": 13
       },
       {
         "pos": 5,
-        "team": "Liverpool",
-        "p": 5,
-        "w": 4,
-        "d": 0,
-        "l": 1,
-        "gf": 17,
-        "ga": 10,
-        "pts": 12
-      },
-      {
-        "pos": 6,
         "team": "Real Betis Balompié",
-        "p": 5,
+        "p": 6,
         "w": 4,
-        "d": 0,
+        "d": 1,
         "l": 1,
         "gf": 10,
         "ga": 6,
-        "pts": 12
+        "pts": 13
+      },
+      {
+        "pos": 6,
+        "team": "Borussia Dortmund",
+        "p": 6,
+        "w": 4,
+        "d": 1,
+        "l": 1,
+        "gf": 10,
+        "ga": 7,
+        "pts": 13
       },
       {
         "pos": 7,
-        "team": "Arsenal",
-        "p": 5,
-        "w": 3,
-        "d": 2,
-        "l": 0,
-        "gf": 9,
-        "ga": 4,
-        "pts": 11
+        "team": "Liverpool",
+        "p": 6,
+        "w": 4,
+        "d": 0,
+        "l": 2,
+        "gf": 18,
+        "ga": 12,
+        "pts": 12
       },
       {
         "pos": 8,
@@ -1472,6 +1474,17 @@
       },
       {
         "pos": 9,
+        "team": "Arsenal",
+        "p": 6,
+        "w": 3,
+        "d": 2,
+        "l": 1,
+        "gf": 11,
+        "ga": 8,
+        "pts": 11
+      },
+      {
+        "pos": 10,
         "team": "Aston Villa",
         "p": 6,
         "w": 3,
@@ -1482,7 +1495,7 @@
         "pts": 10
       },
       {
-        "pos": 10,
+        "pos": 11,
         "team": "Manchester City",
         "p": 6,
         "w": 3,
@@ -1490,17 +1503,6 @@
         "l": 2,
         "gf": 15,
         "ga": 11,
-        "pts": 10
-      },
-      {
-        "pos": 11,
-        "team": "Borussia Dortmund",
-        "p": 5,
-        "w": 3,
-        "d": 1,
-        "l": 1,
-        "gf": 8,
-        "ga": 6,
         "pts": 10
       },
       {
@@ -1517,16 +1519,27 @@
       {
         "pos": 13,
         "team": "Inter Milan",
-        "p": 5,
+        "p": 6,
         "w": 3,
         "d": 0,
-        "l": 2,
-        "gf": 10,
-        "ga": 6,
+        "l": 3,
+        "gf": 11,
+        "ga": 8,
         "pts": 9
       },
       {
         "pos": 14,
+        "team": "FC Porto",
+        "p": 6,
+        "w": 3,
+        "d": 0,
+        "l": 3,
+        "gf": 9,
+        "ga": 8,
+        "pts": 9
+      },
+      {
+        "pos": 15,
         "team": "Club Brugge",
         "p": 6,
         "w": 3,
@@ -1537,7 +1550,7 @@
         "pts": 9
       },
       {
-        "pos": 15,
+        "pos": 16,
         "team": "Villarreal",
         "p": 6,
         "w": 3,
@@ -1548,7 +1561,18 @@
         "pts": 9
       },
       {
-        "pos": 16,
+        "pos": 17,
+        "team": "Fenerbahçe",
+        "p": 6,
+        "w": 2,
+        "d": 3,
+        "l": 1,
+        "gf": 9,
+        "ga": 13,
+        "pts": 9
+      },
+      {
+        "pos": 18,
         "team": "Bayern Munich",
         "p": 6,
         "w": 2,
@@ -1559,7 +1583,18 @@
         "pts": 8
       },
       {
-        "pos": 17,
+        "pos": 19,
+        "team": "Atlético Madrid",
+        "p": 6,
+        "w": 2,
+        "d": 2,
+        "l": 2,
+        "gf": 7,
+        "ga": 6,
+        "pts": 8
+      },
+      {
+        "pos": 20,
         "team": "Manchester United",
         "p": 6,
         "w": 2,
@@ -1570,40 +1605,40 @@
         "pts": 8
       },
       {
-        "pos": 18,
-        "team": "Fenerbahçe",
-        "p": 5,
-        "w": 2,
-        "d": 2,
-        "l": 1,
-        "gf": 7,
-        "ga": 11,
-        "pts": 8
-      },
-      {
-        "pos": 19,
-        "team": "VfB Stuttgart",
-        "p": 5,
+        "pos": 21,
+        "team": "FK Shakhtar Donetsk",
+        "p": 6,
         "w": 2,
         "d": 1,
-        "l": 2,
+        "l": 3,
         "gf": 7,
-        "ga": 6,
-        "pts": 7
-      },
-      {
-        "pos": 20,
-        "team": "Atlético Madrid",
-        "p": 5,
-        "w": 2,
-        "d": 1,
-        "l": 2,
-        "gf": 6,
         "ga": 5,
         "pts": 7
       },
       {
-        "pos": 21,
+        "pos": 22,
+        "team": "LASK Linz",
+        "p": 6,
+        "w": 2,
+        "d": 1,
+        "l": 3,
+        "gf": 12,
+        "ga": 12,
+        "pts": 7
+      },
+      {
+        "pos": 23,
+        "team": "VfB Stuttgart",
+        "p": 6,
+        "w": 2,
+        "d": 1,
+        "l": 3,
+        "gf": 7,
+        "ga": 7,
+        "pts": 7
+      },
+      {
+        "pos": 24,
         "team": "Viking FK",
         "p": 6,
         "w": 2,
@@ -1614,7 +1649,7 @@
         "pts": 7
       },
       {
-        "pos": 22,
+        "pos": 25,
         "team": "SSC Napoli",
         "p": 6,
         "w": 2,
@@ -1625,7 +1660,7 @@
         "pts": 7
       },
       {
-        "pos": 23,
+        "pos": 26,
         "team": "RB Leipzig",
         "p": 6,
         "w": 2,
@@ -1636,18 +1671,29 @@
         "pts": 7
       },
       {
-        "pos": 24,
-        "team": "FK Bodø/Glimt",
-        "p": 5,
+        "pos": 27,
+        "team": "Lille OSC",
+        "p": 6,
         "w": 2,
         "d": 1,
-        "l": 2,
-        "gf": 5,
-        "ga": 9,
+        "l": 3,
+        "gf": 7,
+        "ga": 11,
         "pts": 7
       },
       {
-        "pos": 25,
+        "pos": 28,
+        "team": "FK Bodø/Glimt",
+        "p": 6,
+        "w": 2,
+        "d": 1,
+        "l": 3,
+        "gf": 5,
+        "ga": 13,
+        "pts": 7
+      },
+      {
+        "pos": 29,
         "team": "AS Roma",
         "p": 6,
         "w": 1,
@@ -1658,40 +1704,29 @@
         "pts": 6
       },
       {
-        "pos": 26,
-        "team": "LASK Linz",
-        "p": 5,
+        "pos": 30,
+        "team": "Lens",
+        "p": 6,
         "w": 2,
         "d": 0,
-        "l": 3,
-        "gf": 10,
-        "ga": 10,
+        "l": 4,
+        "gf": 9,
+        "ga": 19,
         "pts": 6
       },
       {
-        "pos": 27,
-        "team": "FC Porto",
-        "p": 5,
-        "w": 2,
-        "d": 0,
-        "l": 3,
-        "gf": 7,
-        "ga": 7,
-        "pts": 6
-      },
-      {
-        "pos": 28,
-        "team": "FK Shakhtar Donetsk",
-        "p": 5,
+        "pos": 31,
+        "team": "PSV",
+        "p": 6,
         "w": 1,
-        "d": 1,
+        "d": 2,
         "l": 3,
-        "gf": 4,
-        "ga": 5,
-        "pts": 4
+        "gf": 5,
+        "ga": 10,
+        "pts": 5
       },
       {
-        "pos": 29,
+        "pos": 32,
         "team": "SK Slavia Praha",
         "p": 6,
         "w": 1,
@@ -1702,29 +1737,7 @@
         "pts": 4
       },
       {
-        "pos": 30,
-        "team": "Lille OSC",
-        "p": 5,
-        "w": 1,
-        "d": 1,
-        "l": 3,
-        "gf": 6,
-        "ga": 11,
-        "pts": 4
-      },
-      {
-        "pos": 31,
-        "team": "PSV",
-        "p": 5,
-        "w": 1,
-        "d": 1,
-        "l": 3,
-        "gf": 4,
-        "ga": 9,
-        "pts": 4
-      },
-      {
-        "pos": 32,
+        "pos": 33,
         "team": "PAE AEK",
         "p": 6,
         "w": 1,
@@ -1735,7 +1748,7 @@
         "pts": 4
       },
       {
-        "pos": 33,
+        "pos": 34,
         "team": "Feyenoord Rotterdam",
         "p": 6,
         "w": 1,
@@ -1746,7 +1759,7 @@
         "pts": 3
       },
       {
-        "pos": 34,
+        "pos": 35,
         "team": "Sabah FK",
         "p": 6,
         "w": 1,
@@ -1757,25 +1770,14 @@
         "pts": 3
       },
       {
-        "pos": 35,
-        "team": "Lens",
-        "p": 5,
-        "w": 1,
-        "d": 0,
-        "l": 4,
-        "gf": 5,
-        "ga": 19,
-        "pts": 3
-      },
-      {
         "pos": 36,
         "team": "ŠK Slovan Bratislava",
-        "p": 5,
+        "p": 6,
         "w": 0,
         "d": 0,
-        "l": 5,
+        "l": 6,
         "gf": 1,
-        "ga": 19,
+        "ga": 22,
         "pts": 0
       }
     ]
@@ -2760,8 +2762,8 @@
   },
   "fullUpdated": "2026-12-09T12:16:22Z",
   "health": {
-    "football-data.org": "2026-12-09T22:00:42Z",
-    "News feeds": "2026-12-09T22:00:46Z",
+    "football-data.org": "2026-12-09T22:52:18Z",
+    "News feeds": "2026-12-09T22:52:24Z",
     "Claude": "2026-12-09T12:16:22Z"
   }
 }
