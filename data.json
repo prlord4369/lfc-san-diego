@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T04:39:25Z",
+  "updated": "2026-12-09T12:16:24Z",
   "venue": {
     "name": "Whiskey Girl",
     "address": "702 Fifth Ave (at G St), Gaslamp Quarter, San Diego, CA 92101",
@@ -821,7 +821,7 @@
       "watchAt": "whiskeygirl",
       "usLocked": false,
       "us": "USA Network",
-      "usUrl": "https://worldsoccertalk.com/premier-league-tv-schedule/",
+      "usUrl": "https://worldsoccertalk.com/teams/liverpool-tv-schedule/",
       "h2h": [
         {
           "date": "2026-08-02",
@@ -1018,6 +1018,18 @@
       "venueClosed": false,
       "watchAt": "whiskeygirl",
       "usLocked": false
+    },
+    {
+      "opp": "Nottingham Forest",
+      "watchAt": "whiskeygirl",
+      "venueClosed": false,
+      "usLocked": false,
+      "ha": "A",
+      "comp": "FA Cup R3",
+      "scope": "domestic",
+      "kickoff": "2027-01-04T12:00:00Z",
+      "dateTbc": true,
+      "tbc": true
     },
     {
       "kickoff": "2027-01-05T20:15:00Z",
@@ -1239,52 +1251,52 @@
     {
       "player": "Cody Gakpo",
       "pos": "FW",
-      "status": "out",
+      "status": "doubt",
       "issue": "Calf",
-      "detail": "He picked up a soleus (calf) muscle problem on Netherlands duty and has missed the Sunderland and Chelsea games. Iraola says he is progressing well but has not given a firm return date.",
+      "detail": "He has trained with the squad after a calf muscle problem picked up on Netherlands duty, and could be available for the Champions League game against Porto. He has missed the last two games.",
       "source": "Liverpool FC",
-      "url": "https://www.liverpoolfc.com/news/chelsea-v-liverpool-team-news-3",
-      "reported": "2026-12-04"
+      "url": "https://www.liverpoolfc.com/news/liverpool-v-fc-porto-team-news-champions-league",
+      "reported": "2026-12-08"
     },
     {
       "player": "Ryan Gravenberch",
       "pos": "MF",
       "status": "out",
       "issue": "Heel",
-      "detail": "He has not played since late October because of a persistent heel problem, and Liverpool have given him extra rest. No firm return date has been set.",
+      "detail": "He remains unavailable with an ongoing heel problem and has not played since late October. No firm return date has been set.",
       "source": "Liverpool FC",
-      "url": "https://www.liverpoolfc.com/news/liverpools-injury-list-suspensions-and-availability",
-      "reported": "2026-12-05"
+      "url": "https://www.liverpoolfc.com/news/liverpool-v-fc-porto-team-news-champions-league",
+      "reported": "2026-12-08"
     },
     {
       "player": "Hugo Ekitike",
       "pos": "FW",
       "status": "out",
       "issue": "Achilles",
-      "detail": "He is still recovering from his Achilles rupture and is not expected back until 2027.",
-      "source": "This Is Anfield",
-      "url": "https://www.thisisanfield.com/2026/12/liverpool-fc-team-news-vs-chelsea-injuries-suspensions-available-squad-2/",
-      "reported": "2026-12-05"
+      "detail": "He is still in recovery from his Achilles rupture and is not expected to return until January 2027.",
+      "source": "Liverpool.com",
+      "url": "https://www.liverpool.com/liverpool-fc-news/features/cody-gakpo-injury-iraola-porto-35026174",
+      "reported": "2026-12-08"
     },
     {
       "player": "Conor Bradley",
       "pos": "DF",
       "status": "out",
       "issue": "Knee",
-      "detail": "He is in the last stage of rehab after knee surgery and is close to playing minutes, with U21 or friendly games coming first.",
+      "detail": "He is still in his own recovery process after knee surgery and is close to playing minutes for the U21s.",
       "source": "Liverpool FC",
-      "url": "https://www.liverpoolfc.com/news/liverpools-injury-list-suspensions-and-availability",
-      "reported": "2026-12-05"
+      "url": "https://www.liverpoolfc.com/news/liverpool-v-fc-porto-team-news-champions-league",
+      "reported": "2026-12-08"
     },
     {
       "player": "Giovanni Leoni",
       "pos": "DF",
       "status": "out",
       "issue": "ACL",
-      "detail": "He played 45 minutes for the U21s on December 2 after more than a year out. He is not yet available for the first team and needs more U21 or friendly minutes first.",
+      "detail": "He played an hour for the U21s on December 8 as he works back from a long-term knee injury. He is not yet in contention for the first team.",
       "source": "Liverpool FC",
-      "url": "https://www.liverpoolfc.com/news/liverpools-injury-list-suspensions-and-availability",
-      "reported": "2026-12-05"
+      "url": "https://www.liverpoolfc.com/news/liverpool-v-fc-porto-team-news-champions-league",
+      "reported": "2026-12-08"
     },
     {
       "player": "Vitezslav Jaros",
@@ -1301,7 +1313,7 @@
       "pos": "FW",
       "status": "out",
       "issue": "Suspension",
-      "detail": "He was sent off at Chelsea after two bookings and misses the Leeds game on December 12. He is also on four league yellow cards, so one more booking would bring another ban.",
+      "detail": "He was sent off at Chelsea after two bookings and misses the Leeds game on December 12. He also has four league yellow cards.",
       "source": "Liverpool FC",
       "url": "https://www.liverpoolfc.com/news/bradley-barcola-and-alexis-mac-allister-suspended-for-liverpool-v-leeds",
       "reported": "2026-12-05",
@@ -1327,6 +1339,15 @@
     }
   ],
   "news": [
+    {
+      "date": "2026-12-09",
+      "source": "The Guardian",
+      "title": "‘We could get drunk on the plane’: Forty years on from Liverpool v Celtic in the Dubai Super Cup",
+      "summary": "Former players reflect on the 40th anniversary of one of the stranger mid-season meetings in the Middle East",
+      "url": "https://www.theguardian.com/football/2026/dec/09/liverpool-celtic-dubai-super-cup-1986",
+      "img": "https://i.guim.co.uk/img/media/34abff27ac0d072f020d5669a6efcb0e2351b49b/0_31_1326_1061/master/1326.jpg?width=460&quality=85&auto=format&fit=max&s=c849b7b645afffdd9d57e65bbe02095d",
+      "big": "https://i.guim.co.uk/img/media/34abff27ac0d072f020d5669a6efcb0e2351b49b/0_31_1326_1061/master/1326.jpg?width=700&quality=85&auto=format&fit=max&s=b1be283e29f4d8640b6d82294bb48a14"
+    },
     {
       "date": "2026-12-08",
       "source": "Liverpool Echo",
@@ -1400,15 +1421,6 @@
       "url": "https://www.theguardian.com/football/2026/dec/07/premier-league-10-talking-points-from-the-weekends-action",
       "img": "https://i.guim.co.uk/img/media/24d257f3e9648980fc0029d10f515803934f0863/0_0_5000_4000/master/5000.jpg?width=460&quality=85&auto=format&fit=max&s=f954ab6140228ad49d8be8c10ac5e910",
       "big": "https://i.guim.co.uk/img/media/24d257f3e9648980fc0029d10f515803934f0863/0_0_5000_4000/master/5000.jpg?width=700&quality=85&auto=format&fit=max&s=e89e18c480f9e3a4ccf73e1a1485486c"
-    },
-    {
-      "date": "2026-12-05",
-      "source": "The Guardian",
-      "title": "Xabi Alonso’s Chelsea show true colours at last with Emegha at their beating heart | Jonathan WIlson",
-      "summary": "A performance of real conviction and verve against a flagging Liverpool offers a turning point for a manager finally arriving at his most potent XI",
-      "url": "https://www.theguardian.com/football/2026/dec/05/xabi-alonso-chelsea-emmanuel-emegha-liverpool",
-      "img": "https://i.guim.co.uk/img/media/77a1cc0a6a077f6b193ff6b5b1a2db686943ac64/876_0_4414_3532/master/4414.jpg?width=460&quality=85&auto=format&fit=max&s=bace46d86a28aacebef763bc00796024",
-      "big": "https://i.guim.co.uk/img/media/77a1cc0a6a077f6b193ff6b5b1a2db686943ac64/876_0_4414_3532/master/4414.jpg?width=700&quality=85&auto=format&fit=max&s=05536dcf35c9f4392843dbd9ae3734f1"
     },
     {
       "date": "2026-12-05",
@@ -2845,10 +2857,10 @@
     "headlinesFor": null,
     "checked": "2026-12-09"
   },
-  "fullUpdated": "2026-12-08T12:16:13Z",
+  "fullUpdated": "2026-12-09T12:16:22Z",
   "health": {
-    "football-data.org": "2026-12-09T04:39:18Z",
-    "News feeds": "2026-12-09T04:39:23Z",
-    "Claude": "2026-12-08T12:16:13Z"
+    "football-data.org": "2026-12-09T12:15:39Z",
+    "News feeds": "2026-12-09T12:15:44Z",
+    "Claude": "2026-12-09T12:16:22Z"
   }
 }
