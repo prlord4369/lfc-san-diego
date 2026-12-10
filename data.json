@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T05:55:29Z",
+  "updated": "2026-12-10T08:47:38Z",
   "venue": {
     "name": "Whiskey Girl",
     "address": "702 Fifth Ave (at G St), Gaslamp Quarter, San Diego, CA 92101",
@@ -1253,6 +1253,25 @@
   ],
   "news": [
     {
+      "date": "2026-12-10",
+      "source": "Sky Sports",
+      "title": "CL: Who makes the top eight? Premier League clubs' route to the last 16",
+      "summary": "None of the Premier League teams won in matchweek six of the Champions League which leaves Liverpool as the only side in the top eight with two matches to play.",
+      "url": "https://www.skysports.com/football/news/11669/13621929/champions-league-last-16-qualification-and-play-offs-what-arsenal-liverpool-villa-man-city-and-man-utd-need",
+      "img": "https://e1.365dm.com/26/12/768x432/skysports-champions-league_7428930.jpg?20261209160955",
+      "big": "https://e1.365dm.com/26/12/1600x900/skysports-champions-league_7428930.jpg?20261209160955"
+    },
+    {
+      "date": "2026-12-09",
+      "source": "Liverpool Echo",
+      "title": "Andoni Iraola sends 'demanding' message to beaten Liverpool stars ahead of Leeds clash",
+      "summary": "Andoni Iraola demands a Liverpool reaction after a 2-1 defeat to Porto in the Champions League",
+      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/andoni-iraola-sends-demanding-message-35033546",
+      "amp": true,
+      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35034788.ece/ALTERNATES/s615/0_GettyImages-2308505682.jpg",
+      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35034788.ece/ALTERNATES/s1200/0_GettyImages-2308505682.jpg"
+    },
+    {
       "date": "2026-12-09",
       "source": "BBC Sport",
       "title": "How Liverpool's comeback kings were dethroned",
@@ -1279,16 +1298,6 @@
       "url": "https://www.theguardian.com/football/2026/dec/09/liverpool-porto-champions-league-match-report",
       "img": "https://i.guim.co.uk/img/media/3491e8541cb9bdc5044634b853f8b69dae8df15c/0_0_2133_1706/master/2133.jpg?width=460&quality=85&auto=format&fit=max&s=3eb779cdc5eefe5ced32b4d650cbdb8e",
       "big": "https://i.guim.co.uk/img/media/3491e8541cb9bdc5044634b853f8b69dae8df15c/0_0_2133_1706/master/2133.jpg?width=700&quality=85&auto=format&fit=max&s=fda98eba3ea51ce3f876eea4dc8ac91a"
-    },
-    {
-      "date": "2026-12-09",
-      "source": "Liverpool Echo",
-      "title": "Liverpool 'will demand' huge compensation over Man City charges as figure revealed",
-      "summary": "Liverpool, Arsenal, Manchester United and Tottenham Hotspur are reportedly preparing to demand £150m each from Manchester City if the club lose their appeal against the Premier…",
-      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-will-demand-huge-compensation-35034692",
-      "amp": true,
-      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35034695.ece/ALTERNATES/s615/0_GettyImages-1390814832.jpg",
-      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35034695.ece/ALTERNATES/s1200/0_GettyImages-1390814832.jpg"
     },
     {
       "date": "2026-12-09",
@@ -1334,15 +1343,6 @@
       "url": "https://www.theguardian.com/football/2026/dec/07/liverpool-premier-league-amazon-stake-jeff-bezos-amit-bhatia",
       "img": "https://i.guim.co.uk/img/media/cc66d9fe7934f5467c442e53947402b9aff8f76d/458_0_4583_3667/master/4583.jpg?width=460&quality=85&auto=format&fit=max&s=01170c9933edb998d97560c32db2d3b5",
       "big": "https://i.guim.co.uk/img/media/cc66d9fe7934f5467c442e53947402b9aff8f76d/458_0_4583_3667/master/4583.jpg?width=700&quality=85&auto=format&fit=max&s=c9b5bdb2ac5735c1c5872341714ad30e"
-    },
-    {
-      "date": "2026-12-07",
-      "source": "Sky Sports",
-      "title": "Liverpool's Bezos deal: All the key questions answered",
-      "summary": "A consortium including the world's third richest person, Amazon founder Jeff Bezos, has been approved by regulators to buy close to 40 per cent of Liverpool from owners Fenway…",
-      "url": "https://www.skysports.com/football/news/11669/13621190/liverpool-key-questions-answered-as-jeff-bezos-consortium-wins-ifr-approval-to-buy-reds-stake",
-      "img": "https://e0.365dm.com/26/08/768x432/skysports-liverpool-jeff-bezos_7321790.png?20260814175005",
-      "big": "https://e0.365dm.com/26/08/1600x900/skysports-liverpool-jeff-bezos_7321790.png?20260814175005"
     },
     {
       "date": "2026-12-07",
@@ -2772,8 +2772,8 @@
   },
   "fullUpdated": "2026-12-10T02:57:47Z",
   "health": {
-    "football-data.org": "2026-12-10T05:55:18Z",
-    "News feeds": "2026-12-10T05:55:27Z",
+    "football-data.org": "2026-12-10T08:47:30Z",
+    "News feeds": "2026-12-10T08:47:36Z",
     "Claude": "2026-12-10T02:57:47Z"
   }
 }
