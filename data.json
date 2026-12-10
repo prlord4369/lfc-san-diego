@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T12:16:30Z",
+  "updated": "2026-12-10T15:30:49Z",
   "venue": {
     "name": "Whiskey Girl",
     "address": "702 Fifth Ave (at G St), Gaslamp Quarter, San Diego, CA 92101",
@@ -1254,12 +1254,22 @@
   "news": [
     {
       "date": "2026-12-10",
+      "source": "Liverpool Echo",
+      "title": "Liverpool could be without seven players vs Leeds as fresh Virgil van Dijk injury update emerges",
+      "summary": "A look at the players who could be missing for Liverpool in their intriguing Premier League clash at home to Leeds United on Saturday",
+      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-could-without-seven-players-35037058",
+      "amp": true,
+      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35037092.ece/ALTERNATES/s615/0_GettyImages-2308416204.jpg",
+      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35037092.ece/ALTERNATES/s1200/0_GettyImages-2308416204.jpg"
+    },
+    {
+      "date": "2026-12-10",
       "source": "The Guardian",
       "title": "Five forgotten Premier League players who should make a move in January",
       "summary": "Richarlison, Emile Smith Rowe, Rayan Aït-Nouri, Federico Chiesa and Alejandro Garnacho need to find pastures new",
       "url": "https://www.theguardian.com/football/who-scored-blog/2026/dec/10/forgotten-premier-league-players-move-january-transfer-window",
-      "img": "https://i.guim.co.uk/img/media/d42ae80308d5b9548b297765c91196d3ca36fa90/0_0_5000_4000/master/5000.jpg?width=460&quality=85&auto=format&fit=max&s=33438319bcf8e75b0fe7f800d6f47f04",
-      "big": "https://i.guim.co.uk/img/media/d42ae80308d5b9548b297765c91196d3ca36fa90/0_0_5000_4000/master/5000.jpg?width=700&quality=85&auto=format&fit=max&s=10c9ddc6059c2145899f82e1a32755ac"
+      "img": "https://i.guim.co.uk/img/media/d42ae80308d5b9548b297765c91196d3ca36fa90/0_0_4981_3985/master/4981.jpg?width=460&quality=85&auto=format&fit=max&s=a3b5f813db0fd52005c28e86a42e942d",
+      "big": "https://i.guim.co.uk/img/media/d42ae80308d5b9548b297765c91196d3ca36fa90/0_0_4981_3985/master/4981.jpg?width=700&quality=85&auto=format&fit=max&s=de476bbade1d2c644961dcdf3e51360c"
     },
     {
       "date": "2026-12-10",
@@ -1270,16 +1280,6 @@
       "amp": true,
       "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35035493.ece/ALTERNATES/s615/1_GettyImages-2308501562.jpg",
       "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35035493.ece/ALTERNATES/s1200/1_GettyImages-2308501562.jpg"
-    },
-    {
-      "date": "2026-12-10",
-      "source": "Liverpool Echo",
-      "title": "National media deliver 'vulnerable' Liverpool verdict after painful defeat - 'You saw Andoni Iraola's face'",
-      "summary": "How the national media reacted to Liverpool’s 2-1 Champions League loss to Porto at Anfield",
-      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/national-media-deliver-vulnerable-liverpool-35035058",
-      "amp": true,
-      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35035059.ece/ALTERNATES/s615/0_GettyImages-2308505699.jpg",
-      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35035059.ece/ALTERNATES/s1200/0_GettyImages-2308505699.jpg"
     },
     {
       "date": "2026-12-10",
@@ -2772,8 +2772,8 @@
   },
   "fullUpdated": "2026-12-10T12:16:29Z",
   "health": {
-    "football-data.org": "2026-12-10T12:15:40Z",
-    "News feeds": "2026-12-10T12:15:46Z",
+    "football-data.org": "2026-12-10T15:30:41Z",
+    "News feeds": "2026-12-10T15:30:47Z",
     "Claude": "2026-12-10T12:16:29Z"
   }
 }
