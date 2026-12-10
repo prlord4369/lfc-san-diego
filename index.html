@@ -654,7 +654,7 @@ section { min-width: 0; scroll-margin-top: 16px; }
 .inj-sum { display: flex; gap: 14px; font-size: .82rem; color: var(--muted); padding-top: 12px; }
 .inj-sum b { color: var(--fg); font-family: var(--font-mono); }
 /* Team updates card ("design A", 2026-11-18, mockups/injuries/): a "Latest" line with the newest entry, then the players
-   as tiles grouped Out / Doubtful / Returning: shirt-number badge in the status colour, surname, position · injury, a
+   as tiles grouped Out / Uncertain / Returning: shirt-number badge in the status colour, surname, position · injury, a
    green "Update" tag when reported in the last two days (was "New", which read as a new injury). The full write-ups (#inj-list) stay behind the button. */
 .inj-latest { margin-top: 12px; padding: 10px 12px; border-left: 3px solid var(--ok); background: var(--chip-ok); border-radius: 0 8px 8px 0; font-size: .86rem; line-height: 1.45; }
 .inj-latest b { color: var(--ok); }
@@ -3163,7 +3163,7 @@ function render(data) {
   renderFixtures();
 
   // Injuries
-  var order = { out: 0, doubt: 1, back: 2 }, names = { out: "Out", doubt: "Doubtful", back: "Returning" };
+  var order = { out: 0, doubt: 1, back: 2 }, names = { out: "Out", doubt: "Uncertain", back: "Returning" };   // "Doubtful" until 2026-12-10 (owner: it leaned too gloomy)
   var inj = data.injuries.slice().sort(function (a, b) { return order[a.status] - order[b.status]; });
   var counts = { out: 0, doubt: 0, back: 0 }; inj.forEach(function (i) { counts[i.status]++; });
   // The counts line only when nobody is listed; otherwise the tile groups below carry the counts
