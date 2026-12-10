@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T23:30:52Z",
+  "updated": "2026-12-10T02:57:49Z",
   "venue": {
     "name": "Whiskey Girl",
     "address": "702 Fifth Ave (at G St), Gaslamp Quarter, San Diego, CA 92101",
@@ -345,10 +345,10 @@
         "espn": true
       }
     ],
-    "checked": "2026-12-09"
+    "checked": "2026-12-10"
   },
   "table": {
-    "asof": "2026-12-09",
+    "asof": "2026-12-10",
     "source": "Premier League",
     "url": "https://www.premierleague.com/en/tables",
     "rows": [
@@ -964,15 +964,15 @@
     },
     {
       "opp": "Nottingham Forest",
-      "watchAt": "whiskeygirl",
-      "venueClosed": false,
-      "usLocked": false,
       "ha": "A",
       "comp": "FA Cup R3",
       "scope": "domestic",
+      "tbc": true,
       "kickoff": "2027-01-04T12:00:00Z",
       "dateTbc": true,
-      "tbc": true
+      "venueClosed": false,
+      "watchAt": "whiskeygirl",
+      "usLocked": false
     },
     {
       "kickoff": "2027-01-05T20:15:00Z",
@@ -1195,37 +1195,37 @@
       "pos": "MF",
       "status": "out",
       "issue": "Heel",
-      "detail": "He remains unavailable with an ongoing heel problem and has not played since late October. No firm return date has been set.",
-      "source": "Liverpool FC",
-      "url": "https://www.liverpoolfc.com/news/liverpool-v-fc-porto-team-news-champions-league",
-      "reported": "2026-12-08"
+      "detail": "He was not in the Porto squad and his heel problem is still being managed day to day, with no firm return date. He has not played since late October.",
+      "source": "Liverpool.com",
+      "url": "https://www.liverpool.com/liverpool-fc-news/features/liverpool-porto-champions-league-live-35034073",
+      "reported": "2026-12-09"
     },
     {
       "player": "Hugo Ekitike",
       "pos": "FW",
       "status": "out",
       "issue": "Achilles",
-      "detail": "He is still in recovery from his Achilles rupture and is not expected to return until January 2027.",
+      "detail": "He is still in recovery from his Achilles injury and is not in the matchday squad. A return to the matchday squad is still targeted for January 2027.",
       "source": "Liverpool.com",
-      "url": "https://www.liverpool.com/liverpool-fc-news/features/cody-gakpo-injury-iraola-porto-35026174",
-      "reported": "2026-12-08"
+      "url": "https://www.liverpool.com/liverpool-fc-news/features/liverpool-porto-champions-league-live-35034073",
+      "reported": "2026-12-09"
     },
     {
       "player": "Conor Bradley",
       "pos": "DF",
       "status": "out",
       "issue": "Knee",
-      "detail": "He is still in his own recovery process after knee surgery and is close to playing minutes for the U21s.",
-      "source": "Liverpool FC",
-      "url": "https://www.liverpoolfc.com/news/liverpool-v-fc-porto-team-news-champions-league",
-      "reported": "2026-12-08"
+      "detail": "He is still sidelined while he works back from knee surgery. He is close to playing minutes for the U21s before a first-team return.",
+      "source": "Liverpool.com",
+      "url": "https://www.liverpool.com/liverpool-fc-news/features/liverpool-porto-champions-league-live-35034073",
+      "reported": "2026-12-09"
     },
     {
       "player": "Giovanni Leoni",
       "pos": "DF",
       "status": "out",
       "issue": "ACL",
-      "detail": "He played an hour for the U21s on December 8 as he works back from a long-term knee injury. He is not yet in contention for the first team.",
+      "detail": "He is working back from a long-term knee injury and is not yet in contention for the first team. He played an hour for the U21s on December 8.",
       "source": "Liverpool FC",
       "url": "https://www.liverpoolfc.com/news/liverpool-v-fc-porto-team-news-champions-league",
       "reported": "2026-12-08"
@@ -1236,17 +1236,46 @@
       "status": "out",
       "issue": "Knee",
       "detail": "He is still unavailable after knee surgery and is not expected back until 2027.",
-      "source": "This Is Anfield",
-      "url": "https://www.thisisanfield.com/2026/12/liverpool-fc-team-news-vs-chelsea-injuries-suspensions-available-squad-2/",
-      "reported": "2026-12-05"
+      "source": "Liverpool.com",
+      "url": "https://www.liverpool.com/liverpool-fc-news/features/liverpool-porto-champions-league-live-35034073",
+      "reported": "2026-12-09"
+    },
+    {
+      "player": "Virgil van Dijk",
+      "pos": "DF",
+      "status": "doubt",
+      "issue": "Pain",
+      "detail": "He missed the Porto game as a precaution after feeling pain against Chelsea. Iraola will assess him ahead of the Leeds match.",
+      "source": "Liverpool.com",
+      "url": "https://liverpool.com/liverpool-fc-news/features/van-dijk-injury-update-iraola-35034370",
+      "reported": "2026-12-10"
     }
   ],
   "news": [
     {
       "date": "2026-12-09",
+      "source": "BBC Sport",
+      "title": "How Liverpool's comeback kings were dethroned",
+      "summary": "Liverpool were once renowned as European comeback kings - but have now been on the wrong end of two Champions League turnarounds in five weeks.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c9m2jp2zg5y3o",
+      "img": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/455f/live/21e0fff0-f42f-11f1-a177-cdd300155b36.jpg",
+      "big": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/455f/live/21e0fff0-f42f-11f1-a177-cdd300155b36.jpg"
+    },
+    {
+      "date": "2026-12-09",
+      "source": "Liverpool Echo",
+      "title": "Four Liverpool players brutally called out as finger of blame pointed for Porto loss",
+      "summary": "Liverpool looked to be cruising to three points in the Champions League only for them to concede twice in the last ten minutes to lose 2-1 to Porto",
+      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/four-liverpool-players-brutally-called-35034780",
+      "amp": true,
+      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35034787.ece/ALTERNATES/s615/0_GettyImages-2308501607.jpg",
+      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35034787.ece/ALTERNATES/s1200/0_GettyImages-2308501607.jpg"
+    },
+    {
+      "date": "2026-12-09",
       "source": "The Guardian",
       "title": "Sainz stuns Liverpool as Porto earn late Champions League win on night for Jota",
-      "summary": "Porto may have needed a slice of luck to create a slice of history at Anfield, but that will be of no consolation to Andoni Iraola after Liverpool suffered a second defeat in…",
+      "summary": "A slice of luck paved the way for Porto to create a slice of history against Liverpool.",
       "url": "https://www.theguardian.com/football/2026/dec/09/liverpool-porto-champions-league-match-report",
       "img": "https://i.guim.co.uk/img/media/3491e8541cb9bdc5044634b853f8b69dae8df15c/0_0_2133_1706/master/2133.jpg?width=460&quality=85&auto=format&fit=max&s=3eb779cdc5eefe5ced32b4d650cbdb8e",
       "big": "https://i.guim.co.uk/img/media/3491e8541cb9bdc5044634b853f8b69dae8df15c/0_0_2133_1706/master/2133.jpg?width=700&quality=85&auto=format&fit=max&s=fda98eba3ea51ce3f876eea4dc8ac91a"
@@ -1269,16 +1298,6 @@
       "url": "https://www.skysports.com/football/liverpool-vs-fc-porto/report/577700",
       "img": "https://e0.365dm.com/26/12/768x432/skysports-porto-liverpool-champions-league_7429245.jpg?20261209215933",
       "big": "https://e0.365dm.com/26/12/1600x900/skysports-porto-liverpool-champions-league_7429245.jpg?20261209215933"
-    },
-    {
-      "date": "2026-12-09",
-      "source": "Liverpool Echo",
-      "title": "Liverpool and Porto pay classy Diogo Jota gesture as family watch on at Anfield",
-      "summary": "Liverpool and FC Porto have paid tribute to Diogo Jota ahead of tonight's Champions League clash at Anfield",
-      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-porto-diogo-jota-tribute-35034379",
-      "amp": true,
-      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35034477.ece/ALTERNATES/s615/0_GettyImages-2309060362.jpg",
-      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35034477.ece/ALTERNATES/s1200/0_GettyImages-2309060362.jpg"
     },
     {
       "date": "2026-12-09",
@@ -1342,15 +1361,6 @@
       "url": "https://www.bbc.co.uk/sport/football/articles/cqx2w4jwkvv1o",
       "img": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/5282/live/3094cc90-f103-11f1-99b6-a35a62fa4264.jpg",
       "big": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/5282/live/3094cc90-f103-11f1-99b6-a35a62fa4264.jpg"
-    },
-    {
-      "date": "2026-12-04",
-      "source": "BBC Sport",
-      "title": "From Anfield to Harvard: Origi on Liverpool and life after football",
-      "summary": "Divock Origi has swapped football for Harvard. BBC Sport sits down with the former Liverpool forward.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cjy5x9rw9k59o",
-      "img": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/6482/live/a354dec0-ef26-11f1-9997-39ed46de714d.jpg",
-      "big": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/6482/live/a354dec0-ef26-11f1-9997-39ed46de714d.jpg"
     }
   ],
   "outlets": [
@@ -1380,7 +1390,7 @@
     }
   ],
   "clTable": {
-    "asof": "2026-12-09",
+    "asof": "2026-12-10",
     "source": "UEFA",
     "url": "https://www.uefa.com/uefachampionsleague/standings/",
     "rows": [
@@ -1870,7 +1880,7 @@
         "big": "assets/club/gallery/1nooFS74KndHa9YGcfERu2LT1jEcYoH0X-1600.jpg"
       }
     ],
-    "checked": "2026-12-09"
+    "checked": "2026-12-10"
   },
   "venues": {
     "whiskeygirl": {
@@ -2758,12 +2768,12 @@
     ],
     "headlines": [],
     "headlinesFor": null,
-    "checked": "2026-12-09"
+    "checked": "2026-12-10"
   },
-  "fullUpdated": "2026-12-09T12:16:22Z",
+  "fullUpdated": "2026-12-10T02:57:47Z",
   "health": {
-    "football-data.org": "2026-12-09T23:30:44Z",
-    "News feeds": "2026-12-09T23:30:50Z",
-    "Claude": "2026-12-09T12:16:22Z"
+    "football-data.org": "2026-12-10T02:57:07Z",
+    "News feeds": "2026-12-10T02:57:12Z",
+    "Claude": "2026-12-10T02:57:47Z"
   }
 }
