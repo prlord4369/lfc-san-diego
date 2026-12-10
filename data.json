@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T17:30:48Z",
+  "updated": "2026-12-10T20:00:50Z",
   "venue": {
     "name": "Whiskey Girl",
     "address": "702 Fifth Ave (at G St), Gaslamp Quarter, San Diego, CA 92101",
@@ -1254,6 +1254,15 @@
   "news": [
     {
       "date": "2026-12-10",
+      "source": "Sky Sports",
+      "title": "PL Predictions: How will your team fare this weekend?",
+      "summary": "Our top tipster Lewis Jones, aka Jones Knows, provides his analysis and betting insight across the Premier League.",
+      "url": "https://www.skysports.com/football/news/11669/13621754/premier-league-predictions-jones-knows-best-bets-manchester-city-vs-chelsea-arsenal-vs-bournemouth-and-more",
+      "img": "https://e0.365dm.com/26/10/768x432/skysports-premier-league-predictions_7385438.jpg?20261024123906",
+      "big": "https://e0.365dm.com/26/10/1600x900/skysports-premier-league-predictions_7385438.jpg?20261024123906"
+    },
+    {
+      "date": "2026-12-10",
       "source": "Liverpool Echo",
       "title": "Liverpool told Bradley Barcola can reach Sadio Mane and Mohamed Salah level with one key change",
       "summary": "Emile Heskey has challenged summer signing Bradley Barcola to provide 'a little bit more' but is hopeful of improvement",
@@ -1289,15 +1298,6 @@
       "url": "https://www.theguardian.com/football/who-scored-blog/2026/dec/10/forgotten-premier-league-players-move-january-transfer-window",
       "img": "https://i.guim.co.uk/img/media/d42ae80308d5b9548b297765c91196d3ca36fa90/0_0_4981_3985/master/4981.jpg?width=460&quality=85&auto=format&fit=max&s=a3b5f813db0fd52005c28e86a42e942d",
       "big": "https://i.guim.co.uk/img/media/d42ae80308d5b9548b297765c91196d3ca36fa90/0_0_4981_3985/master/4981.jpg?width=700&quality=85&auto=format&fit=max&s=de476bbade1d2c644961dcdf3e51360c"
-    },
-    {
-      "date": "2026-12-10",
-      "source": "Sky Sports",
-      "title": "Can English clubs turn around Champions League struggles to reach last 16?",
-      "summary": "None of the Premier League teams won in matchweek six of the Champions League, which leaves Liverpool as the only English side in the top eight with two matches to play.",
-      "url": "https://www.skysports.com/football/news/11669/13621929/champions-league-last-16-qualification-and-play-offs-what-arsenal-liverpool-villa-man-city-and-man-utd-need",
-      "img": "https://e1.365dm.com/26/12/768x432/skysports-champions-league_7428930.jpg?20261209160955",
-      "big": "https://e1.365dm.com/26/12/1600x900/skysports-champions-league_7428930.jpg?20261209160955"
     },
     {
       "date": "2026-12-09",
@@ -2772,8 +2772,8 @@
   },
   "fullUpdated": "2026-12-10T12:16:29Z",
   "health": {
-    "football-data.org": "2026-12-10T17:30:41Z",
-    "News feeds": "2026-12-10T17:30:46Z",
+    "football-data.org": "2026-12-10T20:00:43Z",
+    "News feeds": "2026-12-10T20:00:47Z",
     "Claude": "2026-12-10T12:16:29Z"
   }
 }
