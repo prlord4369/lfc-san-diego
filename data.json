@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T08:47:38Z",
+  "updated": "2026-12-10T12:16:30Z",
   "venue": {
     "name": "Whiskey Girl",
     "address": "702 Fifth Ave (at G St), Gaslamp Quarter, San Diego, CA 92101",
@@ -764,7 +764,7 @@
       "watchAt": "whiskeygirl",
       "usLocked": false,
       "us": "USA Network",
-      "usUrl": "https://worldsoccertalk.com/teams/liverpool-tv-schedule/",
+      "usUrl": "https://www.nbcsports.com/pressbox/press-releases/second-place-manchester-city-host-chelsea-this-saturday-dec-12-at-12-30-p-m-et-on-nbc-peacock-and-telemundo-headlining-nbc-sports-premier-league-coverage-this-weekend",
       "h2h": [
         {
           "date": "2026-08-02",
@@ -1195,9 +1195,9 @@
       "pos": "MF",
       "status": "out",
       "issue": "Heel",
-      "detail": "He was not in the Porto squad and his heel problem is still being managed day to day, with no firm return date. He has not played since late October.",
-      "source": "Liverpool.com",
-      "url": "https://www.liverpool.com/liverpool-fc-news/features/liverpool-porto-champions-league-live-35034073",
+      "detail": "His heel problem is still being managed week to week, and he missed the Porto game. There is no firm return date yet.",
+      "source": "This Is Anfield",
+      "url": "https://www.thisisanfield.com/2026/12/cody-gakpo-returns-liverpool-injury-porto-gravenberch/",
       "reported": "2026-12-09"
     },
     {
@@ -1205,71 +1205,90 @@
       "pos": "FW",
       "status": "out",
       "issue": "Achilles",
-      "detail": "He is still in recovery from his Achilles injury and is not in the matchday squad. A return to the matchday squad is still targeted for January 2027.",
-      "source": "Liverpool.com",
-      "url": "https://www.liverpool.com/liverpool-fc-news/features/liverpool-porto-champions-league-live-35034073",
-      "reported": "2026-12-09"
+      "detail": "He is still recovering from Achilles surgery and is not expected back until 2027. Liverpool.com has reported a January return as the more likely timing.",
+      "source": "This Is Anfield",
+      "url": "https://www.thisisanfield.com/2026/12/liverpool-fc-team-news-vs-chelsea-injuries-suspensions-available-squad-2/",
+      "reported": "2026-12-05"
     },
     {
       "player": "Conor Bradley",
       "pos": "DF",
       "status": "out",
       "issue": "Knee",
-      "detail": "He is still sidelined while he works back from knee surgery. He is close to playing minutes for the U21s before a first-team return.",
+      "detail": "He is back in training after knee surgery and will play for the U21s before any first-team return. He may have to wait until the New Year.",
       "source": "Liverpool.com",
-      "url": "https://www.liverpool.com/liverpool-fc-news/features/liverpool-porto-champions-league-live-35034073",
-      "reported": "2026-12-09"
+      "url": "https://www.liverpool.com/liverpool-fc-news/features/liverpool-injury-latest-dates-vandijk-35034996",
+      "reported": "2026-12-10"
     },
     {
       "player": "Giovanni Leoni",
       "pos": "DF",
       "status": "out",
       "issue": "ACL",
-      "detail": "He is working back from a long-term knee injury and is not yet in contention for the first team. He played an hour for the U21s on December 8.",
-      "source": "Liverpool FC",
-      "url": "https://www.liverpoolfc.com/news/liverpool-v-fc-porto-team-news-champions-league",
-      "reported": "2026-12-08"
+      "detail": "He is building back up through U21 games after a long ACL layoff, and Iraola does not want to rush him. He could return to the first-team bench before the end of the year.",
+      "source": "Liverpool.com",
+      "url": "https://www.liverpool.com/liverpool-fc-news/features/liverpool-injury-latest-dates-vandijk-35034996",
+      "reported": "2026-12-10"
     },
     {
       "player": "Vitezslav Jaros",
       "pos": "GK",
       "status": "out",
       "issue": "Knee",
-      "detail": "He is still unavailable after knee surgery and is not expected back until 2027.",
-      "source": "Liverpool.com",
-      "url": "https://www.liverpool.com/liverpool-fc-news/features/liverpool-porto-champions-league-live-35034073",
-      "reported": "2026-12-09"
+      "detail": "He is still unavailable after knee surgery. He is not expected to return until 2027.",
+      "source": "This Is Anfield",
+      "url": "https://www.thisisanfield.com/2026/12/liverpool-fc-team-news-vs-chelsea-injuries-suspensions-available-squad-2/",
+      "reported": "2026-12-05"
     },
     {
       "player": "Virgil van Dijk",
       "pos": "DF",
       "status": "doubt",
-      "issue": "Pain",
-      "detail": "He missed the Porto game as a precaution after feeling pain against Chelsea. Iraola will assess him ahead of the Leeds match.",
-      "source": "Liverpool.com",
-      "url": "https://liverpool.com/liverpool-fc-news/features/van-dijk-injury-update-iraola-35034370",
+      "issue": "Knee",
+      "detail": "He finished the Chelsea game with knee swelling and missed the Porto match as a precaution. Iraola will assess him before the Leeds game on Saturday.",
+      "source": "Liverpool FC News (Liverpool.com)",
+      "url": "https://www.liverpool.com/liverpool-fc-news/features/liverpool-andoni-iraola-leeds-united-35034856",
       "reported": "2026-12-10"
     }
   ],
   "news": [
     {
       "date": "2026-12-10",
+      "source": "The Guardian",
+      "title": "Five forgotten Premier League players who should make a move in January",
+      "summary": "Richarlison, Emile Smith Rowe, Rayan Aït-Nouri, Federico Chiesa and Alejandro Garnacho need to find pastures new",
+      "url": "https://www.theguardian.com/football/who-scored-blog/2026/dec/10/forgotten-premier-league-players-move-january-transfer-window",
+      "img": "https://i.guim.co.uk/img/media/d42ae80308d5b9548b297765c91196d3ca36fa90/0_0_5000_4000/master/5000.jpg?width=460&quality=85&auto=format&fit=max&s=33438319bcf8e75b0fe7f800d6f47f04",
+      "big": "https://i.guim.co.uk/img/media/d42ae80308d5b9548b297765c91196d3ca36fa90/0_0_5000_4000/master/5000.jpg?width=700&quality=85&auto=format&fit=max&s=10c9ddc6059c2145899f82e1a32755ac"
+    },
+    {
+      "date": "2026-12-10",
+      "source": "Liverpool Echo",
+      "title": "Joe Gomez names the problem that cost Liverpool against Porto as Kostas Tsimikas agrees",
+      "summary": "Joe Gomez and Kostas Tsimikas react to Liverpool's Champions League defeat at Anfield on Wednesday night",
+      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/joe-gomez-names-problem-cost-35035291",
+      "amp": true,
+      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35035493.ece/ALTERNATES/s615/1_GettyImages-2308501562.jpg",
+      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35035493.ece/ALTERNATES/s1200/1_GettyImages-2308501562.jpg"
+    },
+    {
+      "date": "2026-12-10",
+      "source": "Liverpool Echo",
+      "title": "National media deliver 'vulnerable' Liverpool verdict after painful defeat - 'You saw Andoni Iraola's face'",
+      "summary": "How the national media reacted to Liverpool’s 2-1 Champions League loss to Porto at Anfield",
+      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/national-media-deliver-vulnerable-liverpool-35035058",
+      "amp": true,
+      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35035059.ece/ALTERNATES/s615/0_GettyImages-2308505699.jpg",
+      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35035059.ece/ALTERNATES/s1200/0_GettyImages-2308505699.jpg"
+    },
+    {
+      "date": "2026-12-10",
       "source": "Sky Sports",
-      "title": "CL: Who makes the top eight? Premier League clubs' route to the last 16",
-      "summary": "None of the Premier League teams won in matchweek six of the Champions League which leaves Liverpool as the only side in the top eight with two matches to play.",
+      "title": "Can English clubs turn around Champions League struggles to reach last 16?",
+      "summary": "None of the Premier League teams won in matchweek six of the Champions League, which leaves Liverpool as the only English side in the top eight with two matches to play.",
       "url": "https://www.skysports.com/football/news/11669/13621929/champions-league-last-16-qualification-and-play-offs-what-arsenal-liverpool-villa-man-city-and-man-utd-need",
       "img": "https://e1.365dm.com/26/12/768x432/skysports-champions-league_7428930.jpg?20261209160955",
       "big": "https://e1.365dm.com/26/12/1600x900/skysports-champions-league_7428930.jpg?20261209160955"
-    },
-    {
-      "date": "2026-12-09",
-      "source": "Liverpool Echo",
-      "title": "Andoni Iraola sends 'demanding' message to beaten Liverpool stars ahead of Leeds clash",
-      "summary": "Andoni Iraola demands a Liverpool reaction after a 2-1 defeat to Porto in the Champions League",
-      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/andoni-iraola-sends-demanding-message-35033546",
-      "amp": true,
-      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35034788.ece/ALTERNATES/s615/0_GettyImages-2308505682.jpg",
-      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35034788.ece/ALTERNATES/s1200/0_GettyImages-2308505682.jpg"
     },
     {
       "date": "2026-12-09",
@@ -1279,16 +1298,6 @@
       "url": "https://www.bbc.co.uk/sport/football/articles/c9m2jp2zg5y3o",
       "img": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/455f/live/21e0fff0-f42f-11f1-a177-cdd300155b36.jpg",
       "big": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/455f/live/21e0fff0-f42f-11f1-a177-cdd300155b36.jpg"
-    },
-    {
-      "date": "2026-12-09",
-      "source": "Liverpool Echo",
-      "title": "Four Liverpool players brutally called out as finger of blame pointed for Porto loss",
-      "summary": "Liverpool looked to be cruising to three points in the Champions League only for them to concede twice in the last ten minutes to lose 2-1 to Porto",
-      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/four-liverpool-players-brutally-called-35034780",
-      "amp": true,
-      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35034787.ece/ALTERNATES/s615/0_GettyImages-2308501607.jpg",
-      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35034787.ece/ALTERNATES/s1200/0_GettyImages-2308501607.jpg"
     },
     {
       "date": "2026-12-09",
@@ -1334,15 +1343,6 @@
       "url": "https://www.theguardian.com/football/2026/dec/08/we-need-to-always-remember-diogo-alissons-jota-pledge-before-anfield-tribute",
       "img": "https://i.guim.co.uk/img/media/43f0935fc1ab25f48a6f8fde0333285c1c6c8918/316_0_4785_3828/master/4785.jpg?width=460&quality=85&auto=format&fit=max&s=bff7d61e45e403777d5106e07af801f5",
       "big": "https://i.guim.co.uk/img/media/43f0935fc1ab25f48a6f8fde0333285c1c6c8918/316_0_4785_3828/master/4785.jpg?width=700&quality=85&auto=format&fit=max&s=b3fb9ef5659ef6cafafdfc7168f12bc3"
-    },
-    {
-      "date": "2026-12-07",
-      "source": "The Guardian",
-      "title": "Consortium including Amazon founder Jeff Bezos approved to buy 38% stake in Liverpool",
-      "summary": "Deal gives new investors an option for full takeover",
-      "url": "https://www.theguardian.com/football/2026/dec/07/liverpool-premier-league-amazon-stake-jeff-bezos-amit-bhatia",
-      "img": "https://i.guim.co.uk/img/media/cc66d9fe7934f5467c442e53947402b9aff8f76d/458_0_4583_3667/master/4583.jpg?width=460&quality=85&auto=format&fit=max&s=01170c9933edb998d97560c32db2d3b5",
-      "big": "https://i.guim.co.uk/img/media/cc66d9fe7934f5467c442e53947402b9aff8f76d/458_0_4583_3667/master/4583.jpg?width=700&quality=85&auto=format&fit=max&s=c9b5bdb2ac5735c1c5872341714ad30e"
     },
     {
       "date": "2026-12-07",
@@ -2770,10 +2770,10 @@
     "headlinesFor": null,
     "checked": "2026-12-10"
   },
-  "fullUpdated": "2026-12-10T02:57:47Z",
+  "fullUpdated": "2026-12-10T12:16:29Z",
   "health": {
-    "football-data.org": "2026-12-10T08:47:30Z",
-    "News feeds": "2026-12-10T08:47:36Z",
-    "Claude": "2026-12-10T02:57:47Z"
+    "football-data.org": "2026-12-10T12:15:40Z",
+    "News feeds": "2026-12-10T12:15:46Z",
+    "Claude": "2026-12-10T12:16:29Z"
   }
 }
