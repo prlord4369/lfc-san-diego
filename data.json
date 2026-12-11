@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T12:16:27Z",
+  "updated": "2026-12-11T15:30:52Z",
   "venue": {
     "name": "Whiskey Girl",
     "address": "702 Fifth Ave (at G St), Gaslamp Quarter, San Diego, CA 92101",
@@ -1283,13 +1283,41 @@
   "news": [
     {
       "date": "2026-12-11",
+      "source": "BBC Sport",
+      "title": "Mansfield-Spurs and Forest-Liverpool to air on BBC",
+      "summary": "BBC Sport will show two FA Cup third ties live in January, with Mansfield Town's fixture against Tottenham Hotspur and Nottingham Forest's match with Liverpool selected for…",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c65y1z198y09o",
+      "img": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/bd0a/live/296e53e0-f56e-11f1-9c5a-ffdeb61614b4.jpg",
+      "big": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/bd0a/live/296e53e0-f56e-11f1-9c5a-ffdeb61614b4.jpg"
+    },
+    {
+      "date": "2026-12-11",
       "source": "Liverpool Echo",
-      "title": "Virgil van Dijk in race against time to face Leeds as Andoni Iraola delivers new update",
-      "summary": "The Liverpool captain sat out training on Thursday afternoon and Andoni Iraola says he is being managed 'day to day'",
-      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/virgil-van-dijk-race-against-35042274",
+      "title": "Jeremy Jacquet opens up on transfer talks and why he chose Liverpool over rivals",
+      "summary": "Liverpool's efforts behind the scenes with Jeremy Jacquet and his family paid off",
+      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/jeremy-jacquet-liverpool-transfer-talks-35043094",
       "amp": true,
-      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35042299.ece/ALTERNATES/s615/0_GettyImages-2309170712.jpg",
-      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35042299.ece/ALTERNATES/s1200/0_GettyImages-2309170712.jpg"
+      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article34703184.ece/ALTERNATES/s615/1_Liverpool-FC-v-Atletico-de-Madrid-UEFA-Champions-League-202627-League-Phase-MD1.jpg",
+      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article34703184.ece/ALTERNATES/s1200/1_Liverpool-FC-v-Atletico-de-Madrid-UEFA-Champions-League-202627-League-Phase-MD1.jpg"
+    },
+    {
+      "date": "2026-12-11",
+      "source": "BBC Sport",
+      "title": "Resurgent Wirtz named Premier League player of month",
+      "summary": "Liverpool legend Steven Gerrard pinpoints the reasons for playmaker Florian Wirtz's improvement in form.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cq4gny1mlnr8o",
+      "img": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/f921/live/e38f2dc0-f556-11f1-a3b0-edb0cfb0b68a.jpg",
+      "big": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/f921/live/e38f2dc0-f556-11f1-a3b0-edb0cfb0b68a.jpg"
+    },
+    {
+      "date": "2026-12-11",
+      "source": "Liverpool Echo",
+      "title": "Andoni Iraola dismisses Liverpool pressure but admits 'you want a quick reaction'",
+      "summary": "The Liverpool head coach was speaking to reporters ahead of the Saturday 3pm kick-off against Leeds United",
+      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/andoni-iraola-dismisses-liverpool-pressure-35042489",
+      "amp": true,
+      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35042678.ece/ALTERNATES/s615/0_Liverpool-FC-v-FC-Porto-UEFA-Champions-League-202627-League-Phase-MD6.jpg",
+      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35042678.ece/ALTERNATES/s1200/0_Liverpool-FC-v-FC-Porto-UEFA-Champions-League-202627-League-Phase-MD6.jpg"
     },
     {
       "date": "2026-12-11",
@@ -1308,16 +1336,6 @@
       "url": "https://www.skysports.com/football/news/11669/13621935/trey-nyoni-how-liverpool-midfielder-has-become-integral-to-andoni-iraolas-side",
       "img": "https://e0.365dm.com/26/12/768x432/skysports-premier-league-liverpool_7428862.jpg?20261209145831",
       "big": "https://e0.365dm.com/26/12/1600x900/skysports-premier-league-liverpool_7428862.jpg?20261209145831"
-    },
-    {
-      "date": "2026-12-10",
-      "source": "Liverpool Echo",
-      "title": "Andoni Iraola could take Liverpool to next level with January transfer swoop",
-      "summary": "Lamine Camara was on the verge of signing for Chelsea on summer transfer deadline day but he is now also of interest to Liverpool",
-      "url": "https://www.liverpoolecho.co.uk/sport/football/transfer-news/andoni-iraola-could-take-liverpool-35028467",
-      "amp": true,
-      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article34925312.ece/ALTERNATES/s615/0_GettyImages-2302680682.jpg",
-      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article34925312.ece/ALTERNATES/s1200/0_GettyImages-2302680682.jpg"
     },
     {
       "date": "2026-12-10",
@@ -1372,24 +1390,6 @@
       "url": "https://www.theguardian.com/football/2026/dec/09/liverpool-celtic-dubai-super-cup-1986",
       "img": "https://i.guim.co.uk/img/media/34abff27ac0d072f020d5669a6efcb0e2351b49b/0_31_1326_1061/master/1326.jpg?width=460&quality=85&auto=format&fit=max&s=c849b7b645afffdd9d57e65bbe02095d",
       "big": "https://i.guim.co.uk/img/media/34abff27ac0d072f020d5669a6efcb0e2351b49b/0_31_1326_1061/master/1326.jpg?width=700&quality=85&auto=format&fit=max&s=b1be283e29f4d8640b6d82294bb48a14"
-    },
-    {
-      "date": "2026-12-07",
-      "source": "BBC Sport",
-      "title": "Bezos consortium wins approval to buy Liverpool stake",
-      "summary": "A consortium including Amazon founder Jeff Bezos and Facebook co-founder Eduardo Saverin wins approval from regulators to buy a stake in Liverpool.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmy0e1yrx3n5o",
-      "img": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/c842/live/9c3010e0-f22a-11f1-9783-c7064e7ae82a.jpg",
-      "big": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/c842/live/9c3010e0-f22a-11f1-9783-c7064e7ae82a.jpg"
-    },
-    {
-      "date": "2026-12-05",
-      "source": "BBC Sport",
-      "title": "Lethargic Liverpool struggle to maintain Iraola intensity",
-      "summary": "After Liverpool deliver their worst half of the season in the 3-0 defeat at Chelsea, this week has been a reality check for Andoni Iraola's \"leggy\" side.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cqx2w4jwkvv1o",
-      "img": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/5282/live/3094cc90-f103-11f1-99b6-a35a62fa4264.jpg",
-      "big": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/5282/live/3094cc90-f103-11f1-99b6-a35a62fa4264.jpg"
     }
   ],
   "outlets": [
@@ -2720,8 +2720,8 @@
   },
   "fullUpdated": "2026-12-11T12:16:24Z",
   "health": {
-    "football-data.org": "2026-12-11T12:15:43Z",
-    "News feeds": "2026-12-11T12:15:48Z",
+    "football-data.org": "2026-12-11T15:30:42Z",
+    "News feeds": "2026-12-11T15:30:50Z",
     "Claude": "2026-12-11T12:16:24Z"
   }
 }
