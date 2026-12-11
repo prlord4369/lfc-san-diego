@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T15:30:52Z",
+  "updated": "2026-12-11T17:30:50Z",
   "venue": {
     "name": "Whiskey Girl",
     "address": "702 Fifth Ave (at G St), Gaslamp Quarter, San Diego, CA 92101",
@@ -1283,6 +1283,15 @@
   "news": [
     {
       "date": "2026-12-11",
+      "source": "The Guardian",
+      "title": "Premier League news: standards are ‘monster we created’, says Arteta; Alonso’s talks with Palmer and Rogers",
+      "summary": "Arsenal’s manager demands more from faltering side, while Chelsea stars have been spoken to after their late night out",
+      "url": "https://www.theguardian.com/football/2026/dec/11/premier-league-news-standards-are-monster-we-created-says-arteta-alonsos-talks-with-palmer-and-rogers",
+      "img": "https://i.guim.co.uk/img/media/8908333ac0a8a289b31c17c275ea712cd0d81b79/86_0_4420_3536/master/4420.jpg?width=460&quality=85&auto=format&fit=max&s=b0d63ad358a03e652ab7f3427c48a83e",
+      "big": "https://i.guim.co.uk/img/media/8908333ac0a8a289b31c17c275ea712cd0d81b79/86_0_4420_3536/master/4420.jpg?width=700&quality=85&auto=format&fit=max&s=a42b8696665ab80ba6561f57880c73b8"
+    },
+    {
+      "date": "2026-12-11",
       "source": "BBC Sport",
       "title": "Mansfield-Spurs and Forest-Liverpool to air on BBC",
       "summary": "BBC Sport will show two FA Cup third ties live in January, with Mansfield Town's fixture against Tottenham Hotspur and Nottingham Forest's match with Liverpool selected for…",
@@ -1381,15 +1390,6 @@
       "url": "https://www.theguardian.com/football/2026/dec/09/liverpool-porto-champions-league-match-report",
       "img": "https://i.guim.co.uk/img/media/3491e8541cb9bdc5044634b853f8b69dae8df15c/0_0_2133_1706/master/2133.jpg?width=460&quality=85&auto=format&fit=max&s=3eb779cdc5eefe5ced32b4d650cbdb8e",
       "big": "https://i.guim.co.uk/img/media/3491e8541cb9bdc5044634b853f8b69dae8df15c/0_0_2133_1706/master/2133.jpg?width=700&quality=85&auto=format&fit=max&s=fda98eba3ea51ce3f876eea4dc8ac91a"
-    },
-    {
-      "date": "2026-12-09",
-      "source": "The Guardian",
-      "title": "‘We could get drunk on the plane’: forty years on from Liverpool v Celtic in the Dubai Super Cup",
-      "summary": "Former players reflect on the 40th anniversary of a strange and anarchic mid-season meeting in the Middle East",
-      "url": "https://www.theguardian.com/football/2026/dec/09/liverpool-celtic-dubai-super-cup-1986",
-      "img": "https://i.guim.co.uk/img/media/34abff27ac0d072f020d5669a6efcb0e2351b49b/0_31_1326_1061/master/1326.jpg?width=460&quality=85&auto=format&fit=max&s=c849b7b645afffdd9d57e65bbe02095d",
-      "big": "https://i.guim.co.uk/img/media/34abff27ac0d072f020d5669a6efcb0e2351b49b/0_31_1326_1061/master/1326.jpg?width=700&quality=85&auto=format&fit=max&s=b1be283e29f4d8640b6d82294bb48a14"
     }
   ],
   "outlets": [
@@ -2720,8 +2720,8 @@
   },
   "fullUpdated": "2026-12-11T12:16:24Z",
   "health": {
-    "football-data.org": "2026-12-11T15:30:42Z",
-    "News feeds": "2026-12-11T15:30:50Z",
+    "football-data.org": "2026-12-11T17:30:40Z",
+    "News feeds": "2026-12-11T17:30:47Z",
     "Claude": "2026-12-11T12:16:24Z"
   }
 }
