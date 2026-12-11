@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T07:47:17Z",
+  "updated": "2026-12-11T10:05:21Z",
   "venue": {
     "name": "Whiskey Girl",
     "address": "702 Fifth Ave (at G St), Gaslamp Quarter, San Diego, CA 92101",
@@ -1253,6 +1253,15 @@
   ],
   "news": [
     {
+      "date": "2026-12-11",
+      "source": "Sky Sports",
+      "title": "Calm, balance & line-breaking passing: What Nyoni brings to Liverpool's midfield",
+      "summary": "Curtis Jones' departure from Anfield last summer left Liverpool looking short of options in midfield - but Trey Nyoni's emergence this season has extinguished any such concerns…",
+      "url": "https://www.skysports.com/football/news/11669/13621935/trey-nyoni-how-liverpool-midfielder-has-become-integral-to-andoni-iraolas-side",
+      "img": "https://e0.365dm.com/26/12/768x432/skysports-premier-league-liverpool_7428862.jpg?20261209145831",
+      "big": "https://e0.365dm.com/26/12/1600x900/skysports-premier-league-liverpool_7428862.jpg?20261209145831"
+    },
+    {
       "date": "2026-12-10",
       "source": "Liverpool Echo",
       "title": "Andoni Iraola could take Liverpool to next level with January transfer swoop",
@@ -1325,15 +1334,6 @@
       "url": "https://www.theguardian.com/football/2026/dec/09/liverpool-porto-champions-league-match-report",
       "img": "https://i.guim.co.uk/img/media/3491e8541cb9bdc5044634b853f8b69dae8df15c/0_0_2133_1706/master/2133.jpg?width=460&quality=85&auto=format&fit=max&s=3eb779cdc5eefe5ced32b4d650cbdb8e",
       "big": "https://i.guim.co.uk/img/media/3491e8541cb9bdc5044634b853f8b69dae8df15c/0_0_2133_1706/master/2133.jpg?width=700&quality=85&auto=format&fit=max&s=fda98eba3ea51ce3f876eea4dc8ac91a"
-    },
-    {
-      "date": "2026-12-09",
-      "source": "Sky Sports",
-      "title": "Liverpool stunned at Anfield as Porto complete late comeback win",
-      "summary": "Liverpool suffered a late collapse as they were beaten 2-1 by Porto at Anfield despite leading the game with little over 10 minutes to go.",
-      "url": "https://www.skysports.com/football/liverpool-vs-fc-porto/report/577700",
-      "img": "https://e0.365dm.com/26/12/768x432/skysports-porto-liverpool-champions-league_7429245.jpg?20261209215933",
-      "big": "https://e0.365dm.com/26/12/1600x900/skysports-porto-liverpool-champions-league_7429245.jpg?20261209215933"
     },
     {
       "date": "2026-12-09",
@@ -2691,8 +2691,8 @@
   },
   "fullUpdated": "2026-12-11T05:50:45Z",
   "health": {
-    "football-data.org": "2026-12-11T07:47:07Z",
-    "News feeds": "2026-12-11T07:47:15Z",
+    "football-data.org": "2026-12-11T10:05:16Z",
+    "News feeds": "2026-12-11T10:05:19Z",
     "Claude": "2026-12-11T05:50:45Z"
   }
 }
