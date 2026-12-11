@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T23:30:49Z",
+  "updated": "2026-12-11T05:50:49Z",
   "venue": {
     "name": "Whiskey Girl",
     "address": "702 Fifth Ave (at G St), Gaslamp Quarter, San Diego, CA 92101",
@@ -345,10 +345,10 @@
         "espn": true
       }
     ],
-    "checked": "2026-12-10"
+    "checked": "2026-12-11"
   },
   "table": {
-    "asof": "2026-12-10",
+    "asof": "2026-12-11",
     "source": "Premier League",
     "url": "https://www.premierleague.com/en/tables",
     "rows": [
@@ -1191,31 +1191,31 @@
   ],
   "injuries": [
     {
+      "player": "Virgil van Dijk",
+      "pos": "DF",
+      "status": "doubt",
+      "issue": "Knee",
+      "detail": "He finished the Chelsea game with knee swelling and sat out the Porto match as a precaution. Iraola will reassess him before the Leeds game.",
+      "source": "Liverpool.com",
+      "url": "https://www.liverpool.com/liverpool-fc-news/features/van-dijk-injury-update-iraola-35034370",
+      "reported": "2026-12-10"
+    },
+    {
       "player": "Ryan Gravenberch",
       "pos": "MF",
       "status": "out",
       "issue": "Heel",
-      "detail": "His heel problem is still being managed week to week, and he missed the Porto game. There is no firm return date yet.",
-      "source": "This Is Anfield",
-      "url": "https://www.thisisanfield.com/2026/12/cody-gakpo-returns-liverpool-injury-porto-gravenberch/",
-      "reported": "2026-12-09"
-    },
-    {
-      "player": "Hugo Ekitike",
-      "pos": "FW",
-      "status": "out",
-      "issue": "Achilles",
-      "detail": "He is still recovering from Achilles surgery and is not expected back until 2027. Liverpool.com has reported a January return as the more likely timing.",
-      "source": "This Is Anfield",
-      "url": "https://www.thisisanfield.com/2026/12/liverpool-fc-team-news-vs-chelsea-injuries-suspensions-available-squad-2/",
-      "reported": "2026-12-05"
+      "detail": "His heel problem is being managed week to week and he has missed training again, so a return for Leeds looks unlikely. No firm return date has been set.",
+      "source": "Liverpool.com",
+      "url": "https://www.liverpool.com/liverpool-fc-news/features/liverpool-injury-latest-dates-vandijk-35034996",
+      "reported": "2026-12-10"
     },
     {
       "player": "Conor Bradley",
       "pos": "DF",
       "status": "out",
       "issue": "Knee",
-      "detail": "He is back in training after knee surgery and will play for the U21s before any first-team return. He may have to wait until the New Year.",
+      "detail": "He is back in training after knee surgery but will play for the U21s before any first-team return. He may have to wait until the New Year.",
       "source": "Liverpool.com",
       "url": "https://www.liverpool.com/liverpool-fc-news/features/liverpool-injury-latest-dates-vandijk-35034996",
       "reported": "2026-12-10"
@@ -1231,27 +1231,56 @@
       "reported": "2026-12-10"
     },
     {
+      "player": "Hugo Ekitike",
+      "pos": "FW",
+      "status": "out",
+      "issue": "Achilles",
+      "detail": "He is still recovering from Achilles surgery. Iraola has suggested a January return looks more likely, though his agent has denied reports of a setback.",
+      "source": "Liverpool.com",
+      "url": "https://www.liverpool.com/liverpool-fc-news/features/liverpool-injury-latest-dates-vandijk-35034996",
+      "reported": "2026-12-10"
+    },
+    {
       "player": "Vitezslav Jaros",
       "pos": "GK",
       "status": "out",
       "issue": "Knee",
-      "detail": "He is still unavailable after knee surgery. He is not expected to return until 2027.",
+      "detail": "He is still unavailable after knee surgery and is not expected back until 2027.",
       "source": "This Is Anfield",
       "url": "https://www.thisisanfield.com/2026/12/liverpool-fc-team-news-vs-chelsea-injuries-suspensions-available-squad-2/",
       "reported": "2026-12-05"
-    },
-    {
-      "player": "Virgil van Dijk",
-      "pos": "DF",
-      "status": "doubt",
-      "issue": "Knee",
-      "detail": "He finished the Chelsea game with knee swelling and missed the Porto match as a precaution. Iraola will assess him before the Leeds game on Saturday.",
-      "source": "Liverpool FC News (Liverpool.com)",
-      "url": "https://www.liverpool.com/liverpool-fc-news/features/liverpool-andoni-iraola-leeds-united-35034856",
-      "reported": "2026-12-10"
     }
   ],
   "news": [
+    {
+      "date": "2026-12-10",
+      "source": "Liverpool Echo",
+      "title": "Liverpool must do business in January transfer window - Andoni Iraola has been left short",
+      "summary": "Our Liverpool FC fans' jury deliver their verdicts after the disappointing defeat at Chelsea was compounded by a late loss at home to Porto",
+      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-must-business-january-transfer-35040291",
+      "amp": true,
+      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35040308.ece/ALTERNATES/s615/0_GettyImages-2308479129.jpg",
+      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35040308.ece/ALTERNATES/s1200/0_GettyImages-2308479129.jpg"
+    },
+    {
+      "date": "2026-12-10",
+      "source": "Liverpool Echo",
+      "title": "Andoni Iraola faces major Liverpool left-back decision as changes to be made in attack",
+      "summary": "A look at the starting changes Andoni Iraola could make to his Liverpool line-up for Saturday's Premier League encounter at home to Leeds United",
+      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/andoni-iraola-faces-major-liverpool-35040312",
+      "amp": true,
+      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35035437.ece/ALTERNATES/s615/0_GettyImages-2308545482jp.jpg",
+      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35035437.ece/ALTERNATES/s1200/0_GettyImages-2308545482jp.jpg"
+    },
+    {
+      "date": "2026-12-10",
+      "source": "The Guardian",
+      "title": "Premier League: 10 things to look out for this weekend",
+      "summary": "Andoni Iraola is searching for Liverpool’s spark, Newcastle are at a crossroads and Sunderland want revenge on Forest",
+      "url": "https://www.theguardian.com/football/2026/dec/11/premier-league-10-things-to-look-out-for-this-weekend",
+      "img": "https://i.guim.co.uk/img/media/0d2071fa217ec48f4bf81024f445720a38e78433/0_0_5000_4000/master/5000.jpg?width=460&quality=85&auto=format&fit=max&s=ce14e862155eb57e03adf404f4dfca5b",
+      "big": "https://i.guim.co.uk/img/media/0d2071fa217ec48f4bf81024f445720a38e78433/0_0_5000_4000/master/5000.jpg?width=700&quality=85&auto=format&fit=max&s=92dd29a29b9c7254967845e4e8006a2f"
+    },
     {
       "date": "2026-12-10",
       "source": "Sky Sports",
@@ -1263,32 +1292,12 @@
     },
     {
       "date": "2026-12-10",
-      "source": "Liverpool Echo",
-      "title": "Liverpool told Bradley Barcola can reach Sadio Mane and Mohamed Salah level with one key change",
-      "summary": "Emile Heskey has challenged summer signing Bradley Barcola to provide 'a little bit more' but is hopeful of improvement",
-      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-told-bradley-barcola-can-35039008",
-      "amp": true,
-      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35039195.ece/ALTERNATES/s615/1_Liverpool-FC-v-FC-Porto-UEFA-Champions-League-202627-League-Phase-MD6.jpg",
-      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35039195.ece/ALTERNATES/s1200/1_Liverpool-FC-v-FC-Porto-UEFA-Champions-League-202627-League-Phase-MD6.jpg"
-    },
-    {
-      "date": "2026-12-10",
       "source": "Sky Sports",
       "title": "Why has Liverpool's uptick stalled under Iraola?",
       "summary": "Liverpool were back. The final piece of the Florian Wirtz puzzle had finally been placed and a 4-0 home hammering of Man Utd offered hope that Andoni Iraola had created a side…",
       "url": "https://www.skysports.com/football/news/11669/13622308/why-have-liverpool-not-kicked-on-under-andoni-iraola-after-manchester-united-thrashing-in-november",
       "img": "https://e0.365dm.com/26/12/768x432/skysports-graphic-liverpool_7429655.jpg?20261210134537",
       "big": "https://e0.365dm.com/26/12/1600x900/skysports-graphic-liverpool_7429655.jpg?20261210134537"
-    },
-    {
-      "date": "2026-12-10",
-      "source": "Liverpool Echo",
-      "title": "Liverpool could be without seven players vs Leeds as fresh Virgil van Dijk injury update emerges",
-      "summary": "A look at the players who could be missing for Liverpool in their intriguing Premier League clash at home to Leeds United on Saturday",
-      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-could-without-seven-players-35037058",
-      "amp": true,
-      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35037092.ece/ALTERNATES/s615/0_GettyImages-2308416204.jpg",
-      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35037092.ece/ALTERNATES/s1200/0_GettyImages-2308416204.jpg"
     },
     {
       "date": "2026-12-10",
@@ -1336,15 +1345,6 @@
       "big": "https://i.guim.co.uk/img/media/34abff27ac0d072f020d5669a6efcb0e2351b49b/0_31_1326_1061/master/1326.jpg?width=700&quality=85&auto=format&fit=max&s=b1be283e29f4d8640b6d82294bb48a14"
     },
     {
-      "date": "2026-12-08",
-      "source": "The Guardian",
-      "title": "‘We need to always remember Diogo’: Alisson’s Jota pledge before Anfield tribute",
-      "summary": "Liverpool and Porto to pay tribute before Champions League match",
-      "url": "https://www.theguardian.com/football/2026/dec/08/we-need-to-always-remember-diogo-alissons-jota-pledge-before-anfield-tribute",
-      "img": "https://i.guim.co.uk/img/media/43f0935fc1ab25f48a6f8fde0333285c1c6c8918/316_0_4785_3828/master/4785.jpg?width=460&quality=85&auto=format&fit=max&s=bff7d61e45e403777d5106e07af801f5",
-      "big": "https://i.guim.co.uk/img/media/43f0935fc1ab25f48a6f8fde0333285c1c6c8918/316_0_4785_3828/master/4785.jpg?width=700&quality=85&auto=format&fit=max&s=b3fb9ef5659ef6cafafdfc7168f12bc3"
-    },
-    {
       "date": "2026-12-07",
       "source": "BBC Sport",
       "title": "Bezos consortium wins approval to buy Liverpool stake",
@@ -1390,7 +1390,7 @@
     }
   ],
   "clTable": {
-    "asof": "2026-12-10",
+    "asof": "2026-12-11",
     "source": "UEFA",
     "url": "https://www.uefa.com/uefachampionsleague/standings/",
     "rows": [
@@ -1880,7 +1880,7 @@
         "big": "assets/club/gallery/1nooFS74KndHa9YGcfERu2LT1jEcYoH0X-1600.jpg"
       }
     ],
-    "checked": "2026-12-10"
+    "checked": "2026-12-11"
   },
   "venues": {
     "whiskeygirl": {
@@ -1944,87 +1944,6 @@
       }
     ],
     "moves": [
-      {
-        "window": "2024-01",
-        "date": "2024-01-05",
-        "name": "Marcelo Pitaluga",
-        "dir": "out",
-        "type": "loan",
-        "club": "St Patrick's Athletic",
-        "src": "espn"
-      },
-      {
-        "window": "2024-01",
-        "date": "2024-01-10",
-        "name": "Fábio Carvalho",
-        "dir": "out",
-        "type": "loan",
-        "club": "Hull City",
-        "src": "espn"
-      },
-      {
-        "window": "2024-01",
-        "date": "2024-01-12",
-        "name": "Luke Chambers",
-        "dir": "out",
-        "type": "loan",
-        "club": "Wigan Athletic",
-        "src": "espn"
-      },
-      {
-        "window": "2024-01",
-        "date": "2024-01-12",
-        "name": "Paul Glatzel",
-        "dir": "out",
-        "type": "undisclosed",
-        "club": "Swindon Town",
-        "src": "espn"
-      },
-      {
-        "window": "2024-01",
-        "date": "2024-01-16",
-        "name": "Rhys Williams",
-        "dir": "out",
-        "type": "loan",
-        "club": "Port Vale",
-        "src": "espn"
-      },
-      {
-        "window": "2024-01",
-        "date": "2024-01-29",
-        "name": "Calvin Ramsay",
-        "dir": "out",
-        "type": "loan",
-        "club": "Bolton Wanderers",
-        "src": "espn"
-      },
-      {
-        "window": "2024-01",
-        "date": "2024-01-30",
-        "name": "Nathaniel Phillips",
-        "dir": "out",
-        "type": "loan",
-        "club": "Cardiff City",
-        "src": "espn"
-      },
-      {
-        "window": "2024-01",
-        "date": "2024-01-30",
-        "name": "Owen Beck",
-        "dir": "out",
-        "type": "loan",
-        "club": "Dundee",
-        "src": "espn"
-      },
-      {
-        "window": "2024-01",
-        "date": "2024-02-01",
-        "name": "Billy Koumetio",
-        "dir": "out",
-        "type": "loan",
-        "club": "Blackburn Rovers",
-        "src": "espn"
-      },
       {
         "window": "2024-06",
         "date": "2024-07-01",
@@ -2768,12 +2687,12 @@
     ],
     "headlines": [],
     "headlinesFor": null,
-    "checked": "2026-12-10"
+    "checked": "2026-12-11"
   },
-  "fullUpdated": "2026-12-10T12:16:29Z",
+  "fullUpdated": "2026-12-11T05:50:45Z",
   "health": {
-    "football-data.org": "2026-12-10T23:30:42Z",
-    "News feeds": "2026-12-10T23:30:47Z",
-    "Claude": "2026-12-10T12:16:29Z"
+    "football-data.org": "2026-12-11T05:50:08Z",
+    "News feeds": "2026-12-11T05:50:15Z",
+    "Claude": "2026-12-11T05:50:45Z"
   }
 }
