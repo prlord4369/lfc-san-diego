@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T10:05:21Z",
+  "updated": "2026-12-11T12:16:27Z",
   "venue": {
     "name": "Whiskey Girl",
     "address": "702 Fifth Ave (at G St), Gaslamp Quarter, San Diego, CA 92101",
@@ -1195,10 +1195,10 @@
       "pos": "DF",
       "status": "doubt",
       "issue": "Knee",
-      "detail": "He finished the Chelsea game with knee swelling and sat out the Porto match as a precaution. Iraola will reassess him before the Leeds game.",
+      "detail": "He has knee swelling from the Chelsea game and missed the Porto match. Iraola is managing him day to day and will decide on the Leeds game after more assessment.",
       "source": "Liverpool.com",
-      "url": "https://www.liverpool.com/liverpool-fc-news/features/van-dijk-injury-update-iraola-35034370",
-      "reported": "2026-12-10"
+      "url": "https://www.liverpool.com/liverpool-fc-news/features/breaking-iraola-vandijk-liverpool-injury-35041194",
+      "reported": "2026-12-11"
     },
     {
       "player": "Ryan Gravenberch",
@@ -1245,13 +1245,61 @@
       "pos": "GK",
       "status": "out",
       "issue": "Knee",
-      "detail": "He is still unavailable after knee surgery and is not expected back until 2027.",
+      "detail": "He remains unavailable after knee surgery and is not expected back until 2027.",
       "source": "This Is Anfield",
       "url": "https://www.thisisanfield.com/2026/12/liverpool-fc-team-news-vs-chelsea-injuries-suspensions-available-squad-2/",
       "reported": "2026-12-05"
+    },
+    {
+      "player": "Alexis Mac Allister",
+      "pos": "MF",
+      "status": "out",
+      "issue": "Suspension",
+      "detail": "He picked up his fifth yellow card of the season at Chelsea and misses the Leeds game through a one-match ban.",
+      "source": "Liverpool.com",
+      "url": "https://www.liverpool.com/liverpool-fc-news/features/andoni-iraola-leeds-united-message-35042646",
+      "reported": "2026-12-11",
+      "suspension": "yellows",
+      "yellows": 5,
+      "banFrom": "2026-12-05",
+      "banGames": 1,
+      "banComp": "domestic"
+    },
+    {
+      "player": "Bradley Barcola",
+      "pos": "FW",
+      "status": "out",
+      "issue": "Suspension",
+      "detail": "He was sent off at Chelsea after two yellow cards and misses the Leeds game.",
+      "source": "Liverpool.com",
+      "url": "https://www.liverpool.com/liverpool-fc-news/features/iraola-barcola-mac-allister-liverpool-35042249",
+      "reported": "2026-12-11",
+      "suspension": "red",
+      "banFrom": "2026-12-05",
+      "banGames": 1,
+      "banComp": "domestic"
     }
   ],
   "news": [
+    {
+      "date": "2026-12-11",
+      "source": "Liverpool Echo",
+      "title": "Virgil van Dijk in race against time to face Leeds as Andoni Iraola delivers new update",
+      "summary": "The Liverpool captain sat out training on Thursday afternoon and Andoni Iraola says he is being managed 'day to day'",
+      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/virgil-van-dijk-race-against-35042274",
+      "amp": true,
+      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35042299.ece/ALTERNATES/s615/0_GettyImages-2309170712.jpg",
+      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35042299.ece/ALTERNATES/s1200/0_GettyImages-2309170712.jpg"
+    },
+    {
+      "date": "2026-12-11",
+      "source": "Sky Sports",
+      "title": "'The title is still up for grabs' - Jacquet on Liverpool life and Van Dijk help",
+      "summary": "\"These are things that must not happen again, especially at our place, at Anfield. It's something we should never be seeing.\"",
+      "url": "https://www.skysports.com/football/news/11669/13622648/jeremy-jacquet-interview-liverpool-defender-reveals-why-hes-settled-into-life-at-anfield-so-well-including-the-help-from-virgil-van-dijk",
+      "img": "https://e0.365dm.com/26/08/768x432/skysports-premier-league-jeremy-jacquet_7314615.jpg?20260805142824",
+      "big": "https://e0.365dm.com/26/08/1600x900/skysports-premier-league-jeremy-jacquet_7314615.jpg?20260805142824"
+    },
     {
       "date": "2026-12-11",
       "source": "Sky Sports",
@@ -1273,31 +1321,12 @@
     },
     {
       "date": "2026-12-10",
-      "source": "Liverpool Echo",
-      "title": "Liverpool must do business in January transfer window - Andoni Iraola has been left short",
-      "summary": "Our Liverpool FC fans' jury deliver their verdicts after the disappointing defeat at Chelsea was compounded by a late loss at home to Porto",
-      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-must-business-january-transfer-35040291",
-      "amp": true,
-      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35040308.ece/ALTERNATES/s615/0_GettyImages-2308479129.jpg",
-      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35040308.ece/ALTERNATES/s1200/0_GettyImages-2308479129.jpg"
-    },
-    {
-      "date": "2026-12-10",
       "source": "The Guardian",
       "title": "Premier League: 10 things to look out for this weekend",
       "summary": "Andoni Iraola is searching for Liverpool’s spark, Newcastle are at a crossroads and Sunderland want revenge on Forest",
       "url": "https://www.theguardian.com/football/2026/dec/11/premier-league-10-things-to-look-out-for-this-weekend",
       "img": "https://i.guim.co.uk/img/media/0d2071fa217ec48f4bf81024f445720a38e78433/0_0_5000_4000/master/5000.jpg?width=460&quality=85&auto=format&fit=max&s=ce14e862155eb57e03adf404f4dfca5b",
       "big": "https://i.guim.co.uk/img/media/0d2071fa217ec48f4bf81024f445720a38e78433/0_0_5000_4000/master/5000.jpg?width=700&quality=85&auto=format&fit=max&s=92dd29a29b9c7254967845e4e8006a2f"
-    },
-    {
-      "date": "2026-12-10",
-      "source": "Sky Sports",
-      "title": "PL Predictions: How will your team fare this weekend?",
-      "summary": "Our top tipster Lewis Jones, aka Jones Knows, provides his analysis and betting insight across the Premier League.",
-      "url": "https://www.skysports.com/football/news/11669/13621754/premier-league-predictions-jones-knows-best-bets-manchester-city-vs-chelsea-arsenal-vs-bournemouth-and-more",
-      "img": "https://e0.365dm.com/26/10/768x432/skysports-premier-league-predictions_7385438.jpg?20261024123906",
-      "big": "https://e0.365dm.com/26/10/1600x900/skysports-premier-league-predictions_7385438.jpg?20261024123906"
     },
     {
       "date": "2026-12-10",
@@ -2689,10 +2718,10 @@
     "headlinesFor": null,
     "checked": "2026-12-11"
   },
-  "fullUpdated": "2026-12-11T05:50:45Z",
+  "fullUpdated": "2026-12-11T12:16:24Z",
   "health": {
-    "football-data.org": "2026-12-11T10:05:16Z",
-    "News feeds": "2026-12-11T10:05:19Z",
-    "Claude": "2026-12-11T05:50:45Z"
+    "football-data.org": "2026-12-11T12:15:43Z",
+    "News feeds": "2026-12-11T12:15:48Z",
+    "Claude": "2026-12-11T12:16:24Z"
   }
 }
