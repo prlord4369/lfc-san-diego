@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T17:59:32Z",
+  "updated": "2026-12-12T18:27:26Z",
   "venue": {
     "name": "Whiskey Girl",
     "address": "702 Fifth Ave (at G St), Gaslamp Quarter, San Diego, CA 92101",
@@ -368,11 +368,11 @@
         "team": "Manchester City",
         "p": 15,
         "w": 8,
-        "d": 4,
-        "l": 3,
+        "d": 3,
+        "l": 4,
         "gf": 27,
-        "ga": 17,
-        "pts": 28
+        "ga": 18,
+        "pts": 27
       },
       {
         "pos": 3,
@@ -398,6 +398,17 @@
       },
       {
         "pos": 5,
+        "team": "Chelsea",
+        "p": 15,
+        "w": 8,
+        "d": 1,
+        "l": 6,
+        "gf": 28,
+        "ga": 24,
+        "pts": 25
+      },
+      {
+        "pos": 6,
         "team": "Brighton & Hove Albion",
         "p": 14,
         "w": 7,
@@ -408,7 +419,7 @@
         "pts": 24
       },
       {
-        "pos": 6,
+        "pos": 7,
         "team": "Leeds United",
         "p": 15,
         "w": 6,
@@ -417,17 +428,6 @@
         "gf": 19,
         "ga": 12,
         "pts": 24
-      },
-      {
-        "pos": 7,
-        "team": "Chelsea",
-        "p": 15,
-        "w": 7,
-        "d": 2,
-        "l": 6,
-        "gf": 27,
-        "ga": 24,
-        "pts": 23
       },
       {
         "pos": 8,
@@ -820,7 +820,12 @@
           "r": "W",
           "comp": "Premier League"
         }
-      ]
+      ],
+      "forecast": {
+        "w": 55,
+        "d": 23,
+        "l": 22
+      }
     },
     {
       "kickoff": "2026-12-19T17:30:00Z",
@@ -882,6 +887,11 @@
         "color": "ffffff",
         "alt": "0b1426",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png"
+      },
+      "forecast": {
+        "w": 52,
+        "d": 24,
+        "l": 24
       }
     },
     {
@@ -2689,8 +2699,8 @@
   },
   "fullUpdated": "2026-12-12T12:16:28Z",
   "health": {
-    "football-data.org": "2026-12-12T17:59:09Z",
-    "News feeds": "2026-12-12T17:59:16Z",
+    "football-data.org": "2026-12-12T18:27:14Z",
+    "News feeds": "2026-12-12T18:27:22Z",
     "Claude": "2026-12-12T12:16:28Z"
   }
 }
