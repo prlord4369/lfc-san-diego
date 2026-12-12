@@ -2263,7 +2263,12 @@ function render(data) {
   // darkened) gives way to the second colour, else charcoal; the one kept is set to the banner red's depth (26%
   // lightness) so the white text reads the same. OPP_SHADES overrides clubs ESPN gets wrong.
   // Keyed by ESPN team number (from oppKit.id) and by name, so a renamed club still matches
-  var OPP_SHADES = { "368": "#003399", "Everton": "#003399", "357": "#1d428a", "Leeds United": "#1d428a" };
+  // 2026-12-12: ESPN's second colour gave Bournemouth lilac, Man United royal blue, Forest dark green, Real Madrid
+  // green, Slavia light blue and Brentford navy; their kits are red / white with black (or plain white), so black or charcoal
+  var OPP_SHADES = { "368": "#003399", "Everton": "#003399", "357": "#1d428a", "Leeds United": "#1d428a",
+    "349": "#17181c", "AFC Bournemouth": "#17181c", "360": "#17181c", "Manchester United": "#17181c",
+    "337": "#17181c", "Brentford": "#17181c", "393": "#24252b", "Nottingham Forest": "#24252b",
+    "86": "#24252b", "Real Madrid": "#24252b", "494": "#24252b", "Slavia Prague": "#24252b" };
   var EVERTON_ESPN = "368";
   var hexHsl = function (hex) {
     var n = parseInt(hex, 16), r = (n >> 16 & 255) / 255, g = (n >> 8 & 255) / 255, b = (n & 255) / 255;
