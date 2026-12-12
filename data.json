@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T17:01:19Z",
+  "updated": "2026-12-12T17:30:48Z",
   "venue": {
     "name": "Whiskey Girl",
     "address": "702 Fifth Ave (at G St), Gaslamp Quarter, San Diego, CA 92101",
@@ -892,7 +892,55 @@
       "scope": "domestic",
       "venueClosed": false,
       "watchAt": "whiskeygirl",
-      "usLocked": false
+      "usLocked": false,
+      "ground": {
+        "name": "The MKM Stadium",
+        "city": "Hull",
+        "country": "England"
+      },
+      "oppKit": {
+        "id": "306",
+        "color": "f28800",
+        "alt": "ffffff",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png"
+      },
+      "h2h": [
+        {
+          "date": "2017-02-04",
+          "ha": "A",
+          "score": "0-2",
+          "r": "L",
+          "comp": "2016/2017 English Premier League"
+        },
+        {
+          "date": "2016-09-24",
+          "ha": "H",
+          "score": "5-1",
+          "r": "W",
+          "comp": "2016/2017 English Premier League"
+        },
+        {
+          "date": "2015-04-28",
+          "ha": "A",
+          "score": "0-1",
+          "r": "L",
+          "comp": "Barclays Premier League"
+        },
+        {
+          "date": "2014-10-25",
+          "ha": "H",
+          "score": "0-0",
+          "r": "D",
+          "comp": "Barclays Premier League"
+        },
+        {
+          "date": "2014-01-01",
+          "ha": "H",
+          "score": "2-0",
+          "r": "W",
+          "comp": "Barclays Premier League"
+        }
+      ]
     },
     {
       "kickoff": "2026-12-30T20:15:00Z",
@@ -1204,6 +1252,24 @@
   "news": [
     {
       "date": "2026-12-12",
+      "source": "Sky Sports",
+      "title": "Boos heard at Anfield as Liverpool held to goalless draw by Leeds",
+      "summary": "There were boos from sections of the Anfield crowd as Liverpool drew 0-0 with Leeds and extended their winless streak in all competitions to three matches.",
+      "url": "https://www.skysports.com/football/liverpool-vs-leeds-united/report/559591",
+      "img": "https://e2.365dm.com/26/12/768x432/skysports-liverpool-alexander-isak_7431466.jpg?20261212171717",
+      "big": "https://e2.365dm.com/26/12/1600x900/skysports-liverpool-alexander-isak_7431466.jpg?20261212171717"
+    },
+    {
+      "date": "2026-12-12",
+      "source": "The Guardian",
+      "title": "Liverpool and Leeds go toe-to-toe but fail to land winning blow",
+      "summary": "Anfield’s boos were directed towards the referee, Stuart Attwell, on the final whistle, but the erratic match official could not be held responsible for another frustrating…",
+      "url": "https://www.theguardian.com/football/2026/dec/12/liverpool-leeds-premier-league-match-report",
+      "img": "https://i.guim.co.uk/img/media/01b56ffeefaebfaec36102f4c025520990175ab0/279_0_2454_1963/master/2454.jpg?width=460&quality=85&auto=format&fit=max&s=c431f6497d707f1cc9c533dca28b7a43",
+      "big": "https://i.guim.co.uk/img/media/01b56ffeefaebfaec36102f4c025520990175ab0/279_0_2454_1963/master/2454.jpg?width=700&quality=85&auto=format&fit=max&s=86577c1cd4a8a438fba1b29d9503d7f1"
+    },
+    {
+      "date": "2026-12-12",
       "source": "Liverpool Echo",
       "title": "'Many times I thought I should have left Liverpool, but my wife convinced me to stay'",
       "summary": "The former Reds midfielder spoke about his struggles to adapt to life in Liverpool and his gratitude to those who helped along the way",
@@ -1278,15 +1344,6 @@
     },
     {
       "date": "2026-12-10",
-      "source": "Sky Sports",
-      "title": "Why has Liverpool's uptick stalled under Iraola?",
-      "summary": "Liverpool were back. The final piece of the Florian Wirtz puzzle had finally been placed and a 4-0 home hammering of Man Utd offered hope that Andoni Iraola had created a side…",
-      "url": "https://www.skysports.com/football/news/11669/13622308/why-have-liverpool-not-kicked-on-under-andoni-iraola-after-manchester-united-thrashing-in-november",
-      "img": "https://e0.365dm.com/26/12/768x432/skysports-graphic-liverpool_7429655.jpg?20261210134537",
-      "big": "https://e0.365dm.com/26/12/1600x900/skysports-graphic-liverpool_7429655.jpg?20261210134537"
-    },
-    {
-      "date": "2026-12-10",
       "source": "The Guardian",
       "title": "Five forgotten Premier League players who should make a move in January",
       "summary": "Richarlison, Emile Smith Rowe, Rayan Aït-Nouri, Federico Chiesa and Alejandro Garnacho need to find pastures new",
@@ -1302,15 +1359,6 @@
       "url": "https://www.bbc.co.uk/sport/football/articles/c9m2jp2zg5y3o",
       "img": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/455f/live/21e0fff0-f42f-11f1-a177-cdd300155b36.jpg",
       "big": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/455f/live/21e0fff0-f42f-11f1-a177-cdd300155b36.jpg"
-    },
-    {
-      "date": "2026-12-09",
-      "source": "The Guardian",
-      "title": "Sainz stuns Liverpool as Porto earn late Champions League win on night for Jota",
-      "summary": "A slice of luck paved the way for Porto to create a slice of history against Liverpool.",
-      "url": "https://www.theguardian.com/football/2026/dec/09/liverpool-porto-champions-league-match-report",
-      "img": "https://i.guim.co.uk/img/media/3491e8541cb9bdc5044634b853f8b69dae8df15c/0_0_2133_1706/master/2133.jpg?width=460&quality=85&auto=format&fit=max&s=3eb779cdc5eefe5ced32b4d650cbdb8e",
-      "big": "https://i.guim.co.uk/img/media/3491e8541cb9bdc5044634b853f8b69dae8df15c/0_0_2133_1706/master/2133.jpg?width=700&quality=85&auto=format&fit=max&s=fda98eba3ea51ce3f876eea4dc8ac91a"
     }
   ],
   "outlets": [
@@ -2641,8 +2689,8 @@
   },
   "fullUpdated": "2026-12-12T12:16:28Z",
   "health": {
-    "football-data.org": "2026-12-12T17:00:44Z",
-    "News feeds": "2026-12-12T17:00:53Z",
+    "football-data.org": "2026-12-12T17:30:38Z",
+    "News feeds": "2026-12-12T17:30:45Z",
     "Claude": "2026-12-12T12:16:28Z"
   }
 }

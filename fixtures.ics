@@ -85,11 +85,12 @@ DTEND:20261226T193000Z
 SUMMARY:Hull City v Liverpool
 LOCATION:Whiskey Girl\, 702 Fifth Ave (at G St)\, Gaslamp Quarter\, San Di
  ego\, CA 92101
-DESCRIPTION:Premier League\nTimes can change: https://www.lfcsandiego.com/
+DESCRIPTION:Premier League\, at The MKM Stadium\nTimes can change: https:/
+ /www.lfcsandiego.com/
 URL:https://www.lfcsandiego.com/
-DTSTAMP:20261203T204332Z
-LAST-MODIFIED:20261203T204332Z
-SEQUENCE:0
+DTSTAMP:20261212T173048Z
+LAST-MODIFIED:20261212T173048Z
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-premier-league-aston-villa-a@lfcsandiego.com
