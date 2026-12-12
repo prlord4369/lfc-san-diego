@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T10:29:30Z",
+  "updated": "2026-12-12T12:16:31Z",
   "venue": {
     "name": "Whiskey Girl",
     "address": "702 Fifth Ave (at G St), Gaslamp Quarter, San Diego, CA 92101",
@@ -764,7 +764,7 @@
       "watchAt": "whiskeygirl",
       "usLocked": false,
       "us": "USA Network",
-      "usUrl": "https://www.nbcsports.com/pressbox/press-releases/second-place-manchester-city-host-chelsea-this-saturday-dec-12-at-12-30-p-m-et-on-nbc-peacock-and-telemundo-headlining-nbc-sports-premier-league-coverage-this-weekend",
+      "usUrl": "https://www.nbcsports.com/soccer/news/premier-league-schedule-for-2026-27-season-released",
       "h2h": [
         {
           "date": "2026-08-02",
@@ -823,6 +823,8 @@
       "venueClosed": false,
       "watchAt": "whiskeygirl",
       "usLocked": false,
+      "us": "Paramount+",
+      "usUrl": "https://www.espn.com/soccer/schedule/_/league/eng.league_cup",
       "ground": {
         "name": "Anfield",
         "city": "Liverpool",
@@ -930,7 +932,9 @@
         "color": "ffffff",
         "alt": "0b1426",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png"
-      }
+      },
+      "us": "NBC / NBCSN / Peacock",
+      "usUrl": "https://worldsoccertalk.com/premier-league-tv-schedule/"
     },
     {
       "kickoff": "2026-12-26T17:30:00Z",
@@ -963,23 +967,21 @@
       "usLocked": false
     },
     {
-      "opp": "Nottingham Forest",
-      "ha": "A",
-      "comp": "FA Cup R3",
-      "scope": "domestic",
-      "tbc": true,
-      "kickoff": "2027-01-04T12:00:00Z",
-      "dateTbc": true,
-      "venueClosed": false,
-      "watchAt": "whiskeygirl",
-      "usLocked": false
-    },
-    {
       "kickoff": "2027-01-05T20:15:00Z",
       "opp": "Sunderland",
       "ha": "A",
       "comp": "Premier League",
       "scope": "domestic",
+      "venueClosed": false,
+      "watchAt": "whiskeygirl",
+      "usLocked": false
+    },
+    {
+      "opp": "Nottingham Forest",
+      "ha": "A",
+      "comp": "FA Cup R3",
+      "scope": "domestic",
+      "kickoff": "2027-01-09T17:15:00Z",
       "venueClosed": false,
       "watchAt": "whiskeygirl",
       "usLocked": false
@@ -1195,9 +1197,9 @@
       "pos": "DF",
       "status": "doubt",
       "issue": "Knee",
-      "detail": "Knee swelling from the Chelsea game kept him out of the Porto match, and he did not train on Thursday. Iraola is managing him day to day, so his Leeds availability is still open.",
-      "source": "Liverpool.com",
-      "url": "https://www.liverpool.com/liverpool-fc-news/features/breaking-iraola-vandijk-liverpool-injury-35041194",
+      "detail": "Knee swelling kept him out of the Porto match, and he sat out training on Thursday. Iraola is managing his load day to day, so his Leeds availability is still open.",
+      "source": "ESPN",
+      "url": "https://www.espn.com/soccer/story/_/id/50751232/virgil-van-dijk-liverpool-leeds-team-news",
       "reported": "2026-12-11"
     },
     {
@@ -1205,7 +1207,7 @@
       "pos": "MF",
       "status": "out",
       "issue": "Heel",
-      "detail": "Iraola confirmed he will not play Leeds while his heel problem is managed week to week. No firm return date has been set.",
+      "detail": "Iraola has ruled him out of Leeds while the heel problem is managed week to week. No firm return date has been set.",
       "source": "ESPN",
       "url": "https://www.espn.com/soccer/story/_/id/50751232/virgil-van-dijk-liverpool-leeds-team-news",
       "reported": "2026-12-11"
@@ -1225,7 +1227,7 @@
       "pos": "DF",
       "status": "out",
       "issue": "ACL",
-      "detail": "He is building back up through U21 games after a long ACL layoff, and Iraola does not want to rush him. He could return to the first-team bench before the end of the year.",
+      "detail": "He is building up through U21 games after a long ACL layoff, and Iraola is not rushing him. A return to the first-team bench is possible before the end of the year.",
       "source": "Liverpool.com",
       "url": "https://www.liverpool.com/liverpool-fc-news/features/liverpool-injury-latest-dates-vandijk-35034996",
       "reported": "2026-12-10"
@@ -1235,7 +1237,7 @@
       "pos": "FW",
       "status": "out",
       "issue": "Achilles",
-      "detail": "He is still recovering from Achilles surgery. Iraola has suggested a January return looks more likely, though his agent has denied reports of a setback.",
+      "detail": "He is still recovering from Achilles surgery. Iraola has suggested a January return looks more likely.",
       "source": "Liverpool.com",
       "url": "https://www.liverpool.com/liverpool-fc-news/features/liverpool-injury-latest-dates-vandijk-35034996",
       "reported": "2026-12-10"
@@ -1245,17 +1247,17 @@
       "pos": "GK",
       "status": "out",
       "issue": "Knee",
-      "detail": "He remains unavailable after knee surgery and is not expected back until 2027.",
+      "detail": "He remains unavailable after knee surgery and is still listed as out in the latest Leeds team news.",
       "source": "This Is Anfield",
-      "url": "https://www.thisisanfield.com/2026/12/liverpool-fc-team-news-vs-chelsea-injuries-suspensions-available-squad-2/",
-      "reported": "2026-12-05"
+      "url": "https://www.thisisanfield.com/2026/12/liverpool-team-news-vs-leeds-injuries-suspensions/",
+      "reported": "2026-12-11"
     },
     {
       "player": "Alexis Mac Allister",
       "pos": "MF",
       "status": "out",
       "issue": "Suspension",
-      "detail": "His fifth Premier League yellow card came at Chelsea, bringing a one-match ban that rules him out of Leeds.",
+      "detail": "He picked up his fifth Premier League yellow card at Chelsea, which brings a one-match ban that rules him out of Leeds.",
       "source": "Liverpool.com",
       "url": "https://www.liverpool.com/liverpool-fc-news/features/andoni-iraola-leeds-united-message-35042646",
       "reported": "2026-12-11",
@@ -1270,7 +1272,7 @@
       "pos": "FW",
       "status": "out",
       "issue": "Suspension",
-      "detail": "He was sent off at Chelsea after two yellow cards and serves a one-match ban for Leeds.",
+      "detail": "He was sent off at Chelsea after two yellow cards and serves a one-match ban that rules him out of Leeds.",
       "source": "Liverpool.com",
       "url": "https://www.liverpool.com/liverpool-fc-news/features/iraola-barcola-mac-allister-liverpool-35042249",
       "reported": "2026-12-11",
@@ -2718,10 +2720,10 @@
     "headlinesFor": null,
     "checked": "2026-12-12"
   },
-  "fullUpdated": "2026-12-12T05:51:46Z",
+  "fullUpdated": "2026-12-12T12:16:28Z",
   "health": {
-    "football-data.org": "2026-12-12T10:29:22Z",
-    "News feeds": "2026-12-12T10:29:27Z",
-    "Claude": "2026-12-12T05:51:46Z"
+    "football-data.org": "2026-12-12T12:15:41Z",
+    "News feeds": "2026-12-12T12:15:47Z",
+    "Claude": "2026-12-12T12:16:28Z"
   }
 }

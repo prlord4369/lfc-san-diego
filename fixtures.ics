@@ -57,12 +57,12 @@ DTEND:20261216T220000Z
 SUMMARY:Liverpool v AFC Bournemouth
 LOCATION:Whiskey Girl\, 702 Fifth Ave (at G St)\, Gaslamp Quarter\, San Di
  ego\, CA 92101
-DESCRIPTION:Carabao Cup QF\, at Anfield\nTimes can change: https://www.lfc
- sandiego.com/
+DESCRIPTION:Carabao Cup QF\, at Anfield\nTV: Paramount+\nTimes can change:
+  https://www.lfcsandiego.com/
 URL:https://www.lfcsandiego.com/
-DTSTAMP:20261204T200050Z
-LAST-MODIFIED:20261204T200050Z
-SEQUENCE:2
+DTSTAMP:20261212T121631Z
+LAST-MODIFIED:20261212T121631Z
+SEQUENCE:3
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-premier-league-tottenham-hotspur-h@lfcsandiego.com
@@ -71,12 +71,12 @@ DTEND:20261219T193000Z
 SUMMARY:Liverpool v Tottenham Hotspur
 LOCATION:Whiskey Girl\, 702 Fifth Ave (at G St)\, Gaslamp Quarter\, San Di
  ego\, CA 92101
-DESCRIPTION:Premier League\, at Anfield\nTimes can change: https://www.lfc
- sandiego.com/
+DESCRIPTION:Premier League\, at Anfield\nTV: NBC / NBCSN / Peacock\nTimes 
+ can change: https://www.lfcsandiego.com/
 URL:https://www.lfcsandiego.com/
-DTSTAMP:20261203T204332Z
-LAST-MODIFIED:20261203T204332Z
-SEQUENCE:0
+DTSTAMP:20261212T121631Z
+LAST-MODIFIED:20261212T121631Z
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-premier-league-hull-city-a@lfcsandiego.com
@@ -129,6 +129,19 @@ DESCRIPTION:Premier League\nTimes can change: https://www.lfcsandiego.com/
 URL:https://www.lfcsandiego.com/
 DTSTAMP:20261203T204332Z
 LAST-MODIFIED:20261203T204332Z
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-fa-cup-r3-nottingham-forest-a@lfcsandiego.com
+DTSTART:20270109T171500Z
+DTEND:20270109T191500Z
+SUMMARY:Nottingham Forest v Liverpool
+LOCATION:Whiskey Girl\, 702 Fifth Ave (at G St)\, Gaslamp Quarter\, San Di
+ ego\, CA 92101
+DESCRIPTION:FA Cup R3\nTimes can change: https://www.lfcsandiego.com/
+URL:https://www.lfcsandiego.com/
+DTSTAMP:20261212T121631Z
+LAST-MODIFIED:20261212T121631Z
 SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
