@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T18:27:26Z",
+  "updated": "2026-12-12T20:01:10Z",
   "venue": {
     "name": "Whiskey Girl",
     "address": "702 Fifth Ave (at G St), Gaslamp Quarter, San Diego, CA 92101",
@@ -368,11 +368,11 @@
         "team": "Manchester City",
         "p": 15,
         "w": 8,
-        "d": 3,
-        "l": 4,
-        "gf": 27,
-        "ga": 18,
-        "pts": 27
+        "d": 4,
+        "l": 3,
+        "gf": 30,
+        "ga": 20,
+        "pts": 28
       },
       {
         "pos": 3,
@@ -398,17 +398,6 @@
       },
       {
         "pos": 5,
-        "team": "Chelsea",
-        "p": 15,
-        "w": 8,
-        "d": 1,
-        "l": 6,
-        "gf": 28,
-        "ga": 24,
-        "pts": 25
-      },
-      {
-        "pos": 6,
         "team": "Brighton & Hove Albion",
         "p": 14,
         "w": 7,
@@ -419,7 +408,7 @@
         "pts": 24
       },
       {
-        "pos": 7,
+        "pos": 6,
         "team": "Leeds United",
         "p": 15,
         "w": 6,
@@ -428,6 +417,17 @@
         "gf": 19,
         "ga": 12,
         "pts": 24
+      },
+      {
+        "pos": 7,
+        "team": "Chelsea",
+        "p": 15,
+        "w": 7,
+        "d": 2,
+        "l": 6,
+        "gf": 30,
+        "ga": 27,
+        "pts": 23
       },
       {
         "pos": 8,
@@ -1262,6 +1262,15 @@
   "news": [
     {
       "date": "2026-12-12",
+      "source": "BBC Sport",
+      "title": "Liverpool's goalscoring problems prove costly for Iraola",
+      "summary": "Liverpool failed to score at Anfield for the fourth time in the Premier League this season in the draw with Leeds. Do they have a goal problem?",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cx5y102nv08ro",
+      "img": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/1935/live/68b8b550-f653-11f1-9ab6-f7189ec9eaff.jpg",
+      "big": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/1935/live/68b8b550-f653-11f1-9ab6-f7189ec9eaff.jpg"
+    },
+    {
+      "date": "2026-12-12",
       "source": "Sky Sports",
       "title": "Boos heard at Anfield as Liverpool held to goalless draw by Leeds",
       "summary": "There were boos from sections of the Anfield crowd as Liverpool drew 0-0 with Leeds and extended their winless streak in all competitions to three matches.",
@@ -1273,10 +1282,10 @@
       "date": "2026-12-12",
       "source": "The Guardian",
       "title": "Liverpool and Leeds go toe-to-toe but miss late chances to land winning blow",
-      "summary": "Anfield’s boos were directed towards the referee, Stuart Attwell, on the final whistle, but the erratic match official could not be held responsible for another frustrating…",
+      "summary": "Daniel Farke usually reserves his fist-pump celebrations for a Leeds win.",
       "url": "https://www.theguardian.com/football/2026/dec/12/liverpool-leeds-premier-league-match-report",
-      "img": "https://i.guim.co.uk/img/media/01b56ffeefaebfaec36102f4c025520990175ab0/279_0_2454_1963/master/2454.jpg?width=460&quality=85&auto=format&fit=max&s=c431f6497d707f1cc9c533dca28b7a43",
-      "big": "https://i.guim.co.uk/img/media/01b56ffeefaebfaec36102f4c025520990175ab0/279_0_2454_1963/master/2454.jpg?width=700&quality=85&auto=format&fit=max&s=86577c1cd4a8a438fba1b29d9503d7f1"
+      "img": "https://i.guim.co.uk/img/media/37e998f3d921d5acaffec85d36b32ffefe10c91d/199_0_3643_2915/master/3643.jpg?width=460&quality=85&auto=format&fit=max&s=9545ee2c90df51cf65eb5bc16253d25b",
+      "big": "https://i.guim.co.uk/img/media/37e998f3d921d5acaffec85d36b32ffefe10c91d/199_0_3643_2915/master/3643.jpg?width=700&quality=85&auto=format&fit=max&s=d83b55cf3df01b05cebb454b8cc93fce"
     },
     {
       "date": "2026-12-12",
@@ -1360,15 +1369,6 @@
       "url": "https://www.theguardian.com/football/who-scored-blog/2026/dec/10/forgotten-premier-league-players-move-january-transfer-window",
       "img": "https://i.guim.co.uk/img/media/d42ae80308d5b9548b297765c91196d3ca36fa90/0_0_4981_3985/master/4981.jpg?width=460&quality=85&auto=format&fit=max&s=a3b5f813db0fd52005c28e86a42e942d",
       "big": "https://i.guim.co.uk/img/media/d42ae80308d5b9548b297765c91196d3ca36fa90/0_0_4981_3985/master/4981.jpg?width=700&quality=85&auto=format&fit=max&s=de476bbade1d2c644961dcdf3e51360c"
-    },
-    {
-      "date": "2026-12-09",
-      "source": "BBC Sport",
-      "title": "How Liverpool's comeback kings were dethroned",
-      "summary": "Liverpool were once renowned as European comeback kings - but have now been on the wrong end of two Champions League turnarounds in five weeks.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c9m2jp2zg5y3o",
-      "img": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/455f/live/21e0fff0-f42f-11f1-a177-cdd300155b36.jpg",
-      "big": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/455f/live/21e0fff0-f42f-11f1-a177-cdd300155b36.jpg"
     }
   ],
   "outlets": [
@@ -2699,8 +2699,8 @@
   },
   "fullUpdated": "2026-12-12T12:16:28Z",
   "health": {
-    "football-data.org": "2026-12-12T18:27:14Z",
-    "News feeds": "2026-12-12T18:27:22Z",
+    "football-data.org": "2026-12-12T20:00:41Z",
+    "News feeds": "2026-12-12T20:00:52Z",
     "Claude": "2026-12-12T12:16:28Z"
   }
 }
