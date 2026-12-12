@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T12:16:31Z",
+  "updated": "2026-12-12T17:01:19Z",
   "venue": {
     "name": "Whiskey Girl",
     "address": "702 Fifth Ave (at G St), Gaslamp Quarter, San Diego, CA 92101",
@@ -8,7 +8,7 @@
   "standing": {
     "position": "3rd",
     "competition": "Premier League",
-    "record": "P14 W7 D4 L3 · 25 pts"
+    "record": "P15 W7 D5 L3 · 26 pts"
   },
   "squad": {
     "asof": "2026-10-15",
@@ -377,16 +377,27 @@
       {
         "pos": 3,
         "team": "Liverpool",
-        "p": 14,
+        "p": 15,
         "w": 7,
-        "d": 4,
+        "d": 5,
         "l": 3,
         "gf": 21,
         "ga": 15,
-        "pts": 25
+        "pts": 26
       },
       {
         "pos": 4,
+        "team": "Brentford",
+        "p": 15,
+        "w": 6,
+        "d": 7,
+        "l": 2,
+        "gf": 28,
+        "ga": 13,
+        "pts": 25
+      },
+      {
+        "pos": 5,
         "team": "Brighton & Hove Albion",
         "p": 14,
         "w": 7,
@@ -397,26 +408,15 @@
         "pts": 24
       },
       {
-        "pos": 5,
+        "pos": 6,
         "team": "Leeds United",
-        "p": 14,
+        "p": 15,
         "w": 6,
-        "d": 5,
+        "d": 6,
         "l": 3,
         "gf": 19,
         "ga": 12,
-        "pts": 23
-      },
-      {
-        "pos": 6,
-        "team": "Brentford",
-        "p": 14,
-        "w": 5,
-        "d": 7,
-        "l": 2,
-        "gf": 26,
-        "ga": 13,
-        "pts": 22
+        "pts": 24
       },
       {
         "pos": 7,
@@ -442,6 +442,17 @@
       },
       {
         "pos": 9,
+        "team": "Newcastle United",
+        "p": 15,
+        "w": 6,
+        "d": 4,
+        "l": 5,
+        "gf": 21,
+        "ga": 20,
+        "pts": 22
+      },
+      {
+        "pos": 10,
         "team": "Hull City",
         "p": 14,
         "w": 5,
@@ -452,7 +463,7 @@
         "pts": 21
       },
       {
-        "pos": 10,
+        "pos": 11,
         "team": "Tottenham Hotspur",
         "p": 14,
         "w": 5,
@@ -463,7 +474,7 @@
         "pts": 20
       },
       {
-        "pos": 11,
+        "pos": 12,
         "team": "Aston Villa",
         "p": 14,
         "w": 4,
@@ -471,17 +482,6 @@
         "l": 3,
         "gf": 21,
         "ga": 23,
-        "pts": 19
-      },
-      {
-        "pos": 12,
-        "team": "Newcastle United",
-        "p": 14,
-        "w": 5,
-        "d": 4,
-        "l": 5,
-        "gf": 18,
-        "ga": 20,
         "pts": 19
       },
       {
@@ -520,27 +520,16 @@
       {
         "pos": 16,
         "team": "Fulham",
-        "p": 14,
+        "p": 15,
         "w": 2,
         "d": 7,
-        "l": 5,
+        "l": 6,
         "gf": 15,
-        "ga": 18,
+        "ga": 20,
         "pts": 13
       },
       {
         "pos": 17,
-        "team": "Ipswich Town",
-        "p": 14,
-        "w": 3,
-        "d": 3,
-        "l": 8,
-        "gf": 18,
-        "ga": 28,
-        "pts": 12
-      },
-      {
-        "pos": 18,
         "team": "Sunderland",
         "p": 14,
         "w": 3,
@@ -548,6 +537,17 @@
         "l": 8,
         "gf": 10,
         "ga": 21,
+        "pts": 12
+      },
+      {
+        "pos": 18,
+        "team": "Ipswich Town",
+        "p": 15,
+        "w": 3,
+        "d": 3,
+        "l": 9,
+        "gf": 18,
+        "ga": 31,
         "pts": 12
       },
       {
@@ -751,69 +751,17 @@
       "score": "1-2",
       "r": "L",
       "comp": "Champions League"
+    },
+    {
+      "date": "2026-12-12",
+      "opp": "Leeds United",
+      "ha": "H",
+      "score": "0-0",
+      "r": "D",
+      "comp": "Premier League"
     }
   ],
   "fixtures": [
-    {
-      "kickoff": "2026-12-12T15:00:00Z",
-      "opp": "Leeds United",
-      "ha": "H",
-      "comp": "Premier League",
-      "scope": "domestic",
-      "venueClosed": false,
-      "watchAt": "whiskeygirl",
-      "usLocked": false,
-      "us": "USA Network",
-      "usUrl": "https://www.nbcsports.com/soccer/news/premier-league-schedule-for-2026-27-season-released",
-      "h2h": [
-        {
-          "date": "2026-08-02",
-          "ha": "H",
-          "score": "2-4",
-          "r": "L",
-          "comp": "Club Friendly"
-        },
-        {
-          "date": "2026-01-01",
-          "ha": "H",
-          "score": "0-0",
-          "r": "D",
-          "comp": "Premier League"
-        },
-        {
-          "date": "2025-12-06",
-          "ha": "A",
-          "score": "3-3",
-          "r": "D",
-          "comp": "Premier League"
-        },
-        {
-          "date": "2023-04-17",
-          "ha": "A",
-          "score": "6-1",
-          "r": "W",
-          "comp": "Premier League"
-        },
-        {
-          "date": "2022-10-29",
-          "ha": "H",
-          "score": "1-2",
-          "r": "L",
-          "comp": "Premier League"
-        }
-      ],
-      "ground": {
-        "name": "Anfield",
-        "city": "Liverpool",
-        "country": "England"
-      },
-      "oppKit": {
-        "id": "357",
-        "color": "ffffff",
-        "alt": "ffcd00",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png"
-      }
-    },
     {
       "opp": "AFC Bournemouth",
       "ha": "H",
@@ -883,6 +831,8 @@
       "venueClosed": false,
       "watchAt": "whiskeygirl",
       "usLocked": false,
+      "us": "NBC / NBCSN / Peacock",
+      "usUrl": "https://worldsoccertalk.com/premier-league-tv-schedule/",
       "h2h": [
         {
           "date": "2026-09-15",
@@ -932,9 +882,7 @@
         "color": "ffffff",
         "alt": "0b1426",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png"
-      },
-      "us": "NBC / NBCSN / Peacock",
-      "usUrl": "https://worldsoccertalk.com/premier-league-tv-schedule/"
+      }
     },
     {
       "kickoff": "2026-12-26T17:30:00Z",
@@ -1251,35 +1199,6 @@
       "source": "This Is Anfield",
       "url": "https://www.thisisanfield.com/2026/12/liverpool-team-news-vs-leeds-injuries-suspensions/",
       "reported": "2026-12-11"
-    },
-    {
-      "player": "Alexis Mac Allister",
-      "pos": "MF",
-      "status": "out",
-      "issue": "Suspension",
-      "detail": "He picked up his fifth Premier League yellow card at Chelsea, which brings a one-match ban that rules him out of Leeds.",
-      "source": "Liverpool.com",
-      "url": "https://www.liverpool.com/liverpool-fc-news/features/andoni-iraola-leeds-united-message-35042646",
-      "reported": "2026-12-11",
-      "suspension": "yellows",
-      "yellows": 5,
-      "banFrom": "2026-12-05",
-      "banGames": 1,
-      "banComp": "domestic"
-    },
-    {
-      "player": "Bradley Barcola",
-      "pos": "FW",
-      "status": "out",
-      "issue": "Suspension",
-      "detail": "He was sent off at Chelsea after two yellow cards and serves a one-match ban that rules him out of Leeds.",
-      "source": "Liverpool.com",
-      "url": "https://www.liverpool.com/liverpool-fc-news/features/iraola-barcola-mac-allister-liverpool-35042249",
-      "reported": "2026-12-11",
-      "suspension": "red",
-      "banFrom": "2026-12-05",
-      "banGames": 1,
-      "banComp": "domestic"
     }
   ],
   "news": [
@@ -2722,8 +2641,8 @@
   },
   "fullUpdated": "2026-12-12T12:16:28Z",
   "health": {
-    "football-data.org": "2026-12-12T12:15:41Z",
-    "News feeds": "2026-12-12T12:15:47Z",
+    "football-data.org": "2026-12-12T17:00:44Z",
+    "News feeds": "2026-12-12T17:00:53Z",
     "Claude": "2026-12-12T12:16:28Z"
   }
 }

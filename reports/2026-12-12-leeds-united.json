@@ -1,0 +1,488 @@
+{
+ "id": "2026-12-12-leeds-united",
+ "espn": "401878743",
+ "league": "eng.1",
+ "comp": "Premier League",
+ "kickoff": "2026-12-12T15:00:00Z",
+ "ha": "H",
+ "opp": "Leeds United",
+ "oppAbbr": "LEE",
+ "oppLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
+ "ground": {
+  "name": "Anfield",
+  "city": "Liverpool",
+  "country": "England"
+ },
+ "score": {
+  "lfc": 0,
+  "opp": 0
+ },
+ "r": "D",
+ "ht": {
+  "lfc": 0,
+  "opp": 0
+ },
+ "aet": false,
+ "events": [
+  {
+   "min": "63'",
+   "side": "lfc",
+   "kind": "sub",
+   "player": "Rio Ngumoha",
+   "off": "Víctor Muñoz"
+  },
+  {
+   "min": "78'",
+   "side": "lfc",
+   "kind": "yellow",
+   "player": "Joe Gomez"
+  },
+  {
+   "min": "78'",
+   "side": "opp",
+   "kind": "sub",
+   "player": "Lukas Nmecha",
+   "off": "Harry Wilson"
+  },
+  {
+   "min": "80'",
+   "side": "opp",
+   "kind": "sub",
+   "player": "Ilia Gruev",
+   "off": "Ao Tanaka"
+  },
+  {
+   "min": "80'",
+   "side": "lfc",
+   "kind": "sub",
+   "player": "Lewis Koumas",
+   "off": "Alexander Isak"
+  },
+  {
+   "min": "80'",
+   "side": "lfc",
+   "kind": "sub",
+   "player": "Jeremie Frimpong",
+   "off": "Joe Gomez"
+  },
+  {
+   "min": "85'",
+   "side": "opp",
+   "kind": "yellow",
+   "player": "Sean Longstaff"
+  },
+  {
+   "min": "90'",
+   "side": "lfc",
+   "kind": "yellow",
+   "player": "Jeremie Frimpong"
+  }
+ ],
+ "stats": [
+  {
+   "label": "Possession",
+   "lfc": 51.4,
+   "opp": 48.6,
+   "unit": "%"
+  },
+  {
+   "label": "Shots",
+   "lfc": 18,
+   "opp": 12,
+   "unit": ""
+  },
+  {
+   "label": "On target",
+   "lfc": 7,
+   "opp": 1,
+   "unit": ""
+  },
+  {
+   "label": "Corners",
+   "lfc": 9,
+   "opp": 3,
+   "unit": ""
+  },
+  {
+   "label": "Pass accuracy",
+   "lfc": 78,
+   "opp": 78,
+   "unit": "%"
+  },
+  {
+   "label": "Saves",
+   "lfc": 1,
+   "opp": 6,
+   "unit": ""
+  },
+  {
+   "label": "Fouls",
+   "lfc": 17,
+   "opp": 8,
+   "unit": ""
+  },
+  {
+   "label": "Offsides",
+   "lfc": 2,
+   "opp": 7,
+   "unit": ""
+  },
+  {
+   "label": "Yellow cards",
+   "lfc": 2,
+   "opp": 1,
+   "unit": ""
+  }
+ ],
+ "lineups": {
+  "lfc": {
+   "name": "Liverpool",
+   "formation": "4-2-3-1",
+   "xi": [
+    {
+     "no": "1",
+     "name": "Becker",
+     "full": "Alisson Becker",
+     "pos": "G",
+     "place": 1
+    },
+    {
+     "no": "5",
+     "name": "Jacquet",
+     "full": "Jérémy Jacquet",
+     "pos": "CD-L",
+     "place": 6
+    },
+    {
+     "no": "33",
+     "name": "Araujo",
+     "full": "Ronald Araujo",
+     "pos": "CD-R",
+     "place": 5
+    },
+    {
+     "no": "6",
+     "name": "Kerkez",
+     "full": "Milos Kerkez",
+     "pos": "LB",
+     "place": 3
+    },
+    {
+     "no": "2",
+     "name": "Gomez",
+     "full": "Joe Gomez",
+     "pos": "RB",
+     "place": 2,
+     "on": {
+      "no": "30",
+      "name": "Frimpong",
+      "full": "Jeremie Frimpong",
+      "at": "80'"
+     }
+    },
+    {
+     "no": "7",
+     "name": "Wirtz",
+     "full": "Florian Wirtz",
+     "pos": "AM",
+     "place": 10
+    },
+    {
+     "no": "42",
+     "name": "Nyoni",
+     "full": "Trey Nyoni",
+     "pos": "LM",
+     "place": 4
+    },
+    {
+     "no": "8",
+     "name": "Szoboszlai",
+     "full": "Dominik Szoboszlai",
+     "pos": "RM",
+     "place": 8
+    },
+    {
+     "no": "9",
+     "name": "Isak",
+     "full": "Alexander Isak",
+     "pos": "F",
+     "place": 9,
+     "on": {
+      "no": "67",
+      "name": "Koumas",
+      "full": "Lewis Koumas",
+      "at": "80'"
+     }
+    },
+    {
+     "no": "18",
+     "name": "Gakpo",
+     "full": "Cody Gakpo",
+     "pos": "AM-L",
+     "place": 11
+    },
+    {
+     "no": "23",
+     "name": "Muñoz",
+     "full": "Víctor Muñoz",
+     "pos": "AM-R",
+     "place": 7,
+     "on": {
+      "no": "73",
+      "name": "Ngumoha",
+      "full": "Rio Ngumoha",
+      "at": "63'"
+     }
+    }
+   ],
+   "subs": [
+    {
+     "no": "25",
+     "name": "Mamardashvili",
+     "full": "Giorgi Mamardashvili",
+     "pos": "SUB",
+     "place": 0
+    },
+    {
+     "no": "75",
+     "name": "Ndiaye",
+     "full": "Talla Ndiaye",
+     "pos": "SUB",
+     "place": 0
+    },
+    {
+     "no": "44",
+     "name": "Chambers",
+     "full": "Luke Chambers",
+     "pos": "SUB",
+     "place": 0
+    },
+    {
+     "no": "30",
+     "name": "Frimpong",
+     "full": "Jeremie Frimpong",
+     "pos": "SUB",
+     "place": 0,
+     "came": {
+      "at": "80'",
+      "for": "Gomez"
+     }
+    },
+    {
+     "no": "67",
+     "name": "Koumas",
+     "full": "Lewis Koumas",
+     "pos": "SUB",
+     "place": 0,
+     "came": {
+      "at": "80'",
+      "for": "Isak"
+     }
+    },
+    {
+     "no": "73",
+     "name": "Ngumoha",
+     "full": "Rio Ngumoha",
+     "pos": "SUB",
+     "place": 0,
+     "came": {
+      "at": "63'",
+      "for": "Muñoz"
+     }
+    },
+    {
+     "no": "21",
+     "name": "Tsimikas",
+     "full": "Kostas Tsimikas",
+     "pos": "SUB",
+     "place": 0
+    },
+    {
+     "no": "53",
+     "name": "McConnell",
+     "full": "James McConnell",
+     "pos": "SUB",
+     "place": 0
+    },
+    {
+     "no": "14",
+     "name": "Chiesa",
+     "full": "Federico Chiesa",
+     "pos": "SUB",
+     "place": 0
+    }
+   ]
+  },
+  "opp": {
+   "name": "Leeds United",
+   "formation": "3-4-2-1",
+   "xi": [
+    {
+     "no": "1",
+     "name": "Trafford",
+     "full": "James Trafford",
+     "pos": "G",
+     "place": 1
+    },
+    {
+     "no": "30",
+     "name": "Elvedi",
+     "full": "Nico Elvedi",
+     "pos": "CD",
+     "place": 5
+    },
+    {
+     "no": "5",
+     "name": "Muharemovic",
+     "full": "Tarik Muharemovic",
+     "pos": "CD-L",
+     "place": 4
+    },
+    {
+     "no": "24",
+     "name": "Justin",
+     "full": "James Justin",
+     "pos": "CD-R",
+     "place": 6
+    },
+    {
+     "no": "22",
+     "name": "Tanaka",
+     "full": "Ao Tanaka",
+     "pos": "CM-L",
+     "place": 8,
+     "on": {
+      "no": "44",
+      "name": "Gruev",
+      "full": "Ilia Gruev",
+      "at": "80'"
+     }
+    },
+    {
+     "no": "4",
+     "name": "Ampadu",
+     "full": "Ethan Ampadu",
+     "pos": "CM-R",
+     "place": 7
+    },
+    {
+     "no": "3",
+     "name": "Gudmundsson",
+     "full": "Gabriel Gudmundsson",
+     "pos": "LM",
+     "place": 3
+    },
+    {
+     "no": "2",
+     "name": "Bogle",
+     "full": "Jayden Bogle",
+     "pos": "RM",
+     "place": 2
+    },
+    {
+     "no": "9",
+     "name": "Calvert-Lewin",
+     "full": "Dominic Calvert-Lewin",
+     "pos": "F",
+     "place": 9
+    },
+    {
+     "no": "10",
+     "name": "Wilson",
+     "full": "Harry Wilson",
+     "pos": "CF-L",
+     "place": 11,
+     "on": {
+      "no": "14",
+      "name": "Nmecha",
+      "full": "Lukas Nmecha",
+      "at": "78'"
+     }
+    },
+    {
+     "no": "8",
+     "name": "Longstaff",
+     "full": "Sean Longstaff",
+     "pos": "CF-R",
+     "place": 10
+    }
+   ],
+   "subs": [
+    {
+     "no": "26",
+     "name": "Bard",
+     "full": "Melvin Bard",
+     "pos": "SUB",
+     "place": 0
+    },
+    {
+     "no": "23",
+     "name": "Bahoya",
+     "full": "Jean-Mattéo Bahoya",
+     "pos": "SUB",
+     "place": 0
+    },
+    {
+     "no": "16",
+     "name": "Zetterer",
+     "full": "Michael Zetterer",
+     "pos": "SUB",
+     "place": 0
+    },
+    {
+     "no": "14",
+     "name": "Nmecha",
+     "full": "Lukas Nmecha",
+     "pos": "SUB",
+     "place": 0,
+     "came": {
+      "at": "78'",
+      "for": "Wilson"
+     }
+    },
+    {
+     "no": "18",
+     "name": "Stach",
+     "full": "Anton Stach",
+     "pos": "SUB",
+     "place": 0
+    },
+    {
+     "no": "7",
+     "name": "James",
+     "full": "Daniel James",
+     "pos": "SUB",
+     "place": 0
+    },
+    {
+     "no": "6",
+     "name": "Rodon",
+     "full": "Joe Rodon",
+     "pos": "SUB",
+     "place": 0
+    },
+    {
+     "no": "15",
+     "name": "Bijol",
+     "full": "Jaka Bijol",
+     "pos": "SUB",
+     "place": 0
+    },
+    {
+     "no": "44",
+     "name": "Gruev",
+     "full": "Ilia Gruev",
+     "pos": "SUB",
+     "place": 0,
+     "came": {
+      "at": "80'",
+      "for": "Tanaka"
+     }
+    }
+   ]
+  }
+ },
+ "story": "Liverpool drew 0-0 with Leeds United at Anfield in the Premier League. The score was 0-0 at half-time, and neither side scored after the break. Liverpool had 18 shots to Leeds' 12, and seven of them were on target against one from the visitors. The Leeds goalkeeper made six saves, while Liverpool's goalkeeper made one. With that gap in shots on target, Liverpool had the chances to win it but could not find a goal. Rio Ngumoha came on for Víctor Muñoz in the 63rd minute, and in the 80th minute Lewis Koumas replaced Alexander Isak and Jeremie Frimpong replaced Joe Gomez. None of the changes produced a goal.",
+ "storyV": 8,
+ "storyChecked": true
+}

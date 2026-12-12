@@ -361,5 +361,18 @@
   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/437.png",
   "card": true,
   "pos": "7th in the UCL"
+ },
+ {
+  "id": "2026-12-12-leeds-united",
+  "date": "2026-12-12",
+  "kickoff": "2026-12-12T15:00:00Z",
+  "comp": "Premier League",
+  "opp": "Leeds United",
+  "ha": "H",
+  "score": "0-0",
+  "r": "D",
+  "scorers": [],
+  "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
+  "card": true
  }
 ]
