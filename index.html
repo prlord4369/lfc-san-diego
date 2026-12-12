@@ -975,6 +975,7 @@ footer .wrap { padding-block: 22px; font-size: .8rem; color: var(--muted); displ
 .ring { position: relative; width: 92px; height: 92px; flex: none; }
 .ring svg { position: absolute; inset: 0; width: 100%; height: 100%; transform: rotate(-90deg); }
 .ring .rt { position: absolute; inset: 0; display: grid; place-items: center; font: 800 1.9rem/1 var(--font-display); font-variant-numeric: tabular-nums; }
+.ring .rt.long { font-size: 1.4rem; }
 @media (max-width: 720px) {
   .hero .scoreline { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 6px 18px; }
   .hero .scoreline .sc { grid-column: 1 / -1; justify-content: center; margin-bottom: 18px; }
@@ -982,6 +983,7 @@ footer .wrap { padding-block: 22px; font-size: .8rem; color: var(--muted); displ
   .hero .scoreline .evs ul + ul { grid-column: 2; }
   .ring { width: 66px; height: 66px; }
   .ring .rt { font-size: 1.45rem; }
+  .ring .rt.long { font-size: 1.05rem; }
 }
 </style>
 
@@ -2701,11 +2703,22 @@ function render(data) {
         var frac = s.status === "FINISHED" ? 1 : s.status === "PAUSED" && mNow < 50 ? .5 : pens ? 1
           : mNow ? Math.min(1, mNow / (mNow > 90 ? 120 : 90)) : Math.min(1, (Date.now() - new Date(s.kickoff)) / (105 * 60e3));
         var ringTxt = s.status === "FINISHED" ? "FT" : s.status === "PAUSED" ? (mNow > 90 ? "ET" : "HT") : pens ? "Pens"
-          : mNow ? mNow + "′" : (Date.now() - new Date(s.kickoff) < 50 * 60e3 ? "1H" : "2H");
+          : mNow ? mNow + (s.injuryTime ? "+" + s.injuryTime : "") + "′"   // added time "90+3′" (owner, 2026-12-12)
+          : (Date.now() - new Date(s.kickoff) < 50 * 60e3 ? "1H" : "2H");
+        var ringLong = ringTxt.length > 4;   // "90+3′" / "120+1′": smaller so it stays inside the ring
         var C = 2 * Math.PI * 40;
+        // Added time (owner, 2026-12-12): a gold arc from where the half ends (45, 90 or 120), one notch per added
+        // minute on the same scale as normal minutes. ESPN gives the minutes played, not the board's total.
+        var addMin = !pens && s.status === "IN_PLAY" && mNow ? Math.min(15, parseInt(s.injuryTime, 10) || 0) : 0;
+        var addArc = "";
+        if (addMin) {
+          var scale = mNow > 90 ? 120 : 90;
+          addArc = "<circle class=\"add\" cx=\"46\" cy=\"46\" r=\"40\" fill=\"none\" stroke=\"#f5c24c\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-dasharray=\"" +
+            (C * addMin / scale).toFixed(1) + " " + C.toFixed(1) + "\" stroke-dashoffset=\"" + (-C * (mNow % scale) / scale).toFixed(1) + "\"/>";
+        }
         var ring = "<span class=\"ring\" aria-hidden=\"true\"><svg viewBox=\"0 0 92 92\"><circle cx=\"46\" cy=\"46\" r=\"40\" fill=\"none\" stroke=\"rgba(255,255,255,.2)\" stroke-width=\"6\"/>" +
-          "<circle cx=\"46\" cy=\"46\" r=\"40\" fill=\"none\" stroke=\"#fff\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-dasharray=\"" + (C * frac).toFixed(1) + " " + C.toFixed(1) + "\"/></svg>" +
-          "<span class=\"rt\">" + esc(ringTxt) + "</span></span>";   // "● Live" only in the label above (owner, 2026-12-09)
+          "<circle cx=\"46\" cy=\"46\" r=\"40\" fill=\"none\" stroke=\"#fff\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-dasharray=\"" + (C * frac).toFixed(1) + " " + C.toFixed(1) + "\"/>" + addArc + "</svg>" +
+          "<span class=\"rt" + (ringLong ? " long" : "") + "\">" + esc(ringTxt) + "</span></span>";   // "● Live" only in the label above (owner, 2026-12-09)
         // The words under it are shown only when they say more than the ring (half-time, full time, shoot-out, no
         // minute); otherwise kept for screen readers only
         var stHide = s.live && mNow && !pens && s.status !== "PAUSED";
