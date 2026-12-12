@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T05:51:49Z",
+  "updated": "2026-12-12T07:49:36Z",
   "venue": {
     "name": "Whiskey Girl",
     "address": "702 Fifth Ave (at G St), Gaslamp Quarter, San Diego, CA 92101",
@@ -1283,6 +1283,15 @@
   "news": [
     {
       "date": "2026-12-11",
+      "source": "BBC Sport",
+      "title": "Busy schedule exposes Liverpool squad - will they act in January?",
+      "summary": "The past two weeks have highlighted the shallow nature of Liverpool's squad - and the weaknesses that must be addressed.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c3ewvqjdznvyo",
+      "img": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/5f2e/live/8ac42620-f577-11f1-bfbb-f7af3aca34ba.jpg",
+      "big": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/5f2e/live/8ac42620-f577-11f1-bfbb-f7af3aca34ba.jpg"
+    },
+    {
+      "date": "2026-12-11",
       "source": "The Guardian",
       "title": "Premier League news: standards are ‘monster we created’, says Arteta; display at Chelsea was ‘red flag’, says Iraola",
       "summary": "Arsenal’s manager demands more from faltering side, while Liverpool head coach did not like what he saw from team",
@@ -1381,15 +1390,6 @@
       "url": "https://www.theguardian.com/football/2026/dec/09/liverpool-porto-champions-league-match-report",
       "img": "https://i.guim.co.uk/img/media/3491e8541cb9bdc5044634b853f8b69dae8df15c/0_0_2133_1706/master/2133.jpg?width=460&quality=85&auto=format&fit=max&s=3eb779cdc5eefe5ced32b4d650cbdb8e",
       "big": "https://i.guim.co.uk/img/media/3491e8541cb9bdc5044634b853f8b69dae8df15c/0_0_2133_1706/master/2133.jpg?width=700&quality=85&auto=format&fit=max&s=fda98eba3ea51ce3f876eea4dc8ac91a"
-    },
-    {
-      "date": "2026-12-07",
-      "source": "BBC Sport",
-      "title": "Bezos consortium wins approval to buy Liverpool stake",
-      "summary": "A consortium including Amazon founder Jeff Bezos and Facebook co-founder Eduardo Saverin wins approval from regulators to buy a stake in Liverpool.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmy0e1yrx3n5o",
-      "img": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/c842/live/9c3010e0-f22a-11f1-9783-c7064e7ae82a.jpg",
-      "big": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/c842/live/9c3010e0-f22a-11f1-9783-c7064e7ae82a.jpg"
     }
   ],
   "outlets": [
@@ -2720,8 +2720,8 @@
   },
   "fullUpdated": "2026-12-12T05:51:46Z",
   "health": {
-    "football-data.org": "2026-12-12T05:51:05Z",
-    "News feeds": "2026-12-12T05:51:14Z",
+    "football-data.org": "2026-12-12T07:49:29Z",
+    "News feeds": "2026-12-12T07:49:34Z",
     "Claude": "2026-12-12T05:51:46Z"
   }
 }
