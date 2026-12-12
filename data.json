@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T00:46:56Z",
+  "updated": "2026-12-12T05:51:49Z",
   "venue": {
     "name": "Whiskey Girl",
     "address": "702 Fifth Ave (at G St), Gaslamp Quarter, San Diego, CA 92101",
@@ -1195,7 +1195,7 @@
       "pos": "DF",
       "status": "doubt",
       "issue": "Knee",
-      "detail": "He has knee swelling from the Chelsea game and missed the Porto match. Iraola is managing him day to day and will decide on the Leeds game after more assessment.",
+      "detail": "Knee swelling from the Chelsea game kept him out of the Porto match, and he did not train on Thursday. Iraola is managing him day to day, so his Leeds availability is still open.",
       "source": "Liverpool.com",
       "url": "https://www.liverpool.com/liverpool-fc-news/features/breaking-iraola-vandijk-liverpool-injury-35041194",
       "reported": "2026-12-11"
@@ -1205,17 +1205,17 @@
       "pos": "MF",
       "status": "out",
       "issue": "Heel",
-      "detail": "His heel problem is being managed week to week and he has missed training again, so a return for Leeds looks unlikely. No firm return date has been set.",
-      "source": "Liverpool.com",
-      "url": "https://www.liverpool.com/liverpool-fc-news/features/liverpool-injury-latest-dates-vandijk-35034996",
-      "reported": "2026-12-10"
+      "detail": "Iraola confirmed he will not play Leeds while his heel problem is managed week to week. No firm return date has been set.",
+      "source": "ESPN",
+      "url": "https://www.espn.com/soccer/story/_/id/50751232/virgil-van-dijk-liverpool-leeds-team-news",
+      "reported": "2026-12-11"
     },
     {
       "player": "Conor Bradley",
       "pos": "DF",
       "status": "out",
       "issue": "Knee",
-      "detail": "He is back in training after knee surgery but will play for the U21s before any first-team return. He may have to wait until the New Year.",
+      "detail": "He is back in training after knee surgery but must play for the U21s before any first-team return. He may have to wait until the New Year.",
       "source": "Liverpool.com",
       "url": "https://www.liverpool.com/liverpool-fc-news/features/liverpool-injury-latest-dates-vandijk-35034996",
       "reported": "2026-12-10"
@@ -1255,7 +1255,7 @@
       "pos": "MF",
       "status": "out",
       "issue": "Suspension",
-      "detail": "He picked up his fifth yellow card of the season at Chelsea and misses the Leeds game through a one-match ban.",
+      "detail": "His fifth Premier League yellow card came at Chelsea, bringing a one-match ban that rules him out of Leeds.",
       "source": "Liverpool.com",
       "url": "https://www.liverpool.com/liverpool-fc-news/features/andoni-iraola-leeds-united-message-35042646",
       "reported": "2026-12-11",
@@ -1270,7 +1270,7 @@
       "pos": "FW",
       "status": "out",
       "issue": "Suspension",
-      "detail": "He was sent off at Chelsea after two yellow cards and misses the Leeds game.",
+      "detail": "He was sent off at Chelsea after two yellow cards and serves a one-match ban for Leeds.",
       "source": "Liverpool.com",
       "url": "https://www.liverpool.com/liverpool-fc-news/features/iraola-barcola-mac-allister-liverpool-35042249",
       "reported": "2026-12-11",
@@ -2718,10 +2718,10 @@
     "headlinesFor": null,
     "checked": "2026-12-12"
   },
-  "fullUpdated": "2026-12-11T12:16:24Z",
+  "fullUpdated": "2026-12-12T05:51:46Z",
   "health": {
-    "football-data.org": "2026-12-12T00:46:50Z",
-    "News feeds": "2026-12-12T00:46:55Z",
-    "Claude": "2026-12-11T12:16:24Z"
+    "football-data.org": "2026-12-12T05:51:05Z",
+    "News feeds": "2026-12-12T05:51:14Z",
+    "Claude": "2026-12-12T05:51:46Z"
   }
 }
