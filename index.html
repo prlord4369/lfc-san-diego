@@ -423,6 +423,19 @@ a.cal-o:hover, button.cal-o:hover, .cal-o:focus-visible { border-color: var(--re
   .hero .watchgrp > * + span::before { content: "|"; margin-right: 12px; opacity: .55; }
   @media (max-width: 720px) { .hero .watchgrp > * + span::before { content: none; } }
 .hero .watchgrp a { color: inherit; }
+/* Pre-match forecast (fixture "forecast" from ESPN's odds, owner 2026-12-12, style "E" of mockups/win-chance/): one line,
+   a hair-thin strip (Liverpool white, draw grey, opponent dark), the other two numbers small; ⓘ explains the source */
+.fc { margin: 12px auto 0; text-align: center; max-width: 440px; }
+.fc-lab { font-size: .68rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; opacity: .8; display: inline-flex; align-items: center; gap: 5px; }
+.fc-i { border: 0; background: none; color: inherit; font: 600 .95rem/1 var(--font-body); padding: 2px 4px; margin: -2px 0; cursor: pointer; opacity: .9; border-radius: 50%; }
+.fc-i:focus-visible { outline: 2px solid #fff; outline-offset: 1px; }
+.fc-line { font-size: .95rem; margin-top: 3px; }
+.fc-line b { font: 800 1.2rem/1 var(--font-display); }
+.fc-strip { display: flex; gap: 2px; height: 4px; max-width: 260px; margin: 7px auto 0; border-radius: 3px; overflow: hidden; }
+.fc-strip span { display: block; }
+.fc-sub { font-size: .76rem; opacity: .8; margin-top: 6px; }
+.fc-about { font-size: .74rem; opacity: .85; margin-top: 6px; }
+.hero.scoring .fc { display: none; }
 /* Past meetings with the next opponent (fixture "h2h" from the daily update): last 5 as squares, newest first, a tally,
    and "Details" opening the games inside the banner. Nothing shows when ESPN lists no meetings. */
 .h2h { margin-top: 12px; padding-top: 10px; border-top: 1px solid rgba(255,255,255,.22); max-width: 560px; }
@@ -915,8 +928,9 @@ footer .wrap { padding-block: 22px; font-size: .8rem; color: var(--muted); displ
 .hero .countdown .u { display: block; margin-top: 6px; letter-spacing: .26em; }
 .hero .meta { order: 4; justify-content: center; margin-top: 16px; }
 .hero .local { order: 5; }
-.hero .watchgrp { order: 6; justify-content: center; margin-inline: auto; }
-.hero .h2h { order: 7; margin-inline: auto; width: 100%; }
+.hero .fc { order: 6; }
+.hero .watchgrp { order: 7; justify-content: center; margin-inline: auto; }
+.hero .h2h { order: 8; margin-inline: auto; width: 100%; }
 .hero .h2h-row { justify-content: center; }
 .hero .h2h-list { text-align: left; }
 @media (max-width: 720px) {
@@ -1637,6 +1651,7 @@ a.fm-sq:hover { outline: 2px solid var(--fg); outline-offset: 1px; }
       <h1 id="next-title">Liverpool <span class="v">v</span> —</h1>
       <div class="meta" id="next-meta"></div>
       <div class="local" id="next-local"></div>
+      <div class="fc" id="next-fc" hidden></div>
       <div class="watchgrp" id="next-tv" hidden></div>
       <div class="h2h" id="next-h2h" hidden></div>
     </div>
@@ -2922,6 +2937,38 @@ function render(data) {
         setTimeout(lookForReport, 120e3);
       }
     }
+  }
+
+  // Pre-match forecast (owner, 2026-12-12): percentages from ESPN's bookmaker odds, saved by the update as
+  // next.forecast {w, d, l}; American spelling ("favorites"); the source only behind the ⓘ
+  var fcBox = document.getElementById("next-fc"), fc = next && next.forecast;
+  // Shown only if all three are whole numbers from 0 to 100 that add up to exactly 100
+  fcBox.hidden = !(fc && [fc.w, fc.d, fc.l].every(function (n) { return n === Math.round(n) && n >= 0 && n <= 100; }) && fc.w + fc.d + fc.l === 100);
+  if (!fcBox.hidden) {
+    var fcOpp = SHORT_NAMES[next.opp] || next.opp, fcCup = /cup/i.test(next.comp || "");
+    var fcDraw = fcCup ? "Level after 90 min" : "Draw";
+    var fcLine, fcSub;
+    if (Math.abs(fc.w - fc.l) <= 3) {
+      fcLine = "Too close to call: Liverpool <b>" + fc.w + "%</b>, " + esc(fcOpp) + " <b>" + fc.l + "%</b>";
+      fcSub = fcDraw + " " + fc.d + "%";
+    } else if (fc.w > fc.l) {
+      fcLine = "Liverpool are favorites: <b>" + fc.w + "%</b> to win";
+      fcSub = fcDraw + " " + fc.d + "% · " + esc(fcOpp) + " " + fc.l + "%";
+    } else {
+      fcLine = esc(fcOpp) + " are favorites: <b>" + fc.l + "%</b> to win";
+      fcSub = "Liverpool " + fc.w + "% · " + fcDraw + " " + fc.d + "%";
+    }
+    fcBox.innerHTML = "<div class=\"fc-lab\">Pre-match forecast<button type=\"button\" class=\"fc-i\" aria-expanded=\"false\" aria-controls=\"fc-about\" " +
+      "aria-label=\"About this forecast\" title=\"About this forecast\">ⓘ</button></div>" +
+      "<div class=\"fc-line\">" + fcLine + "</div>" +
+      "<div class=\"fc-strip\" aria-hidden=\"true\"><span style=\"flex:" + fc.w + ";background:#fff\"></span>" +
+      "<span style=\"flex:" + fc.d + ";background:rgba(255,255,255,.45)\"></span><span style=\"flex:" + fc.l + ";background:rgba(0,0,0,.4)\"></span></div>" +
+      "<div class=\"fc-sub\">" + fcSub + "</div>" +
+      "<div class=\"fc-about\" id=\"fc-about\" hidden>Worked out from bookmakers' odds, with their margin removed. " +
+      (fcCup ? "The odds cover 90 minutes, not extra time or penalties. " : "") + "A forecast, not a certainty.</div>";
+    fcBox.querySelector(".fc-i").addEventListener("click", function () {
+      var a = document.getElementById("fc-about"); a.hidden = !a.hidden; this.setAttribute("aria-expanded", String(!a.hidden));
+    });
   }
 
   // Past meetings with the next opponent, in the banner: "Last 5 v Palace", squares (newest first), tally, and
