@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T17:30:48Z",
+  "updated": "2026-12-12T17:59:32Z",
   "venue": {
     "name": "Whiskey Girl",
     "address": "702 Fifth Ave (at G St), Gaslamp Quarter, San Diego, CA 92101",
@@ -366,13 +366,13 @@
       {
         "pos": 2,
         "team": "Manchester City",
-        "p": 14,
+        "p": 15,
         "w": 8,
-        "d": 3,
+        "d": 4,
         "l": 3,
         "gf": 27,
         "ga": 17,
-        "pts": 27
+        "pts": 28
       },
       {
         "pos": 3,
@@ -421,13 +421,13 @@
       {
         "pos": 7,
         "team": "Chelsea",
-        "p": 14,
+        "p": 15,
         "w": 7,
-        "d": 1,
+        "d": 2,
         "l": 6,
         "gf": 27,
         "ga": 24,
-        "pts": 22
+        "pts": 23
       },
       {
         "pos": 8,
@@ -893,17 +893,6 @@
       "venueClosed": false,
       "watchAt": "whiskeygirl",
       "usLocked": false,
-      "ground": {
-        "name": "The MKM Stadium",
-        "city": "Hull",
-        "country": "England"
-      },
-      "oppKit": {
-        "id": "306",
-        "color": "f28800",
-        "alt": "ffffff",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png"
-      },
       "h2h": [
         {
           "date": "2017-02-04",
@@ -940,7 +929,18 @@
           "r": "W",
           "comp": "Barclays Premier League"
         }
-      ]
+      ],
+      "ground": {
+        "name": "The MKM Stadium",
+        "city": "Hull",
+        "country": "England"
+      },
+      "oppKit": {
+        "id": "306",
+        "color": "f28800",
+        "alt": "ffffff",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png"
+      }
     },
     {
       "kickoff": "2026-12-30T20:15:00Z",
@@ -1262,7 +1262,7 @@
     {
       "date": "2026-12-12",
       "source": "The Guardian",
-      "title": "Liverpool and Leeds go toe-to-toe but fail to land winning blow",
+      "title": "Liverpool and Leeds go toe-to-toe but miss late chances to land winning blow",
       "summary": "Anfield’s boos were directed towards the referee, Stuart Attwell, on the final whistle, but the erratic match official could not be held responsible for another frustrating…",
       "url": "https://www.theguardian.com/football/2026/dec/12/liverpool-leeds-premier-league-match-report",
       "img": "https://i.guim.co.uk/img/media/01b56ffeefaebfaec36102f4c025520990175ab0/279_0_2454_1963/master/2454.jpg?width=460&quality=85&auto=format&fit=max&s=c431f6497d707f1cc9c533dca28b7a43",
@@ -2689,8 +2689,8 @@
   },
   "fullUpdated": "2026-12-12T12:16:28Z",
   "health": {
-    "football-data.org": "2026-12-12T17:30:38Z",
-    "News feeds": "2026-12-12T17:30:45Z",
+    "football-data.org": "2026-12-12T17:59:09Z",
+    "News feeds": "2026-12-12T17:59:16Z",
     "Claude": "2026-12-12T12:16:28Z"
   }
 }
