@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T18:00:53Z",
+  "updated": "2026-12-13T20:00:45Z",
   "venue": {
     "name": "Whiskey Girl",
     "address": "702 Fifth Ave (at G St), Gaslamp Quarter, San Diego, CA 92101",
@@ -445,7 +445,7 @@
         "w": 5,
         "d": 7,
         "l": 3,
-        "gf": 24,
+        "gf": 27,
         "ga": 23,
         "pts": 22
       },
@@ -523,7 +523,7 @@
         "d": 0,
         "l": 10,
         "gf": 16,
-        "ga": 30,
+        "ga": 33,
         "pts": 15
       },
       {
@@ -562,24 +562,24 @@
       {
         "pos": 19,
         "team": "Manchester United",
-        "p": 14,
+        "p": 15,
         "w": 2,
         "d": 5,
-        "l": 7,
+        "l": 8,
         "gf": 18,
-        "ga": 30,
+        "ga": 31,
         "pts": 11
       },
       {
         "pos": 20,
         "team": "Crystal Palace",
-        "p": 14,
-        "w": 2,
+        "p": 15,
+        "w": 3,
         "d": 2,
         "l": 10,
-        "gf": 18,
+        "gf": 19,
         "ga": 35,
-        "pts": 8
+        "pts": 11
       }
     ],
     "week": 15,
@@ -2763,8 +2763,8 @@
   },
   "fullUpdated": "2026-12-13T12:16:25Z",
   "health": {
-    "football-data.org": "2026-12-13T18:00:46Z",
-    "News feeds": "2026-12-13T18:00:52Z",
+    "football-data.org": "2026-12-13T20:00:40Z",
+    "News feeds": "2026-12-13T20:00:44Z",
     "Claude": "2026-12-13T12:16:25Z"
   }
 }
