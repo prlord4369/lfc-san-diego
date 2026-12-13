@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T08:28:09Z",
+  "updated": "2026-12-13T12:16:28Z",
   "venue": {
     "name": "Whiskey Girl",
     "address": "702 Fifth Ave (at G St), Gaslamp Quarter, San Diego, CA 92101",
@@ -781,7 +781,7 @@
       "watchAt": "whiskeygirl",
       "usLocked": false,
       "us": "Paramount+",
-      "usUrl": "https://worldsoccertalk.com/league-cup-tv-schedule/",
+      "usUrl": "https://www.espn.com/soccer/schedule/_/league/eng.league_cup",
       "ground": {
         "name": "Anfield",
         "city": "Liverpool",
@@ -898,9 +898,9 @@
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png"
       },
       "forecast": {
-        "w": 52,
-        "d": 24,
-        "l": 24
+        "w": 49,
+        "d": 25,
+        "l": 26
       }
     },
     {
@@ -1213,7 +1213,7 @@
       "pos": "DF",
       "status": "doubt",
       "issue": "Knee",
-      "detail": "He missed the Leeds draw with a knee problem and is being assessed day to day. Iraola says there is no guarantee he will be ready for the Carabao Cup game against Bournemouth.",
+      "detail": "He missed the Leeds draw and the Porto game with a knee problem. Iraola is assessing him day to day, and he may not be fit for the Bournemouth Carabao Cup quarter-final on Wednesday.",
       "source": "Liverpool.com",
       "url": "https://www.liverpool.com/liverpool-fc-news/features/van-dijk-injury-iraola-araujo-35048407",
       "reported": "2026-12-12"
@@ -1223,10 +1223,10 @@
       "pos": "MF",
       "status": "out",
       "issue": "Heel",
-      "detail": "He has been out since late October with a heel problem that is also painful, and he remains unavailable. His condition is being checked daily with no return date set.",
-      "source": "Liverpool FC",
-      "url": "https://www.liverpoolfc.com/news/liverpool-v-leeds-united-team-news-premier-league-122026",
-      "reported": "2026-12-11"
+      "detail": "He has been out since late October with a persistent heel problem. Liverpool.com lists a possible return on December 26 against Hull City.",
+      "source": "Liverpool.com",
+      "url": "https://www.liverpool.com/liverpool-fc-news/features/liverpool-injury-latest-dates-vandijk-35034996",
+      "reported": "2026-12-10"
     },
     {
       "player": "Conor Bradley",
@@ -1243,42 +1243,42 @@
       "pos": "DF",
       "status": "out",
       "issue": "ACL",
-      "detail": "He is building back from an ACL injury and played an hour for the U21s this week. He has not yet returned to the matchday squad.",
-      "source": "Liverpool FC",
-      "url": "https://www.liverpoolfc.com/news/liverpool-v-leeds-united-team-news-premier-league-122026",
-      "reported": "2026-12-11"
+      "detail": "He is building fitness with the under-21s after an ACL injury and has not returned to a matchday squad. Liverpool.com says he could return before the end of December, with the Bournemouth game depending on further minutes.",
+      "source": "Liverpool.com",
+      "url": "https://www.liverpool.com/liverpool-fc-news/features/giovanni-leoni-full-injury-return-35028817",
+      "reported": "2026-12-08"
     },
     {
       "player": "Hugo Ekitike",
       "pos": "FW",
       "status": "out",
       "issue": "Achilles",
-      "detail": "He is still a long-term absentee recovering from Achilles surgery and has no confirmed return date.",
-      "source": "Liverpool FC",
-      "url": "https://www.liverpoolfc.com/news/liverpool-v-leeds-united-team-news-premier-league-122026",
-      "reported": "2026-12-11"
+      "detail": "He is recovering from Achilles surgery and is expected back in January.",
+      "source": "This Is Anfield",
+      "url": "https://www.thisisanfield.com/2026/12/andoni-iraola-alexander-isak-lewis-koumas-leeds/",
+      "reported": "2026-12-12"
     }
   ],
   "news": [
     {
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "source": "Liverpool Echo",
-      "title": "Andoni Iraola sets Alexander Isak challenge after Liverpool withdrawal - 'it's what I demand'",
-      "summary": "Andoni Iraola reflects on Alexander Isak's performance after Liverpool draw 0-0 with Leeds United",
-      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/andoni-iraola-sets-alexander-isak-35046213",
+      "title": "Cody Gakpo makes telling Liverpool admission about Andoni Iraola approach - 'It is something new'",
+      "summary": "Cody Gakpo admits the Liverpool team are still adapting to Andoni Iraola's methods after Saturday's goalless draw with Leeds United",
+      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/cody-gakpo-makes-telling-liverpool-35049343",
       "amp": true,
-      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35048781.ece/ALTERNATES/s615/0_GettyImages-2309544788.jpg",
-      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35048781.ece/ALTERNATES/s1200/0_GettyImages-2309544788.jpg"
+      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35049346.ece/ALTERNATES/s615/2_GettyImages-2309512497.jpg",
+      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35049346.ece/ALTERNATES/s1200/2_GettyImages-2309512497.jpg"
     },
     {
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "source": "Liverpool Echo",
-      "title": "Daniel Farke makes Liverpool point as Leeds 'not dancing on the table' with Anfield draw",
-      "summary": "Daniel Farke was speaking after his Leeds United side ground out a goalless draw with Liverpool at Anfield",
-      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/daniel-farke-makes-liverpool-point-35046218",
+      "title": "National media make Florian Wirtz and Alexander Isak points after 'infuriatingly ineffective' Liverpool draw",
+      "summary": "A look at how the national media reacted to Liverpool's goalless draw with Leeds United at Anfield on Saturday",
+      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/national-media-make-florian-wirtz-35049215",
       "amp": true,
-      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35048847.ece/ALTERNATES/s615/0_GettyImages-2309521041.jpg",
-      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35048847.ece/ALTERNATES/s1200/0_GettyImages-2309521041.jpg"
+      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35048443.ece/ALTERNATES/s615/2_GettyImages-2309527630.jpg",
+      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35048443.ece/ALTERNATES/s1200/2_GettyImages-2309527630.jpg"
     },
     {
       "date": "2026-12-12",
@@ -2697,10 +2697,10 @@
     "headlinesFor": null,
     "checked": "2026-12-13"
   },
-  "fullUpdated": "2026-12-13T04:22:11Z",
+  "fullUpdated": "2026-12-13T12:16:25Z",
   "health": {
-    "football-data.org": "2026-12-13T08:28:02Z",
-    "News feeds": "2026-12-13T08:28:06Z",
-    "Claude": "2026-12-13T04:22:11Z"
+    "football-data.org": "2026-12-13T12:15:43Z",
+    "News feeds": "2026-12-13T12:15:49Z",
+    "Claude": "2026-12-13T12:16:25Z"
   }
 }
