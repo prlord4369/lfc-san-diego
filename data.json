@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T15:31:05Z",
+  "updated": "2026-12-13T17:30:49Z",
   "venue": {
     "name": "Whiskey Girl",
     "address": "702 Fifth Ave (at G St), Gaslamp Quarter, San Diego, CA 92101",
@@ -368,7 +368,7 @@
         "w": 10,
         "d": 4,
         "l": 1,
-        "gf": 24,
+        "gf": 25,
         "ga": 12,
         "pts": 34
       },
@@ -391,7 +391,7 @@
         "d": 3,
         "l": 4,
         "gf": 28,
-        "ga": 10,
+        "ga": 11,
         "pts": 27
       },
       {
@@ -440,17 +440,6 @@
       },
       {
         "pos": 8,
-        "team": "AFC Bournemouth",
-        "p": 15,
-        "w": 6,
-        "d": 4,
-        "l": 5,
-        "gf": 21,
-        "ga": 20,
-        "pts": 22
-      },
-      {
-        "pos": 8,
         "team": "Newcastle United",
         "p": 15,
         "w": 6,
@@ -461,7 +450,29 @@
         "pts": 22
       },
       {
+        "pos": 9,
+        "team": "Aston Villa",
+        "p": 15,
+        "w": 5,
+        "d": 7,
+        "l": 3,
+        "gf": 23,
+        "ga": 23,
+        "pts": 22
+      },
+      {
         "pos": 10,
+        "team": "AFC Bournemouth",
+        "p": 15,
+        "w": 6,
+        "d": 4,
+        "l": 5,
+        "gf": 21,
+        "ga": 21,
+        "pts": 22
+      },
+      {
+        "pos": 11,
         "team": "Hull City",
         "p": 14,
         "w": 5,
@@ -472,7 +483,7 @@
         "pts": 21
       },
       {
-        "pos": 11,
+        "pos": 12,
         "team": "Tottenham Hotspur",
         "p": 14,
         "w": 5,
@@ -483,24 +494,13 @@
         "pts": 20
       },
       {
-        "pos": 12,
-        "team": "Aston Villa",
-        "p": 14,
-        "w": 4,
-        "d": 7,
-        "l": 3,
-        "gf": 21,
-        "ga": 23,
-        "pts": 19
-      },
-      {
         "pos": 13,
         "team": "Everton",
         "p": 15,
         "w": 4,
         "d": 6,
         "l": 5,
-        "gf": 16,
+        "gf": 17,
         "ga": 21,
         "pts": 18
       },
@@ -518,12 +518,12 @@
       {
         "pos": 15,
         "team": "Coventry City",
-        "p": 14,
+        "p": 15,
         "w": 5,
         "d": 0,
-        "l": 9,
+        "l": 10,
         "gf": 16,
-        "ga": 27,
+        "ga": 29,
         "pts": 15
       },
       {
@@ -2699,8 +2699,8 @@
   },
   "fullUpdated": "2026-12-13T12:16:25Z",
   "health": {
-    "football-data.org": "2026-12-13T15:31:01Z",
-    "News feeds": "2026-12-13T15:31:04Z",
+    "football-data.org": "2026-12-13T17:30:42Z",
+    "News feeds": "2026-12-13T17:30:46Z",
     "Claude": "2026-12-13T12:16:25Z"
   }
 }
