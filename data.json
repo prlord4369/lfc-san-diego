@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T06:04:35Z",
+  "updated": "2026-12-13T08:28:09Z",
   "venue": {
     "name": "Whiskey Girl",
     "address": "702 Fifth Ave (at G St), Gaslamp Quarter, San Diego, CA 92101",
@@ -1262,6 +1262,26 @@
   "news": [
     {
       "date": "2026-12-12",
+      "source": "Liverpool Echo",
+      "title": "Andoni Iraola sets Alexander Isak challenge after Liverpool withdrawal - 'it's what I demand'",
+      "summary": "Andoni Iraola reflects on Alexander Isak's performance after Liverpool draw 0-0 with Leeds United",
+      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/andoni-iraola-sets-alexander-isak-35046213",
+      "amp": true,
+      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35048781.ece/ALTERNATES/s615/0_GettyImages-2309544788.jpg",
+      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35048781.ece/ALTERNATES/s1200/0_GettyImages-2309544788.jpg"
+    },
+    {
+      "date": "2026-12-12",
+      "source": "Liverpool Echo",
+      "title": "Daniel Farke makes Liverpool point as Leeds 'not dancing on the table' with Anfield draw",
+      "summary": "Daniel Farke was speaking after his Leeds United side ground out a goalless draw with Liverpool at Anfield",
+      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/daniel-farke-makes-liverpool-point-35046218",
+      "amp": true,
+      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35048847.ece/ALTERNATES/s615/0_GettyImages-2309521041.jpg",
+      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35048847.ece/ALTERNATES/s1200/0_GettyImages-2309521041.jpg"
+    },
+    {
+      "date": "2026-12-12",
       "source": "BBC Sport",
       "title": "Liverpool's goalscoring problems prove costly for Iraola",
       "summary": "Liverpool failed to score at Anfield for the fourth time in the Premier League this season in the draw with Leeds. Do they have a goal problem?",
@@ -1288,16 +1308,6 @@
       "big": "https://i.guim.co.uk/img/media/37e998f3d921d5acaffec85d36b32ffefe10c91d/199_0_3643_2915/master/3643.jpg?width=700&quality=85&auto=format&fit=max&s=d83b55cf3df01b05cebb454b8cc93fce"
     },
     {
-      "date": "2026-12-12",
-      "source": "Liverpool Echo",
-      "title": "'Many times I thought I should have left Liverpool, but my wife convinced me to stay'",
-      "summary": "The former Reds midfielder spoke about his struggles to adapt to life in Liverpool and his gratitude to those who helped along the way",
-      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/many-times-thought-should-left-35043524",
-      "amp": true,
-      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35046955.ece/ALTERNATES/s615/0_GettyImages-90044023.jpg",
-      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35046955.ece/ALTERNATES/s1200/0_GettyImages-90044023.jpg"
-    },
-    {
       "date": "2026-12-11",
       "source": "BBC Sport",
       "title": "Busy schedule exposes Liverpool squad - will they act in January?",
@@ -1314,16 +1324,6 @@
       "url": "https://www.theguardian.com/football/2026/dec/11/premier-league-news-standards-are-monster-we-created-says-arteta-alonsos-talks-with-palmer-and-rogers",
       "img": "https://i.guim.co.uk/img/media/8908333ac0a8a289b31c17c275ea712cd0d81b79/86_0_4420_3536/master/4420.jpg?width=460&quality=85&auto=format&fit=max&s=b0d63ad358a03e652ab7f3427c48a83e",
       "big": "https://i.guim.co.uk/img/media/8908333ac0a8a289b31c17c275ea712cd0d81b79/86_0_4420_3536/master/4420.jpg?width=700&quality=85&auto=format&fit=max&s=a42b8696665ab80ba6561f57880c73b8"
-    },
-    {
-      "date": "2026-12-11",
-      "source": "Liverpool Echo",
-      "title": "Jeremy Jacquet opens up on transfer talks and why he chose Liverpool over rivals",
-      "summary": "Liverpool's efforts behind the scenes with Jeremy Jacquet and his family paid off",
-      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/jeremy-jacquet-liverpool-transfer-talks-35043094",
-      "amp": true,
-      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article34703184.ece/ALTERNATES/s615/1_Liverpool-FC-v-Atletico-de-Madrid-UEFA-Champions-League-202627-League-Phase-MD1.jpg",
-      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article34703184.ece/ALTERNATES/s1200/1_Liverpool-FC-v-Atletico-de-Madrid-UEFA-Champions-League-202627-League-Phase-MD1.jpg"
     },
     {
       "date": "2026-12-11",
@@ -2699,8 +2699,8 @@
   },
   "fullUpdated": "2026-12-13T04:22:11Z",
   "health": {
-    "football-data.org": "2026-12-13T06:04:20Z",
-    "News feeds": "2026-12-13T06:04:33Z",
+    "football-data.org": "2026-12-13T08:28:02Z",
+    "News feeds": "2026-12-13T08:28:06Z",
     "Claude": "2026-12-13T04:22:11Z"
   }
 }
