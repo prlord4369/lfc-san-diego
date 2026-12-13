@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-13T12:16:28Z",
+  "updated": "2026-12-13T15:31:05Z",
   "venue": {
     "name": "Whiskey Girl",
     "address": "702 Fifth Ave (at G St), Gaslamp Quarter, San Diego, CA 92101",
     "map": "https://www.google.com/maps/search/?api=1&query=Whiskey+Girl+702+Fifth+Ave+San+Diego+CA"
   },
   "standing": {
-    "position": "3rd",
+    "position": "4th",
     "competition": "Premier League",
     "record": "P15 W7 D5 L3 · 26 pts"
   },
@@ -364,13 +364,13 @@
       {
         "pos": 1,
         "team": "Arsenal",
-        "p": 14,
-        "w": 9,
+        "p": 15,
+        "w": 10,
         "d": 4,
         "l": 1,
-        "gf": 21,
-        "ga": 11,
-        "pts": 31
+        "gf": 24,
+        "ga": 12,
+        "pts": 34
       },
       {
         "pos": 2,
@@ -385,6 +385,17 @@
       },
       {
         "pos": 3,
+        "team": "Brighton & Hove Albion",
+        "p": 15,
+        "w": 8,
+        "d": 3,
+        "l": 4,
+        "gf": 28,
+        "ga": 10,
+        "pts": 27
+      },
+      {
+        "pos": 4,
         "team": "Liverpool",
         "p": 15,
         "w": 7,
@@ -395,7 +406,7 @@
         "pts": 26
       },
       {
-        "pos": 4,
+        "pos": 5,
         "team": "Brentford",
         "p": 15,
         "w": 6,
@@ -404,17 +415,6 @@
         "gf": 28,
         "ga": 13,
         "pts": 25
-      },
-      {
-        "pos": 5,
-        "team": "Brighton & Hove Albion",
-        "p": 14,
-        "w": 7,
-        "d": 3,
-        "l": 4,
-        "gf": 26,
-        "ga": 10,
-        "pts": 24
       },
       {
         "pos": 6,
@@ -441,16 +441,16 @@
       {
         "pos": 8,
         "team": "AFC Bournemouth",
-        "p": 14,
+        "p": 15,
         "w": 6,
         "d": 4,
-        "l": 4,
-        "gf": 20,
-        "ga": 17,
+        "l": 5,
+        "gf": 21,
+        "ga": 20,
         "pts": 22
       },
       {
-        "pos": 9,
+        "pos": 8,
         "team": "Newcastle United",
         "p": 15,
         "w": 6,
@@ -496,16 +496,27 @@
       {
         "pos": 13,
         "team": "Everton",
-        "p": 14,
+        "p": 15,
         "w": 4,
         "d": 6,
-        "l": 4,
+        "l": 5,
         "gf": 16,
-        "ga": 19,
+        "ga": 21,
         "pts": 18
       },
       {
         "pos": 14,
+        "team": "Nottingham Forest",
+        "p": 15,
+        "w": 3,
+        "d": 6,
+        "l": 6,
+        "gf": 15,
+        "ga": 20,
+        "pts": 15
+      },
+      {
+        "pos": 15,
         "team": "Coventry City",
         "p": 14,
         "w": 5,
@@ -514,17 +525,6 @@
         "gf": 16,
         "ga": 27,
         "pts": 15
-      },
-      {
-        "pos": 15,
-        "team": "Nottingham Forest",
-        "p": 14,
-        "w": 3,
-        "d": 5,
-        "l": 6,
-        "gf": 13,
-        "ga": 18,
-        "pts": 14
       },
       {
         "pos": 16,
@@ -540,13 +540,13 @@
       {
         "pos": 17,
         "team": "Sunderland",
-        "p": 14,
+        "p": 15,
         "w": 3,
-        "d": 3,
+        "d": 4,
         "l": 8,
-        "gf": 10,
-        "ga": 21,
-        "pts": 12
+        "gf": 12,
+        "ga": 23,
+        "pts": 13
       },
       {
         "pos": 18,
@@ -794,9 +794,9 @@
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png"
       },
       "forecast": {
-        "w": 55,
-        "d": 23,
-        "l": 22
+        "w": 51,
+        "d": 24,
+        "l": 25
       },
       "h2h": [
         {
@@ -1263,22 +1263,22 @@
     {
       "date": "2026-12-13",
       "source": "Liverpool Echo",
+      "title": "Van Dijk, Gravenberch, Leoni - Liverpool injury news and return dates before Bournemouth",
+      "summary": "The latest Liverpool injury and suspension news ahead of the Carabao Cup quarter-final at home to Bournemouth",
+      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/van-dijk-gravenberch-leoni-liverpool-35049648",
+      "amp": true,
+      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35017736.ece/ALTERNATES/s615/1_GettyImages-2308410497.jpg",
+      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35017736.ece/ALTERNATES/s1200/1_GettyImages-2308410497.jpg"
+    },
+    {
+      "date": "2026-12-13",
+      "source": "Liverpool Echo",
       "title": "Cody Gakpo makes telling Liverpool admission about Andoni Iraola approach - 'It is something new'",
       "summary": "Cody Gakpo admits the Liverpool team are still adapting to Andoni Iraola's methods after Saturday's goalless draw with Leeds United",
       "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/cody-gakpo-makes-telling-liverpool-35049343",
       "amp": true,
       "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35049346.ece/ALTERNATES/s615/2_GettyImages-2309512497.jpg",
       "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35049346.ece/ALTERNATES/s1200/2_GettyImages-2309512497.jpg"
-    },
-    {
-      "date": "2026-12-13",
-      "source": "Liverpool Echo",
-      "title": "National media make Florian Wirtz and Alexander Isak points after 'infuriatingly ineffective' Liverpool draw",
-      "summary": "A look at how the national media reacted to Liverpool's goalless draw with Leeds United at Anfield on Saturday",
-      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/national-media-make-florian-wirtz-35049215",
-      "amp": true,
-      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35048443.ece/ALTERNATES/s615/2_GettyImages-2309527630.jpg",
-      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35048443.ece/ALTERNATES/s1200/2_GettyImages-2309527630.jpg"
     },
     {
       "date": "2026-12-12",
@@ -2699,8 +2699,8 @@
   },
   "fullUpdated": "2026-12-13T12:16:25Z",
   "health": {
-    "football-data.org": "2026-12-13T12:15:43Z",
-    "News feeds": "2026-12-13T12:15:49Z",
+    "football-data.org": "2026-12-13T15:31:01Z",
+    "News feeds": "2026-12-13T15:31:04Z",
     "Claude": "2026-12-13T12:16:25Z"
   }
 }
