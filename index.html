@@ -326,17 +326,9 @@ a.cal-o:hover, button.cal-o:hover, .cal-o:focus-visible { border-color: var(--re
 .hero .label .derby { color: var(--derby); font-weight: 700; }
 .hero.scoring .derby-stamp { display: none; }
 /* Big games (isBig: the derby, cup QF / SF / final, Community Shield, Champions League knockouts; owner 2026-12-12, from
-   mockups/big-game/): a gold edge round the banner and a slow light sweep across it, also during the live score.
-   No tag; the derby keeps its stamp. Sweep off for "reduce motion". */
+   mockups/big-game/): a gold edge round the banner, also during the live score. No tag; the derby keeps its stamp.
+   A slow light sweep was dropped the same day (owner, mockups/banner-trim/: the banner had too much going on). */
 .hero.big { box-shadow: inset 0 0 0 3px var(--derby); }
-.hero-sweep { display: none; position: absolute; inset: 0; pointer-events: none;
-  background: linear-gradient(105deg, transparent 40%, rgba(255,235,180,.18) 50%, transparent 60%); background-size: 300% 100%; }
-.hero.big .hero-sweep { display: block; animation: hero-sweep 5s ease-in-out infinite; }
-@keyframes hero-sweep { 0% { background-position: 100% 0; } 55%, 100% { background-position: 0 0; } }
-@media (prefers-reduced-motion: reduce) { .hero.big .hero-sweep { display: none; } }
-/* Not with the 3D medallions (wide screens): they have their own passing shine (owner, 2026-12-12); the gold edge stays */
-/* (the "medals" class is set at every width; the coins only show from 1280 px, so the rule must match that) */
-@media (min-width: 1280px) { .hero.big.medals .hero-sweep { display: none; } }
 @media (max-width: 720px) {
   .derby-stamp { top: 12px; right: 12px; width: 84px; height: 84px; }
   .hero.derby .label { padding-right: 88px; line-height: 1.45; }
@@ -435,17 +427,20 @@ a.cal-o:hover, button.cal-o:hover, .cal-o:focus-visible { border-color: var(--re
   .hero .watchgrp > * + span::before { content: "|"; margin-right: 12px; opacity: .55; }
   @media (max-width: 720px) { .hero .watchgrp > * + span::before { content: none; } }
 .hero .watchgrp a { color: inherit; }
-/* Pre-match forecast (fixture "forecast" from ESPN's odds, owner 2026-12-12, style "E" of mockups/win-chance/): one line,
-   a hair-thin strip (Liverpool white, draw grey, opponent dark), the other two numbers small; ⓘ explains the source */
-.fc { margin: 12px auto 0; text-align: center; max-width: 440px; }
+/* Pre-match forecast (fixture "forecast" from ESPN's odds, owner 2026-12-12, style "E" of mockups/win-chance/, trimmed the
+   same day, mockups/banner-trim/): "Forecast ⓘ", a hair-thin strip (Liverpool white, draw grey, opponent dark), then the
+   three numbers in a row under it (Liverpool left, draw middle, opponent right); ⓘ explains the source */
+.fc { margin: 12px auto 0; text-align: center; max-width: 360px; width: 100%; }
+.fc .fc-strip { max-width: none; margin-top: 6px; }
+.fc-row { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 2px 10px; font-size: .78rem; line-height: 1.25; margin-top: 5px; }
+.fc-row > span { white-space: nowrap; }
+@media (max-width: 360px) { .fc-row { justify-content: center; } }
+.fc-row b { font: 800 .98rem/1 var(--font-display); }
 .fc-lab { font-size: .68rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; opacity: .8; display: inline-flex; align-items: center; gap: 5px; }
 .fc-i { border: 0; background: none; color: inherit; font: 600 .95rem/1 var(--font-body); padding: 2px 4px; margin: -2px 0; cursor: pointer; opacity: .9; border-radius: 50%; }
 .fc-i:focus-visible { outline: 2px solid #fff; outline-offset: 1px; }
-.fc-line { font-size: .95rem; margin-top: 3px; }
-.fc-line b { font: 800 1.2rem/1 var(--font-display); }
 .fc-strip { display: flex; gap: 2px; height: 4px; max-width: 260px; margin: 7px auto 0; border-radius: 3px; overflow: hidden; }
 .fc-strip span { display: block; }
-.fc-sub { font-size: .76rem; opacity: .8; margin-top: 6px; }
 .fc-about { font-size: .74rem; opacity: .85; margin-top: 6px; }
 .hero.scoring .fc { display: none; }
 /* Past meetings with the next opponent (fixture "h2h" from the daily update): last 5 as squares, newest first, a tally,
@@ -930,6 +925,7 @@ footer .wrap { padding-block: 22px; font-size: .8rem; color: var(--muted); displ
 .hero h1 { order: 2; font-size: clamp(1.45rem, 4.6vw, 2.2rem); margin-top: 10px; display: flex; flex-wrap: wrap; align-items: center;
   justify-content: center; gap: 4px 12px; line-height: 1.05; }
 .hero h1 .v { padding-inline: 0; }
+.hero h1 .tn { display: inline-flex; align-items: center; gap: 12px; }
 .hero h1 .tc { width: 1.45em; height: 1.45em; border-radius: 50%; background: #fff; display: grid; place-items: center; flex: none;
   box-shadow: 0 1px 4px rgba(0,0,0,.25); }
 .hero h1 .tc img { width: 72%; height: 72%; object-fit: contain; }
@@ -940,8 +936,8 @@ footer .wrap { padding-block: 22px; font-size: .8rem; color: var(--muted); displ
 .hero .countdown .u { display: block; margin-top: 6px; letter-spacing: .26em; }
 .hero .meta { order: 4; justify-content: center; margin-top: 16px; }
 .hero .local { order: 5; }
-.hero .fc { order: 6; }
-.hero .watchgrp { order: 7; justify-content: center; margin-inline: auto; }
+.hero .watchgrp { order: 6; justify-content: center; margin-inline: auto; }   /* where we watch first (owner, 2026-12-12) */
+.hero .fc { order: 7; }
 .hero .h2h { order: 8; margin-inline: auto; width: 100%; }
 .hero .h2h-row { justify-content: center; }
 .hero .h2h-list { text-align: left; }
@@ -1653,7 +1649,6 @@ a.fm-sq:hover { outline: 2px solid var(--fg); outline-offset: 1px; }
 <div id="match" aria-hidden="true"></div>
 <div class="hero" id="top">
   <div class="hero-oc" id="hero-oc" aria-hidden="true" hidden></div>
-  <div class="hero-sweep" aria-hidden="true"></div>
   <div class="wrap">
     <svg class="derby-stamp" id="derby-stamp" viewBox="0 0 128 128" aria-hidden="true" hidden><defs><path id="derby-ring" d="M64,64 m-50,0 a50,50 0 1,1 100,0 a50,50 0 1,1 -100,0"/></defs>
       <circle cx="64" cy="64" r="61" fill="none" stroke="currentColor" stroke-width="3"/><circle cx="64" cy="64" r="39" fill="none" stroke="currentColor" stroke-width="1.5"/>
@@ -2370,9 +2365,11 @@ function render(data) {
     var oppLogo = next.oppKit && /^https:\/\/a\.espncdn\.com\//.test(next.oppKit.logo || "") ? next.oppKit.logo : "";
     var tc = function (src) { return oppLogo ? "<span class=\"tc\"><img src=\"" + esc(src) + "\" alt=\"\" onerror=\"this.parentNode.remove()\"></span>" : ""; };
     var lfcTc = tc("https://a.espncdn.com/i/teamlogos/soccer/500/364.png"), oppTc = tc(oppLogo);
+    // Each crest is kept with its team's name (.tn), so a long name wraps as a whole, never leaving a crest on its own line
+    var tn = function (a, b) { return "<span class=\"tn\">" + a + b + "</span>"; };
     document.getElementById("next-title").innerHTML = home
-      ? lfcTc + "Liverpool <span class=\"v\">v</span> " + esc(next.opp) + oppTc
-      : oppTc + esc(next.opp) + " <span class=\"v\">v</span> Liverpool" + lfcTc;
+      ? tn(lfcTc, "<span>Liverpool</span>") + " <span class=\"v\">v</span> " + tn("<span>" + esc(next.opp) + "</span>", oppTc)
+      : tn(oppTc, "<span>" + esc(next.opp) + "</span>") + " <span class=\"v\">v</span> " + tn("<span>Liverpool</span>", lfcTc);
     // 3D crests either side of the banner on wide screens (see .medal): home team on the left
     if (oppLogo) {
       var medal = function (side, src) {
@@ -2974,23 +2971,12 @@ function render(data) {
   if (!fcBox.hidden) {
     var fcOpp = SHORT_NAMES[next.opp] || next.opp, fcCup = /cup/i.test(next.comp || "");
     var fcDraw = fcCup ? "Level after 90 min" : "Draw";
-    var fcLine, fcSub;
-    if (Math.abs(fc.w - fc.l) <= 3) {
-      fcLine = "Too close to call: Liverpool <b>" + fc.w + "%</b>, " + esc(fcOpp) + " <b>" + fc.l + "%</b>";
-      fcSub = fcDraw + " " + fc.d + "%";
-    } else if (fc.w > fc.l) {
-      fcLine = "Liverpool are favorites: <b>" + fc.w + "%</b> to win";
-      fcSub = fcDraw + " " + fc.d + "% · " + esc(fcOpp) + " " + fc.l + "%";
-    } else {
-      fcLine = esc(fcOpp) + " are favorites: <b>" + fc.l + "%</b> to win";
-      fcSub = "Liverpool " + fc.w + "% · " + fcDraw + " " + fc.d + "%";
-    }
     fcBox.innerHTML = "<div class=\"fc-lab\">Pre-match forecast<button type=\"button\" class=\"fc-i\" aria-expanded=\"false\" aria-controls=\"fc-about\" " +
       "aria-label=\"About this forecast\" title=\"About this forecast\">ⓘ</button></div>" +
-      "<div class=\"fc-line\">" + fcLine + "</div>" +
       "<div class=\"fc-strip\" aria-hidden=\"true\"><span style=\"flex:" + fc.w + ";background:#fff\"></span>" +
       "<span style=\"flex:" + fc.d + ";background:rgba(255,255,255,.45)\"></span><span style=\"flex:" + fc.l + ";background:rgba(0,0,0,.4)\"></span></div>" +
-      "<div class=\"fc-sub\">" + fcSub + "</div>" +
+      "<div class=\"fc-row\"><span>Liverpool <b>" + fc.w + "%</b></span><span>" + fcDraw + " <b>" + fc.d + "%</b></span><span>" +
+      esc(fcOpp) + " <b>" + fc.l + "%</b></span></div>" +
       "<div class=\"fc-about\" id=\"fc-about\" hidden>Worked out from bookmakers' odds, with their margin removed. " +
       (fcCup ? "The odds cover 90 minutes, not extra time or penalties. " : "") + "A forecast, not a certainty.</div>";
     fcBox.querySelector(".fc-i").addEventListener("click", function () {
