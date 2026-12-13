@@ -2779,6 +2779,8 @@ function render(data) {
               ? " · " + (pens.home > pens.away ? s.home.name : s.away.name) + " win " + Math.max(pens.home, pens.away) + "–" + Math.min(pens.home, pens.away) + " on penalties"
               : s.note ? " · " + s.note : "")
           : pens ? "Penalty shoot-out"
+          // The break after 90 / 120 minutes in a cup tie (relay's `brk`, 2026-12-12)
+          : s.brk ? (s.brk > 90 ? "End of extra time" : "End of normal time")
           : s.minute ? s.minute + (s.injuryTime ? "+" + s.injuryTime : "") + "′"
           // No minute (football-data.org fallback): name the half from the time since kick-off (first half + stoppage ends by ~50 min)
           : (Date.now() - new Date(s.kickoff) < 50 * 60e3 ? "1st half" : "2nd half");
@@ -2791,16 +2793,17 @@ function render(data) {
         // The ring between the two numbers (option 4, 2026-12-08): the minute, filling up over 90 minutes (120 once
         // extra time starts); "HT" at half-time, "FT" at full time, "Pens" in a shoot-out. The crests are in the title.
         var mNow = parseInt(s.minute, 10) || 0;
-        var frac = s.status === "FINISHED" ? 1 : s.status === "PAUSED" && mNow < 50 ? .5 : pens ? 1
+        var frac = s.status === "FINISHED" ? 1 : s.status === "PAUSED" && mNow < 50 ? .5 : pens || s.brk ? 1
           : mNow ? Math.min(1, mNow / (mNow > 90 ? 120 : 90)) : Math.min(1, (Date.now() - new Date(s.kickoff)) / (105 * 60e3));
         var ringTxt = s.status === "FINISHED" ? "FT" : s.status === "PAUSED" ? (mNow > 90 ? "ET" : "HT") : pens ? "Pens"
+          : s.brk ? s.brk + "′"
           : mNow ? mNow + (s.injuryTime ? "+" + s.injuryTime : "") + "′"   // added time "90+3′" (owner, 2026-12-12)
           : (Date.now() - new Date(s.kickoff) < 50 * 60e3 ? "1H" : "2H");
         var ringLong = ringTxt.length > 4;   // "90+3′" / "120+1′": smaller so it stays inside the ring
         var C = 2 * Math.PI * 40;
         // Added time (owner, 2026-12-12): a gold arc from where the half ends (45, 90 or 120), one notch per added
         // minute on the same scale as normal minutes. ESPN gives the minutes played, not the board's total.
-        var addMin = !pens && s.status === "IN_PLAY" && mNow ? Math.min(15, parseInt(s.injuryTime, 10) || 0) : 0;
+        var addMin = !pens && !s.brk && s.status === "IN_PLAY" && mNow ? Math.min(15, parseInt(s.injuryTime, 10) || 0) : 0;
         var addArc = "";
         if (addMin) {
           var scale = mNow > 90 ? 120 : 90;
@@ -2812,7 +2815,7 @@ function render(data) {
           "<span class=\"rt" + (ringLong ? " long" : "") + "\">" + esc(ringTxt) + "</span></span>";   // "● Live" only in the label above (owner, 2026-12-09)
         // The words under it are shown only when they say more than the ring (half-time, full time, shoot-out, no
         // minute); otherwise kept for screen readers only
-        var stHide = s.live && mNow && !pens && s.status !== "PAUSED";
+        var stHide = s.live && mNow && !pens && !s.brk && s.status !== "PAUSED";
         cd.innerHTML = "<div class=\"scoreline\" role=\"status\">" +
           "<span class=\"sc\"><span>" + esc(s.home.score) + pk(pens && pens.home) + "</span>" + ring + "<span>" + esc(s.away.score) + pk(pens && pens.away) + "</span></span>" +
           "<span class=\"st" + (stHide ? " vh" : "") + "\">" + esc(state) + "</span>" + matchEvents(s.events) + (s.status === "FINISHED" ? repButton() : "") +
