@@ -264,6 +264,9 @@ a.cal-o:hover, button.cal-o:hover, .cal-o:focus-visible { border-color: var(--re
 .top .nav .nav-h { display: block; padding: 12px 20px 5px; font: 700 .66rem/1 var(--font-body); letter-spacing: .16em; text-transform: uppercase;
   color: rgba(255,255,255,.62); border-top: 1px solid rgba(255,255,255,.28); }
 .top .nav a:has(+ .nav-h) { border-bottom: 0; }
+.top .nav .nav-dot { display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: #fff; margin-left: 8px;
+  box-shadow: 0 0 0 3px rgba(255,255,255,.25); vertical-align: 2px; }
+.top .nav .nav-dot[hidden] { display: none; }
 @media (max-width: 720px) { .top .nav .nav-h { flex: none; height: 30px; box-sizing: border-box; padding-top: 13px; } }
 /* Computers: a panel hanging from the bar's right edge, under the button */
 @media (min-width: 721px) {
@@ -1614,7 +1617,8 @@ a.fm-sq:hover { outline: 2px solid var(--fg); outline-offset: 1px; }
       <a href="#standings">Standings</a>
       <a href="#season">Season stats</a>
       <a href="#season" id="nav-review" hidden>Season review</a>
-      <a href="#squad">Squad (and Transfers)</a>
+      <a href="#squad">Squad</a>
+      <a href="#transfers" id="nav-transfers" hidden>Transfers<span class="nav-dot" id="nav-tr-dot" title="Transfer window open" hidden></span></a>
       <a href="#news">News</a>
       <span class="nav-h" aria-hidden="true">Our club</span>
       <a href="#club">LFC SD Photos</a>
@@ -3692,6 +3696,11 @@ function render(data) {
   document.getElementById("tr-wins").innerHTML = trHtml;
   document.getElementById("tr-chip-news").hidden = !trNews.length;
   document.getElementById("tr-dot").hidden = !trOpen;
+  // Menu "Transfers" (owner, 2026-12-12, mockups/transfer-window/): from 21 days before a window opens until it
+  // shuts (trLead, as the page's window boxes); a white dot while it's open. The rest of the year the menu says "Squad".
+  var trNear = trWins.filter(function (w) { return trLead(w) <= trToday && trToday <= w.close; })[0];
+  document.getElementById("nav-transfers").hidden = !trNear;
+  document.getElementById("nav-tr-dot").hidden = !trOpen;
   // Home card under Team updates, only while a window is open
   if (trOpen) {
     var trS = trSplit(trOpen), twSum = document.getElementById("tw-sum");
