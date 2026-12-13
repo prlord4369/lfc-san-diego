@@ -735,6 +735,17 @@ section { min-width: 0; scroll-margin-top: 16px; }
 .lt tr.lfc td { background: var(--chip-bad); }
 .lt tr.lfc td.tm { font-weight: 700; color: var(--red); box-shadow: inset 3px 0 0 var(--red); }
 @media (max-width: 560px) { .lt .xs { display: none; } .lt td, .lt th { padding-inline: 6px; } }
+/* Next game column (Premier League tab) and "(Week 16 of 38)" beside the Standings heading */
+.lt th.nx, .lt td.nx { white-space: nowrap; text-align: center; }
+.lt th.nx .vh { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }   /* no visible title (owner); read out for screen readers */
+.nx-d { display: inline-block; min-width: 2.6em; font: 700 .66rem/1 var(--font-body); text-transform: uppercase; letter-spacing: .04em;
+  color: var(--fg); border: 1px solid var(--muted); border-radius: 4px; padding: 3px 5px; }
+.nx-d.now { background: var(--red); border-color: var(--red); color: #fff; }
+.nx-d.tmrw { border-color: var(--red); color: var(--red); }
+.nx-d .sm { display: none; }
+/* "Tomorrow" is too wide on narrow phones (club names wrapped at 360 px): "Tmrw" there, the full word still read out */
+@media (max-width: 420px) { .nx-d .lg { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); } .nx-d .sm { display: inline; } }
+.st-wk { font-size: .62em; font-weight: 700; color: var(--muted); letter-spacing: .02em; white-space: nowrap; }
 
 /* Standings tabs */
 .tabs { display: flex; gap: 4px; overflow-x: auto; border-bottom: 1px solid var(--line); margin-top: -4px; }
@@ -1864,7 +1875,7 @@ a.fm-sq:hover { outline: 2px solid var(--fg); outline-offset: 1px; }
   <div class="wrap">
     <section id="standings" aria-labelledby="st-h">
       <div class="pin-bar">
-      <div class="sec-head"><h2 id="st-h">Standings</h2><span class="label" id="lt-asof"></span></div>
+      <div class="sec-head"><h2 id="st-h">Standings<span class="st-wk" id="st-wk"></span></h2><span class="label" id="lt-asof"></span></div>
       <div class="tabs" role="tablist" aria-label="Competitions">
         <button type="button" role="tab" id="tab-pl" aria-controls="pane-pl" data-tab="pl">Premier League</button>
         <button type="button" role="tab" id="tab-cl" aria-controls="pane-cl" data-tab="cl">Champions League</button>
@@ -3495,12 +3506,28 @@ function render(data) {
     return url ? "<a href=\"" + esc(url) + "\" target=\"_blank\" rel=\"noopener\">" + esc(name) + "</a>" : teamLink(name);
   };
   // link(name) draws a team name; by default every club, Liverpool included, links to its premierleague.com page
+  // Next game (Premier League tab, owner 2026-12-13): the day each club plays its next league game, Pacific time;
+  // hover / long-press gives the opponent and kick-off
+  var ptFmt = function (o) { return new Intl.DateTimeFormat("en-US", Object.assign({ timeZone: "America/Los_Angeles" }, o)); };
+  var nextCell = function (n) {
+    var d = n && new Date(n.ko);
+    if (!d || isNaN(d)) return "<td class=\"nx\">–</td>";
+    var today = ptFmt({ year: "numeric", month: "2-digit", day: "2-digit" });
+    var isToday = today.format(d) === today.format(new Date());
+    var isTmrw = today.format(d) === today.format(new Date(Date.now() + 864e5));
+    var tip = (n.ha === "H" ? "v " : "at ") + n.opp + " · " + ptFmt({ weekday: "short", month: "short", day: "numeric" }).format(d) +
+      (n.tbc ? " · time TBC" : " · " + ptFmt({ hour: "numeric", minute: "2-digit" }).format(d) + " " + ptZone(d));
+    // The day in a small box, like the live table's tags; today's is filled red, tomorrow's outlined red
+    return "<td class=\"nx\" title=\"" + esc(tip) + "\"><span class=\"nx-d" + (isToday ? " now" : isTmrw ? " tmrw" : "") + "\">" +
+      (isToday ? "Today" : isTmrw ? "<span class=\"lg\">Tomorrow</span><span class=\"sm\" aria-hidden=\"true\">Tmrw</span>" : esc(ptFmt({ weekday: "short" }).format(d))) + "</span></td>";
+  };
   var leagueTable = function (t, zone, link) {
-    return "<thead><tr><th>#</th><th class=\"tm\">Team</th><th>P</th><th class=\"xs\">W</th><th class=\"xs\">D</th><th class=\"xs\">L</th>" +
+    var nx = t.next && typeof t.next === "object" ? t.next : null;
+    return "<thead><tr><th>#</th><th class=\"tm\">Team</th>" + (nx ? "<th class=\"nx\"><span class=\"vh\">Next game</span></th>" : "") + "<th>P</th><th class=\"xs\">W</th><th class=\"xs\">D</th><th class=\"xs\">L</th>" +
       "<th class=\"xs\">GF</th><th class=\"xs\">GA</th><th>GD</th><th>Pts</th></tr></thead><tbody>" +
       t.rows.map(function (r) {
         return "<tr" + (r.team === "Liverpool" ? " class=\"lfc\"" : "") + "><td class=\"ps" + (zone ? " " + zone(r.pos) : "") + "\">" + esc(r.pos) + "</td>" +
-          "<td class=\"tm\">" + (link || teamLink)(r.team) + "</td>" +
+          "<td class=\"tm\">" + (link || teamLink)(r.team) + "</td>" + (nx ? nextCell(nx[r.team]) : "") +
           "<td>" + esc(r.p) + "</td><td class=\"xs\">" + esc(r.w) + "</td><td class=\"xs\">" + esc(r.d) + "</td><td class=\"xs\">" + esc(r.l) + "</td>" +
           "<td class=\"xs\">" + esc(r.gf) + "</td><td class=\"xs\">" + esc(r.ga) + "</td><td>" + esc(gd(r)) + "</td><td class=\"pts\">" + esc(r.pts) + "</td></tr>";
       }).join("") + "</tbody>";
@@ -3577,6 +3604,9 @@ function render(data) {
         b.parentNode.scrollLeft += b.getBoundingClientRect().left - b.parentNode.getBoundingClientRect().left - (b.parentNode.clientWidth - b.offsetWidth) / 2;
     });
     document.getElementById("lt-asof").innerHTML = key === "pl" ? asOf(lt) : key === "cl" ? asOf(clt) : "";
+    // "Standings (Week 16 of 38)" on the Premier League tab only
+    var wk = lt && +lt.week, wks = lt && +lt.weeks;
+    document.getElementById("st-wk").textContent = key === "pl" && wk > 0 && wks >= wk ? " (Week " + wk + " of " + wks + ")" : "";
     window.lfcPinBars();   // the "as of" line can change the pinned bar's height
   };
   tabs.forEach(function (b, i) {
