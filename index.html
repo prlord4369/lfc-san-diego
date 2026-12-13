@@ -1199,8 +1199,15 @@ footer .wrap { padding-block: 22px; font-size: .8rem; color: var(--muted); displ
 .tu-page { padding-block: 20px 32px; max-width: 900px; }
 /* Next-match line under the title bar (#nm-bar) */
 .nm-bar { display: flex; align-items: center; justify-content: center; gap: 4px 8px; flex-wrap: wrap; padding: 9px 16px; background: #1c1d22; color: #fff;
-  font: 600 .84rem/1.3 var(--font-body); text-decoration: none; text-align: center; }
+  font: 600 .84rem/1.3 var(--font-body); text-decoration: none; text-align: center;
+  box-sizing: border-box; height: 40px; overflow: hidden; }   /* fixed: its space is held before the data arrives */
 .nm-bar[hidden] { display: none; }
+.nm-bar .nm-br { display: none; }
+/* Phones and small tablets: always two lines (match, then day · time), so the height never depends on the names */
+@media (max-width: 720px) {
+  .nm-bar { height: 64px; align-content: center; row-gap: 2px; }
+  .nm-bar .nm-br { display: block; flex-basis: 100%; height: 0; }
+}
 .nm-bar b { font-family: var(--font-display); font-weight: 800; letter-spacing: .03em; text-transform: uppercase; font-size: .98rem; }
 .nm-bar .nm-k { color: #f5c24c; font-size: .7rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; }
 .nm-bar .nm-go { color: #f5c24c; font-size: 1.05rem; }
@@ -1637,7 +1644,7 @@ a.fm-sq:hover { outline: 2px solid var(--fg); outline-offset: 1px; }
 </header>
 
 <!-- Next match in one line (filled from the next dated fixture; home page only, hidden from kick-off) -->
-<a class="nm-bar" id="nm-bar" href="#match" hidden></a>
+<a class="nm-bar" id="nm-bar" href="#match" data-on="1"></a>
 
 <section class="welcome" id="welcome" aria-labelledby="welcome-h">
   <div class="wrap">
@@ -2916,13 +2923,15 @@ function render(data) {
   // kick-off (the live chip and banner take over), on the subpages, and when there's no dated game.
   (function () {
     var nm = document.getElementById("nm-bar");
-    if (!next || !next.kickoff) return;
+    // The line holds its space from the first moment (data-on in the markup, fixed height), so filling it in doesn't
+    // push the page down (owner, 2026-12-12: it showed up late and things jumped)
+    if (!next || !next.kickoff) { delete nm.dataset.on; nm.hidden = true; return; }
     var k = new Date(next.kickoff), opp = SHORT_NAMES[next.opp] || next.opp;
     var day = new Intl.DateTimeFormat("en-US", { timeZone: "America/Los_Angeles", weekday: "short", month: "short", day: "numeric" }).format(k);
     var tm = next.tbc ? "Time TBC" : new Intl.DateTimeFormat("en-US", { timeZone: "America/Los_Angeles", hour: "numeric", minute: "2-digit" }).format(k) + " " + ptZone(k);
     var where = next.venueClosed ? "Bar not open" : venueShort(venueFor(next));
     nm.innerHTML = "<span class=\"nm-k\">Next</span><b>" + esc(next.ha === "H" ? "Liverpool v " + opp : opp + " v Liverpool") + "</b>" +
-      "<span class=\"nm-t\">" + esc(day) + " · " + esc(tm) + "</span>" + (where ? "<span class=\"nm-where\">· " + esc(where) + "</span>" : "") +
+      "<span class=\"nm-br\"></span><span class=\"nm-t\">" + esc(day) + " · " + esc(tm) + "</span>" + (where ? "<span class=\"nm-where\">· " + esc(where) + "</span>" : "") +
       "<span class=\"nm-go\" aria-hidden=\"true\">›</span>";
     nm.setAttribute("aria-label", "Next match: " + (next.ha === "H" ? "Liverpool v " + opp : opp + " v Liverpool") + ", " + day + ", " + tm + (where ? ", " + where : ""));
     var check = function () {
