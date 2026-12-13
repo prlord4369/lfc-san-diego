@@ -264,9 +264,10 @@ a.cal-o:hover, button.cal-o:hover, .cal-o:focus-visible { border-color: var(--re
 .top .nav .nav-h { display: block; padding: 12px 20px 5px; font: 700 .66rem/1 var(--font-body); letter-spacing: .16em; text-transform: uppercase;
   color: rgba(255,255,255,.62); border-top: 1px solid rgba(255,255,255,.28); }
 .top .nav a:has(+ .nav-h) { border-bottom: 0; }
-.top .nav .nav-dot { display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: #fff; margin-left: 8px;
-  box-shadow: 0 0 0 3px rgba(255,255,255,.25); vertical-align: 2px; }
-.top .nav .nav-dot[hidden] { display: none; }
+/* Menu "Transfers": an "Open" pill while a window is open (white, red text, like the live chip) */
+.top .nav .nav-open { display: inline-block; margin-left: 10px; padding: 3px 7px 2px; border-radius: 999px; background: #fff; color: var(--red);
+  font: 800 .64rem/1 var(--font-body); letter-spacing: .08em; text-transform: uppercase; vertical-align: 2px; }
+.top .nav .nav-open[hidden], .top .nav small[hidden] { display: none; }
 @media (max-width: 720px) { .top .nav .nav-h { flex: none; height: 30px; box-sizing: border-box; padding-top: 13px; } }
 /* Computers: a panel hanging from the bar's right edge, under the button */
 @media (min-width: 721px) {
@@ -1212,7 +1213,10 @@ footer .wrap { padding-block: 22px; font-size: .8rem; color: var(--muted); displ
 .tw-counts { display: flex; flex-wrap: wrap; gap: 4px 14px; font-size: .85rem; color: var(--muted); }
 .tw-counts b { color: var(--fg); font-family: var(--font-mono); }
 .tw-go { color: var(--red); font-weight: 700; font-size: .85rem; }
-.tab-dot { display: inline-block; width: 7px; height: 7px; border-radius: 50%; background: var(--red); vertical-align: 2px; margin-left: 3px; }
+/* "Open" pill on the Squad page's Transfers tab while a window is open (was a red dot until 2026-12-12) */
+.tab-open { display: inline-block; margin-left: 5px; padding: 3px 6px 2px; border-radius: 999px; background: var(--red); color: #fff;
+  font: 800 .6rem/1 var(--font-body); letter-spacing: .08em; text-transform: uppercase; vertical-align: 2px; }
+.tab-open[hidden] { display: none; }
 .new-tag { display: inline-block; font: 700 .62rem/1 var(--font-body); letter-spacing: .06em; text-transform: uppercase; color: var(--on-red);
   background: var(--ok); padding: 3px 5px; border-radius: 3px; vertical-align: 2px; }
 .tr-chips { display: flex; flex-wrap: nowrap; gap: 6px; overflow-x: auto; scrollbar-width: none; padding: 8px 0; border-bottom: 1px solid var(--line); }
@@ -1618,7 +1622,7 @@ a.fm-sq:hover { outline: 2px solid var(--fg); outline-offset: 1px; }
       <a href="#season">Season stats</a>
       <a href="#season" id="nav-review" hidden>Season review</a>
       <a href="#squad">Squad</a>
-      <a href="#transfers" id="nav-transfers" hidden>Transfers<span class="nav-dot" id="nav-tr-dot" title="Transfer window open" hidden></span></a>
+      <a href="#transfers" id="nav-transfers" hidden>Transfers<span class="nav-open" id="nav-tr-open" hidden>Open</span><small id="nav-tr-sub" hidden></small></a>
       <a href="#news">News</a>
       <span class="nav-h" aria-hidden="true">Our club</span>
       <a href="#club">LFC SD Photos</a>
@@ -1862,7 +1866,7 @@ a.fm-sq:hover { outline: 2px solid var(--fg); outline-offset: 1px; }
         <!-- First team / Transfers tabs (#squad opens First team, #transfers opens Transfers) -->
         <div class="tabs sq-tabs" role="tablist" aria-label="Squad or transfers">
           <button type="button" role="tab" id="sqt-team" aria-controls="sqp-team" aria-selected="true" data-sq="team">First team</button>
-          <button type="button" role="tab" id="sqt-tr" aria-controls="sqp-tr" aria-selected="false" data-sq="tr">Transfers <span class="tab-dot" id="tr-dot" title="Transfer window open" hidden></span></button>
+          <button type="button" role="tab" id="sqt-tr" aria-controls="sqp-tr" aria-selected="false" data-sq="tr">Transfers<span class="tab-open" id="tr-dot" hidden>Open</span></button>
         </div>
         <!-- Transfer type filter, Transfers tab only (not class "filters": the fixtures filter script takes every .filters button) -->
         <div class="tr-chips" id="tr-chips" role="group" aria-label="Show transfer type" hidden>
@@ -3697,10 +3701,16 @@ function render(data) {
   document.getElementById("tr-chip-news").hidden = !trNews.length;
   document.getElementById("tr-dot").hidden = !trOpen;
   // Menu "Transfers" (owner, 2026-12-12, mockups/transfer-window/): from 21 days before a window opens until it
-  // shuts (trLead, as the page's window boxes); a white dot while it's open. The rest of the year the menu says "Squad".
+  // shuts (trLead, as the page's window boxes): "Opens Jan 1" under it before the window opens, an "Open" pill while
+  // it's open (owner, 2026-12-12: words, not a dot nobody could read). The rest of the year the menu says "Squad".
   var trNear = trWins.filter(function (w) { return trLead(w) <= trToday && trToday <= w.close; })[0];
-  document.getElementById("nav-transfers").hidden = !trNear;
-  document.getElementById("nav-tr-dot").hidden = !trOpen;
+  var navTr = document.getElementById("nav-transfers"), navTrSub = document.getElementById("nav-tr-sub");
+  navTr.hidden = !trNear;
+  document.getElementById("nav-tr-open").hidden = !trOpen;
+  var trSoon = trNear && !trOpen;
+  navTr.classList.toggle("two", !!trSoon);
+  navTrSub.hidden = !trSoon;
+  if (trSoon) navTrSub.textContent = "Opens " + shortDay(trNear.open);
   // Home card under Team updates, only while a window is open
   if (trOpen) {
     var trS = trSplit(trOpen), twSum = document.getElementById("tw-sum");
