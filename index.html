@@ -3511,7 +3511,9 @@ function render(data) {
   var ptFmt = function (o) { return new Intl.DateTimeFormat("en-US", Object.assign({ timeZone: "America/Los_Angeles" }, o)); };
   var nextCell = function (n) {
     var d = n && new Date(n.ko);
-    if (!d || isNaN(d)) return "<td class=\"nx\">–</td>";
+    // Blank when the club has no game left in the week shown (not in `next`), or its game kicked off 2½ h+ ago
+    // (played; the next update drops it)
+    if (!d || isNaN(d) || Date.now() - d > 2.5 * 36e5) return "<td class=\"nx\"></td>";
     var today = ptFmt({ year: "numeric", month: "2-digit", day: "2-digit" });
     var isToday = today.format(d) === today.format(new Date());
     var isTmrw = today.format(d) === today.format(new Date(Date.now() + 864e5));
