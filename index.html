@@ -448,8 +448,11 @@ a.cal-o:hover, button.cal-o:hover, .cal-o:focus-visible { border-color: var(--re
 .fc-lab { font-size: .68rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; opacity: .8; display: inline-flex; align-items: center; gap: 5px; }
 .fc-i { border: 0; background: none; color: inherit; font: 600 .95rem/1 var(--font-body); padding: 2px 4px; margin: -2px 0; cursor: pointer; opacity: .9; border-radius: 50%; }
 .fc-i:focus-visible { outline: 2px solid #fff; outline-offset: 1px; }
-.fc-strip { display: flex; gap: 2px; height: 4px; max-width: 260px; margin: 7px auto 0; border-radius: 3px; overflow: hidden; }
+/* White frame with white dividers (owner, 2026-12-12, mockups/forecast-bar/): the opponent's dark part vanished on a
+   black banner (Bournemouth); framed, the whole bar shows on any club colour */
+.fc-strip { display: flex; gap: 0; height: 6px; max-width: 260px; margin: 7px auto 0; border: 2px solid #fff; border-radius: 5px; overflow: hidden; }
 .fc-strip span { display: block; }
+.fc-strip span + span { border-left: 2px solid #fff; }
 .fc-about { font-size: .74rem; opacity: .85; margin-top: 6px; }
 .hero.scoring .fc { display: none; }
 /* Past meetings with the next opponent (fixture "h2h" from the daily update): last 5 as squares, newest first, a tally,
