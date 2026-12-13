@@ -334,6 +334,8 @@ a.cal-o:hover, button.cal-o:hover, .cal-o:focus-visible { border-color: var(--re
 .hero.big .hero-sweep { display: block; animation: hero-sweep 5s ease-in-out infinite; }
 @keyframes hero-sweep { 0% { background-position: 100% 0; } 55%, 100% { background-position: 0 0; } }
 @media (prefers-reduced-motion: reduce) { .hero.big .hero-sweep { display: none; } }
+/* Not with the 3D medallions (wide screens): they have their own passing shine (owner, 2026-12-12); the gold edge stays */
+.hero.big.medals .hero-sweep { display: none; }
 @media (max-width: 720px) {
   .derby-stamp { top: 12px; right: 12px; width: 84px; height: 84px; }
   .hero.derby .label { padding-right: 88px; line-height: 1.45; }
