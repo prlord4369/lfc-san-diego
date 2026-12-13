@@ -1493,8 +1493,11 @@ a.rp-tile:hover { border-color: var(--red); }
 .rv-link { display: flex; align-items: center; justify-content: space-between; gap: 12px; background: var(--surface); border: 1px solid var(--line); border-left: 4px solid var(--red); border-radius: 10px; padding: 12px 16px; margin: 0 0 16px; color: inherit; text-decoration: none; }
 .rv-link b { display: block; font: 800 1.2rem/1.1 var(--font-display); text-transform: uppercase; }
 .rv-link small { color: var(--muted); font-size: .82rem; }
-.rv-link i { font-style: normal; font-size: 1.4rem; color: var(--red); }
+/* "Read the full review ›" (owner, 2026-12-12: a lone › didn't say the card opens more); under the text on phones */
+.rv-link i { font-style: normal; font-weight: 700; font-size: .88rem; color: var(--red); white-space: nowrap; }
 .rv-link:hover { border-color: var(--red); }
+.rv-link:hover i { text-decoration: underline; }
+@media (max-width: 560px) { .rv-link { flex-direction: column; align-items: flex-start; gap: 8px; } }
 #review-view .pin-bar .sec-head { margin-bottom: 0; }
 #rv-body { padding-top: 14px; }
 #rv-body .rp-card { margin-bottom: 16px; }
@@ -1630,7 +1633,7 @@ a.fm-sq:hover { outline: 2px solid var(--fg); outline-offset: 1px; }
       <a href="#fixtures">Fixtures &amp; results</a>
       <a href="#standings">Standings</a>
       <a href="#season">Season stats</a>
-      <a href="#season" id="nav-review" hidden>Season review</a>
+      <a href="#season" id="nav-review" hidden>Season in review</a>
       <a href="#squad">Squad</a>
       <a href="#transfers" id="nav-transfers" hidden>Transfers<span class="nav-open" id="nav-tr-open" hidden>Open</span><small id="nav-tr-sub" hidden></small></a>
       <a href="#news">News</a>
@@ -1962,7 +1965,7 @@ a.fm-sq:hover { outline: 2px solid var(--fg); outline-offset: 1px; }
     <section aria-labelledby="rv-h">
       <div class="pin-bar">
         <div class="sec-head rp-bar">
-          <h2 id="rv-h">Season review</h2>
+          <h2 id="rv-h">The season in review</h2>
           <a class="rp-back" href="#season">‹ Season stats</a>
           <button type="button" class="rp-share" id="rv-share" aria-label="Share this season review" title="Share this season review" hidden>
             <svg class="sh-dots" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="18" cy="5" r="3" fill="currentColor"/><circle cx="6" cy="12" r="3" fill="currentColor"/><circle cx="18" cy="19" r="3" fill="currentColor"/><path d="m8.6 13.5 6.8 4M15.4 6.5l-6.8 4"/></svg>
@@ -4040,7 +4043,7 @@ function render(data) {
     if (want === "season.json") seasonTabs();
     var pos = S.games.some(function (g) { return key(g.comp) === "pl" && g.pos; });
     var rv = past && (finished || []).filter(function (s) { return s.season === S.season; })[0];
-    posBox.innerHTML = (rv ? "<a class=\"rv-link\" href=\"#review-" + esc(rv.key) + "\"><span><b>Season review</b><small>The story of " + esc(rv.season) + ", top scorers, cup runs and best moments</small></span><i aria-hidden=\"true\">›</i></a>" : "") +
+    posBox.innerHTML = (rv ? "<a class=\"rv-link\" href=\"#review-" + esc(rv.key) + "\"><span><b>The season in review</b><small>The story of " + esc(rv.season) + ", top scorers, cup runs and best moments</small></span><i>Read the full review ›</i></a>" : "") +
       (!pos ? "" : "<div class=\"rp-card\"><h3 class=\"rp-h\">Premier League position</h3><p class=\"ss-sub\" id=\"ss-psub\"></p><div class=\"tr-chips ss-chips ss-cmp\" id=\"ss-cmp\" role=\"group\" aria-label=\"Compare with\" hidden></div><div class=\"ss-vs\" id=\"ss-vs\" hidden></div><div id=\"ss-chart\"></div><div class=\"ss-key\" id=\"ss-key\"></div>" +
       "<button type=\"button\" class=\"ss-btn\" id=\"ss-lbtn\" aria-controls=\"ss-list\"></button><div id=\"ss-list\"></div></div>");
     if (pos) {
@@ -4327,7 +4330,7 @@ function render(data) {
     var andList = function (a) { return a.length < 2 ? a.join("") : a.slice(0, -1).join(", ") + " and " + a[a.length - 1]; };
 
     // Banner
-    var h = "<div class=\"rv-hero\"><div class=\"rv-lab\">Season review</div><h3>" + esc(S.season) + " in review</h3><p>" +
+    var h = "<div class=\"rv-hero\"><div class=\"rv-lab\">The season in review</div><h3>" + esc(S.season) + "</h3><p>" +
       (fin ? (champs ? "Premier League champions with " + fin.pts + " points" : "Finished " + ord(fin.pos) + " in the Premier League with " + fin.pts + " points" + (zone ? ", " + zone : "")) + "." : "") +
       (won.length ? " Won the " + esc(andList(won)) + "." : "") + "</p><div class=\"rv-tiles\">" +
       (fin ? "<div><small>League</small><b>" + ord(fin.pos) + "</b><span>" + fin.pts + " pts · " + cnt(PL, "W") + "–" + cnt(PL, "D") + "–" + cnt(PL, "L") + "</span></div>" : "") +
