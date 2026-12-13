@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T00:43:46Z",
+  "updated": "2026-12-13T04:22:12Z",
   "venue": {
     "name": "Whiskey Girl",
     "address": "702 Fifth Ave (at G St), Gaslamp Quarter, San Diego, CA 92101",
@@ -11,7 +11,7 @@
     "record": "P15 W7 D5 L3 · 26 pts"
   },
   "squad": {
-    "asof": "2026-10-15",
+    "asof": "2026-12-13",
     "source": "Premier League squad numbers 2026/27",
     "url": "https://www.premierleague.com/en/news/4725682/all-20-premier-league-clubs-squad-numbers-for-202627-season",
     "regUrl": "https://www.liverpoolfc.com/news/liverpool-submit-premier-league-squad-list-2026-27",
@@ -342,6 +342,15 @@
         "note": "Academy",
         "added": "2026-10-15",
         "fd": true,
+        "espn": true
+      },
+      {
+        "no": 75,
+        "name": "Talla Ndiaye",
+        "pos": "DF",
+        "nat": "Senegal",
+        "reg": "U21",
+        "added": "2026-12-13",
         "espn": true
       }
     ],
@@ -772,7 +781,7 @@
       "watchAt": "whiskeygirl",
       "usLocked": false,
       "us": "Paramount+",
-      "usUrl": "https://www.espn.com/soccer/schedule/_/league/eng.league_cup",
+      "usUrl": "https://worldsoccertalk.com/league-cup-tv-schedule/",
       "ground": {
         "name": "Anfield",
         "city": "Liverpool",
@@ -783,6 +792,11 @@
         "color": "f42727",
         "alt": "b57edc",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png"
+      },
+      "forecast": {
+        "w": 55,
+        "d": 23,
+        "l": 22
       },
       "h2h": [
         {
@@ -820,12 +834,7 @@
           "r": "W",
           "comp": "Premier League"
         }
-      ],
-      "forecast": {
-        "w": 55,
-        "d": 23,
-        "l": 22
-      }
+      ]
     },
     {
       "kickoff": "2026-12-19T17:30:00Z",
@@ -987,6 +996,7 @@
       "ha": "A",
       "comp": "FA Cup R3",
       "scope": "domestic",
+      "tbc": true,
       "kickoff": "2027-01-09T17:15:00Z",
       "venueClosed": false,
       "watchAt": "whiskeygirl",
@@ -1203,19 +1213,19 @@
       "pos": "DF",
       "status": "doubt",
       "issue": "Knee",
-      "detail": "Knee swelling kept him out of the Porto match, and he sat out training on Thursday. Iraola is managing his load day to day, so his Leeds availability is still open.",
-      "source": "ESPN",
-      "url": "https://www.espn.com/soccer/story/_/id/50751232/virgil-van-dijk-liverpool-leeds-team-news",
-      "reported": "2026-12-11"
+      "detail": "He missed the Leeds draw with a knee problem and is being assessed day to day. Iraola says there is no guarantee he will be ready for the Carabao Cup game against Bournemouth.",
+      "source": "Liverpool.com",
+      "url": "https://www.liverpool.com/liverpool-fc-news/features/van-dijk-injury-iraola-araujo-35048407",
+      "reported": "2026-12-12"
     },
     {
       "player": "Ryan Gravenberch",
       "pos": "MF",
       "status": "out",
       "issue": "Heel",
-      "detail": "Iraola has ruled him out of Leeds while the heel problem is managed week to week. No firm return date has been set.",
-      "source": "ESPN",
-      "url": "https://www.espn.com/soccer/story/_/id/50751232/virgil-van-dijk-liverpool-leeds-team-news",
+      "detail": "He has been out since late October with a heel problem that is also painful, and he remains unavailable. His condition is being checked daily with no return date set.",
+      "source": "Liverpool FC",
+      "url": "https://www.liverpoolfc.com/news/liverpool-v-leeds-united-team-news-premier-league-122026",
       "reported": "2026-12-11"
     },
     {
@@ -1223,39 +1233,29 @@
       "pos": "DF",
       "status": "out",
       "issue": "Knee",
-      "detail": "He is back in training after knee surgery but must play for the U21s before any first-team return. He may have to wait until the New Year.",
-      "source": "Liverpool.com",
-      "url": "https://www.liverpool.com/liverpool-fc-news/features/liverpool-injury-latest-dates-vandijk-35034996",
-      "reported": "2026-12-10"
+      "detail": "He is still a long-term absentee after knee surgery and has no confirmed first-team return date.",
+      "source": "Liverpool FC",
+      "url": "https://www.liverpoolfc.com/news/liverpool-v-leeds-united-team-news-premier-league-122026",
+      "reported": "2026-12-11"
     },
     {
       "player": "Giovanni Leoni",
       "pos": "DF",
       "status": "out",
       "issue": "ACL",
-      "detail": "He is building up through U21 games after a long ACL layoff, and Iraola is not rushing him. A return to the first-team bench is possible before the end of the year.",
-      "source": "Liverpool.com",
-      "url": "https://www.liverpool.com/liverpool-fc-news/features/liverpool-injury-latest-dates-vandijk-35034996",
-      "reported": "2026-12-10"
+      "detail": "He is building back from an ACL injury and played an hour for the U21s this week. He has not yet returned to the matchday squad.",
+      "source": "Liverpool FC",
+      "url": "https://www.liverpoolfc.com/news/liverpool-v-leeds-united-team-news-premier-league-122026",
+      "reported": "2026-12-11"
     },
     {
       "player": "Hugo Ekitike",
       "pos": "FW",
       "status": "out",
       "issue": "Achilles",
-      "detail": "He is still recovering from Achilles surgery. Iraola has suggested a January return looks more likely.",
-      "source": "Liverpool.com",
-      "url": "https://www.liverpool.com/liverpool-fc-news/features/liverpool-injury-latest-dates-vandijk-35034996",
-      "reported": "2026-12-10"
-    },
-    {
-      "player": "Vitezslav Jaros",
-      "pos": "GK",
-      "status": "out",
-      "issue": "Knee",
-      "detail": "He remains unavailable after knee surgery and is still listed as out in the latest Leeds team news.",
-      "source": "This Is Anfield",
-      "url": "https://www.thisisanfield.com/2026/12/liverpool-team-news-vs-leeds-injuries-suspensions/",
+      "detail": "He is still a long-term absentee recovering from Achilles surgery and has no confirmed return date.",
+      "source": "Liverpool FC",
+      "url": "https://www.liverpoolfc.com/news/liverpool-v-leeds-united-team-news-premier-league-122026",
       "reported": "2026-12-11"
     }
   ],
@@ -2697,10 +2697,10 @@
     "headlinesFor": null,
     "checked": "2026-12-13"
   },
-  "fullUpdated": "2026-12-12T12:16:28Z",
+  "fullUpdated": "2026-12-13T04:22:11Z",
   "health": {
-    "football-data.org": "2026-12-13T00:43:31Z",
-    "News feeds": "2026-12-13T00:43:39Z",
-    "Claude": "2026-12-12T12:16:28Z"
+    "football-data.org": "2026-12-13T04:21:20Z",
+    "News feeds": "2026-12-13T04:21:26Z",
+    "Claude": "2026-12-13T04:22:11Z"
   }
 }
