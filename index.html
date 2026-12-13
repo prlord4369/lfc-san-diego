@@ -2944,7 +2944,8 @@ function render(data) {
           : lastRes.opp + " " + them + ", Liverpool " + us) + (rep ? ". Read the match report" : ". Match report coming soon"));
         card.innerHTML = "<span class=\"ft\"><span class=\"fm-b " + lastRes.r + "\">" + lastRes.r + "</span>Full-time today · " + esc(lastRes.comp) + "</span>" +
           "<span class=\"sc\">" + score + "</span>" +
-          "<span class=\"who\">" + esc(rep ? [who, rep.pos].filter(Boolean).join(" · ") : "") + "</span>" +
+          // Scorers only (owner, 2026-12-12: the league position "3rd in the PL" was dropped); empty after a 0-0
+          "<span class=\"who\">" + esc(who) + "</span>" +
           (rep ? "<span class=\"go\">Match report →</span>" : "<span class=\"go wait\">Match report coming soon</span>");
       };
       drawCard(resRep);
