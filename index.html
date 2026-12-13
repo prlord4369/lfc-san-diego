@@ -315,7 +315,7 @@ a.cal-o:hover, button.cal-o:hover, .cal-o:focus-visible { border-color: var(--re
 .hero.darkcrest .hero-oc { filter: grayscale(1) invert(1) brightness(1.1); }
 .hero.scoring .hero-oc { opacity: 0; }
 /* Merseyside Derby (2026-11-26, owner chose the stamp, "option B" from mockups/derby/derby-label.html): Premier League
-   games against Everton get a tilted gold "Derby Day" stamp and "The Merseyside Derby" in gold in the label. Computers:
+   games against Everton get a tilted gold "Derby Day" stamp (the gold "The Merseyside Derby" label was dropped 2026-12-12). Computers:
    the stamp sits above the countdown at the right of the banner's content; phones: top-right corner, the label
    wrapping beside it. Hidden while the live score shows (the score takes that space); the gold label stays. */
 .derby-stamp { position: absolute; top: 14px; right: 18px; width: 118px; height: 118px; transform: rotate(-12deg); color: var(--derby);
@@ -325,6 +325,15 @@ a.cal-o:hover, button.cal-o:hover, .cal-o:focus-visible { border-color: var(--re
 .hero { --derby: #e8b23a; }
 .hero .label .derby { color: var(--derby); font-weight: 700; }
 .hero.scoring .derby-stamp { display: none; }
+/* Big games (isBig: the derby, cup QF / SF / final, Community Shield, Champions League knockouts; owner 2026-12-12, from
+   mockups/big-game/): a gold edge round the banner and a slow light sweep across it, also during the live score.
+   No tag; the derby keeps its stamp. Sweep off for "reduce motion". */
+.hero.big { box-shadow: inset 0 0 0 3px var(--derby); }
+.hero-sweep { display: none; position: absolute; inset: 0; pointer-events: none;
+  background: linear-gradient(105deg, transparent 40%, rgba(255,235,180,.18) 50%, transparent 60%); background-size: 300% 100%; }
+.hero.big .hero-sweep { display: block; animation: hero-sweep 5s ease-in-out infinite; }
+@keyframes hero-sweep { 0% { background-position: 100% 0; } 55%, 100% { background-position: 0 0; } }
+@media (prefers-reduced-motion: reduce) { .hero.big .hero-sweep { display: none; } }
 @media (max-width: 720px) {
   .derby-stamp { top: 12px; right: 12px; width: 84px; height: 84px; }
   .hero.derby .label { padding-right: 88px; line-height: 1.45; }
@@ -1641,6 +1650,7 @@ a.fm-sq:hover { outline: 2px solid var(--fg); outline-offset: 1px; }
 <div id="match" aria-hidden="true"></div>
 <div class="hero" id="top">
   <div class="hero-oc" id="hero-oc" aria-hidden="true" hidden></div>
+  <div class="hero-sweep" aria-hidden="true"></div>
   <div class="wrap">
     <svg class="derby-stamp" id="derby-stamp" viewBox="0 0 128 128" aria-hidden="true" hidden><defs><path id="derby-ring" d="M64,64 m-50,0 a50,50 0 1,1 100,0 a50,50 0 1,1 -100,0"/></defs>
       <circle cx="64" cy="64" r="61" fill="none" stroke="currentColor" stroke-width="3"/><circle cx="64" cy="64" r="39" fill="none" stroke="currentColor" stroke-width="1.5"/>
@@ -2298,6 +2308,12 @@ function render(data) {
   };
   // Any game against Everton, in any competition (owner, 2026-11-26); by ESPN's team number or the name
   var isDerby = function (f) { return !!f && ((f.oppKit && f.oppKit.id === EVERTON_ESPN) || /^Everton\b/.test(f.opp || "")); };
+  // Big games (owner, 2026-12-12): the derby, cup quarter-finals / semi-finals / finals, the Community Shield and, once
+  // knockout fixtures carry round names, the Champions League from the play-offs on. They get the gold edge + light sweep.
+  var isBig = function (f) {
+    return !!f && (isDerby(f) || /\s(QF|SF|Final)$/.test(f.comp || "") || /Community Shield/i.test(f.comp || "")
+      || /^Champions League\s+(Play-?offs?|R16|QF|SF|Final)\b/i.test(f.comp || ""));
+  };
   var heroKit = function (f) {
     var hero = document.getElementById("top"), oc = document.getElementById("hero-oc"), kit = f.oppKit;
     if (!kit || !(kit.color || kit.alt)) return;
@@ -2339,11 +2355,13 @@ function render(data) {
   var next = fixtures.filter(function (f) { return !f.dateTbc; })[0];
   if (next) {
     var home = next.ha === "H";
-    // Merseyside Derby: Premier League games against Everton get the stamp and a gold label (see .derby-stamp)
-    var derby = isDerby(next), derbyText = derby ? "<span class=\"derby\">The Merseyside Derby</span> · " : "";
-    document.getElementById("next-label").innerHTML = "Next match · " + derbyText + esc(next.comp);
+    // Merseyside Derby: games against Everton get the stamp (see .derby-stamp); the label just names the competition
+    // like any other game (owner, 2026-12-12: was "Next match · The Merseyside Derby · Premier League" in gold)
+    var derby = isDerby(next);
+    document.getElementById("next-label").innerHTML = "Next match · " + esc(next.comp);
     document.getElementById("derby-stamp").toggleAttribute("hidden", !derby);   // an <svg> has no .hidden property
     document.getElementById("top").classList.toggle("derby", derby);
+    document.getElementById("top").classList.toggle("big", isBig(next));
     // Both crests beside the names (ESPN's, as in the live score) when the update has the opponent's (oppKit.logo);
     // a crest that fails to load is simply left out
     var oppLogo = next.oppKit && /^https:\/\/a\.espncdn\.com\//.test(next.oppKit.logo || "") ? next.oppKit.logo : "";
@@ -2712,7 +2730,7 @@ function render(data) {
           // No minute (football-data.org fallback): name the half from the time since kick-off (first half + stoppage ends by ~50 min)
           : (Date.now() - new Date(s.kickoff) < 50 * 60e3 ? "1st half" : "2nd half");
         document.getElementById("next-label").innerHTML = (s.live ? "<span class=\"live-dot\" aria-hidden=\"true\"></span>Live · "
-          : s.status === "FINISHED" ? "Final score · " : "") + derbyText + esc(next.comp);
+          : s.status === "FINISHED" ? "Final score · " : "") + esc(next.comp);
         cd.setAttribute("aria-label", "Score");
         // Live table under the score (Premier League, Champions League league phase), from kick-off until the banner moves on
         var useLt = !!ltLeague && (s.live || s.status === "PAUSED" || s.status === "FINISHED");
