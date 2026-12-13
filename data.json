@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T17:40:05Z",
+  "updated": "2026-12-13T18:00:53Z",
   "venue": {
     "name": "Whiskey Girl",
     "address": "702 Fifth Ave (at G St), Gaslamp Quarter, San Diego, CA 92101",
@@ -440,6 +440,17 @@
       },
       {
         "pos": 8,
+        "team": "Aston Villa",
+        "p": 15,
+        "w": 5,
+        "d": 7,
+        "l": 3,
+        "gf": 24,
+        "ga": 23,
+        "pts": 22
+      },
+      {
+        "pos": 9,
         "team": "Newcastle United",
         "p": 15,
         "w": 6,
@@ -447,17 +458,6 @@
         "l": 5,
         "gf": 21,
         "ga": 20,
-        "pts": 22
-      },
-      {
-        "pos": 9,
-        "team": "Aston Villa",
-        "p": 15,
-        "w": 5,
-        "d": 7,
-        "l": 3,
-        "gf": 23,
-        "ga": 23,
         "pts": 22
       },
       {
@@ -523,7 +523,7 @@
         "d": 0,
         "l": 10,
         "gf": 16,
-        "ga": 29,
+        "ga": 30,
         "pts": 15
       },
       {
@@ -585,6 +585,36 @@
     "week": 15,
     "weeks": 38,
     "next": {
+      "Sunderland": {
+        "ko": "2026-12-13T14:00:00Z",
+        "opp": "Nottingham Forest",
+        "ha": "H"
+      },
+      "Nottingham Forest": {
+        "ko": "2026-12-13T14:00:00Z",
+        "opp": "Sunderland",
+        "ha": "A"
+      },
+      "Brighton & Hove Albion": {
+        "ko": "2026-12-13T14:00:00Z",
+        "opp": "Everton",
+        "ha": "H"
+      },
+      "Everton": {
+        "ko": "2026-12-13T14:00:00Z",
+        "opp": "Brighton & Hove Albion",
+        "ha": "A"
+      },
+      "Arsenal": {
+        "ko": "2026-12-13T14:00:00Z",
+        "opp": "AFC Bournemouth",
+        "ha": "H"
+      },
+      "AFC Bournemouth": {
+        "ko": "2026-12-13T14:00:00Z",
+        "opp": "Arsenal",
+        "ha": "A"
+      },
       "Coventry City": {
         "ko": "2026-12-13T16:30:00Z",
         "opp": "Aston Villa",
@@ -614,76 +644,6 @@
         "ko": "2026-12-14T20:00:00Z",
         "opp": "Hull City",
         "ha": "A"
-      },
-      "Brentford": {
-        "ko": "2026-12-19T12:30:00Z",
-        "opp": "Newcastle United",
-        "ha": "H"
-      },
-      "Newcastle United": {
-        "ko": "2026-12-19T12:30:00Z",
-        "opp": "Brentford",
-        "ha": "A"
-      },
-      "Leeds United": {
-        "ko": "2026-12-19T15:00:00Z",
-        "opp": "Fulham",
-        "ha": "H"
-      },
-      "Fulham": {
-        "ko": "2026-12-19T15:00:00Z",
-        "opp": "Leeds United",
-        "ha": "A"
-      },
-      "Manchester City": {
-        "ko": "2026-12-19T15:00:00Z",
-        "opp": "Hull City",
-        "ha": "H"
-      },
-      "AFC Bournemouth": {
-        "ko": "2026-12-19T15:00:00Z",
-        "opp": "Coventry City",
-        "ha": "H"
-      },
-      "Liverpool": {
-        "ko": "2026-12-19T17:30:00Z",
-        "opp": "Tottenham Hotspur",
-        "ha": "H"
-      },
-      "Brighton & Hove Albion": {
-        "ko": "2026-12-20T14:00:00Z",
-        "opp": "Ipswich Town",
-        "ha": "H"
-      },
-      "Ipswich Town": {
-        "ko": "2026-12-20T14:00:00Z",
-        "opp": "Brighton & Hove Albion",
-        "ha": "A"
-      },
-      "Nottingham Forest": {
-        "ko": "2026-12-20T14:00:00Z",
-        "opp": "Everton",
-        "ha": "H"
-      },
-      "Everton": {
-        "ko": "2026-12-20T14:00:00Z",
-        "opp": "Nottingham Forest",
-        "ha": "A"
-      },
-      "Sunderland": {
-        "ko": "2026-12-20T14:00:00Z",
-        "opp": "Crystal Palace",
-        "ha": "H"
-      },
-      "Arsenal": {
-        "ko": "2026-12-20T16:30:00Z",
-        "opp": "Manchester United",
-        "ha": "H"
-      },
-      "Chelsea": {
-        "ko": "2026-12-21T20:00:00Z",
-        "opp": "Aston Villa",
-        "ha": "H"
       }
     }
   },
@@ -2803,8 +2763,8 @@
   },
   "fullUpdated": "2026-12-13T12:16:25Z",
   "health": {
-    "football-data.org": "2026-12-13T17:40:00Z",
-    "News feeds": "2026-12-13T17:40:04Z",
+    "football-data.org": "2026-12-13T18:00:46Z",
+    "News feeds": "2026-12-13T18:00:52Z",
     "Claude": "2026-12-13T12:16:25Z"
   }
 }
