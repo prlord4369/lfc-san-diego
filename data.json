@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T23:30:56Z",
+  "updated": "2026-12-14T03:46:09Z",
   "venue": {
     "name": "Whiskey Girl",
     "address": "702 Fifth Ave (at G St), Gaslamp Quarter, San Diego, CA 92101",
@@ -354,10 +354,10 @@
         "espn": true
       }
     ],
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   "table": {
-    "asof": "2026-12-13",
+    "asof": "2026-12-14",
     "source": "Premier League",
     "url": "https://www.premierleague.com/en/tables",
     "rows": [
@@ -585,56 +585,6 @@
     "week": 15,
     "weeks": 38,
     "next": {
-      "Sunderland": {
-        "ko": "2026-12-13T14:00:00Z",
-        "opp": "Nottingham Forest",
-        "ha": "H"
-      },
-      "Nottingham Forest": {
-        "ko": "2026-12-13T14:00:00Z",
-        "opp": "Sunderland",
-        "ha": "A"
-      },
-      "Brighton & Hove Albion": {
-        "ko": "2026-12-13T14:00:00Z",
-        "opp": "Everton",
-        "ha": "H"
-      },
-      "Everton": {
-        "ko": "2026-12-13T14:00:00Z",
-        "opp": "Brighton & Hove Albion",
-        "ha": "A"
-      },
-      "Arsenal": {
-        "ko": "2026-12-13T14:00:00Z",
-        "opp": "AFC Bournemouth",
-        "ha": "H"
-      },
-      "AFC Bournemouth": {
-        "ko": "2026-12-13T14:00:00Z",
-        "opp": "Arsenal",
-        "ha": "A"
-      },
-      "Coventry City": {
-        "ko": "2026-12-13T16:30:00Z",
-        "opp": "Aston Villa",
-        "ha": "H"
-      },
-      "Aston Villa": {
-        "ko": "2026-12-13T16:30:00Z",
-        "opp": "Coventry City",
-        "ha": "A"
-      },
-      "Crystal Palace": {
-        "ko": "2026-12-13T19:00:00Z",
-        "opp": "Manchester United",
-        "ha": "H"
-      },
-      "Manchester United": {
-        "ko": "2026-12-13T19:00:00Z",
-        "opp": "Crystal Palace",
-        "ha": "A"
-      },
       "Hull City": {
         "ko": "2026-12-14T20:00:00Z",
         "opp": "Tottenham Hotspur",
@@ -1277,20 +1227,20 @@
       "pos": "DF",
       "status": "doubt",
       "issue": "Knee",
-      "detail": "He missed the Leeds draw and the Porto game with a knee problem. Iraola is assessing him day to day, and he may not be fit for the Bournemouth Carabao Cup quarter-final on Wednesday.",
+      "detail": "He missed the Leeds draw and the Porto defeat with a knee problem, and Iraola is monitoring him day to day. He may not be ready for the Bournemouth Carabao Cup quarter-final on Wednesday.",
       "source": "Liverpool.com",
       "url": "https://www.liverpool.com/liverpool-fc-news/features/van-dijk-injury-iraola-araujo-35048407",
-      "reported": "2026-12-12"
+      "reported": "2026-12-13"
     },
     {
       "player": "Ryan Gravenberch",
       "pos": "MF",
       "status": "out",
       "issue": "Heel",
-      "detail": "He has been out since late October with a persistent heel problem. Liverpool.com lists a possible return on December 26 against Hull City.",
+      "detail": "He has been sidelined since late October by a persistent heel problem. Liverpool.com lists a possible return against Hull City on December 26.",
       "source": "Liverpool.com",
       "url": "https://www.liverpool.com/liverpool-fc-news/features/liverpool-injury-latest-dates-vandijk-35034996",
-      "reported": "2026-12-10"
+      "reported": "2026-12-11"
     },
     {
       "player": "Conor Bradley",
@@ -1307,17 +1257,17 @@
       "pos": "DF",
       "status": "out",
       "issue": "ACL",
-      "detail": "He is building fitness with the under-21s after an ACL injury and has not returned to a matchday squad. Liverpool.com says he could return before the end of December, with the Bournemouth game depending on further minutes.",
+      "detail": "He is still building fitness with the under-21s after his ACL injury and is not yet in matchday squads. Liverpool.com lists a possible return on December 16 against Bournemouth, but that depends on his minutes.",
       "source": "Liverpool.com",
-      "url": "https://www.liverpool.com/liverpool-fc-news/features/giovanni-leoni-full-injury-return-35028817",
-      "reported": "2026-12-08"
+      "url": "https://www.liverpool.com/liverpool-fc-news/features/liverpool-injury-latest-dates-vandijk-35034996",
+      "reported": "2026-12-11"
     },
     {
       "player": "Hugo Ekitike",
       "pos": "FW",
       "status": "out",
       "issue": "Achilles",
-      "detail": "He is recovering from Achilles surgery and is expected back in January.",
+      "detail": "He is recovering from Achilles surgery and is expected to return in January.",
       "source": "This Is Anfield",
       "url": "https://www.thisisanfield.com/2026/12/andoni-iraola-alexander-isak-lewis-koumas-leeds/",
       "reported": "2026-12-12"
@@ -1462,7 +1412,7 @@
     }
   ],
   "clTable": {
-    "asof": "2026-12-13",
+    "asof": "2026-12-14",
     "source": "UEFA",
     "url": "https://www.uefa.com/uefachampionsleague/standings/",
     "rows": [
@@ -1952,7 +1902,7 @@
         "big": "assets/club/gallery/1nooFS74KndHa9YGcfERu2LT1jEcYoH0X-1600.jpg"
       }
     ],
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
   "venues": {
     "whiskeygirl": {
@@ -2759,12 +2709,12 @@
     ],
     "headlines": [],
     "headlinesFor": null,
-    "checked": "2026-12-13"
+    "checked": "2026-12-14"
   },
-  "fullUpdated": "2026-12-13T12:16:25Z",
+  "fullUpdated": "2026-12-14T03:46:08Z",
   "health": {
-    "football-data.org": "2026-12-13T23:30:49Z",
-    "News feeds": "2026-12-13T23:30:54Z",
-    "Claude": "2026-12-13T12:16:25Z"
+    "football-data.org": "2026-12-14T03:45:33Z",
+    "News feeds": "2026-12-14T03:45:36Z",
+    "Claude": "2026-12-14T03:46:08Z"
   }
 }
