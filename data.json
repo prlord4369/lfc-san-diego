@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T12:16:35Z",
+  "updated": "2026-12-14T15:30:58Z",
   "venue": {
     "name": "Whiskey Girl",
     "address": "702 Fifth Ave (at G St), Gaslamp Quarter, San Diego, CA 92101",
@@ -1281,6 +1281,16 @@
   "news": [
     {
       "date": "2026-12-14",
+      "source": "Liverpool Echo",
+      "title": "Liverpool receive final verdict as Premier League panel vote on Dominik Szoboszlai controversy",
+      "summary": "Liverpool's opening goal in their 2-1 victory over Sunderland in the Premier League was closely checked by VAR before being awarded",
+      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-premier-league-szoboszlai-verdict-35053277",
+      "amp": true,
+      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35053553.ece/ALTERNATES/s615/0_GettyImages-2307907418.jpg",
+      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35053553.ece/ALTERNATES/s1200/0_GettyImages-2307907418.jpg"
+    },
+    {
+      "date": "2026-12-14",
       "source": "The Guardian",
       "title": "Premier League: 10 talking points from the weekend’s action",
       "summary": "Bruno Guimarães snaps back, Alexander Isak is suffering and can Marcus Rashford be Manchester United’s saviour?",
@@ -1297,16 +1307,6 @@
       "amp": true,
       "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35050830.ece/ALTERNATES/s615/0_GettyImages-2308588999.jpg",
       "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35050830.ece/ALTERNATES/s1200/0_GettyImages-2308588999.jpg"
-    },
-    {
-      "date": "2026-12-13",
-      "source": "Liverpool Echo",
-      "title": "Milos Kerkez sends Liverpool blunt message after Leeds frustration – 'You have to close it'",
-      "summary": "Milos Kerkez believes Liverpool need to become more clinical after Saturday's goalless draw with Leeds United",
-      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/milos-kerkez-sends-liverpool-blunt-35049628",
-      "amp": true,
-      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35049638.ece/ALTERNATES/s615/0_GettyImages-2309523377-1.jpg",
-      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35049638.ece/ALTERNATES/s1200/0_GettyImages-2309523377-1.jpg"
     },
     {
       "date": "2026-12-12",
@@ -2718,8 +2718,8 @@
   },
   "fullUpdated": "2026-12-14T12:16:33Z",
   "health": {
-    "football-data.org": "2026-12-14T12:15:48Z",
-    "News feeds": "2026-12-14T12:15:57Z",
+    "football-data.org": "2026-12-14T15:30:47Z",
+    "News feeds": "2026-12-14T15:30:56Z",
     "Claude": "2026-12-14T12:16:33Z"
   }
 }
