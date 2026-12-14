@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T17:30:50Z",
+  "updated": "2026-12-14T20:00:51Z",
   "venue": {
     "name": "Whiskey Girl",
     "address": "702 Fifth Ave (at G St), Gaslamp Quarter, San Diego, CA 92101",
@@ -1282,6 +1282,16 @@
     {
       "date": "2026-12-14",
       "source": "Liverpool Echo",
+      "title": "Steven Gerrard issues two contract demands as he urges Liverpool not to repeat mistake",
+      "summary": "Liverpool icon Steven Gerrard has issued his former club a stark warning as some big contract decisions loom",
+      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-steven-gerrard-contract-transfer-35055658",
+      "amp": true,
+      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35055642.ece/ALTERNATES/s615/0_Screenshot-2026-12-14-170847.png",
+      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35055642.ece/ALTERNATES/s1200/0_Screenshot-2026-12-14-170847.png"
+    },
+    {
+      "date": "2026-12-14",
+      "source": "Liverpool Echo",
       "title": "Liverpool receive final verdict as Premier League panel vote on Dominik Szoboszlai controversy",
       "summary": "Liverpool's opening goal in their 2-1 victory over Sunderland in the Premier League was closely checked by VAR before being awarded",
       "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-premier-league-szoboszlai-verdict-35053277",
@@ -1297,16 +1307,6 @@
       "url": "https://www.theguardian.com/football/2026/dec/14/premier-league-10-talking-points-from-the-weekends-action",
       "img": "https://i.guim.co.uk/img/media/c112291b2e2031334e402be7dd0898daba0ce38d/0_0_5000_4000/master/5000.jpg?width=460&quality=85&auto=format&fit=max&s=2122c3e9ecf4f01cb896f6da80df02af",
       "big": "https://i.guim.co.uk/img/media/c112291b2e2031334e402be7dd0898daba0ce38d/0_0_5000_4000/master/5000.jpg?width=700&quality=85&auto=format&fit=max&s=dcf88fbcf178c55a21eadeb7fb260f3e"
-    },
-    {
-      "date": "2026-12-13",
-      "source": "Liverpool Echo",
-      "title": "Liverpool's next five fixtures compared to Man City, Brighton and Brentford after slip punished",
-      "summary": "Liverpool have five more Premier League games before the FA Cup tie at Nottingham Forest on January 9 and they can ill-afford to keep dropping points",
-      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpools-next-five-fixtures-compared-35050821",
-      "amp": true,
-      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35050830.ece/ALTERNATES/s615/0_GettyImages-2308588999.jpg",
-      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35050830.ece/ALTERNATES/s1200/0_GettyImages-2308588999.jpg"
     },
     {
       "date": "2026-12-12",
@@ -2718,8 +2718,8 @@
   },
   "fullUpdated": "2026-12-14T12:16:33Z",
   "health": {
-    "football-data.org": "2026-12-14T17:30:43Z",
-    "News feeds": "2026-12-14T17:30:49Z",
+    "football-data.org": "2026-12-14T20:00:45Z",
+    "News feeds": "2026-12-14T20:00:50Z",
     "Claude": "2026-12-14T12:16:33Z"
   }
 }
