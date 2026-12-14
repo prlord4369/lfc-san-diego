@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T03:46:09Z",
+  "updated": "2026-12-14T05:52:11Z",
   "venue": {
     "name": "Whiskey Girl",
     "address": "702 Fifth Ave (at G St), Gaslamp Quarter, San Diego, CA 92101",
@@ -1277,22 +1277,22 @@
     {
       "date": "2026-12-13",
       "source": "Liverpool Echo",
+      "title": "Andoni Iraola considers surprise Alexander Isak alternative as Liverpool boss gets double boost",
+      "summary": "A look at how Liverpool could line up when they host Bournemouth in the Carabao Cup on Wednesday night",
+      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/andoni-iraola-considers-surprise-alexander-35049528",
+      "amp": true,
+      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35050805.ece/ALTERNATES/s615/0_GettyImages-2309711976.jpg",
+      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35050805.ece/ALTERNATES/s1200/0_GettyImages-2309711976.jpg"
+    },
+    {
+      "date": "2026-12-13",
+      "source": "Liverpool Echo",
       "title": "Van Dijk, Gravenberch, Leoni - Liverpool injury news and return dates before Bournemouth",
       "summary": "The latest Liverpool injury and suspension news ahead of the Carabao Cup quarter-final at home to Bournemouth",
       "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/van-dijk-gravenberch-leoni-liverpool-35049648",
       "amp": true,
       "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35017736.ece/ALTERNATES/s615/1_GettyImages-2308410497.jpg",
       "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35017736.ece/ALTERNATES/s1200/1_GettyImages-2308410497.jpg"
-    },
-    {
-      "date": "2026-12-13",
-      "source": "Liverpool Echo",
-      "title": "Cody Gakpo makes telling Liverpool admission about Andoni Iraola approach - 'It is something new'",
-      "summary": "Cody Gakpo admits the Liverpool team are still adapting to Andoni Iraola's methods after Saturday's goalless draw with Leeds United",
-      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/cody-gakpo-makes-telling-liverpool-35049343",
-      "amp": true,
-      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35049346.ece/ALTERNATES/s615/2_GettyImages-2309512497.jpg",
-      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35049346.ece/ALTERNATES/s1200/2_GettyImages-2309512497.jpg"
     },
     {
       "date": "2026-12-12",
@@ -2713,8 +2713,8 @@
   },
   "fullUpdated": "2026-12-14T03:46:08Z",
   "health": {
-    "football-data.org": "2026-12-14T03:45:33Z",
-    "News feeds": "2026-12-14T03:45:36Z",
+    "football-data.org": "2026-12-14T05:52:03Z",
+    "News feeds": "2026-12-14T05:52:08Z",
     "Claude": "2026-12-14T03:46:08Z"
   }
 }
