@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T15:30:59Z",
+  "updated": "2026-12-15T17:31:07Z",
   "venue": {
     "name": "Whiskey Girl",
     "address": "702 Fifth Ave (at G St), Gaslamp Quarter, San Diego, CA 92101",
@@ -1281,6 +1281,23 @@
   "news": [
     {
       "date": "2026-12-15",
+      "source": "BBC Sport",
+      "title": "Why Liverpool and Iraola must restore Anfield fear factor",
+      "summary": "Liverpool have struggled at home this season but this week gives Andoni Iraola's side the chance to end the year at Anfield on a high.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c3702l1rr5k0o",
+      "img": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/5d71/live/007161d0-f8ac-11f1-94a5-a7bbb50a8a75.jpg",
+      "big": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/5d71/live/007161d0-f8ac-11f1-94a5-a7bbb50a8a75.jpg"
+    },
+    {
+      "date": "2026-12-15",
+      "source": "Liverpool Echo",
+      "title": "Van Dijk, Gravenberch, Leoni - Liverpool injury news and return dates after new blow confirmed",
+      "summary": "The latest Liverpool injury news ahead of the Carabao Cup quarter-final against Bournemouth at Anfield on Wednesday",
+      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/van-dijk-gravenberch-leoni-liverpool-35059130",
+      "amp": true
+    },
+    {
+      "date": "2026-12-15",
       "source": "The Guardian",
       "title": "Ekitiké’s Liverpool return delayed as Iraola rules out January stopgap signing",
       "summary": "Forward has been out since April after rupturing tendon",
@@ -1297,16 +1314,6 @@
       "amp": true,
       "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35057174.ece/ALTERNATES/s615/0_GettyImages-2308945192.jpg",
       "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35057174.ece/ALTERNATES/s1200/0_GettyImages-2308945192.jpg"
-    },
-    {
-      "date": "2026-12-15",
-      "source": "Liverpool Echo",
-      "title": "What Dominik Szoboszlai 'needs to learn' at Liverpool if he can't play in his best position",
-      "summary": "Former Liverpool star Don Hutchison speaks to the ECHO about the make-up of his old club's midfield and how to bring the best out of reigning Player of the Season, Dominik…",
-      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/what-dominik-szoboszlai-needs-learn-35056267",
-      "amp": true,
-      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35056532.ece/ALTERNATES/s615/0_GettyImages-2308392430.jpg",
-      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35056532.ece/ALTERNATES/s1200/0_GettyImages-2308392430.jpg"
     },
     {
       "date": "2026-12-14",
@@ -1379,15 +1386,6 @@
       "url": "https://www.bbc.co.uk/sport/football/articles/cq4gny1mlnr8o",
       "img": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/f921/live/e38f2dc0-f556-11f1-a3b0-edb0cfb0b68a.jpg",
       "big": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/f921/live/e38f2dc0-f556-11f1-a3b0-edb0cfb0b68a.jpg"
-    },
-    {
-      "date": "2026-12-11",
-      "source": "Sky Sports",
-      "title": "'The title is still up for grabs' - Jacquet on Liverpool life and Van Dijk help",
-      "summary": "\"These are things that must not happen again, especially at our place, at Anfield. It's something we should never be seeing.\"",
-      "url": "https://www.skysports.com/football/news/11669/13622648/jeremy-jacquet-interview-liverpool-defender-reveals-why-hes-settled-into-life-at-anfield-so-well-including-the-help-from-virgil-van-dijk",
-      "img": "https://e0.365dm.com/26/08/768x432/skysports-premier-league-jeremy-jacquet_7314615.jpg?20260805142824",
-      "big": "https://e0.365dm.com/26/08/1600x900/skysports-premier-league-jeremy-jacquet_7314615.jpg?20260805142824"
     }
   ],
   "outlets": [
@@ -2718,8 +2716,8 @@
   },
   "fullUpdated": "2026-12-15T12:16:21Z",
   "health": {
-    "football-data.org": "2026-12-15T15:30:51Z",
-    "News feeds": "2026-12-15T15:30:57Z",
+    "football-data.org": "2026-12-15T17:31:01Z",
+    "News feeds": "2026-12-15T17:31:06Z",
     "Claude": "2026-12-15T12:16:21Z"
   }
 }
