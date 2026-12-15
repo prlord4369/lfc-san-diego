@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T12:11:10Z",
+  "updated": "2026-12-15T12:16:22Z",
   "venue": {
     "name": "Whiskey Girl",
     "address": "702 Fifth Ave (at G St), Gaslamp Quarter, San Diego, CA 92101",
@@ -885,7 +885,7 @@
       "watchAt": "whiskeygirl",
       "usLocked": false,
       "us": "Paramount+",
-      "usUrl": "https://www.espn.com/soccer/schedule/_/league/eng.league_cup",
+      "usUrl": "https://www.cbssports.com/soccer/news/where-to-watch-carabao-cup-games-live-stream-tv-kickoff-time-storylines-as-man-city-host-bradford-city/",
       "ground": {
         "name": "Anfield",
         "city": "Liverpool",
@@ -1322,50 +1322,50 @@
       "pos": "DF",
       "status": "doubt",
       "issue": "Knee",
-      "detail": "He missed the Leeds draw and the Porto defeat with a swollen knee. Iraola is treating him day to day and says there is no guarantee he is ready for Bournemouth.",
+      "detail": "He missed the Leeds draw and the Porto defeat with a swollen knee. Iraola is assessing him day to day, with no guarantee he is ready for the Bournemouth Carabao Cup tie on Wednesday.",
       "source": "Liverpool.com",
-      "url": "https://www.liverpool.com/liverpool-fc-news/features/van-dijk-injury-iraola-araujo-35048407",
-      "reported": "2026-12-13"
+      "url": "https://www.liverpool.com/liverpool-fc-news/features/marco-rose-bournemouth-carabao-cup-35051685",
+      "reported": "2026-12-14"
     },
     {
       "player": "Ryan Gravenberch",
       "pos": "MF",
       "status": "out",
       "issue": "Heel",
-      "detail": "He has been sidelined since late October by a persistent heel problem. Liverpool.com lists a possible return against Hull City on December 26.",
+      "detail": "He is still sidelined by a persistent heel problem and will not play against Bournemouth. Liverpool.com lists a possible return against Hull City on December 26.",
       "source": "Liverpool.com",
-      "url": "https://www.liverpool.com/liverpool-fc-news/features/liverpool-injury-latest-dates-vandijk-35034996",
-      "reported": "2026-12-11"
+      "url": "https://www.liverpool.com/liverpool-fc-news/features/marco-rose-bournemouth-carabao-cup-35051685",
+      "reported": "2026-12-14"
     },
     {
       "player": "Conor Bradley",
       "pos": "DF",
       "status": "out",
       "issue": "Knee",
-      "detail": "He is still a long-term absentee after knee surgery and has no confirmed first-team return date.",
-      "source": "Liverpool FC",
-      "url": "https://www.liverpoolfc.com/news/liverpool-v-leeds-united-team-news-premier-league-122026",
-      "reported": "2026-12-11"
+      "detail": "He remains a long-term absentee after knee surgery and has no confirmed first-team return date.",
+      "source": "Liverpool.com",
+      "url": "https://www.liverpool.com/liverpool-fc-news/features/marco-rose-bournemouth-carabao-cup-35051685",
+      "reported": "2026-12-14"
     },
     {
       "player": "Giovanni Leoni",
       "pos": "DF",
-      "status": "out",
+      "status": "doubt",
       "issue": "ACL",
-      "detail": "He is still building fitness with the under-21s after his ACL injury and is not yet in matchday squads. Liverpool.com lists a possible return on December 16 against Bournemouth, but that depends on his minutes.",
+      "detail": "He is still working back to full match sharpness after his ACL injury and was not yet in matchday squads. Liverpool.com earlier listed a possible return on December 16 against Bournemouth, depending on his minutes.",
       "source": "Liverpool.com",
-      "url": "https://www.liverpool.com/liverpool-fc-news/features/liverpool-injury-latest-dates-vandijk-35034996",
-      "reported": "2026-12-11"
+      "url": "https://www.liverpool.com/liverpool-fc-news/features/marco-rose-bournemouth-carabao-cup-35051685",
+      "reported": "2026-12-14"
     },
     {
       "player": "Hugo Ekitike",
       "pos": "FW",
       "status": "out",
       "issue": "Achilles",
-      "detail": "He is recovering from Achilles surgery and is expected to return in January.",
-      "source": "This Is Anfield",
-      "url": "https://www.thisisanfield.com/2026/12/andoni-iraola-alexander-isak-lewis-koumas-leeds/",
-      "reported": "2026-12-12"
+      "detail": "He is recovering from Achilles surgery and is not expected back until January.",
+      "source": "Liverpool.com",
+      "url": "https://www.liverpool.com/liverpool-fc-news/features/marco-rose-bournemouth-carabao-cup-35051685",
+      "reported": "2026-12-14"
     }
   ],
   "news": [
@@ -2806,10 +2806,10 @@
     "headlinesFor": null,
     "checked": "2026-12-15"
   },
-  "fullUpdated": "2026-12-14T12:16:33Z",
+  "fullUpdated": "2026-12-15T12:16:21Z",
   "health": {
-    "football-data.org": "2026-12-15T12:11:02Z",
-    "News feeds": "2026-12-15T12:11:08Z",
-    "Claude": "2026-12-14T12:16:33Z"
+    "football-data.org": "2026-12-15T12:15:44Z",
+    "News feeds": "2026-12-15T12:15:48Z",
+    "Claude": "2026-12-15T12:16:21Z"
   }
 }
