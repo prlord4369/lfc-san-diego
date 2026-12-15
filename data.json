@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T12:16:22Z",
+  "updated": "2026-12-15T14:57:10Z",
   "venue": {
     "name": "Whiskey Girl",
     "address": "702 Fifth Ave (at G St), Gaslamp Quarter, San Diego, CA 92101",
@@ -582,107 +582,17 @@
         "pts": 11
       }
     ],
-    "week": 16,
+    "week": 15,
     "weeks": 38,
     "next": {
-      "Brentford": {
-        "ko": "2026-12-19T12:30:00Z",
-        "opp": "Newcastle United",
-        "ha": "H"
-      },
-      "Newcastle United": {
-        "ko": "2026-12-19T12:30:00Z",
-        "opp": "Brentford",
-        "ha": "A"
-      },
-      "Leeds United": {
-        "ko": "2026-12-19T15:00:00Z",
-        "opp": "Fulham",
-        "ha": "H"
-      },
-      "Fulham": {
-        "ko": "2026-12-19T15:00:00Z",
-        "opp": "Leeds United",
-        "ha": "A"
-      },
-      "Manchester City": {
-        "ko": "2026-12-19T15:00:00Z",
-        "opp": "Hull City",
-        "ha": "H"
-      },
       "Hull City": {
-        "ko": "2026-12-19T15:00:00Z",
-        "opp": "Manchester City",
-        "ha": "A"
-      },
-      "AFC Bournemouth": {
-        "ko": "2026-12-19T15:00:00Z",
-        "opp": "Coventry City",
-        "ha": "H"
-      },
-      "Coventry City": {
-        "ko": "2026-12-19T15:00:00Z",
-        "opp": "AFC Bournemouth",
-        "ha": "A"
-      },
-      "Liverpool": {
-        "ko": "2026-12-19T17:30:00Z",
+        "ko": "2026-12-14T20:00:00Z",
         "opp": "Tottenham Hotspur",
         "ha": "H"
       },
       "Tottenham Hotspur": {
-        "ko": "2026-12-19T17:30:00Z",
-        "opp": "Liverpool",
-        "ha": "A"
-      },
-      "Brighton & Hove Albion": {
-        "ko": "2026-12-20T14:00:00Z",
-        "opp": "Ipswich Town",
-        "ha": "H"
-      },
-      "Ipswich Town": {
-        "ko": "2026-12-20T14:00:00Z",
-        "opp": "Brighton & Hove Albion",
-        "ha": "A"
-      },
-      "Nottingham Forest": {
-        "ko": "2026-12-20T14:00:00Z",
-        "opp": "Everton",
-        "ha": "H"
-      },
-      "Everton": {
-        "ko": "2026-12-20T14:00:00Z",
-        "opp": "Nottingham Forest",
-        "ha": "A"
-      },
-      "Sunderland": {
-        "ko": "2026-12-20T14:00:00Z",
-        "opp": "Crystal Palace",
-        "ha": "H"
-      },
-      "Crystal Palace": {
-        "ko": "2026-12-20T14:00:00Z",
-        "opp": "Sunderland",
-        "ha": "A"
-      },
-      "Arsenal": {
-        "ko": "2026-12-20T16:30:00Z",
-        "opp": "Manchester United",
-        "ha": "H"
-      },
-      "Manchester United": {
-        "ko": "2026-12-20T16:30:00Z",
-        "opp": "Arsenal",
-        "ha": "A"
-      },
-      "Chelsea": {
-        "ko": "2026-12-21T20:00:00Z",
-        "opp": "Aston Villa",
-        "ha": "H"
-      },
-      "Aston Villa": {
-        "ko": "2026-12-21T20:00:00Z",
-        "opp": "Chelsea",
+        "ko": "2026-12-14T20:00:00Z",
+        "opp": "Hull City",
         "ha": "A"
       }
     }
@@ -2808,8 +2718,8 @@
   },
   "fullUpdated": "2026-12-15T12:16:21Z",
   "health": {
-    "football-data.org": "2026-12-15T12:15:44Z",
-    "News feeds": "2026-12-15T12:15:48Z",
+    "football-data.org": "2026-12-15T14:57:03Z",
+    "News feeds": "2026-12-15T14:57:09Z",
     "Claude": "2026-12-15T12:16:21Z"
   }
 }
