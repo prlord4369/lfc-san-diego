@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T23:30:47Z",
+  "updated": "2026-12-15T10:03:33Z",
   "venue": {
     "name": "Whiskey Girl",
     "address": "702 Fifth Ave (at G St), Gaslamp Quarter, San Diego, CA 92101",
@@ -354,10 +354,10 @@
         "espn": true
       }
     ],
-    "checked": "2026-12-14"
+    "checked": "2026-12-15"
   },
   "table": {
-    "asof": "2026-12-14",
+    "asof": "2026-12-15",
     "source": "Premier League",
     "url": "https://www.premierleague.com/en/tables",
     "rows": [
@@ -582,107 +582,17 @@
         "pts": 11
       }
     ],
-    "week": 16,
+    "week": 15,
     "weeks": 38,
     "next": {
-      "Brentford": {
-        "ko": "2026-12-19T12:30:00Z",
-        "opp": "Newcastle United",
-        "ha": "H"
-      },
-      "Newcastle United": {
-        "ko": "2026-12-19T12:30:00Z",
-        "opp": "Brentford",
-        "ha": "A"
-      },
-      "Leeds United": {
-        "ko": "2026-12-19T15:00:00Z",
-        "opp": "Fulham",
-        "ha": "H"
-      },
-      "Fulham": {
-        "ko": "2026-12-19T15:00:00Z",
-        "opp": "Leeds United",
-        "ha": "A"
-      },
-      "Manchester City": {
-        "ko": "2026-12-19T15:00:00Z",
-        "opp": "Hull City",
-        "ha": "H"
-      },
       "Hull City": {
-        "ko": "2026-12-19T15:00:00Z",
-        "opp": "Manchester City",
-        "ha": "A"
-      },
-      "AFC Bournemouth": {
-        "ko": "2026-12-19T15:00:00Z",
-        "opp": "Coventry City",
-        "ha": "H"
-      },
-      "Coventry City": {
-        "ko": "2026-12-19T15:00:00Z",
-        "opp": "AFC Bournemouth",
-        "ha": "A"
-      },
-      "Liverpool": {
-        "ko": "2026-12-19T17:30:00Z",
+        "ko": "2026-12-14T20:00:00Z",
         "opp": "Tottenham Hotspur",
         "ha": "H"
       },
       "Tottenham Hotspur": {
-        "ko": "2026-12-19T17:30:00Z",
-        "opp": "Liverpool",
-        "ha": "A"
-      },
-      "Brighton & Hove Albion": {
-        "ko": "2026-12-20T14:00:00Z",
-        "opp": "Ipswich Town",
-        "ha": "H"
-      },
-      "Ipswich Town": {
-        "ko": "2026-12-20T14:00:00Z",
-        "opp": "Brighton & Hove Albion",
-        "ha": "A"
-      },
-      "Nottingham Forest": {
-        "ko": "2026-12-20T14:00:00Z",
-        "opp": "Everton",
-        "ha": "H"
-      },
-      "Everton": {
-        "ko": "2026-12-20T14:00:00Z",
-        "opp": "Nottingham Forest",
-        "ha": "A"
-      },
-      "Sunderland": {
-        "ko": "2026-12-20T14:00:00Z",
-        "opp": "Crystal Palace",
-        "ha": "H"
-      },
-      "Crystal Palace": {
-        "ko": "2026-12-20T14:00:00Z",
-        "opp": "Sunderland",
-        "ha": "A"
-      },
-      "Arsenal": {
-        "ko": "2026-12-20T16:30:00Z",
-        "opp": "Manchester United",
-        "ha": "H"
-      },
-      "Manchester United": {
-        "ko": "2026-12-20T16:30:00Z",
-        "opp": "Arsenal",
-        "ha": "A"
-      },
-      "Chelsea": {
-        "ko": "2026-12-21T20:00:00Z",
-        "opp": "Aston Villa",
-        "ha": "H"
-      },
-      "Aston Villa": {
-        "ko": "2026-12-21T20:00:00Z",
-        "opp": "Chelsea",
+        "ko": "2026-12-14T20:00:00Z",
+        "opp": "Hull City",
         "ha": "A"
       }
     }
@@ -1065,9 +975,9 @@
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png"
       },
       "forecast": {
-        "w": 60,
+        "w": 59,
         "d": 22,
-        "l": 18
+        "l": 19
       }
     },
     {
@@ -1371,6 +1281,25 @@
   "news": [
     {
       "date": "2026-12-14",
+      "source": "BBC Sport",
+      "title": "The Irishman thriving in Norway after leaving Liverpool",
+      "summary": "Trent Kone-Doherty speaks to BBC Sport about leaving Liverpool, his move to Norway and his ambitions to play for the Republic of Ireland.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm0l321z6lj7o",
+      "img": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/e433/live/ee710b10-f3fc-11f1-a443-271e54337b63.jpg",
+      "big": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/e433/live/ee710b10-f3fc-11f1-a443-271e54337b63.jpg"
+    },
+    {
+      "date": "2026-12-14",
+      "source": "Liverpool Echo",
+      "title": "Three Liverpool left-back targets who could provide competition for Milos Kerkez",
+      "summary": "The Reds left-back has come under fire in recent weeks but finding a better left-back available on the market isn't straightforward",
+      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/three-liverpool-left-back-targets-35055233",
+      "amp": true,
+      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35055425.ece/ALTERNATES/s615/0_Liverpool-v-Leeds-United-Premier-League-202627.jpg",
+      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35055425.ece/ALTERNATES/s1200/0_Liverpool-v-Leeds-United-Premier-League-202627.jpg"
+    },
+    {
+      "date": "2026-12-14",
       "source": "Liverpool Echo",
       "title": "Steven Gerrard issues two contract demands as Liverpool urged not to repeat mistake",
       "summary": "Liverpool icon Steven Gerrard has issued his former club a stark warning as some big contract decisions loom",
@@ -1378,16 +1307,6 @@
       "amp": true,
       "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35055642.ece/ALTERNATES/s615/0_Screenshot-2026-12-14-170847.png",
       "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35055642.ece/ALTERNATES/s1200/0_Screenshot-2026-12-14-170847.png"
-    },
-    {
-      "date": "2026-12-14",
-      "source": "Liverpool Echo",
-      "title": "Liverpool receive final verdict as Premier League panel vote on Dominik Szoboszlai controversy",
-      "summary": "Liverpool's opening goal in their 2-1 victory over Sunderland in the Premier League was closely checked by VAR before being awarded",
-      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-premier-league-szoboszlai-verdict-35053277",
-      "amp": true,
-      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35053553.ece/ALTERNATES/s615/0_GettyImages-2307907418.jpg",
-      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35053553.ece/ALTERNATES/s1200/0_GettyImages-2307907418.jpg"
     },
     {
       "date": "2026-12-14",
@@ -1469,15 +1388,6 @@
       "url": "https://www.skysports.com/football/news/11669/13621935/trey-nyoni-how-liverpool-midfielder-has-become-integral-to-andoni-iraolas-side",
       "img": "https://e0.365dm.com/26/12/768x432/skysports-premier-league-liverpool_7428862.jpg?20261209145831",
       "big": "https://e0.365dm.com/26/12/1600x900/skysports-premier-league-liverpool_7428862.jpg?20261209145831"
-    },
-    {
-      "date": "2026-12-10",
-      "source": "The Guardian",
-      "title": "Premier League: 10 things to look out for this weekend",
-      "summary": "Andoni Iraola is searching for Liverpool’s spark, Newcastle are at a crossroads and Sunderland want revenge on Forest",
-      "url": "https://www.theguardian.com/football/2026/dec/11/premier-league-10-things-to-look-out-for-this-weekend",
-      "img": "https://i.guim.co.uk/img/media/0d2071fa217ec48f4bf81024f445720a38e78433/0_0_5000_4000/master/5000.jpg?width=460&quality=85&auto=format&fit=max&s=ce14e862155eb57e03adf404f4dfca5b",
-      "big": "https://i.guim.co.uk/img/media/0d2071fa217ec48f4bf81024f445720a38e78433/0_0_5000_4000/master/5000.jpg?width=700&quality=85&auto=format&fit=max&s=92dd29a29b9c7254967845e4e8006a2f"
     }
   ],
   "outlets": [
@@ -1507,7 +1417,7 @@
     }
   ],
   "clTable": {
-    "asof": "2026-12-14",
+    "asof": "2026-12-15",
     "source": "UEFA",
     "url": "https://www.uefa.com/uefachampionsleague/standings/",
     "rows": [
@@ -1997,7 +1907,7 @@
         "big": "assets/club/gallery/1nooFS74KndHa9YGcfERu2LT1jEcYoH0X-1600.jpg"
       }
     ],
-    "checked": "2026-12-14"
+    "checked": "2026-12-15"
   },
   "venues": {
     "whiskeygirl": {
@@ -2804,12 +2714,12 @@
     ],
     "headlines": [],
     "headlinesFor": null,
-    "checked": "2026-12-14"
+    "checked": "2026-12-15"
   },
   "fullUpdated": "2026-12-14T12:16:33Z",
   "health": {
-    "football-data.org": "2026-12-14T23:30:42Z",
-    "News feeds": "2026-12-14T23:30:47Z",
+    "football-data.org": "2026-12-15T10:02:36Z",
+    "News feeds": "2026-12-15T10:02:43Z",
     "Claude": "2026-12-14T12:16:33Z"
   }
 }
