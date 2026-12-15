@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T10:03:33Z",
+  "updated": "2026-12-15T12:11:10Z",
   "venue": {
     "name": "Whiskey Girl",
     "address": "702 Fifth Ave (at G St), Gaslamp Quarter, San Diego, CA 92101",
@@ -582,17 +582,107 @@
         "pts": 11
       }
     ],
-    "week": 15,
+    "week": 16,
     "weeks": 38,
     "next": {
+      "Brentford": {
+        "ko": "2026-12-19T12:30:00Z",
+        "opp": "Newcastle United",
+        "ha": "H"
+      },
+      "Newcastle United": {
+        "ko": "2026-12-19T12:30:00Z",
+        "opp": "Brentford",
+        "ha": "A"
+      },
+      "Leeds United": {
+        "ko": "2026-12-19T15:00:00Z",
+        "opp": "Fulham",
+        "ha": "H"
+      },
+      "Fulham": {
+        "ko": "2026-12-19T15:00:00Z",
+        "opp": "Leeds United",
+        "ha": "A"
+      },
+      "Manchester City": {
+        "ko": "2026-12-19T15:00:00Z",
+        "opp": "Hull City",
+        "ha": "H"
+      },
       "Hull City": {
-        "ko": "2026-12-14T20:00:00Z",
+        "ko": "2026-12-19T15:00:00Z",
+        "opp": "Manchester City",
+        "ha": "A"
+      },
+      "AFC Bournemouth": {
+        "ko": "2026-12-19T15:00:00Z",
+        "opp": "Coventry City",
+        "ha": "H"
+      },
+      "Coventry City": {
+        "ko": "2026-12-19T15:00:00Z",
+        "opp": "AFC Bournemouth",
+        "ha": "A"
+      },
+      "Liverpool": {
+        "ko": "2026-12-19T17:30:00Z",
         "opp": "Tottenham Hotspur",
         "ha": "H"
       },
       "Tottenham Hotspur": {
-        "ko": "2026-12-14T20:00:00Z",
-        "opp": "Hull City",
+        "ko": "2026-12-19T17:30:00Z",
+        "opp": "Liverpool",
+        "ha": "A"
+      },
+      "Brighton & Hove Albion": {
+        "ko": "2026-12-20T14:00:00Z",
+        "opp": "Ipswich Town",
+        "ha": "H"
+      },
+      "Ipswich Town": {
+        "ko": "2026-12-20T14:00:00Z",
+        "opp": "Brighton & Hove Albion",
+        "ha": "A"
+      },
+      "Nottingham Forest": {
+        "ko": "2026-12-20T14:00:00Z",
+        "opp": "Everton",
+        "ha": "H"
+      },
+      "Everton": {
+        "ko": "2026-12-20T14:00:00Z",
+        "opp": "Nottingham Forest",
+        "ha": "A"
+      },
+      "Sunderland": {
+        "ko": "2026-12-20T14:00:00Z",
+        "opp": "Crystal Palace",
+        "ha": "H"
+      },
+      "Crystal Palace": {
+        "ko": "2026-12-20T14:00:00Z",
+        "opp": "Sunderland",
+        "ha": "A"
+      },
+      "Arsenal": {
+        "ko": "2026-12-20T16:30:00Z",
+        "opp": "Manchester United",
+        "ha": "H"
+      },
+      "Manchester United": {
+        "ko": "2026-12-20T16:30:00Z",
+        "opp": "Arsenal",
+        "ha": "A"
+      },
+      "Chelsea": {
+        "ko": "2026-12-21T20:00:00Z",
+        "opp": "Aston Villa",
+        "ha": "H"
+      },
+      "Aston Villa": {
+        "ko": "2026-12-21T20:00:00Z",
+        "opp": "Chelsea",
         "ha": "A"
       }
     }
@@ -1280,6 +1370,26 @@
   ],
   "news": [
     {
+      "date": "2026-12-15",
+      "source": "Liverpool Echo",
+      "title": "Ronald Araujo 'suddenly puts Liverpool move on ice' as FSG set for discount on £47m deal",
+      "summary": "Liverpool defender Ronald Araujo has featured in all bar one games for Andoni Iraola's team so far this season",
+      "url": "https://www.liverpoolecho.co.uk/sport/football/transfer-news/ronald-araujo-liverpool-barcelona-transfer-35056977",
+      "amp": true,
+      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35057174.ece/ALTERNATES/s615/0_GettyImages-2308945192.jpg",
+      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35057174.ece/ALTERNATES/s1200/0_GettyImages-2308945192.jpg"
+    },
+    {
+      "date": "2026-12-15",
+      "source": "Liverpool Echo",
+      "title": "What Dominik Szoboszlai 'needs to learn' at Liverpool if he can't play in his best position",
+      "summary": "Former Liverpool star Don Hutchison speaks to the ECHO about the make-up of his old club's midfield and how to bring the best out of reigning Player of the Season, Dominik…",
+      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/what-dominik-szoboszlai-needs-learn-35056267",
+      "amp": true,
+      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35056532.ece/ALTERNATES/s615/0_GettyImages-2308392430.jpg",
+      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35056532.ece/ALTERNATES/s1200/0_GettyImages-2308392430.jpg"
+    },
+    {
       "date": "2026-12-14",
       "source": "BBC Sport",
       "title": "The Irishman thriving in Norway after leaving Liverpool",
@@ -1287,26 +1397,6 @@
       "url": "https://www.bbc.co.uk/sport/football/articles/cm0l321z6lj7o",
       "img": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/e433/live/ee710b10-f3fc-11f1-a443-271e54337b63.jpg",
       "big": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/e433/live/ee710b10-f3fc-11f1-a443-271e54337b63.jpg"
-    },
-    {
-      "date": "2026-12-14",
-      "source": "Liverpool Echo",
-      "title": "Three Liverpool left-back targets who could provide competition for Milos Kerkez",
-      "summary": "The Reds left-back has come under fire in recent weeks but finding a better left-back available on the market isn't straightforward",
-      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/three-liverpool-left-back-targets-35055233",
-      "amp": true,
-      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35055425.ece/ALTERNATES/s615/0_Liverpool-v-Leeds-United-Premier-League-202627.jpg",
-      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35055425.ece/ALTERNATES/s1200/0_Liverpool-v-Leeds-United-Premier-League-202627.jpg"
-    },
-    {
-      "date": "2026-12-14",
-      "source": "Liverpool Echo",
-      "title": "Steven Gerrard issues two contract demands as Liverpool urged not to repeat mistake",
-      "summary": "Liverpool icon Steven Gerrard has issued his former club a stark warning as some big contract decisions loom",
-      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-steven-gerrard-contract-transfer-35055658",
-      "amp": true,
-      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35055642.ece/ALTERNATES/s615/0_Screenshot-2026-12-14-170847.png",
-      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35055642.ece/ALTERNATES/s1200/0_Screenshot-2026-12-14-170847.png"
     },
     {
       "date": "2026-12-14",
@@ -2718,8 +2808,8 @@
   },
   "fullUpdated": "2026-12-14T12:16:33Z",
   "health": {
-    "football-data.org": "2026-12-15T10:02:36Z",
-    "News feeds": "2026-12-15T10:02:43Z",
+    "football-data.org": "2026-12-15T12:11:02Z",
+    "News feeds": "2026-12-15T12:11:08Z",
     "Claude": "2026-12-14T12:16:33Z"
   }
 }
