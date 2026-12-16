@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T20:00:55Z",
+  "updated": "2026-12-16T22:01:20Z",
   "venue": {
     "name": "Whiskey Girl",
     "address": "702 Fifth Ave (at G St), Gaslamp Quarter, San Diego, CA 92101",
@@ -872,74 +872,17 @@
       "score": "0-0",
       "r": "D",
       "comp": "Premier League"
+    },
+    {
+      "date": "2026-12-16",
+      "opp": "AFC Bournemouth",
+      "ha": "H",
+      "score": "4-2",
+      "r": "W",
+      "comp": "Carabao Cup QF"
     }
   ],
   "fixtures": [
-    {
-      "opp": "AFC Bournemouth",
-      "ha": "H",
-      "comp": "Carabao Cup QF",
-      "scope": "domestic",
-      "kickoff": "2026-12-16T20:00:00Z",
-      "venueClosed": false,
-      "watchAt": "whiskeygirl",
-      "usLocked": false,
-      "us": "Paramount+",
-      "usUrl": "https://www.cbssports.com/soccer/news/where-to-watch-liverpool-vs-bournemouth-prediction-live-stream-efl-carabao-cup-picks-kickoff-time-lineups/",
-      "ground": {
-        "name": "Anfield",
-        "city": "Liverpool",
-        "country": "England"
-      },
-      "oppKit": {
-        "id": "349",
-        "color": "f42727",
-        "alt": "b57edc",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png"
-      },
-      "forecast": {
-        "w": 52,
-        "d": 24,
-        "l": 24
-      },
-      "h2h": [
-        {
-          "date": "2026-09-20",
-          "ha": "A",
-          "score": "1-0",
-          "r": "W",
-          "comp": "Premier League"
-        },
-        {
-          "date": "2026-01-24",
-          "ha": "A",
-          "score": "2-3",
-          "r": "L",
-          "comp": "Premier League"
-        },
-        {
-          "date": "2025-08-15",
-          "ha": "H",
-          "score": "4-2",
-          "r": "W",
-          "comp": "Premier League"
-        },
-        {
-          "date": "2025-02-01",
-          "ha": "A",
-          "score": "2-0",
-          "r": "W",
-          "comp": "Premier League"
-        },
-        {
-          "date": "2024-09-21",
-          "ha": "H",
-          "score": "3-0",
-          "r": "W",
-          "comp": "Premier League"
-        }
-      ]
-    },
     {
       "kickoff": "2026-12-19T17:30:00Z",
       "opp": "Tottenham Hotspur",
@@ -1002,9 +945,9 @@
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png"
       },
       "forecast": {
-        "w": 50,
-        "d": 25,
-        "l": 25
+        "w": 52,
+        "d": 24,
+        "l": 24
       }
     },
     {
@@ -1078,7 +1021,55 @@
       "scope": "domestic",
       "venueClosed": false,
       "watchAt": "whiskeygirl",
-      "usLocked": false
+      "usLocked": false,
+      "ground": {
+        "name": "Villa Park",
+        "city": "Birmingham",
+        "country": "England"
+      },
+      "oppKit": {
+        "id": "362",
+        "color": "660e36",
+        "alt": "000000",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png"
+      },
+      "h2h": [
+        {
+          "date": "2026-05-15",
+          "ha": "A",
+          "score": "2-4",
+          "r": "L",
+          "comp": "Premier League"
+        },
+        {
+          "date": "2025-11-01",
+          "ha": "H",
+          "score": "2-0",
+          "r": "W",
+          "comp": "Premier League"
+        },
+        {
+          "date": "2025-02-19",
+          "ha": "A",
+          "score": "2-2",
+          "r": "D",
+          "comp": "Premier League"
+        },
+        {
+          "date": "2024-11-09",
+          "ha": "H",
+          "score": "2-0",
+          "r": "W",
+          "comp": "Premier League"
+        },
+        {
+          "date": "2024-05-13",
+          "ha": "A",
+          "score": "3-3",
+          "r": "D",
+          "comp": "Premier League"
+        }
+      ]
     },
     {
       "kickoff": "2027-01-02T15:00:00Z",
@@ -1380,6 +1371,25 @@
   "news": [
     {
       "date": "2026-12-16",
+      "source": "The Guardian",
+      "title": "Muñoz at the double as Liverpool sweep aside Bournemouth to reach Carabao Cup semis",
+      "summary": "The lineup may have changed but Liverpool vented frustrations that have been stored up over several weeks to reach the League Cup semi-finals for a 21st time.",
+      "url": "https://www.theguardian.com/football/2026/dec/16/liverpool-bournemouth-carabao-cup-quarter-final-match-report",
+      "img": "https://i.guim.co.uk/img/media/595e332ff7a11fa3e5bed6c18e7449bcd93e456a/384_0_2427_1942/master/2427.jpg?width=460&quality=85&auto=format&fit=max&s=dae4ae0e9f2f406eeb6d30d8dbb75140",
+      "big": "https://i.guim.co.uk/img/media/595e332ff7a11fa3e5bed6c18e7449bcd93e456a/384_0_2427_1942/master/2427.jpg?width=700&quality=85&auto=format&fit=max&s=67f860c0c42caf0bc99021f97ea8c60d"
+    },
+    {
+      "date": "2026-12-16",
+      "source": "Liverpool Echo",
+      "title": "Why Liverpool were denied penalty as reason for controversial handball decision explained",
+      "summary": "Liverpool felt aggrieved not to be awarded a spot kick against Bournemouth",
+      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-bournemouth-penalty-carabao-cup-35066754",
+      "amp": true,
+      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35066801.ece/ALTERNATES/s615/0_adams-handball-itv-grab.jpg",
+      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35066801.ece/ALTERNATES/s1200/0_adams-handball-itv-grab.jpg"
+    },
+    {
+      "date": "2026-12-16",
       "source": "Liverpool Echo",
       "title": "Liverpool facing transfer hijack after Man Utd talks with club 'expecting £58m offer'",
       "summary": "Manchested United have taken a liking to a possible Liverpool signing for 2027",
@@ -1387,16 +1397,6 @@
       "amp": true,
       "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article33785579.ece/ALTERNATES/s615/0_GettyImages-2267690046.jpg",
       "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article33785579.ece/ALTERNATES/s1200/0_GettyImages-2267690046.jpg"
-    },
-    {
-      "date": "2026-12-16",
-      "source": "Liverpool Echo",
-      "title": "Liverpool receive biggest payment out of Premier League clubs as FIFA reach £195m agreement",
-      "summary": "Liverpool did not compete in the Club World Cup but are set to benefit from it after FIFA agreed on how to distribute the £195million solidarity pot from the competition",
-      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-club-world-cup-fifa-35065779",
-      "amp": true,
-      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35066085.ece/ALTERNATES/s615/0_GettyImages-2309223516.jpg",
-      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35066085.ece/ALTERNATES/s1200/0_GettyImages-2309223516.jpg"
     },
     {
       "date": "2026-12-16",
@@ -1478,15 +1478,6 @@
       "url": "https://www.bbc.co.uk/sport/football/articles/cx5y102nv08ro",
       "img": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/a6ea/live/5df31740-f668-11f1-87da-8f7c42777607.jpg",
       "big": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/a6ea/live/5df31740-f668-11f1-87da-8f7c42777607.jpg"
-    },
-    {
-      "date": "2026-12-12",
-      "source": "Sky Sports",
-      "title": "Boos heard at Anfield as Liverpool held to goalless draw by Leeds",
-      "summary": "There were boos from sections of the Anfield crowd as Liverpool drew 0-0 with Leeds and extended their winless streak in all competitions to three matches.",
-      "url": "https://www.skysports.com/football/liverpool-vs-leeds-united/report/559591",
-      "img": "https://e2.365dm.com/26/12/768x432/skysports-liverpool-alexander-isak_7431466.jpg?20261212171717",
-      "big": "https://e2.365dm.com/26/12/1600x900/skysports-liverpool-alexander-isak_7431466.jpg?20261212171717"
     }
   ],
   "outlets": [
@@ -2817,8 +2808,8 @@
   },
   "fullUpdated": "2026-12-16T12:16:22Z",
   "health": {
-    "football-data.org": "2026-12-16T20:00:49Z",
-    "News feeds": "2026-12-16T20:00:54Z",
+    "football-data.org": "2026-12-16T22:00:57Z",
+    "News feeds": "2026-12-16T22:01:01Z",
     "Claude": "2026-12-16T12:16:22Z"
   },
   "cups": {
@@ -3217,9 +3208,12 @@
           "h": "C Palace",
           "hid": "384",
           "hl": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
+          "hs": 1,
+          "w": "h",
           "a": "Sunderland",
           "aid": "366",
-          "al": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png"
+          "al": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
+          "as": 0
         },
         {
           "r": "QF",
@@ -3228,9 +3222,12 @@
           "h": "Liverpool",
           "hid": "364",
           "hl": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
+          "hs": 4,
+          "w": "h",
           "a": "Bournemouth",
           "aid": "349",
-          "al": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png"
+          "al": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
+          "as": 2
         },
         {
           "r": "QF",

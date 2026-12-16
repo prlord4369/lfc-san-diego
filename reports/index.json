@@ -375,5 +375,22 @@
   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
   "card": true,
   "pos": "3rd in the PL"
+ },
+ {
+  "id": "2026-12-16-afc-bournemouth",
+  "date": "2026-12-16",
+  "kickoff": "2026-12-16T20:00:00Z",
+  "comp": "Carabao Cup QF",
+  "opp": "AFC Bournemouth",
+  "ha": "H",
+  "score": "4-2",
+  "r": "W",
+  "scorers": [
+   "McConnell",
+   "Muñoz",
+   "Nyoni"
+  ],
+  "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
+  "card": true
  }
 ]
