@@ -1638,6 +1638,60 @@ a.fm-sq:hover { outline: 2px solid var(--fg); outline-offset: 1px; }
 .rs-rep:hover { background: var(--red); color: var(--on-red); }
 .cup .lt td.res .cup-rep { display: block; margin-top: 4px; color: var(--red); font: 700 .74rem/1.2 var(--font-body); text-decoration: none; }
 .cup .lt td.res .cup-rep:hover { text-decoration: underline; }
+/* Cup brackets (2026-12-15): two-sided on computers (.cb-pc), last eight + round lists on phones (.cb-ph) */
+.cb { margin: 4px 0 18px; }
+.cb-ph { display: none; }
+@media (max-width: 720px) { .cb-pc { display: none; } .cb-ph { display: block; } }
+.cb-h { font: 700 .72rem/1 var(--font-body); text-transform: uppercase; letter-spacing: .1em; color: var(--muted); margin: 18px 0 8px; }
+.cb-wrap { overflow-x: auto; padding-bottom: 6px; -webkit-overflow-scrolling: touch; }
+.cb-bk { display: flex; gap: 22px; width: max-content; }
+.cb-col { flex: none; width: 168px; display: flex; flex-direction: column; }
+.cb-rh { font: 700 .66rem/1 var(--font-body); text-transform: uppercase; letter-spacing: .08em; color: var(--muted); height: 22px; text-align: center; white-space: nowrap; }
+.cb-slots { flex: 1; display: flex; flex-direction: column; }
+.cb-pair { flex: 1; display: flex; flex-direction: column; position: relative; }
+.cb-slot { flex: 1; display: flex; align-items: center; position: relative; padding: 4px 0; }
+.cb-col:not(:last-child) .cb-slot::after { content: ""; position: absolute; right: -11px; top: 50%; width: 11px; border-top: 1px solid var(--muted); opacity: .55; }
+.cb-col:not(:last-child) .cb-pair:not(.one)::after { content: ""; position: absolute; right: -11px; top: 25%; bottom: 25%; border-right: 1px solid var(--muted); opacity: .55; }
+.cb-col:not(:first-child):not(.end) .cb-slot::before { content: ""; position: absolute; left: -11px; top: 50%; width: 11px; border-top: 1px solid var(--muted); opacity: .55; }
+.cb-col .cb-slot.us::after, .cb-col .cb-pair.us::after, .cb-col .cb-slot.us::before { border-color: var(--red); border-width: 2px; opacity: 1; }
+.cb-tie { width: 100%; background: var(--surface); border: 1px solid var(--line); border-radius: 8px; overflow: hidden; font-size: .8rem; }
+.cb-tie.us { border-color: var(--red); box-shadow: 0 0 0 1px var(--red); }
+.cb-tm { display: flex; align-items: center; gap: 6px; padding: 5px 7px; min-height: 26px; }
+.cb-tm + .cb-tm { border-top: 1px solid var(--line); }
+.cb-tm img, .cb-tm i { width: 16px; height: 16px; object-fit: contain; flex: none; }
+.cb-n { flex: 1; min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.cb-s { font-weight: 700; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.cb-p { font-size: .68rem; font-weight: 600; color: var(--muted); margin-left: 1px; }
+.cb-tm.out { color: var(--muted); }
+.cb-tm.out img { opacity: .5; }
+.cb-tm.win { font-weight: 700; }
+.cb-tm.us { background: color-mix(in srgb, var(--red) 9%, transparent); }
+.cb-tm.us .cb-n { color: var(--red); font-weight: 700; }
+.cb-when { font-size: .68rem; color: var(--muted); padding: 3px 7px 4px; border-top: 1px dashed var(--line); }
+.cb-tbd { width: 100%; border: 1px dashed var(--muted); border-radius: 8px; padding: 10px 8px; font-size: .74rem; color: var(--muted); text-align: center; line-height: 1.35; }
+.cb-tbd.final { border-color: var(--gold); color: var(--gold); }
+.cb-tbd b { display: block; color: var(--fg); font-size: .8rem; }
+/* Two-sided: the right half is the same bracket mirrored, its boxes turned back the right way round */
+.cb-two { display: flex; gap: 12px; width: max-content; margin: 0 auto; }
+.cb-two .cb-side { display: flex; }
+.cb-two .cb-bk { gap: 12px; }
+.cb-two .cb-col { width: 124px; }
+.cb-two .cb-tie { font-size: .74rem; }
+.cb-two .cb-tm { gap: 4px; padding: 4px 5px; }
+.cb-two .cb-col:not(:last-child) .cb-slot::after { right: -7px; width: 7px; }
+.cb-two .cb-col:not(:last-child) .cb-pair:not(.one)::after { right: -7px; }
+.cb-two .cb-col:not(:first-child) .cb-slot::before { left: -6px; width: 6px; }
+.cb-mirror { transform: scaleX(-1); }
+.cb-mirror .cb-tie, .cb-mirror .cb-rh, .cb-mirror .cb-tbd { transform: scaleX(-1); }
+.cb-mid { width: 136px; flex: none; display: flex; flex-direction: column; justify-content: center; gap: 12px; padding-top: 22px; }
+.cb-mid .cb-rh { height: auto; margin-bottom: -6px; }
+.cb-legend { font-size: .74rem; color: var(--muted); margin: 10px 0 0; }
+.cb-legend i { display: inline-block; width: 18px; border-top: 2px solid var(--red); vertical-align: middle; margin-right: 5px; }
+.cb-chips { display: flex; gap: 6px; margin-bottom: 10px; overflow-x: auto; scrollbar-width: none; }
+.cb-chips button { font: 700 .76rem/1 var(--font-body); padding: 7px 12px; border-radius: 999px; border: 1px solid var(--line); background: var(--surface); color: var(--fg); cursor: pointer; white-space: nowrap; }
+.cb-chips button.on { background: var(--red); border-color: var(--red); color: #fff; }
+.cb-rl { display: grid; gap: 6px; }
+.cb-more { font: 700 .8rem/1 var(--font-body); color: var(--red); background: none; border: 0; padding: 10px 0 0; cursor: pointer; }
 .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 .h2h-list a.sc { color: inherit; text-decoration: none; }
 .h2h-list a.sc:hover { text-decoration: underline; }
@@ -3559,8 +3613,139 @@ function render(data) {
   }
   document.getElementById("clt-empty").hidden = hasRows(clt);
 
+  // Cup brackets (owner, 2026-12-15, mock-up mockups/cup-brackets/): every tie from the round Liverpool joined, from
+  // data.cups (update.py fetch_cup_draws, ESPN). Computers: a two-sided bracket, top half of the draw left, bottom half
+  // mirrored right, meeting in the middle ("D"). Phones: a bracket from the last eight, the earlier rounds as lists
+  // ("B"). Both cups are re-drawn each round, so the rounds not drawn yet show as boxes.
+  var CB_LFC = "364";
+  var cbName = function (r) {
+    return { R1: "1st round", R2: "2nd round", R3: "3rd round", R4: "4th round", R5: "5th round", QF: "Quarter-finals", SF: "Semi-finals", Final: "Final" }[r] || r;
+  };
+  var cbUs = function (t) { return t && (t.hid === CB_LFC || t.aid === CB_LFC); };
+  var cbWin = function (t) { return t.w === "h" ? t.hid : t.w === "a" ? t.aid : null; };
+  var cbWhen = function (ko) {
+    var d = new Date(ko);
+    return isNaN(d) ? "" : fmt(d, { weekday: "short", month: "short", day: "numeric" }) + " · " + fmt(d, { hour: "numeric", minute: "2-digit" }) + " " + ptZone(d);
+  };
+  var cbTie = function (t) {
+    var row = function (s) {
+      var won = t.w === s, sc = t[s + "s"], p = t[s + "p"];
+      return "<div class=\"cb-tm" + (won ? " win" : "") + (t.w && !won ? " out" : "") + (t[s + "id"] === CB_LFC ? " us" : "") + "\">" +
+        (t[s + "l"] ? "<img src=\"" + esc(t[s + "l"]) + "\" alt=\"\" loading=\"lazy\" onerror=\"this.style.visibility='hidden'\">" : "<i></i>") +
+        "<span class=\"cb-n\">" + esc(t[s] || "") + "</span>" +
+        (typeof sc === "number" ? "<span class=\"cb-s\">" + sc + (typeof p === "number" ? "<span class=\"cb-p\">(" + p + ")</span>" : "") + "</span>" : "") + "</div>";
+    };
+    var legs = Array.isArray(t.legs) ? t.legs : null, note = "";
+    if (legs) note = typeof t.hs === "number" ? "Aggregate · " + legs.map(function (l) { return l.hs + "–" + l.as; }).join(", ")
+      : legs.map(function (l, i) { return (i ? "2nd leg " : "1st leg ") + (typeof l.hs === "number" ? l.hs + "–" + l.as : fmt(new Date(l.ko), { month: "short", day: "numeric" })); }).join(" · ");
+    else if (typeof t.hs !== "number") note = cbWhen(t.ko);
+    return "<div class=\"cb-tie" + (cbUs(t) ? " us" : "") + "\">" + row("h") + row("a") + (note ? "<div class=\"cb-when\">" + esc(note) + "</div>" : "") + "</div>";
+  };
+  // Order the earlier rounds so each pair of ties feeds the tie its winners played next (built back from the latest
+  // round, Liverpool's tie first); a tie not found (e.g. not finished yet) leaves an empty slot
+  var cbTree = function (ties, rounds) {
+    var by = {}, cols = [], n = rounds.length;
+    rounds.forEach(function (r) { by[r] = ties.filter(function (t) { return t.r === r; }); });
+    cols[n - 1] = by[rounds[n - 1]].slice().sort(function (a, b) { return cbUs(b) - cbUs(a); });
+    for (var i = n - 2; i >= 0; i--) {
+      var out = [], used = [];
+      cols[i + 1].forEach(function (t) {
+        [t && t.hid, t && t.aid].forEach(function (id) {
+          var f = id && by[rounds[i]].filter(function (p) { return cbWin(p) === id || (!p.w && (p.hid === id || p.aid === id)); })[0];
+          out.push(f || null); if (f) used.push(f);
+        });
+      });
+      cols[i] = out;
+    }
+    return cols;
+  };
+  var cbBox = function (b) { return "<div class=\"cb-tbd" + (b.final ? " final" : "") + "\"><b>" + esc(b.title) + "</b>" + esc(b.text || "") + "</div>"; };
+  var cbBracket = function (cols, names, future) {
+    var h = "<div class=\"cb-bk\">";
+    cols.forEach(function (col, ci) {
+      h += "<div class=\"cb-col\"><div class=\"cb-rh\">" + esc(names[ci]) + "</div><div class=\"cb-slots\">";
+      for (var k = 0; k < col.length; k += 2) {
+        var two = col.slice(k, k + 2), up = two.some(cbUs) && ci < cols.length - 1;
+        h += "<div class=\"cb-pair" + (up ? " us" : "") + (two.length < 2 ? " one" : "") + "\">" + two.map(function (t) {
+          return "<div class=\"cb-slot" + (cbUs(t) ? " us" : "") + "\">" + (t ? cbTie(t) : "<div class=\"cb-tbd\">–</div>") + "</div>";
+        }).join("") + "</div>";
+      }
+      h += "</div></div>";
+    });
+    (future || []).forEach(function (b) {
+      h += "<div class=\"cb-col end\"><div class=\"cb-rh\">" + esc(b.name) + "</div><div class=\"cb-slots\"><div class=\"cb-slot\">" + cbBox(b) + "</div></div></div>";
+    });
+    return h + "</div>";
+  };
+  var cbList = function (key, ties, r, all) {
+    var list = ties.filter(function (t) { return t.r === r; }).sort(function (a, b) { return cbUs(b) - cbUs(a) || (a.ko < b.ko ? -1 : 1); });
+    var shown = all ? list : list.slice(0, 6);
+    return "<div class=\"cb-rl\">" + shown.map(cbTie).join("") + "</div>" +
+      (list.length > shown.length ? "<button type=\"button\" class=\"cb-more\" data-cb-all=\"" + esc(r) + "\">Show all " + list.length + " ties ▾</button>" : "");
+  };
+  var cupBracket = function (key) {
+    var cup = (data.cups || {})[key];
+    if (!cup || !Array.isArray(cup.ties) || !Array.isArray(cup.rounds) || !cup.ties.length) return "";
+    var ties = cup.ties.filter(function (t) { return t && t.r && t.hid && t.aid; });
+    var order = cup.rounds.map(function (r) { return r.r; });
+    var drawn = order.filter(function (r) { return ties.some(function (t) { return t.r === r; }); });
+    if (!drawn.length) return "";
+    var last = drawn[drawn.length - 1];
+    var future = order.slice(order.indexOf(last) + 1).map(function (r, i, rest) {
+      var prev = i ? cbName(rest[i - 1]) : cbName(last);
+      return r === "Final" ? { name: "Final", title: "Final", text: "Wembley", final: true }
+        : { name: cbName(r), title: cbName(r), text: (key === "lc" && r === "SF" ? "Two legs · " : "") + "Draw after the " + prev.toLowerCase() };
+    });
+    if (future.length > 2) future = [future[0], future[future.length - 1]];   // the next round and the final are enough
+    // Computers: two-sided
+    var cols = cbTree(ties, drawn), names = drawn.map(cbName), pc;
+    var top = cols[cols.length - 1].length;
+    if (top === 1 && cols.length > 1) {   // the final is drawn: it goes in the middle
+      var fin = cols.pop(); names.pop();
+      future = [{ tie: fin[0] }];
+    }
+    var lastLen = cols[cols.length - 1].length;
+    if (lastLen % 2 === 0 && lastLen >= 2) {
+      var half = function (s) { return cols.map(function (c) { var n = c.length / 2; return s ? c.slice(n) : c.slice(0, n); }); };
+      pc = "<div class=\"cb-two\"><div class=\"cb-side\">" + cbBracket(half(0), names) + "</div>" +
+        "<div class=\"cb-mid\">" + future.map(function (b) { return b.tie ? "<div class=\"cb-rh\">Final</div>" + cbTie(b.tie) : cbBox(b); }).join("") + "</div>" +
+        "<div class=\"cb-side cb-mirror\">" + cbBracket(half(1), names) + "</div></div>";
+    } else {
+      pc = cbBracket(cols, names, future.filter(function (b) { return !b.tie; }));
+    }
+    // Phones: a bracket from the last eight, the earlier rounds as lists
+    var qf = order.indexOf("QF"), late = drawn.filter(function (r) { return order.indexOf(r) >= qf; });
+    var early = drawn.filter(function (r) { return late.indexOf(r) < 0; });
+    var ph = "<h4 class=\"cb-h\">The last eight</h4>" + (late.length
+      ? "<div class=\"cb-wrap\">" + cbBracket(cbTree(ties, late), late.map(cbName), order.slice(order.indexOf(late[late.length - 1]) + 1).map(function (r, i, rest) {
+        return r === "Final" ? { name: "Final", title: "Final", text: "Wembley", final: true }
+          : { name: cbName(r), title: cbName(r), text: (key === "lc" && r === "SF" ? "Two legs · " : "") + "Draw after the " + cbName(i ? rest[i - 1] : late[late.length - 1]).toLowerCase() };
+      })) + "</div>"
+      : cbBox({ title: "Bracket from the quarter-finals", text: "Shows once eight clubs are left." }));
+    if (early.length) {
+      var on = early[early.length - 1];
+      ph += "<h4 class=\"cb-h\">Earlier rounds</h4><div class=\"cb-chips\">" + early.slice().reverse().map(function (r) {
+        return "<button type=\"button\" data-cb-r=\"" + esc(r) + "\"" + (r === on ? " class=\"on\" aria-pressed=\"true\"" : " aria-pressed=\"false\"") + ">" + esc(cbName(r)) + "</button>";
+      }).join("") + "</div><div class=\"cb-lists\">" + cbList(key, ties, on) + "</div>";
+    }
+    return "<div class=\"cb\"><div class=\"cb-pc\"><div class=\"cb-wrap\">" + pc + "</div>" +
+      "<p class=\"cb-legend\"><i></i>Liverpool's path · top half of the draw on the left, bottom half on the right · the draw is made again before each round</p></div>" +
+      "<div class=\"cb-ph\">" + ph + "<p class=\"cb-legend\"><i></i>Liverpool · the draw is made again before each round</p></div></div>";
+  };
+  ["lc", "fa"].forEach(function (key) {
+    document.getElementById("cup-" + key).onclick = function (e) {
+      var b = e.target.closest("[data-cb-r], [data-cb-all]"), cup = (data.cups || {})[key];
+      if (!b || !cup) return;
+      var box = this.querySelector(".cb-lists"), r = b.getAttribute("data-cb-r");
+      if (r) {
+        this.querySelectorAll(".cb-chips button").forEach(function (c) { var on = c === b; c.classList.toggle("on", on); c.setAttribute("aria-pressed", on); });
+        box.innerHTML = cbList(key, cup.ties, r);
+      } else box.innerHTML = cbList(key, cup.ties, b.getAttribute("data-cb-all"), true);
+    };
+  });
+
   // Cup runs from results + fixtures. The cups are knockouts, so there's no table: one row per round.
-  var cupRun = function (prefix, intro, notStarted) {
+  var cupRun = function (prefix, intro, notStarted, key) {
     var played = data.results.filter(function (r) { return r.comp.indexOf(prefix) === 0; })
       .sort(function (a, b) { return a.date < b.date ? -1 : 1; });
     var coming = fixtures.filter(function (f) { return f.comp.indexOf(prefix) === 0; });
@@ -3582,16 +3767,17 @@ function render(data) {
       : last && last.r === "L" ? "<p class=\"cup-status out\">Knocked out by " + esc(last.opp) + ".</p>"
       : last ? "<p class=\"cup-status alive\">Through to the next round. Waiting for the draw.</p>"
       : "<p class=\"cup-status\">" + notStarted + "</p>";
-    return status + (rows.length ? "<div class=\"lt-wrap\"><table class=\"lt\"><thead><tr><th style=\"text-align:left\">Round</th>" +
+    var bk = cupBracket(key);
+    return status + bk + (rows.length ? (bk ? "<h4 class=\"cb-h\">Liverpool's run</h4>" : "") + "<div class=\"lt-wrap\"><table class=\"lt\"><thead><tr><th style=\"text-align:left\">Round</th>" +
       "<th style=\"text-align:left\">Date</th><th class=\"tm\">Opponent</th><th>Result</th></tr></thead><tbody>" + rows.join("") + "</tbody></table></div>" : "") +
       "<p class=\"note\">" + intro + "</p>";
   };
   document.getElementById("cup-lc").innerHTML = cupRun("Carabao Cup",
     "A knockout competition, so there's no league table. Clubs playing in Europe join in the third round; the final is at Wembley.",
-    "Liverpool haven't played in this season's competition yet.");
+    "Liverpool haven't played in this season's competition yet.", "lc");
   document.getElementById("cup-fa").innerHTML = cupRun("FA Cup",
     "A knockout competition, so there's no league table. Premier League clubs join in the third round in early January; the draw is made in early December.",
-    "Liverpool join in the third round in January. The opponent comes from the draw in early December.");
+    "Liverpool join in the third round in January. The opponent comes from the draw in early December.", "fa");
 
   // Tabs: click or arrow keys. Opening the Standings page always starts on the Premier League tab (see route).
   var tabs = [].slice.call(document.querySelectorAll("#table-view .tabs [role=tab]"));
