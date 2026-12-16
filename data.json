@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T09:10:08Z",
+  "updated": "2026-12-16T12:16:23Z",
   "venue": {
     "name": "Whiskey Girl",
     "address": "702 Fifth Ave (at G St), Gaslamp Quarter, San Diego, CA 92101",
@@ -1091,23 +1091,21 @@
       "usLocked": false
     },
     {
-      "opp": "Nottingham Forest",
-      "ha": "A",
-      "comp": "FA Cup R3",
-      "scope": "domestic",
-      "tbc": true,
-      "kickoff": "2027-01-04T12:00:00Z",
-      "dateTbc": true,
-      "venueClosed": false,
-      "watchAt": "whiskeygirl",
-      "usLocked": false
-    },
-    {
       "kickoff": "2027-01-05T20:15:00Z",
       "opp": "Sunderland",
       "ha": "A",
       "comp": "Premier League",
       "scope": "domestic",
+      "venueClosed": false,
+      "watchAt": "whiskeygirl",
+      "usLocked": false
+    },
+    {
+      "opp": "Nottingham Forest",
+      "ha": "A",
+      "comp": "FA Cup R3",
+      "scope": "domestic",
+      "kickoff": "2027-01-09T17:15:00Z",
       "venueClosed": false,
       "watchAt": "whiskeygirl",
       "usLocked": false
@@ -1323,7 +1321,7 @@
       "pos": "DF",
       "status": "out",
       "issue": "Knee",
-      "detail": "Still sidelined with a knee problem, so he misses the Bournemouth Carabao Cup quarter-final. Iraola said he does not know a timescale and will reassess after the Bournemouth game.",
+      "detail": "He has missed the Porto and Leeds games and is ruled out of the Bournemouth tie. Iraola has no timescale and will reassess after that match.",
       "source": "Liverpool FC",
       "url": "https://www.liverpoolfc.com/news/lfc-injury-update-virgil-van-dijk-ryan-gravenberch-and-wataru-endo",
       "reported": "2026-12-15"
@@ -1332,8 +1330,8 @@
       "player": "Ryan Gravenberch",
       "pos": "MF",
       "status": "out",
-      "issue": "Heel",
-      "detail": "A persistent heel problem keeps him out of the Bournemouth game, and he is training on his own. Liverpool.com lists a possible return against Hull City on December 26.",
+      "issue": "Injury",
+      "detail": "He is ruled out of the Bournemouth game and last played at the end of October. No firm return date has been given.",
       "source": "Liverpool FC",
       "url": "https://www.liverpoolfc.com/news/lfc-injury-update-virgil-van-dijk-ryan-gravenberch-and-wataru-endo",
       "reported": "2026-12-15"
@@ -1342,8 +1340,8 @@
       "player": "Wataru Endo",
       "pos": "MF",
       "status": "out",
-      "issue": "Muscle",
-      "detail": "He remains sidelined with a muscle injury and has been absent since the November international break. No return date has been given.",
+      "issue": "Soleus",
+      "detail": "He has been out since the November international break with a soleus problem. Iraola's plan points to a return around the start of January.",
       "source": "Liverpool FC",
       "url": "https://www.liverpoolfc.com/news/lfc-injury-update-virgil-van-dijk-ryan-gravenberch-and-wataru-endo",
       "reported": "2026-12-15"
@@ -1353,9 +1351,9 @@
       "pos": "DF",
       "status": "out",
       "issue": "ACL",
-      "detail": "He is not in the matchday squad for Bournemouth as he works back to full sharpness. He is expected to be the first of the long-term absentees back, but needs more minutes with the U21s first.",
-      "source": "Liverpool.com",
-      "url": "https://www.liverpool.com/liverpool-fc-news/features/andoni-iraola-bournemouth-carabao-cup-35061098",
+      "detail": "He is not in the Bournemouth plan as he builds up minutes with the U21s. He is the first of the long-term absentees expected to be available again.",
+      "source": "Liverpool FC",
+      "url": "https://www.liverpoolfc.com/news/andoni-iraolas-update-on-conor-bradley-hugo-ekitike-and-giovanni-leoni",
       "reported": "2026-12-15"
     },
     {
@@ -1363,23 +1361,42 @@
       "pos": "DF",
       "status": "out",
       "issue": "Knee",
-      "detail": "He is still recovering from knee surgery and is due back after Leoni, likely early in 2027. No confirmed first-team return date has been set.",
-      "source": "Liverpool.com",
-      "url": "https://www.liverpool.com/liverpool-fc-news/features/andoni-iraola-bournemouth-carabao-cup-35061098",
+      "detail": "He is still recovering from a long-term knee problem and is due back after Leoni. No first-team return date has been set.",
+      "source": "Liverpool FC",
+      "url": "https://www.liverpoolfc.com/news/andoni-iraolas-update-on-conor-bradley-hugo-ekitike-and-giovanni-leoni",
       "reported": "2026-12-15"
     },
     {
       "player": "Hugo Ekitike",
       "pos": "FW",
       "status": "out",
-      "issue": "Achilles",
-      "detail": "He is recovering from Achilles surgery and is expected to return around January or later in early 2027. He misses the Bournemouth game.",
-      "source": "Liverpool.com",
-      "url": "https://www.liverpool.com/liverpool-fc-news/features/andoni-iraola-bournemouth-carabao-cup-35061098",
+      "issue": "Long-term injury",
+      "detail": "He is still sidelined and, per Iraola, is expected to be the last of the three long-term absentees back. He misses the Bournemouth game.",
+      "source": "Liverpool FC",
+      "url": "https://www.liverpoolfc.com/news/andoni-iraolas-update-on-conor-bradley-hugo-ekitike-and-giovanni-leoni",
       "reported": "2026-12-15"
     }
   ],
   "news": [
+    {
+      "date": "2026-12-16",
+      "source": "BBC Sport",
+      "title": "Van Dijk challenge on Welbeck should have been penalty - panel",
+      "summary": "Chelsea should have been awarded a spot-kick on VAR review in their 3-0 victory over Liverpool, the KMI Panel has ruled.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmvg2643w43do",
+      "img": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/aab5/live/31668de0-f93a-11f1-a6e4-e9bb739c70df.jpg",
+      "big": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/aab5/live/31668de0-f93a-11f1-a6e4-e9bb739c70df.jpg"
+    },
+    {
+      "date": "2026-12-16",
+      "source": "Liverpool Echo",
+      "title": "Liverpool discover major VAR and referee error as Premier League panel reach agreement",
+      "summary": "The Premier League's KMI Panel has reviewed the incident and revealed its findings",
+      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-var-chelsea-van-dijk-35062237",
+      "amp": true,
+      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35062265.ece/ALTERNATES/s615/0_GettyImages-2308377559.jpg",
+      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35062265.ece/ALTERNATES/s1200/0_GettyImages-2308377559.jpg"
+    },
     {
       "date": "2026-12-16",
       "source": "The Guardian",
@@ -1398,16 +1415,6 @@
       "amp": true,
       "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35028639.ece/ALTERNATES/s615/1_Leoni.png",
       "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35028639.ece/ALTERNATES/s1200/1_Leoni.png"
-    },
-    {
-      "date": "2026-12-15",
-      "source": "Liverpool Echo",
-      "title": "Liverpool transfer news: Trent Alexander-Arnold final decision as Andoni Iraola handed £47m blow",
-      "summary": "Liverpool are preparing for their Carabao Cup match against Bournemouth but transfer rumours are rife with the January window looming",
-      "url": "https://www.liverpoolecho.co.uk/sport/football/transfer-news/liverpool-transfers-alexander-arnold-araujo-35060730",
-      "amp": true,
-      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35060699.ece/ALTERNATES/s615/0_GettyImages-2309037141.jpg",
-      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35060699.ece/ALTERNATES/s1200/0_GettyImages-2309037141.jpg"
     },
     {
       "date": "2026-12-15",
@@ -1480,15 +1487,6 @@
       "url": "https://www.bbc.co.uk/sport/football/articles/c3ewvqjdznvyo",
       "img": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/5f2e/live/8ac42620-f577-11f1-bfbb-f7af3aca34ba.jpg",
       "big": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/5f2e/live/8ac42620-f577-11f1-bfbb-f7af3aca34ba.jpg"
-    },
-    {
-      "date": "2026-12-11",
-      "source": "BBC Sport",
-      "title": "Resurgent Wirtz named Premier League player of month",
-      "summary": "Liverpool legend Steven Gerrard pinpoints the reasons for playmaker Florian Wirtz's improvement in form.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cq4gny1mlnr8o",
-      "img": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/f921/live/e38f2dc0-f556-11f1-a3b0-edb0cfb0b68a.jpg",
-      "big": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/f921/live/e38f2dc0-f556-11f1-a3b0-edb0cfb0b68a.jpg"
     }
   ],
   "outlets": [
@@ -2817,11 +2815,11 @@
     "headlinesFor": null,
     "checked": "2026-12-16"
   },
-  "fullUpdated": "2026-12-16T05:55:29Z",
+  "fullUpdated": "2026-12-16T12:16:22Z",
   "health": {
-    "football-data.org": "2026-12-16T09:10:03Z",
-    "News feeds": "2026-12-16T09:10:07Z",
-    "Claude": "2026-12-16T05:55:29Z"
+    "football-data.org": "2026-12-16T12:15:41Z",
+    "News feeds": "2026-12-16T12:15:44Z",
+    "Claude": "2026-12-16T12:16:22Z"
   },
   "cups": {
     "lc": {

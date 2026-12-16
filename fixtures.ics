@@ -133,6 +133,19 @@ LAST-MODIFIED:20261203T204332Z
 SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-fa-cup-r3-nottingham-forest-a@lfcsandiego.com
+DTSTART:20270109T171500Z
+DTEND:20270109T191500Z
+SUMMARY:Nottingham Forest v Liverpool
+LOCATION:Whiskey Girl\, 702 Fifth Ave (at G St)\, Gaslamp Quarter\, San Di
+ ego\, CA 92101
+DESCRIPTION:FA Cup R3\nTimes can change: https://www.lfcsandiego.com/
+URL:https://www.lfcsandiego.com/
+DTSTAMP:20261216T121623Z
+LAST-MODIFIED:20261216T121623Z
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-premier-league-crystal-palace-h@lfcsandiego.com
 DTSTART:20270116T150000Z
 DTEND:20270116T170000Z
