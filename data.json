@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T05:55:33Z",
+  "updated": "2026-12-16T07:27:04Z",
   "venue": {
     "name": "Whiskey Girl",
     "address": "702 Fifth Ave (at G St), Gaslamp Quarter, San Diego, CA 92101",
@@ -898,9 +898,9 @@
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png"
       },
       "forecast": {
-        "w": 48,
+        "w": 47,
         "d": 25,
-        "l": 27
+        "l": 28
       },
       "h2h": [
         {
@@ -1383,22 +1383,22 @@
     {
       "date": "2026-12-15",
       "source": "Liverpool Echo",
-      "title": "Andoni Iraola calls for summer rule change amid hectic Liverpool schedule",
-      "summary": "Andoni Iraola was speaking ahead of Liverpool's Carabao Cup quarter-final tie against Bournemouth at Anfield on Wednesday night",
-      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/andoni-iraola-calls-summer-rule-35059828",
+      "title": "Nine players guaranteed to miss Liverpool vs Bournemouth as Giovanni Leoni timeline set",
+      "summary": "Full team news ahead of the Carabao Cup quarter-final between Premier League rivals Liverpool and Bournemouth at Anfield on Wednesday",
+      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/nine-players-guaranteed-miss-liverpool-35059479",
       "amp": true,
-      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35059959.ece/ALTERNATES/s615/0_GettyImages-2309544134.jpg",
-      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35059959.ece/ALTERNATES/s1200/0_GettyImages-2309544134.jpg"
+      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35028639.ece/ALTERNATES/s615/1_Leoni.png",
+      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35028639.ece/ALTERNATES/s1200/1_Leoni.png"
     },
     {
       "date": "2026-12-15",
       "source": "Liverpool Echo",
-      "title": "Liverpool given definitive reason why Florian Wirtz didn't get a penalty vs Leeds",
-      "summary": "Many Liverpool fans were left furious by the decision during the goalless draw at Anfield",
-      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-florian-wirtz-penalty-leeds-35061177",
+      "title": "Liverpool transfer news: Trent Alexander-Arnold final decision as Andoni Iraola handed £47m blow",
+      "summary": "Liverpool are preparing for their Carabao Cup match against Bournemouth but transfer rumours are rife with the January window looming",
+      "url": "https://www.liverpoolecho.co.uk/sport/football/transfer-news/liverpool-transfers-alexander-arnold-araujo-35060730",
       "amp": true,
-      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35061185.ece/ALTERNATES/s615/0_GettyImages-2309527940.jpg",
-      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35061185.ece/ALTERNATES/s1200/0_GettyImages-2309527940.jpg"
+      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35060699.ece/ALTERNATES/s615/0_GettyImages-2309037141.jpg",
+      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35060699.ece/ALTERNATES/s1200/0_GettyImages-2309037141.jpg"
     },
     {
       "date": "2026-12-15",
@@ -2819,8 +2819,8 @@
   },
   "fullUpdated": "2026-12-16T05:55:29Z",
   "health": {
-    "football-data.org": "2026-12-16T05:54:44Z",
-    "News feeds": "2026-12-16T05:54:51Z",
+    "football-data.org": "2026-12-16T07:26:58Z",
+    "News feeds": "2026-12-16T07:27:02Z",
     "Claude": "2026-12-16T05:55:29Z"
   },
   "cups": {
