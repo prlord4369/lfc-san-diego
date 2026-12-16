@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T12:16:23Z",
+  "updated": "2026-12-16T15:30:52Z",
   "venue": {
     "name": "Whiskey Girl",
     "address": "702 Fifth Ave (at G St), Gaslamp Quarter, San Diego, CA 92101",
@@ -898,9 +898,9 @@
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png"
       },
       "forecast": {
-        "w": 47,
-        "d": 25,
-        "l": 28
+        "w": 49,
+        "d": 24,
+        "l": 27
       },
       "h2h": [
         {
@@ -1381,6 +1381,24 @@
     {
       "date": "2026-12-16",
       "source": "BBC Sport",
+      "title": "Arsenal won title despite most injuries in Europe",
+      "summary": "Arsenal won the Premier League title last season despite having more injuries than any other team in Europe's top-five leagues.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqn4e9kmmd7ro",
+      "img": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/e711/live/107f62c0-f95b-11f1-b36e-f5b06db2f034.jpg",
+      "big": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/e711/live/107f62c0-f95b-11f1-b36e-f5b06db2f034.jpg"
+    },
+    {
+      "date": "2026-12-16",
+      "source": "Sky Sports",
+      "title": "Liverpool eye Monaco midfielder previously targeted by Chelsea",
+      "summary": "Liverpool are interested in Monaco midfielder Lamine Camara and will consider making a move in January.",
+      "url": "https://www.skysports.com/football/news/11669/13624483/liverpool-transfer-news-club-interested-in-monaco-midfielder-lamine-camara-ahead-of-january-window",
+      "img": "https://e1.365dm.com/26/09/768x432/skysports-lamine-camara-monaco_7338521.jpg?20260902095102",
+      "big": "https://e1.365dm.com/26/09/1600x900/skysports-lamine-camara-monaco_7338521.jpg?20260902095102"
+    },
+    {
+      "date": "2026-12-16",
+      "source": "BBC Sport",
       "title": "Van Dijk challenge on Welbeck should have been penalty - panel",
       "summary": "Chelsea should have been awarded a spot-kick on VAR review in their 3-0 victory over Liverpool, the KMI Panel has ruled.",
       "url": "https://www.bbc.co.uk/sport/football/articles/cmvg2643w43do",
@@ -1469,24 +1487,6 @@
       "url": "https://www.skysports.com/football/liverpool-vs-leeds-united/report/559591",
       "img": "https://e2.365dm.com/26/12/768x432/skysports-liverpool-alexander-isak_7431466.jpg?20261212171717",
       "big": "https://e2.365dm.com/26/12/1600x900/skysports-liverpool-alexander-isak_7431466.jpg?20261212171717"
-    },
-    {
-      "date": "2026-12-12",
-      "source": "The Guardian",
-      "title": "Liverpool and Leeds go toe-to-toe but miss late chances to land winning blow",
-      "summary": "Daniel Farke usually reserves his fist-pump celebrations for a Leeds win.",
-      "url": "https://www.theguardian.com/football/2026/dec/12/liverpool-leeds-premier-league-match-report",
-      "img": "https://i.guim.co.uk/img/media/37e998f3d921d5acaffec85d36b32ffefe10c91d/199_0_3643_2915/master/3643.jpg?width=460&quality=85&auto=format&fit=max&s=9545ee2c90df51cf65eb5bc16253d25b",
-      "big": "https://i.guim.co.uk/img/media/37e998f3d921d5acaffec85d36b32ffefe10c91d/199_0_3643_2915/master/3643.jpg?width=700&quality=85&auto=format&fit=max&s=d83b55cf3df01b05cebb454b8cc93fce"
-    },
-    {
-      "date": "2026-12-11",
-      "source": "BBC Sport",
-      "title": "Busy schedule exposes Liverpool squad - will they act in January?",
-      "summary": "The past two weeks have highlighted the shallow nature of Liverpool's squad - and the weaknesses that must be addressed.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c3ewvqjdznvyo",
-      "img": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/5f2e/live/8ac42620-f577-11f1-bfbb-f7af3aca34ba.jpg",
-      "big": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/5f2e/live/8ac42620-f577-11f1-bfbb-f7af3aca34ba.jpg"
     }
   ],
   "outlets": [
@@ -2817,8 +2817,8 @@
   },
   "fullUpdated": "2026-12-16T12:16:22Z",
   "health": {
-    "football-data.org": "2026-12-16T12:15:41Z",
-    "News feeds": "2026-12-16T12:15:44Z",
+    "football-data.org": "2026-12-16T15:30:46Z",
+    "News feeds": "2026-12-16T15:30:50Z",
     "Claude": "2026-12-16T12:16:22Z"
   },
   "cups": {
