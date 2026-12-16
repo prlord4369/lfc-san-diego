@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T17:30:51Z",
+  "updated": "2026-12-16T20:00:55Z",
   "venue": {
     "name": "Whiskey Girl",
     "address": "702 Fifth Ave (at G St), Gaslamp Quarter, San Diego, CA 92101",
@@ -1381,22 +1381,22 @@
     {
       "date": "2026-12-16",
       "source": "Liverpool Echo",
+      "title": "Liverpool facing transfer hijack after Man Utd talks with club 'expecting £58m offer'",
+      "summary": "Manchested United have taken a liking to a possible Liverpool signing for 2027",
+      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-man-utd-january-transfer-35066228",
+      "amp": true,
+      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article33785579.ece/ALTERNATES/s615/0_GettyImages-2267690046.jpg",
+      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article33785579.ece/ALTERNATES/s1200/0_GettyImages-2267690046.jpg"
+    },
+    {
+      "date": "2026-12-16",
+      "source": "Liverpool Echo",
       "title": "Liverpool receive biggest payment out of Premier League clubs as FIFA reach £195m agreement",
       "summary": "Liverpool did not compete in the Club World Cup but are set to benefit from it after FIFA agreed on how to distribute the £195million solidarity pot from the competition",
       "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-club-world-cup-fifa-35065779",
       "amp": true,
       "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35066085.ece/ALTERNATES/s615/0_GettyImages-2309223516.jpg",
       "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35066085.ece/ALTERNATES/s1200/0_GettyImages-2309223516.jpg"
-    },
-    {
-      "date": "2026-12-16",
-      "source": "Liverpool Echo",
-      "title": "Liverpool squad hint for Bournemouth after two left at home and Andoni Iraola admission",
-      "summary": "Two highly rated Liverpool youngsters could be included in Andoni Iraola's senior squad for the Carabao Cup quarter-final with Bournemouth at Anfield",
-      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-squad-hint-bournemouth-after-35063986",
-      "amp": true,
-      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35034397.ece/ALTERNATES/s615/1_GettyImages-2309044683.jpg",
-      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35034397.ece/ALTERNATES/s1200/1_GettyImages-2309044683.jpg"
     },
     {
       "date": "2026-12-16",
@@ -2817,8 +2817,8 @@
   },
   "fullUpdated": "2026-12-16T12:16:22Z",
   "health": {
-    "football-data.org": "2026-12-16T17:30:44Z",
-    "News feeds": "2026-12-16T17:30:48Z",
+    "football-data.org": "2026-12-16T20:00:49Z",
+    "News feeds": "2026-12-16T20:00:54Z",
     "Claude": "2026-12-16T12:16:22Z"
   },
   "cups": {
