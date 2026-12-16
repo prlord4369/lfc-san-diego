@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T23:30:51Z",
+  "updated": "2026-12-16T00:25:05Z",
   "venue": {
     "name": "Whiskey Girl",
     "address": "702 Fifth Ave (at G St), Gaslamp Quarter, San Diego, CA 92101",
@@ -354,10 +354,10 @@
         "espn": true
       }
     ],
-    "checked": "2026-12-15"
+    "checked": "2026-12-16"
   },
   "table": {
-    "asof": "2026-12-15",
+    "asof": "2026-12-16",
     "source": "Premier League",
     "url": "https://www.premierleague.com/en/tables",
     "rows": [
@@ -582,17 +582,107 @@
         "pts": 11
       }
     ],
-    "week": 15,
+    "week": 16,
     "weeks": 38,
     "next": {
+      "Brentford": {
+        "ko": "2026-12-19T12:30:00Z",
+        "opp": "Newcastle United",
+        "ha": "H"
+      },
+      "Newcastle United": {
+        "ko": "2026-12-19T12:30:00Z",
+        "opp": "Brentford",
+        "ha": "A"
+      },
+      "Leeds United": {
+        "ko": "2026-12-19T15:00:00Z",
+        "opp": "Fulham",
+        "ha": "H"
+      },
+      "Fulham": {
+        "ko": "2026-12-19T15:00:00Z",
+        "opp": "Leeds United",
+        "ha": "A"
+      },
+      "Manchester City": {
+        "ko": "2026-12-19T15:00:00Z",
+        "opp": "Hull City",
+        "ha": "H"
+      },
       "Hull City": {
-        "ko": "2026-12-14T20:00:00Z",
+        "ko": "2026-12-19T15:00:00Z",
+        "opp": "Manchester City",
+        "ha": "A"
+      },
+      "AFC Bournemouth": {
+        "ko": "2026-12-19T15:00:00Z",
+        "opp": "Coventry City",
+        "ha": "H"
+      },
+      "Coventry City": {
+        "ko": "2026-12-19T15:00:00Z",
+        "opp": "AFC Bournemouth",
+        "ha": "A"
+      },
+      "Liverpool": {
+        "ko": "2026-12-19T17:30:00Z",
         "opp": "Tottenham Hotspur",
         "ha": "H"
       },
       "Tottenham Hotspur": {
-        "ko": "2026-12-14T20:00:00Z",
-        "opp": "Hull City",
+        "ko": "2026-12-19T17:30:00Z",
+        "opp": "Liverpool",
+        "ha": "A"
+      },
+      "Brighton & Hove Albion": {
+        "ko": "2026-12-20T14:00:00Z",
+        "opp": "Ipswich Town",
+        "ha": "H"
+      },
+      "Ipswich Town": {
+        "ko": "2026-12-20T14:00:00Z",
+        "opp": "Brighton & Hove Albion",
+        "ha": "A"
+      },
+      "Nottingham Forest": {
+        "ko": "2026-12-20T14:00:00Z",
+        "opp": "Everton",
+        "ha": "H"
+      },
+      "Everton": {
+        "ko": "2026-12-20T14:00:00Z",
+        "opp": "Nottingham Forest",
+        "ha": "A"
+      },
+      "Sunderland": {
+        "ko": "2026-12-20T14:00:00Z",
+        "opp": "Crystal Palace",
+        "ha": "H"
+      },
+      "Crystal Palace": {
+        "ko": "2026-12-20T14:00:00Z",
+        "opp": "Sunderland",
+        "ha": "A"
+      },
+      "Arsenal": {
+        "ko": "2026-12-20T16:30:00Z",
+        "opp": "Manchester United",
+        "ha": "H"
+      },
+      "Manchester United": {
+        "ko": "2026-12-20T16:30:00Z",
+        "opp": "Arsenal",
+        "ha": "A"
+      },
+      "Chelsea": {
+        "ko": "2026-12-21T20:00:00Z",
+        "opp": "Aston Villa",
+        "ha": "H"
+      },
+      "Aston Villa": {
+        "ko": "2026-12-21T20:00:00Z",
+        "opp": "Chelsea",
         "ha": "A"
       }
     }
@@ -1417,7 +1507,7 @@
     }
   ],
   "clTable": {
-    "asof": "2026-12-15",
+    "asof": "2026-12-16",
     "source": "UEFA",
     "url": "https://www.uefa.com/uefachampionsleague/standings/",
     "rows": [
@@ -1907,7 +1997,7 @@
         "big": "assets/club/gallery/1nooFS74KndHa9YGcfERu2LT1jEcYoH0X-1600.jpg"
       }
     ],
-    "checked": "2026-12-15"
+    "checked": "2026-12-16"
   },
   "venues": {
     "whiskeygirl": {
@@ -2714,12 +2804,852 @@
     ],
     "headlines": [],
     "headlinesFor": null,
-    "checked": "2026-12-15"
+    "checked": "2026-12-16"
   },
   "fullUpdated": "2026-12-15T12:16:21Z",
   "health": {
-    "football-data.org": "2026-12-15T23:30:44Z",
-    "News feeds": "2026-12-15T23:30:49Z",
+    "football-data.org": "2026-12-16T00:24:56Z",
+    "News feeds": "2026-12-16T00:25:00Z",
     "Claude": "2026-12-15T12:16:21Z"
+  },
+  "cups": {
+    "lc": {
+      "season": 2026,
+      "rounds": [
+        {
+          "r": "R3",
+          "name": "Third Round",
+          "dates": "Sep 8-17"
+        },
+        {
+          "r": "R4",
+          "name": "Fourth Round",
+          "dates": "Oct 27-29"
+        },
+        {
+          "r": "QF",
+          "name": "Quarterfinals",
+          "dates": "Dec 15-17"
+        },
+        {
+          "r": "SF",
+          "name": "Semifinals",
+          "dates": "Dec 29-Feb 8"
+        },
+        {
+          "r": "Final",
+          "name": "Final",
+          "dates": "Feb 9-May 31"
+        }
+      ],
+      "ties": [
+        {
+          "r": "R3",
+          "id": "401914267",
+          "ko": "2026-09-08T18:45Z",
+          "h": "Bournemouth",
+          "hid": "349",
+          "hl": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
+          "hs": 4,
+          "w": "h",
+          "a": "Lincoln City",
+          "aid": "314",
+          "al": "https://a.espncdn.com/i/teamlogos/soccer/500/314.png",
+          "as": 0
+        },
+        {
+          "r": "R3",
+          "id": "401914269",
+          "ko": "2026-09-08T18:45Z",
+          "h": "C Palace",
+          "hid": "384",
+          "hl": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
+          "hs": 3,
+          "w": "h",
+          "a": "Boro",
+          "aid": "369",
+          "al": "https://a.espncdn.com/i/teamlogos/soccer/500/369.png",
+          "as": 0
+        },
+        {
+          "r": "R3",
+          "id": "401914254",
+          "ko": "2026-09-08T18:45Z",
+          "h": "Leyton Orient",
+          "hid": "309",
+          "hl": "https://a.espncdn.com/i/teamlogos/soccer/500/309.png",
+          "hs": 1,
+          "a": "Bradford",
+          "aid": "387",
+          "al": "https://a.espncdn.com/i/teamlogos/soccer/500/387.png",
+          "as": 3,
+          "w": "a"
+        },
+        {
+          "r": "R3",
+          "id": "401914259",
+          "ko": "2026-09-08T18:45Z",
+          "h": "Sunderland",
+          "hid": "366",
+          "hl": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
+          "hs": 1,
+          "w": "h",
+          "a": "Hull",
+          "aid": "306",
+          "al": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
+          "as": 0
+        },
+        {
+          "r": "R3",
+          "id": "401914255",
+          "ko": "2026-09-08T19:00Z",
+          "h": "Millwall",
+          "hid": "391",
+          "hl": "https://a.espncdn.com/i/teamlogos/soccer/500/391.png",
+          "hs": 0,
+          "a": "Newcastle",
+          "aid": "361",
+          "al": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
+          "as": 1,
+          "w": "a"
+        },
+        {
+          "r": "R3",
+          "id": "401914256",
+          "ko": "2026-09-09T19:15Z",
+          "h": "Chelsea",
+          "hid": "363",
+          "hl": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
+          "hs": 6,
+          "w": "h",
+          "a": "Leeds",
+          "aid": "357",
+          "al": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
+          "as": 3
+        },
+        {
+          "r": "R3",
+          "id": "401914284",
+          "ko": "2026-09-15T18:30Z",
+          "h": "Peterborough",
+          "hid": "342",
+          "hl": "https://a.espncdn.com/i/teamlogos/soccer/500/342.png",
+          "hs": 3,
+          "hp": 7,
+          "w": "h",
+          "a": "Barnsley",
+          "aid": "397",
+          "al": "https://a.espncdn.com/i/teamlogos/soccer/500/397.png",
+          "as": 3,
+          "ap": 6
+        },
+        {
+          "r": "R3",
+          "id": "401914283",
+          "ko": "2026-09-15T18:45Z",
+          "h": "West Ham",
+          "hid": "371",
+          "hl": "https://a.espncdn.com/i/teamlogos/soccer/500/371.png",
+          "hs": 2,
+          "a": "Fulham",
+          "aid": "370",
+          "al": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
+          "as": 3,
+          "w": "a"
+        },
+        {
+          "r": "R3",
+          "id": "401914268",
+          "ko": "2026-09-15T19:00Z",
+          "h": "Ipswich",
+          "hid": "373",
+          "hl": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
+          "hs": 2,
+          "a": "Arsenal",
+          "aid": "359",
+          "al": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
+          "as": 4,
+          "w": "a"
+        },
+        {
+          "r": "R3",
+          "id": "401914257",
+          "ko": "2026-09-15T19:00Z",
+          "h": "Liverpool",
+          "hid": "364",
+          "hl": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
+          "hs": 3,
+          "w": "h",
+          "a": "Spurs",
+          "aid": "367",
+          "al": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
+          "as": 1
+        },
+        {
+          "r": "R3",
+          "id": "401914285",
+          "ko": "2026-09-15T19:00Z",
+          "h": "Reading",
+          "hid": "338",
+          "hl": "https://a.espncdn.com/i/teamlogos/soccer/500/338.png",
+          "hs": 1,
+          "a": "Brentford",
+          "aid": "337",
+          "al": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
+          "as": 2,
+          "w": "a"
+        },
+        {
+          "r": "R3",
+          "id": "401914282",
+          "ko": "2026-09-16T18:45Z",
+          "h": "Everton",
+          "hid": "368",
+          "hl": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
+          "hs": 1,
+          "w": "h",
+          "a": "Wolves",
+          "aid": "380",
+          "al": "https://a.espncdn.com/i/teamlogos/soccer/500/380.png",
+          "as": 0
+        },
+        {
+          "r": "R3",
+          "id": "401914266",
+          "ko": "2026-09-16T18:45Z",
+          "h": "Fleetwood Town",
+          "hid": "3891",
+          "hl": "https://a.espncdn.com/i/teamlogos/soccer/500/3891.png",
+          "hs": 1,
+          "w": "h",
+          "a": "Sheffield Utd",
+          "aid": "398",
+          "al": "https://a.espncdn.com/i/teamlogos/soccer/500/398.png",
+          "as": 0
+        },
+        {
+          "r": "R3",
+          "id": "401914258",
+          "ko": "2026-09-16T19:00Z",
+          "h": "Coventry",
+          "hid": "388",
+          "hl": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
+          "hs": 1,
+          "a": "Aston Villa",
+          "aid": "362",
+          "al": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
+          "as": 3,
+          "w": "a"
+        },
+        {
+          "r": "R3",
+          "id": "401914261",
+          "ko": "2026-09-16T19:00Z",
+          "h": "Man Utd",
+          "hid": "360",
+          "hl": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
+          "hs": 2,
+          "a": "Brighton",
+          "aid": "331",
+          "al": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
+          "as": 3,
+          "w": "a"
+        },
+        {
+          "r": "R3",
+          "id": "401914260",
+          "ko": "2026-09-17T18:30Z",
+          "h": "Man City",
+          "hid": "382",
+          "hl": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
+          "hs": 5,
+          "w": "h",
+          "a": "Norwich City",
+          "aid": "381",
+          "al": "https://a.espncdn.com/i/teamlogos/soccer/500/381.png",
+          "as": 0
+        },
+        {
+          "r": "R4",
+          "id": "401921833",
+          "ko": "2026-10-27T19:45Z",
+          "h": "Bradford",
+          "hid": "387",
+          "hl": "https://a.espncdn.com/i/teamlogos/soccer/500/387.png",
+          "hs": 2,
+          "w": "h",
+          "a": "Peterborough",
+          "aid": "342",
+          "al": "https://a.espncdn.com/i/teamlogos/soccer/500/342.png",
+          "as": 0
+        },
+        {
+          "r": "R4",
+          "id": "401921835",
+          "ko": "2026-10-27T20:00Z",
+          "h": "Fleetwood Town",
+          "hid": "3891",
+          "hl": "https://a.espncdn.com/i/teamlogos/soccer/500/3891.png",
+          "hs": 1,
+          "hp": 5,
+          "w": "h",
+          "a": "Arsenal",
+          "aid": "359",
+          "al": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
+          "as": 1,
+          "ap": 3
+        },
+        {
+          "r": "R4",
+          "id": "401921834",
+          "ko": "2026-10-28T19:30Z",
+          "h": "Man City",
+          "hid": "382",
+          "hl": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
+          "hs": 2,
+          "hp": 4,
+          "w": "h",
+          "a": "Brighton",
+          "aid": "331",
+          "al": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
+          "as": 2,
+          "ap": 3
+        },
+        {
+          "r": "R4",
+          "id": "401921840",
+          "ko": "2026-10-28T19:45Z",
+          "h": "Bournemouth",
+          "hid": "349",
+          "hl": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
+          "hs": 3,
+          "w": "h",
+          "a": "Aston Villa",
+          "aid": "362",
+          "al": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
+          "as": 0
+        },
+        {
+          "r": "R4",
+          "id": "401921841",
+          "ko": "2026-10-28T19:45Z",
+          "h": "Fulham",
+          "hid": "370",
+          "hl": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
+          "hs": 0,
+          "a": "C Palace",
+          "aid": "384",
+          "al": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
+          "as": 1,
+          "w": "a"
+        },
+        {
+          "r": "R4",
+          "id": "401921843",
+          "ko": "2026-10-28T19:45Z",
+          "h": "Sunderland",
+          "hid": "366",
+          "hl": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
+          "hs": 3,
+          "w": "h",
+          "a": "Brentford",
+          "aid": "337",
+          "al": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
+          "as": 2
+        },
+        {
+          "r": "R4",
+          "id": "401921842",
+          "ko": "2026-10-28T20:00Z",
+          "h": "Liverpool",
+          "hid": "364",
+          "hl": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
+          "hs": 1,
+          "hp": 6,
+          "w": "h",
+          "a": "Chelsea",
+          "aid": "363",
+          "al": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
+          "as": 1,
+          "ap": 5
+        },
+        {
+          "r": "R4",
+          "id": "401921844",
+          "ko": "2026-10-29T19:45Z",
+          "h": "Everton",
+          "hid": "368",
+          "hl": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
+          "hs": 3,
+          "w": "h",
+          "a": "Newcastle",
+          "aid": "361",
+          "al": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
+          "as": 1
+        },
+        {
+          "r": "QF",
+          "id": "401932185",
+          "ko": "2026-12-15T20:00Z",
+          "h": "Man City",
+          "hid": "382",
+          "hl": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
+          "hs": 5,
+          "w": "h",
+          "a": "Bradford",
+          "aid": "387",
+          "al": "https://a.espncdn.com/i/teamlogos/soccer/500/387.png",
+          "as": 0
+        },
+        {
+          "r": "QF",
+          "id": "401932163",
+          "ko": "2026-12-16T19:30Z",
+          "h": "C Palace",
+          "hid": "384",
+          "hl": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
+          "a": "Sunderland",
+          "aid": "366",
+          "al": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png"
+        },
+        {
+          "r": "QF",
+          "id": "401932187",
+          "ko": "2026-12-16T20:00Z",
+          "h": "Liverpool",
+          "hid": "364",
+          "hl": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
+          "a": "Bournemouth",
+          "aid": "349",
+          "al": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png"
+        },
+        {
+          "r": "QF",
+          "id": "401932186",
+          "ko": "2026-12-17T20:00Z",
+          "h": "Fleetwood Town",
+          "hid": "3891",
+          "hl": "https://a.espncdn.com/i/teamlogos/soccer/500/3891.png",
+          "a": "Everton",
+          "aid": "368",
+          "al": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png"
+        }
+      ],
+      "done": [
+        "R3",
+        "R4"
+      ],
+      "scan": {
+        "QF": {
+          "on": "2026-12-16",
+          "days": [
+            "20261215",
+            "20261216",
+            "20261217"
+          ]
+        }
+      }
+    },
+    "fa": {
+      "season": 2026,
+      "rounds": [
+        {
+          "r": "R3",
+          "name": "Third Round",
+          "dates": "Jan 8-11"
+        },
+        {
+          "r": "R4",
+          "name": "Fourth Round",
+          "dates": "Feb 8-Mar 1"
+        },
+        {
+          "r": "R5",
+          "name": "Fifth Round",
+          "dates": "Mar 2-31"
+        },
+        {
+          "r": "QF",
+          "name": "Quarterfinals",
+          "dates": "Apr 1-20"
+        },
+        {
+          "r": "SF",
+          "name": "Semifinals",
+          "dates": "Apr 21-May 15"
+        },
+        {
+          "r": "Final",
+          "name": "Final",
+          "dates": "May 16-31"
+        }
+      ],
+      "ties": [
+        {
+          "r": "R3",
+          "id": "401939119",
+          "ko": "2027-01-08T19:30Z",
+          "h": "Leicester",
+          "hid": "375",
+          "hl": "https://a.espncdn.com/i/teamlogos/soccer/500/375.png",
+          "a": "Wigan",
+          "aid": "350",
+          "al": "https://a.espncdn.com/i/teamlogos/soccer/500/350.png"
+        },
+        {
+          "r": "R3",
+          "id": "401939121",
+          "ko": "2027-01-08T19:30Z",
+          "h": "Southampton",
+          "hid": "376",
+          "hl": "https://a.espncdn.com/i/teamlogos/soccer/500/376.png",
+          "a": "Millwall",
+          "aid": "391",
+          "al": "https://a.espncdn.com/i/teamlogos/soccer/500/391.png"
+        },
+        {
+          "r": "R3",
+          "id": "401939110",
+          "ko": "2027-01-08T19:30Z",
+          "h": "Wolves",
+          "hid": "380",
+          "hl": "https://a.espncdn.com/i/teamlogos/soccer/500/380.png",
+          "a": "Everton",
+          "aid": "368",
+          "al": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png"
+        },
+        {
+          "r": "R3",
+          "id": "401939126",
+          "ko": "2027-01-08T19:45Z",
+          "h": "Bradford",
+          "hid": "387",
+          "hl": "https://a.espncdn.com/i/teamlogos/soccer/500/387.png",
+          "a": "Arsenal",
+          "aid": "359",
+          "al": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png"
+        },
+        {
+          "r": "R3",
+          "id": "401938988",
+          "ko": "2027-01-09T12:15Z",
+          "h": "Bolton",
+          "hid": "358",
+          "hl": "https://a.espncdn.com/i/teamlogos/soccer/500/358.png",
+          "a": "Burnley",
+          "aid": "379",
+          "al": "https://a.espncdn.com/i/teamlogos/soccer/500/379.png"
+        },
+        {
+          "r": "R3",
+          "id": "401938979",
+          "ko": "2027-01-09T12:15Z",
+          "h": "Newport",
+          "hid": "635",
+          "hl": "https://a.espncdn.com/i/teamlogos/soccer/500/635.png",
+          "a": "Swansea",
+          "aid": "318",
+          "al": "https://a.espncdn.com/i/teamlogos/soccer/500/318.png"
+        },
+        {
+          "r": "R3",
+          "id": "401939120",
+          "ko": "2027-01-09T12:15Z",
+          "h": "Shrewsbury",
+          "hid": "302",
+          "hl": "https://a.espncdn.com/i/teamlogos/soccer/500/302.png",
+          "a": "Birmingham",
+          "aid": "392",
+          "al": "https://a.espncdn.com/i/teamlogos/soccer/500/392.png"
+        },
+        {
+          "r": "R3",
+          "id": "401939115",
+          "ko": "2027-01-09T12:15Z",
+          "h": "Sunderland",
+          "hid": "366",
+          "hl": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
+          "a": "Boro",
+          "aid": "369",
+          "al": "https://a.espncdn.com/i/teamlogos/soccer/500/369.png"
+        },
+        {
+          "r": "R3",
+          "id": "401939116",
+          "ko": "2027-01-09T15:00Z",
+          "h": "Barnet",
+          "hid": "280",
+          "hl": "https://a.espncdn.com/i/teamlogos/soccer/500/280.png",
+          "a": "York City",
+          "aid": "315",
+          "al": "https://a.espncdn.com/i/teamlogos/soccer/500/315.png"
+        },
+        {
+          "r": "R3",
+          "id": "401939114",
+          "ko": "2027-01-09T15:00Z",
+          "h": "Blackpool",
+          "hid": "346",
+          "hl": "https://a.espncdn.com/i/teamlogos/soccer/500/346.png",
+          "a": "QPR",
+          "aid": "334",
+          "al": "https://a.espncdn.com/i/teamlogos/soccer/500/334.png"
+        },
+        {
+          "r": "R3",
+          "id": "401939124",
+          "ko": "2027-01-09T15:00Z",
+          "h": "Charlton",
+          "hid": "372",
+          "hl": "https://a.espncdn.com/i/teamlogos/soccer/500/372.png",
+          "a": "Rotherham",
+          "aid": "402",
+          "al": "https://a.espncdn.com/i/teamlogos/soccer/500/402.png"
+        },
+        {
+          "r": "R3",
+          "id": "401939123",
+          "ko": "2027-01-09T15:00Z",
+          "h": "Crewe",
+          "hid": "396",
+          "hl": "https://a.espncdn.com/i/teamlogos/soccer/500/396.png",
+          "a": "Notts County",
+          "aid": "340",
+          "al": "https://a.espncdn.com/i/teamlogos/soccer/500/340.png"
+        },
+        {
+          "r": "R3",
+          "id": "401938987",
+          "ko": "2027-01-09T15:00Z",
+          "h": "Fulham",
+          "hid": "370",
+          "hl": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
+          "a": "Brighton",
+          "aid": "331",
+          "al": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png"
+        },
+        {
+          "r": "R3",
+          "id": "401939113",
+          "ko": "2027-01-09T15:00Z",
+          "h": "Ipswich",
+          "hid": "373",
+          "hl": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
+          "a": "Bournemouth",
+          "aid": "349",
+          "al": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png"
+        },
+        {
+          "r": "R3",
+          "id": "401938985",
+          "ko": "2027-01-09T15:00Z",
+          "h": "Leyton Orient",
+          "hid": "309",
+          "hl": "https://a.espncdn.com/i/teamlogos/soccer/500/309.png",
+          "a": "Chesterfield",
+          "aid": "343",
+          "al": "https://a.espncdn.com/i/teamlogos/soccer/500/343.png"
+        },
+        {
+          "r": "R3",
+          "id": "401939122",
+          "ko": "2027-01-09T15:00Z",
+          "h": "Luton",
+          "hid": "301",
+          "hl": "https://a.espncdn.com/i/teamlogos/soccer/500/301.png",
+          "a": "Portsmouth",
+          "aid": "385",
+          "al": "https://a.espncdn.com/i/teamlogos/soccer/500/385.png"
+        },
+        {
+          "r": "R3",
+          "id": "401939125",
+          "ko": "2027-01-09T15:00Z",
+          "h": "MK Dons",
+          "hid": "390",
+          "hl": "https://a.espncdn.com/i/teamlogos/soccer/500/390.png",
+          "a": "Cardiff",
+          "aid": "347",
+          "al": "https://a.espncdn.com/i/teamlogos/soccer/500/347.png"
+        },
+        {
+          "r": "R3",
+          "id": "401938977",
+          "ko": "2027-01-09T15:00Z",
+          "h": "Sheffield Utd",
+          "hid": "398",
+          "hl": "https://a.espncdn.com/i/teamlogos/soccer/500/398.png",
+          "a": "Lincoln City",
+          "aid": "314",
+          "al": "https://a.espncdn.com/i/teamlogos/soccer/500/314.png"
+        },
+        {
+          "r": "R3",
+          "id": "401939112",
+          "ko": "2027-01-09T17:15Z",
+          "h": "Nottm Forest",
+          "hid": "393",
+          "hl": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
+          "a": "Liverpool",
+          "aid": "364",
+          "al": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png"
+        },
+        {
+          "r": "R3",
+          "id": "401938980",
+          "ko": "2027-01-09T17:15Z",
+          "h": "Wrexham",
+          "hid": "352",
+          "hl": "https://a.espncdn.com/i/teamlogos/soccer/500/352.png",
+          "a": "Watford",
+          "aid": "395",
+          "al": "https://a.espncdn.com/i/teamlogos/soccer/500/395.png"
+        },
+        {
+          "r": "R3",
+          "id": "401938976",
+          "ko": "2027-01-09T17:45Z",
+          "h": "Aston Villa",
+          "hid": "362",
+          "hl": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
+          "a": "Bristol City",
+          "aid": "333",
+          "al": "https://a.espncdn.com/i/teamlogos/soccer/500/333.png"
+        },
+        {
+          "r": "R3",
+          "id": "401939111",
+          "ko": "2027-01-09T17:45Z",
+          "h": "Leeds",
+          "hid": "357",
+          "hl": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
+          "a": "C Palace",
+          "aid": "384",
+          "al": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png"
+        },
+        {
+          "r": "R3",
+          "id": "401938981",
+          "ko": "2027-01-09T20:00Z",
+          "h": "Exeter",
+          "hid": "324",
+          "hl": "https://a.espncdn.com/i/teamlogos/soccer/500/324.png",
+          "a": "Man City",
+          "aid": "382",
+          "al": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png"
+        },
+        {
+          "r": "R3",
+          "id": "401938983",
+          "ko": "2027-01-10T12:00Z",
+          "h": "Coventry",
+          "hid": "388",
+          "hl": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
+          "a": "Barrow",
+          "aid": "642",
+          "al": "https://a.espncdn.com/i/teamlogos/soccer/500/642.png"
+        },
+        {
+          "r": "R3",
+          "id": "401938982",
+          "ko": "2027-01-10T13:30Z",
+          "h": "Mansfield",
+          "hid": "304",
+          "hl": "https://a.espncdn.com/i/teamlogos/soccer/500/304.png",
+          "a": "Spurs",
+          "aid": "367",
+          "al": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png"
+        },
+        {
+          "r": "R3",
+          "id": "401938984",
+          "ko": "2027-01-10T14:30Z",
+          "h": "Brentford",
+          "hid": "337",
+          "hl": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
+          "a": "Hull",
+          "aid": "306",
+          "al": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png"
+        },
+        {
+          "r": "R3",
+          "id": "401938978",
+          "ko": "2027-01-10T14:30Z",
+          "h": "Grimsby",
+          "hid": "386",
+          "hl": "https://a.espncdn.com/i/teamlogos/soccer/500/386.png",
+          "a": "Reading",
+          "aid": "338",
+          "al": "https://a.espncdn.com/i/teamlogos/soccer/500/338.png"
+        },
+        {
+          "r": "R3",
+          "id": "401939117",
+          "ko": "2027-01-10T14:30Z",
+          "h": "Norwich City",
+          "hid": "381",
+          "hl": "https://a.espncdn.com/i/teamlogos/soccer/500/381.png",
+          "a": "Derby",
+          "aid": "374",
+          "al": "https://a.espncdn.com/i/teamlogos/soccer/500/374.png"
+        },
+        {
+          "r": "R3",
+          "id": "401939109",
+          "ko": "2027-01-10T14:30Z",
+          "h": "Preston",
+          "hid": "394",
+          "hl": "https://a.espncdn.com/i/teamlogos/soccer/500/394.png",
+          "a": "West Ham",
+          "aid": "371",
+          "al": "https://a.espncdn.com/i/teamlogos/soccer/500/371.png"
+        },
+        {
+          "r": "R3",
+          "id": "401939127",
+          "ko": "2027-01-10T14:30Z",
+          "h": "West Brom",
+          "hid": "383",
+          "hl": "https://a.espncdn.com/i/teamlogos/soccer/500/383.png",
+          "a": "Stoke",
+          "aid": "336",
+          "al": "https://a.espncdn.com/i/teamlogos/soccer/500/336.png"
+        },
+        {
+          "r": "R3",
+          "id": "401938986",
+          "ko": "2027-01-10T16:30Z",
+          "h": "Chelsea",
+          "hid": "363",
+          "hl": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
+          "a": "Man Utd",
+          "aid": "360",
+          "al": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png"
+        },
+        {
+          "r": "R3",
+          "id": "401939118",
+          "ko": "2027-01-11T19:30Z",
+          "h": "Blackburn",
+          "hid": "365",
+          "hl": "https://a.espncdn.com/i/teamlogos/soccer/500/365.png",
+          "a": "Newcastle",
+          "aid": "361",
+          "al": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png"
+        }
+      ],
+      "done": [],
+      "scan": {
+        "R3": {
+          "on": "2026-12-16",
+          "days": [
+            "20270108",
+            "20270109",
+            "20270110",
+            "20270111"
+          ]
+        }
+      }
+    }
   }
 }
