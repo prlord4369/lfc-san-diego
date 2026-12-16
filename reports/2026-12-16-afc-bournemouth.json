@@ -620,5 +620,12 @@
  },
  "story": "Liverpool beat AFC Bournemouth 4-2 at Anfield in the Carabao Cup quarter-final. James McConnell opened the scoring in the 36th minute from a Víctor Muñoz assist, and Muñoz doubled the lead four minutes later with McConnell setting him up. Liverpool went in 2-0 up at half-time, and Muñoz scored again in the 50th minute, assisted by Alexis Mac Allister, to make it 3-0. Trey Nyoni made it 4-0 in the 58th minute. Bafodé Diakité pulled one back for Bournemouth in the 62nd minute, and Amine Adli, who had come off the bench for Marcus Tavernier, added another in the 73rd to make it 4-2. Bournemouth had 58.5% of the possession and 22 shots to Liverpool's 17. Liverpool were outshot yet still won by two goals, and Giorgi Mamardashvili made five saves while Michele Di Gregorio made one at the other end.",
  "storyV": 8,
- "storyChecked": true
+ "storyChecked": true,
+ "links": [
+  {
+   "source": "The Guardian",
+   "title": "Liverpool 4-2 Bournemouth: Carabao Cup quarter-final – as it happened",
+   "url": "https://www.theguardian.com/football/live/2026/dec/16/liverpool-v-bournemouth-carabao-cup-quarter-final-live"
+  }
+ ]
 }

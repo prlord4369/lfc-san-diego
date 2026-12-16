@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T22:01:20Z",
+  "updated": "2026-12-16T23:30:49Z",
   "venue": {
     "name": "Whiskey Girl",
     "address": "702 Fifth Ave (at G St), Gaslamp Quarter, San Diego, CA 92101",
@@ -1022,17 +1022,6 @@
       "venueClosed": false,
       "watchAt": "whiskeygirl",
       "usLocked": false,
-      "ground": {
-        "name": "Villa Park",
-        "city": "Birmingham",
-        "country": "England"
-      },
-      "oppKit": {
-        "id": "362",
-        "color": "660e36",
-        "alt": "000000",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png"
-      },
       "h2h": [
         {
           "date": "2026-05-15",
@@ -1069,7 +1058,18 @@
           "r": "D",
           "comp": "Premier League"
         }
-      ]
+      ],
+      "ground": {
+        "name": "Villa Park",
+        "city": "Birmingham",
+        "country": "England"
+      },
+      "oppKit": {
+        "id": "362",
+        "color": "660e36",
+        "alt": "000000",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png"
+      }
     },
     {
       "kickoff": "2027-01-02T15:00:00Z",
@@ -1380,23 +1380,12 @@
     },
     {
       "date": "2026-12-16",
-      "source": "Liverpool Echo",
-      "title": "Why Liverpool were denied penalty as reason for controversial handball decision explained",
-      "summary": "Liverpool felt aggrieved not to be awarded a spot kick against Bournemouth",
-      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-bournemouth-penalty-carabao-cup-35066754",
-      "amp": true,
-      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35066801.ece/ALTERNATES/s615/0_adams-handball-itv-grab.jpg",
-      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35066801.ece/ALTERNATES/s1200/0_adams-handball-itv-grab.jpg"
-    },
-    {
-      "date": "2026-12-16",
-      "source": "Liverpool Echo",
-      "title": "Liverpool facing transfer hijack after Man Utd talks with club 'expecting £58m offer'",
-      "summary": "Manchested United have taken a liking to a possible Liverpool signing for 2027",
-      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-man-utd-january-transfer-35066228",
-      "amp": true,
-      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article33785579.ece/ALTERNATES/s615/0_GettyImages-2267690046.jpg",
-      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article33785579.ece/ALTERNATES/s1200/0_GettyImages-2267690046.jpg"
+      "source": "Sky Sports",
+      "title": "Munoz scores twice to help Liverpool into Carabao Cup semi-finals",
+      "summary": "Victor Munoz scored twice as Liverpool’s young guns delivered in an entertaining 4-2 win over Bournemouth in the quarter-final of the Carabao Cup at Anfield.",
+      "url": "https://www.skysports.com/football/liverpool-vs-bournemouth/report/579050",
+      "img": "https://e2.365dm.com/26/11/768x432/skysports-victor-munoz-liverpool_7413807.jpg?20261122182227",
+      "big": "https://e2.365dm.com/26/11/1600x900/skysports-victor-munoz-liverpool_7413807.jpg?20261122182227"
     },
     {
       "date": "2026-12-16",
@@ -1478,6 +1467,15 @@
       "url": "https://www.bbc.co.uk/sport/football/articles/cx5y102nv08ro",
       "img": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/a6ea/live/5df31740-f668-11f1-87da-8f7c42777607.jpg",
       "big": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/a6ea/live/5df31740-f668-11f1-87da-8f7c42777607.jpg"
+    },
+    {
+      "date": "2026-12-12",
+      "source": "Sky Sports",
+      "title": "Boos heard at Anfield as Liverpool held to goalless draw by Leeds",
+      "summary": "There were boos from sections of the Anfield crowd as Liverpool drew 0-0 with Leeds and extended their winless streak in all competitions to three matches.",
+      "url": "https://www.skysports.com/football/liverpool-vs-leeds-united/report/559591",
+      "img": "https://e2.365dm.com/26/12/768x432/skysports-liverpool-alexander-isak_7431466.jpg?20261212171717",
+      "big": "https://e2.365dm.com/26/12/1600x900/skysports-liverpool-alexander-isak_7431466.jpg?20261212171717"
     }
   ],
   "outlets": [
@@ -2808,8 +2806,8 @@
   },
   "fullUpdated": "2026-12-16T12:16:22Z",
   "health": {
-    "football-data.org": "2026-12-16T22:00:57Z",
-    "News feeds": "2026-12-16T22:01:01Z",
+    "football-data.org": "2026-12-16T23:30:44Z",
+    "News feeds": "2026-12-16T23:30:47Z",
     "Claude": "2026-12-16T12:16:22Z"
   },
   "cups": {
