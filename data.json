@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T07:27:04Z",
+  "updated": "2026-12-16T09:10:08Z",
   "venue": {
     "name": "Whiskey Girl",
     "address": "702 Fifth Ave (at G St), Gaslamp Quarter, San Diego, CA 92101",
@@ -1381,6 +1381,15 @@
   ],
   "news": [
     {
+      "date": "2026-12-16",
+      "source": "The Guardian",
+      "title": "Do Liverpool have a big enough squad to compete on all fronts?",
+      "summary": "Andoni Iraola is relying on a small pool of players to compete in the Premier League, Europe and domestic cups",
+      "url": "https://www.theguardian.com/football/2026/dec/16/liverpool-squad-andoni-iraola-premier-league-europe-cups-opta",
+      "img": "https://i.guim.co.uk/img/media/f9432f00249417b250174207423a951a1ad178bb/243_0_2500_2000/master/2500.jpg?width=460&quality=85&auto=format&fit=max&s=02009b8f8c7a69810cb31e092eb7406f",
+      "big": "https://i.guim.co.uk/img/media/f9432f00249417b250174207423a951a1ad178bb/243_0_2500_2000/master/2500.jpg?width=700&quality=85&auto=format&fit=max&s=66fa1fccff6e6b7ac6fc9fe9f4eaef2a"
+    },
+    {
       "date": "2026-12-15",
       "source": "Liverpool Echo",
       "title": "Nine players guaranteed to miss Liverpool vs Bournemouth as Giovanni Leoni timeline set",
@@ -1471,15 +1480,6 @@
       "url": "https://www.bbc.co.uk/sport/football/articles/c3ewvqjdznvyo",
       "img": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/5f2e/live/8ac42620-f577-11f1-bfbb-f7af3aca34ba.jpg",
       "big": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/5f2e/live/8ac42620-f577-11f1-bfbb-f7af3aca34ba.jpg"
-    },
-    {
-      "date": "2026-12-11",
-      "source": "The Guardian",
-      "title": "Premier League news: standards are ‘monster we created’, says Arteta; display at Chelsea was ‘red flag’, says Iraola",
-      "summary": "Arsenal’s manager demands more from faltering side, while Liverpool head coach did not like what he saw from team",
-      "url": "https://www.theguardian.com/football/2026/dec/11/premier-league-news-standards-are-monster-we-created-says-arteta-alonsos-talks-with-palmer-and-rogers",
-      "img": "https://i.guim.co.uk/img/media/8908333ac0a8a289b31c17c275ea712cd0d81b79/86_0_4420_3536/master/4420.jpg?width=460&quality=85&auto=format&fit=max&s=b0d63ad358a03e652ab7f3427c48a83e",
-      "big": "https://i.guim.co.uk/img/media/8908333ac0a8a289b31c17c275ea712cd0d81b79/86_0_4420_3536/master/4420.jpg?width=700&quality=85&auto=format&fit=max&s=a42b8696665ab80ba6561f57880c73b8"
     },
     {
       "date": "2026-12-11",
@@ -2819,8 +2819,8 @@
   },
   "fullUpdated": "2026-12-16T05:55:29Z",
   "health": {
-    "football-data.org": "2026-12-16T07:26:58Z",
-    "News feeds": "2026-12-16T07:27:02Z",
+    "football-data.org": "2026-12-16T09:10:03Z",
+    "News feeds": "2026-12-16T09:10:07Z",
     "Claude": "2026-12-16T05:55:29Z"
   },
   "cups": {
