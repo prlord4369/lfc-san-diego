@@ -1667,6 +1667,10 @@ a.fm-sq:hover { outline: 2px solid var(--fg); outline-offset: 1px; }
 .cb-tm.win { font-weight: 700; }
 .cb-tm.us { background: color-mix(in srgb, var(--red) 9%, transparent); }
 .cb-tm.us .cb-n { color: var(--red); font-weight: 700; }
+.cb-reps { display: flex; flex-wrap: wrap; gap: 2px 10px; padding: 4px 7px 5px; border-top: 1px solid var(--line); }
+.cb-rep { font: 700 .7rem/1.2 var(--font-body); color: var(--red); text-decoration: none; white-space: nowrap; }
+.cb-rep:hover { text-decoration: underline; }
+.cb-two .cb-reps { padding: 3px 5px 4px; }
 .cb-when { font-size: .68rem; color: var(--muted); padding: 3px 7px 4px; border-top: 1px dashed var(--line); }
 .cb-tbd { width: 100%; border: 1px dashed var(--muted); border-radius: 8px; padding: 10px 8px; font-size: .74rem; color: var(--muted); text-align: center; line-height: 1.35; }
 .cb-tbd.final { border-color: var(--gold); color: var(--gold); }
@@ -3639,7 +3643,17 @@ function render(data) {
     if (legs) note = typeof t.hs === "number" ? "Aggregate · " + legs.map(function (l) { return l.hs + "–" + l.as; }).join(", ")
       : legs.map(function (l, i) { return (i ? "2nd leg " : "1st leg ") + (typeof l.hs === "number" ? l.hs + "–" + l.as : fmt(new Date(l.ko), { month: "short", day: "numeric" })); }).join(" · ");
     else if (typeof t.hs !== "number") note = cbWhen(t.ko);
-    return "<div class=\"cb-tie" + (cbUs(t) ? " us" : "") + "\">" + row("h") + row("a") + (note ? "<div class=\"cb-when\">" + esc(note) + "</div>" : "") + "</div>";
+    // Liverpool's played games link to their match reports (found by the game's UTC date, as everywhere else)
+    var reps = "";
+    if (cbUs(t)) {
+      var games = legs ? legs.filter(function (l) { return typeof l.hs === "number"; }) : typeof t.hs === "number" ? [t] : [];
+      reps = games.map(function (g, i) {
+        var href = repHref(String(g.ko || "").slice(0, 10));
+        return href ? "<a class=\"cb-rep\" href=\"" + href + "\">" + (legs ? (i ? "2nd leg" : "1st leg") + " report ›" : "Match report ›") + "</a>" : "";
+      }).join("");
+    }
+    return "<div class=\"cb-tie" + (cbUs(t) ? " us" : "") + "\">" + row("h") + row("a") + (note ? "<div class=\"cb-when\">" + esc(note) + "</div>" : "") +
+      (reps ? "<div class=\"cb-reps\">" + reps + "</div>" : "") + "</div>";
   };
   // Order the earlier rounds so each pair of ties feeds the tie its winners played next (built back from the latest
   // round, Liverpool's tie first); a tie not found (e.g. not finished yet) leaves an empty slot
@@ -3767,8 +3781,8 @@ function render(data) {
       : last && last.r === "L" ? "<p class=\"cup-status out\">Knocked out by " + esc(last.opp) + ".</p>"
       : last ? "<p class=\"cup-status alive\">Through to the next round. Waiting for the draw.</p>"
       : "<p class=\"cup-status\">" + notStarted + "</p>";
-    var bk = cupBracket(key);
-    return status + bk + (rows.length ? (bk ? "<h4 class=\"cb-h\">Liverpool's run</h4>" : "") + "<div class=\"lt-wrap\"><table class=\"lt\"><thead><tr><th style=\"text-align:left\">Round</th>" +
+    var bk = cupBracket(key);   // the bracket replaces the table of Liverpool's games (owner, 2026-12-15); the table is the fallback
+    return status + bk + (rows.length && !bk ? "<div class=\"lt-wrap\"><table class=\"lt\"><thead><tr><th style=\"text-align:left\">Round</th>" +
       "<th style=\"text-align:left\">Date</th><th class=\"tm\">Opponent</th><th>Result</th></tr></thead><tbody>" + rows.join("") + "</tbody></table></div>" : "") +
       "<p class=\"note\">" + intro + "</p>";
   };
