@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T15:30:52Z",
+  "updated": "2026-12-16T17:30:51Z",
   "venue": {
     "name": "Whiskey Girl",
     "address": "702 Fifth Ave (at G St), Gaslamp Quarter, San Diego, CA 92101",
@@ -898,9 +898,9 @@
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png"
       },
       "forecast": {
-        "w": 49,
+        "w": 52,
         "d": 24,
-        "l": 27
+        "l": 24
       },
       "h2h": [
         {
@@ -1002,9 +1002,9 @@
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png"
       },
       "forecast": {
-        "w": 49,
+        "w": 50,
         "d": 25,
-        "l": 26
+        "l": 25
       }
     },
     {
@@ -1380,6 +1380,26 @@
   "news": [
     {
       "date": "2026-12-16",
+      "source": "Liverpool Echo",
+      "title": "Liverpool receive biggest payment out of Premier League clubs as FIFA reach £195m agreement",
+      "summary": "Liverpool did not compete in the Club World Cup but are set to benefit from it after FIFA agreed on how to distribute the £195million solidarity pot from the competition",
+      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-club-world-cup-fifa-35065779",
+      "amp": true,
+      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35066085.ece/ALTERNATES/s615/0_GettyImages-2309223516.jpg",
+      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35066085.ece/ALTERNATES/s1200/0_GettyImages-2309223516.jpg"
+    },
+    {
+      "date": "2026-12-16",
+      "source": "Liverpool Echo",
+      "title": "Liverpool squad hint for Bournemouth after two left at home and Andoni Iraola admission",
+      "summary": "Two highly rated Liverpool youngsters could be included in Andoni Iraola's senior squad for the Carabao Cup quarter-final with Bournemouth at Anfield",
+      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-squad-hint-bournemouth-after-35063986",
+      "amp": true,
+      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35034397.ece/ALTERNATES/s615/1_GettyImages-2309044683.jpg",
+      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35034397.ece/ALTERNATES/s1200/1_GettyImages-2309044683.jpg"
+    },
+    {
+      "date": "2026-12-16",
       "source": "BBC Sport",
       "title": "Arsenal won title despite most injuries in Europe",
       "summary": "Arsenal won the Premier League title last season despite having more injuries than any other team in Europe's top-five leagues.",
@@ -1407,32 +1427,12 @@
     },
     {
       "date": "2026-12-16",
-      "source": "Liverpool Echo",
-      "title": "Liverpool discover major VAR and referee error as Premier League panel reach agreement",
-      "summary": "The Premier League's KMI Panel has reviewed the incident and revealed its findings",
-      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-var-chelsea-van-dijk-35062237",
-      "amp": true,
-      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35062265.ece/ALTERNATES/s615/0_GettyImages-2308377559.jpg",
-      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35062265.ece/ALTERNATES/s1200/0_GettyImages-2308377559.jpg"
-    },
-    {
-      "date": "2026-12-16",
       "source": "The Guardian",
       "title": "Do Liverpool have a big enough squad to compete on all fronts?",
       "summary": "Andoni Iraola is relying on a small pool of players to compete in the Premier League, Europe and domestic cups",
       "url": "https://www.theguardian.com/football/2026/dec/16/liverpool-squad-andoni-iraola-premier-league-europe-cups-opta",
       "img": "https://i.guim.co.uk/img/media/f9432f00249417b250174207423a951a1ad178bb/243_0_2500_2000/master/2500.jpg?width=460&quality=85&auto=format&fit=max&s=02009b8f8c7a69810cb31e092eb7406f",
       "big": "https://i.guim.co.uk/img/media/f9432f00249417b250174207423a951a1ad178bb/243_0_2500_2000/master/2500.jpg?width=700&quality=85&auto=format&fit=max&s=66fa1fccff6e6b7ac6fc9fe9f4eaef2a"
-    },
-    {
-      "date": "2026-12-15",
-      "source": "Liverpool Echo",
-      "title": "Nine players guaranteed to miss Liverpool vs Bournemouth as Giovanni Leoni timeline set",
-      "summary": "Full team news ahead of the Carabao Cup quarter-final between Premier League rivals Liverpool and Bournemouth at Anfield on Wednesday",
-      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/nine-players-guaranteed-miss-liverpool-35059479",
-      "amp": true,
-      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35028639.ece/ALTERNATES/s615/1_Leoni.png",
-      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35028639.ece/ALTERNATES/s1200/1_Leoni.png"
     },
     {
       "date": "2026-12-15",
@@ -2817,8 +2817,8 @@
   },
   "fullUpdated": "2026-12-16T12:16:22Z",
   "health": {
-    "football-data.org": "2026-12-16T15:30:46Z",
-    "News feeds": "2026-12-16T15:30:50Z",
+    "football-data.org": "2026-12-16T17:30:44Z",
+    "News feeds": "2026-12-16T17:30:48Z",
     "Claude": "2026-12-16T12:16:22Z"
   },
   "cups": {
