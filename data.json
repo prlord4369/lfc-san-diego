@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T00:25:05Z",
+  "updated": "2026-12-16T05:55:33Z",
   "venue": {
     "name": "Whiskey Girl",
     "address": "702 Fifth Ave (at G St), Gaslamp Quarter, San Diego, CA 92101",
@@ -885,7 +885,7 @@
       "watchAt": "whiskeygirl",
       "usLocked": false,
       "us": "Paramount+",
-      "usUrl": "https://www.cbssports.com/soccer/news/where-to-watch-carabao-cup-games-live-stream-tv-kickoff-time-storylines-as-man-city-host-bradford-city/",
+      "usUrl": "https://www.cbssports.com/soccer/news/where-to-watch-liverpool-vs-bournemouth-prediction-live-stream-efl-carabao-cup-picks-kickoff-time-lineups/",
       "ground": {
         "name": "Anfield",
         "city": "Liverpool",
@@ -898,9 +898,9 @@
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png"
       },
       "forecast": {
-        "w": 49,
+        "w": 48,
         "d": 25,
-        "l": 26
+        "l": 27
       },
       "h2h": [
         {
@@ -1091,22 +1091,23 @@
       "usLocked": false
     },
     {
-      "kickoff": "2027-01-05T20:15:00Z",
-      "opp": "Sunderland",
-      "ha": "A",
-      "comp": "Premier League",
-      "scope": "domestic",
-      "venueClosed": false,
-      "watchAt": "whiskeygirl",
-      "usLocked": false
-    },
-    {
       "opp": "Nottingham Forest",
       "ha": "A",
       "comp": "FA Cup R3",
       "scope": "domestic",
       "tbc": true,
-      "kickoff": "2027-01-09T17:15:00Z",
+      "kickoff": "2027-01-04T12:00:00Z",
+      "dateTbc": true,
+      "venueClosed": false,
+      "watchAt": "whiskeygirl",
+      "usLocked": false
+    },
+    {
+      "kickoff": "2027-01-05T20:15:00Z",
+      "opp": "Sunderland",
+      "ha": "A",
+      "comp": "Premier League",
+      "scope": "domestic",
       "venueClosed": false,
       "watchAt": "whiskeygirl",
       "usLocked": false
@@ -1320,55 +1321,75 @@
     {
       "player": "Virgil van Dijk",
       "pos": "DF",
-      "status": "doubt",
+      "status": "out",
       "issue": "Knee",
-      "detail": "He missed the Leeds draw and the Porto defeat with a swollen knee. Iraola is assessing him day to day, with no guarantee he is ready for the Bournemouth Carabao Cup tie on Wednesday.",
-      "source": "Liverpool.com",
-      "url": "https://www.liverpool.com/liverpool-fc-news/features/marco-rose-bournemouth-carabao-cup-35051685",
-      "reported": "2026-12-14"
+      "detail": "Still sidelined with a knee problem, so he misses the Bournemouth Carabao Cup quarter-final. Iraola said he does not know a timescale and will reassess after the Bournemouth game.",
+      "source": "Liverpool FC",
+      "url": "https://www.liverpoolfc.com/news/lfc-injury-update-virgil-van-dijk-ryan-gravenberch-and-wataru-endo",
+      "reported": "2026-12-15"
     },
     {
       "player": "Ryan Gravenberch",
       "pos": "MF",
       "status": "out",
       "issue": "Heel",
-      "detail": "He is still sidelined by a persistent heel problem and will not play against Bournemouth. Liverpool.com lists a possible return against Hull City on December 26.",
+      "detail": "A persistent heel problem keeps him out of the Bournemouth game, and he is training on his own. Liverpool.com lists a possible return against Hull City on December 26.",
+      "source": "Liverpool FC",
+      "url": "https://www.liverpoolfc.com/news/lfc-injury-update-virgil-van-dijk-ryan-gravenberch-and-wataru-endo",
+      "reported": "2026-12-15"
+    },
+    {
+      "player": "Wataru Endo",
+      "pos": "MF",
+      "status": "out",
+      "issue": "Muscle",
+      "detail": "He remains sidelined with a muscle injury and has been absent since the November international break. No return date has been given.",
+      "source": "Liverpool FC",
+      "url": "https://www.liverpoolfc.com/news/lfc-injury-update-virgil-van-dijk-ryan-gravenberch-and-wataru-endo",
+      "reported": "2026-12-15"
+    },
+    {
+      "player": "Giovanni Leoni",
+      "pos": "DF",
+      "status": "out",
+      "issue": "ACL",
+      "detail": "He is not in the matchday squad for Bournemouth as he works back to full sharpness. He is expected to be the first of the long-term absentees back, but needs more minutes with the U21s first.",
       "source": "Liverpool.com",
-      "url": "https://www.liverpool.com/liverpool-fc-news/features/marco-rose-bournemouth-carabao-cup-35051685",
-      "reported": "2026-12-14"
+      "url": "https://www.liverpool.com/liverpool-fc-news/features/andoni-iraola-bournemouth-carabao-cup-35061098",
+      "reported": "2026-12-15"
     },
     {
       "player": "Conor Bradley",
       "pos": "DF",
       "status": "out",
       "issue": "Knee",
-      "detail": "He remains a long-term absentee after knee surgery and has no confirmed first-team return date.",
+      "detail": "He is still recovering from knee surgery and is due back after Leoni, likely early in 2027. No confirmed first-team return date has been set.",
       "source": "Liverpool.com",
-      "url": "https://www.liverpool.com/liverpool-fc-news/features/marco-rose-bournemouth-carabao-cup-35051685",
-      "reported": "2026-12-14"
-    },
-    {
-      "player": "Giovanni Leoni",
-      "pos": "DF",
-      "status": "doubt",
-      "issue": "ACL",
-      "detail": "He is still working back to full match sharpness after his ACL injury and was not yet in matchday squads. Liverpool.com earlier listed a possible return on December 16 against Bournemouth, depending on his minutes.",
-      "source": "Liverpool.com",
-      "url": "https://www.liverpool.com/liverpool-fc-news/features/marco-rose-bournemouth-carabao-cup-35051685",
-      "reported": "2026-12-14"
+      "url": "https://www.liverpool.com/liverpool-fc-news/features/andoni-iraola-bournemouth-carabao-cup-35061098",
+      "reported": "2026-12-15"
     },
     {
       "player": "Hugo Ekitike",
       "pos": "FW",
       "status": "out",
       "issue": "Achilles",
-      "detail": "He is recovering from Achilles surgery and is not expected back until January.",
+      "detail": "He is recovering from Achilles surgery and is expected to return around January or later in early 2027. He misses the Bournemouth game.",
       "source": "Liverpool.com",
-      "url": "https://www.liverpool.com/liverpool-fc-news/features/marco-rose-bournemouth-carabao-cup-35051685",
-      "reported": "2026-12-14"
+      "url": "https://www.liverpool.com/liverpool-fc-news/features/andoni-iraola-bournemouth-carabao-cup-35061098",
+      "reported": "2026-12-15"
     }
   ],
   "news": [
+    {
+      "date": "2026-12-15",
+      "source": "Liverpool Echo",
+      "title": "Andoni Iraola calls for summer rule change amid hectic Liverpool schedule",
+      "summary": "Andoni Iraola was speaking ahead of Liverpool's Carabao Cup quarter-final tie against Bournemouth at Anfield on Wednesday night",
+      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/andoni-iraola-calls-summer-rule-35059828",
+      "amp": true,
+      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35059959.ece/ALTERNATES/s615/0_GettyImages-2309544134.jpg",
+      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35059959.ece/ALTERNATES/s1200/0_GettyImages-2309544134.jpg"
+    },
     {
       "date": "2026-12-15",
       "source": "Liverpool Echo",
@@ -1378,16 +1399,6 @@
       "amp": true,
       "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35061185.ece/ALTERNATES/s615/0_GettyImages-2309527940.jpg",
       "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35061185.ece/ALTERNATES/s1200/0_GettyImages-2309527940.jpg"
-    },
-    {
-      "date": "2026-12-15",
-      "source": "Liverpool Echo",
-      "title": "Ian Rush feared 'time was up' with partner Carol saving Liverpool legend's life",
-      "summary": "Ian Rush has opened up about being hospitalised after collapsing at home",
-      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/ian-rush-health-partner-liverpool-35061132",
-      "amp": true,
-      "img": "https://i2-prod.liverpoolecho.co.uk/sport/football/football-news/article35061130.ece/ALTERNATES/s615/0_Manchester-City-v-Liverpool-Emirates-FA-Cup-Quarter-Final.jpg",
-      "big": "https://i2-prod.liverpoolecho.co.uk/sport/football/football-news/article35061130.ece/ALTERNATES/s1200/0_Manchester-City-v-Liverpool-Emirates-FA-Cup-Quarter-Final.jpg"
     },
     {
       "date": "2026-12-15",
@@ -2806,11 +2817,11 @@
     "headlinesFor": null,
     "checked": "2026-12-16"
   },
-  "fullUpdated": "2026-12-15T12:16:21Z",
+  "fullUpdated": "2026-12-16T05:55:29Z",
   "health": {
-    "football-data.org": "2026-12-16T00:24:56Z",
-    "News feeds": "2026-12-16T00:25:00Z",
-    "Claude": "2026-12-15T12:16:21Z"
+    "football-data.org": "2026-12-16T05:54:44Z",
+    "News feeds": "2026-12-16T05:54:51Z",
+    "Claude": "2026-12-16T05:55:29Z"
   },
   "cups": {
     "lc": {
