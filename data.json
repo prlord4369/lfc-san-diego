@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T15:30:56Z",
+  "updated": "2026-12-17T17:31:09Z",
   "venue": {
     "name": "Whiskey Girl",
     "address": "702 Fifth Ave (at G St), Gaslamp Quarter, San Diego, CA 92101",
@@ -163,7 +163,8 @@
         "nat": "England",
         "reg": "HG",
         "profile": "https://www.liverpoolfc.com/teams/mens-team/luke-chambers",
-        "espn": true
+        "espn": true,
+        "fd": true
       },
       {
         "no": 3,
@@ -330,7 +331,8 @@
         "nat": "England",
         "reg": "U21",
         "profile": "https://www.liverpoolfc.com/teams/mens-team/jayden-danns",
-        "espn": true
+        "espn": true,
+        "fd": true
       },
       {
         "no": 82,
@@ -1392,6 +1394,15 @@
     {
       "date": "2026-12-17",
       "source": "Sky Sports",
+      "title": "PL Predictions: How will your team fare this weekend?",
+      "summary": "Our top tipster Lewis Jones, aka Jones Knows, provides his analysis and betting insight across the Premier League.",
+      "url": "https://www.skysports.com/football/news/11669/13624095/premier-league-predictions-jones-knows-best-bets-liverpool-vs-tottenham-arsenal-vs-manchester-united-and-more",
+      "img": "https://e0.365dm.com/26/10/768x432/skysports-premier-league-predictions_7385438.jpg?20261024123906",
+      "big": "https://e0.365dm.com/26/10/1600x900/skysports-premier-league-predictions_7385438.jpg?20261024123906"
+    },
+    {
+      "date": "2026-12-17",
+      "source": "Sky Sports",
       "title": "Should Liverpool have kept Robertson with Kerkez still struggling?",
       "summary": "Andy Robertson's return to Anfield with Tottenham Hotspur on Saturday may only reinforce the nagging feeling that Liverpool made a mistake in offloading the experienced left-back…",
       "url": "https://www.skysports.com/football/news/11669/13624521/were-liverpool-too-quick-moving-andy-robertson-on-with-milos-kerkez-still-struggling-to-convince-at-anfield",
@@ -1425,15 +1436,6 @@
       "url": "https://www.bbc.co.uk/sport/football/articles/ckp800ld82mpo",
       "img": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/c045/live/78ac0f40-f9a8-11f1-ab69-eba21f5145db.jpg",
       "big": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/c045/live/78ac0f40-f9a8-11f1-ab69-eba21f5145db.jpg"
-    },
-    {
-      "date": "2026-12-16",
-      "source": "Sky Sports",
-      "title": "Redknapp: Nyoni could be Liverpool's No 6 for next decade",
-      "summary": "Jamie Redknapp believes Trey Nyoni is already making himself \"almost indispensable\" in the Liverpool midfield and has tipped the teenager to establish himself as the club's No 6…",
-      "url": "https://www.skysports.com/football/news/11669/13624655/trey-nyoni-could-be-liverpools-no-6-for-next-decade-after-outstanding-performance-vs-bournemouth-says-jamie-redknapp",
-      "img": "https://e0.365dm.com/26/12/768x432/skysports-trey-nyoni-liverpool_7435014.jpg?20261216213614",
-      "big": "https://e0.365dm.com/26/12/1600x900/skysports-trey-nyoni-liverpool_7435014.jpg?20261216213614"
     },
     {
       "date": "2026-12-16",
@@ -2818,8 +2820,8 @@
   },
   "fullUpdated": "2026-12-17T12:16:29Z",
   "health": {
-    "football-data.org": "2026-12-17T15:30:50Z",
-    "News feeds": "2026-12-17T15:30:54Z",
+    "football-data.org": "2026-12-17T17:31:01Z",
+    "News feeds": "2026-12-17T17:31:06Z",
     "Claude": "2026-12-17T12:16:29Z"
   },
   "cups": {
