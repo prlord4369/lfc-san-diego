@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T12:16:30Z",
+  "updated": "2026-12-17T15:30:56Z",
   "venue": {
     "name": "Whiskey Girl",
     "address": "702 Fifth Ave (at G St), Gaslamp Quarter, San Diego, CA 92101",
@@ -1382,31 +1382,40 @@
     {
       "date": "2026-12-17",
       "source": "Liverpool Echo",
-      "title": "James McConnell sets sights on more cup glory as Liverpool struggles and future plans detailed",
-      "summary": "Interview with Liverpool midfielder James McConnell after his part in helping the Reds to the Carabao Cup semi-final",
-      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/james-mcconnell-sets-sights-more-35068886",
+      "title": "Liverpool hit by suspensions as pair walk Premier League disciplinary tightrope",
+      "summary": "Two Liverpool players will miss the Carabao Cup semi-final first leg while one of them, along with a team-mate, has to be careful in the Premier League",
+      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-hit-suspensions-pair-walk-35070063",
       "amp": true,
-      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35069065.ece/ALTERNATES/s615/0_GettyImages-2309549063.jpg",
-      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35069065.ece/ALTERNATES/s1200/0_GettyImages-2309549063.jpg"
+      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35070249.ece/ALTERNATES/s615/0_GettyImages-2309560885.jpg",
+      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35070249.ece/ALTERNATES/s1200/0_GettyImages-2309560885.jpg"
     },
     {
       "date": "2026-12-17",
       "source": "Sky Sports",
-      "title": "Believe the hype: Nguomha and Williams-Barnett shining ahead of Anfield clash",
-      "summary": "Two of England's most exciting young talents will be on show when Liverpool's Rio Ngumoha and Tottenham Hotspur's Luca Williams-Barnett face off on Saturday, live on Sky.",
-      "url": "https://www.skysports.com/football/news/11669/13624379/rio-ngumoha-and-luca-williams-barnett-to-showcase-talent-of-englands-next-generation-when-liverpool-host-spurs",
-      "img": "https://e1.365dm.com/26/12/768x432/skysports-rio-ngumoha-luca-williams-barnett_7434371.jpg?20261216094143",
-      "big": "https://e1.365dm.com/26/12/1600x900/skysports-rio-ngumoha-luca-williams-barnett_7434371.jpg?20261216094143"
+      "title": "Should Liverpool have kept Robertson with Kerkez still struggling?",
+      "summary": "Andy Robertson's return to Anfield with Tottenham Hotspur on Saturday may only reinforce the nagging feeling that Liverpool made a mistake in offloading the experienced left-back…",
+      "url": "https://www.skysports.com/football/news/11669/13624521/were-liverpool-too-quick-moving-andy-robertson-on-with-milos-kerkez-still-struggling-to-convince-at-anfield",
+      "img": "https://e1.365dm.com/26/12/768x432/skysports-premier-league-liverpool_7434543.jpg?20261216125554",
+      "big": "https://e1.365dm.com/26/12/1600x900/skysports-premier-league-liverpool_7434543.jpg?20261216125554"
     },
     {
       "date": "2026-12-17",
       "source": "Liverpool Echo",
-      "title": "National media hail Liverpool's 'unlikely lads' and spot 'amazed' Florian Wirtz reaction in Bournemouth win",
-      "summary": "A look at how the national media reacted to Liverpool's 4-2 win over Bournemouth in the Carabao Cup quarter-finals",
-      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/national-media-hail-liverpools-unlikely-35067670",
+      "title": "Liverpool boss Andoni Iraola sparks fan frenzy with transfer excitement building over huge deal",
+      "summary": "Liverpool are expected to dip into the transfer market in January, with some fans struggling to contain their excitement over one potential move",
+      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-iraola-january-transfer-news-35068959",
       "amp": true,
-      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35067990.ece/ALTERNATES/s615/0_GettyImages-2310239844.jpg",
-      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35067990.ece/ALTERNATES/s1200/0_GettyImages-2310239844.jpg"
+      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35069150.ece/ALTERNATES/s615/1_sky.jpg",
+      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35069150.ece/ALTERNATES/s1200/1_sky.jpg"
+    },
+    {
+      "date": "2026-12-17",
+      "source": "Sky Sports",
+      "title": "Believe the hype: Ngumoha and Williams-Barnett shining ahead of Anfield clash",
+      "summary": "Two of England's most exciting young talents will be on show when Liverpool's Rio Ngumoha and Tottenham Hotspur's Luca Williams-Barnett face off on Saturday, live on Sky.",
+      "url": "https://www.skysports.com/football/news/11669/13624379/rio-ngumoha-and-luca-williams-barnett-to-showcase-talent-of-englands-next-generation-when-liverpool-host-spurs",
+      "img": "https://e1.365dm.com/26/12/768x432/skysports-rio-ngumoha-luca-williams-barnett_7434371.jpg?20261216094143",
+      "big": "https://e1.365dm.com/26/12/1600x900/skysports-rio-ngumoha-luca-williams-barnett_7434371.jpg?20261216094143"
     },
     {
       "date": "2026-12-16",
@@ -1434,15 +1443,6 @@
       "url": "https://www.theguardian.com/football/2026/dec/16/liverpool-bournemouth-carabao-cup-quarter-final-match-report",
       "img": "https://i.guim.co.uk/img/media/595e332ff7a11fa3e5bed6c18e7449bcd93e456a/384_0_2427_1942/master/2427.jpg?width=460&quality=85&auto=format&fit=max&s=dae4ae0e9f2f406eeb6d30d8dbb75140",
       "big": "https://i.guim.co.uk/img/media/595e332ff7a11fa3e5bed6c18e7449bcd93e456a/384_0_2427_1942/master/2427.jpg?width=700&quality=85&auto=format&fit=max&s=67f860c0c42caf0bc99021f97ea8c60d"
-    },
-    {
-      "date": "2026-12-16",
-      "source": "Sky Sports",
-      "title": "Munoz scores twice to help Liverpool into Carabao Cup semi-finals",
-      "summary": "Victor Munoz scored twice as Liverpool’s young guns delivered in an entertaining 4-2 win over Bournemouth in the quarter-final of the Carabao Cup at Anfield.",
-      "url": "https://www.skysports.com/football/liverpool-vs-bournemouth/report/579050",
-      "img": "https://e2.365dm.com/26/11/768x432/skysports-victor-munoz-liverpool_7413807.jpg?20261122182227",
-      "big": "https://e2.365dm.com/26/11/1600x900/skysports-victor-munoz-liverpool_7413807.jpg?20261122182227"
     },
     {
       "date": "2026-12-16",
@@ -2818,8 +2818,8 @@
   },
   "fullUpdated": "2026-12-17T12:16:29Z",
   "health": {
-    "football-data.org": "2026-12-17T12:15:45Z",
-    "News feeds": "2026-12-17T12:15:48Z",
+    "football-data.org": "2026-12-17T15:30:50Z",
+    "News feeds": "2026-12-17T15:30:54Z",
     "Claude": "2026-12-17T12:16:29Z"
   },
   "cups": {
