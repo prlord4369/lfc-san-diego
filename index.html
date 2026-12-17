@@ -3531,7 +3531,7 @@ function render(data) {
     }
     // Yellow card watch in one line (owner, 2026-12-12), only while someone is one booking from a ban; the full list is on #team
     if (ycWho.length) tuHtml += "<a class=\"tu-yc\" href=\"#team\"><span class=\"yc\" role=\"img\" aria-label=\"Yellow card\"></span>" +
-      "<span><b>One booking away from a ban:</b> " + ycWho.sort().map(esc).join(", ") +
+      "<span><b>One Premier League booking away from a ban:</b> " + ycWho.sort().map(esc).join(", ") +
       // what's at stake, when they're all at the same threshold (players on 4 and 9 at once: names only)
       (ycNotes.length === 1 ? " <span class=\"tu-yc-n\">· " + ycNotes[0] + "</span>" : "") + "</span><span class=\"tu-yc-go\" aria-hidden=\"true\">›</span></a>";
     document.getElementById("tu-body").innerHTML = tuHtml;
@@ -3556,10 +3556,11 @@ function render(data) {
           return "<div class=\"it ban4\" title=\"" + esc(p.name) + "\"><span class=\"it-no\">" + (p.no != null ? esc(p.no) : "") + "</span><div class=\"it-tx\"><div class=\"it-nm\">" +
             esc(surname(p.name)) + "</div><div class=\"it-is\"><span class=\"card yellow\" role=\"img\" aria-label=\"yellow cards\"></span>" + (s[0] - 1) + " league yellows</div></div></div>";
         }).join("");
-        note += (note ? " " : "Premier League only. ") + "A " + s[2] + " yellow " + (s[1] === 38 ? "this season" : "in the first " + s[1] + " league games") +
+        // owner, 2026-12-17: cup bookings count separately (two Carabao Cup bans that week), so say so
+        note += (note ? " " : "Premier League bookings only; cup and Champions League yellows are counted separately. ") + "A " + s[2] + " yellow " + (s[1] === 38 ? "this season" : "in the first " + s[1] + " league games") +
           " means a " + s[3] + "-match ban (" + left + (left === 1 ? " game" : " games") + " to go).";
       });
-      return n ? "<div class=\"it-grp\"><div class=\"it-h ban4\">Yellow card watch <span class=\"n\">" + n + "</span></div><div class=\"it-list\">" + tiles + "</div><p class=\"it-note\">" + note + "</p></div>" : "";
+      return n ? "<div class=\"it-grp\"><div class=\"it-h ban4\">Yellow card watch · Premier League <span class=\"n\">" + n + "</span></div><div class=\"it-list\">" + tiles + "</div><p class=\"it-note\">" + note + "</p></div>" : "";
     }
   })();
   document.getElementById("inj-list").innerHTML = inj.map(function (i) {
