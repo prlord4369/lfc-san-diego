@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T22:57:38Z",
+  "updated": "2026-12-17T23:30:56Z",
   "venue": {
     "name": "Whiskey Girl",
     "address": "702 Fifth Ave (at G St), Gaslamp Quarter, San Diego, CA 92101",
@@ -1394,7 +1394,7 @@
       "date": "2026-12-17",
       "source": "Sky Sports",
       "title": "Carabao Cup semis confirmed with a possible Merseyside derby final!",
-      "summary": "Holders Manchester City will play Everton and Liverpool will take on Crystal Palace in the Carabao Cup semi-finals.",
+      "summary": "An all-Merseyside Carabao Cup final is possible after Everton and Liverpool were kept apart in the semi-final draw.",
       "url": "https://www.skysports.com/football/news/11669/13624995/carabao-cup-semi-final-draw-everton-play-man-city-liverpool-draw-crystal-palace-in-last-four",
       "img": "https://e0.365dm.com/26/08/768x432/skysports-carabao-cup-trophy_7311954.jpg?20260801184714",
       "big": "https://e0.365dm.com/26/08/1600x900/skysports-carabao-cup-trophy_7311954.jpg?20260801184714"
@@ -2820,8 +2820,8 @@
   },
   "fullUpdated": "2026-12-17T12:16:29Z",
   "health": {
-    "football-data.org": "2026-12-17T22:57:29Z",
-    "News feeds": "2026-12-17T22:57:33Z",
+    "football-data.org": "2026-12-17T23:30:48Z",
+    "News feeds": "2026-12-17T23:30:52Z",
     "Claude": "2026-12-17T12:16:29Z"
   },
   "cups": {
@@ -2846,7 +2846,7 @@
         {
           "r": "SF",
           "name": "Semifinals",
-          "dates": "Dec 29-Feb 8"
+          "dates": "Jan 12-Feb 2"
         },
         {
           "r": "Final",
@@ -3254,6 +3254,44 @@
           "al": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
           "as": 4,
           "w": "a"
+        },
+        {
+          "r": "SF",
+          "id": "401945365",
+          "ko": "2027-01-12T20:00Z",
+          "h": "Everton",
+          "hid": "368",
+          "a": "Man City",
+          "aid": "382",
+          "hl": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
+          "al": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
+          "legs": [
+            {
+              "ko": "2027-01-12T20:00Z"
+            },
+            {
+              "ko": "2027-02-02T20:00Z"
+            }
+          ]
+        },
+        {
+          "r": "SF",
+          "id": "401945378",
+          "ko": "2027-01-12T20:00Z",
+          "h": "Liverpool",
+          "hid": "364",
+          "a": "C Palace",
+          "aid": "384",
+          "hl": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
+          "al": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
+          "legs": [
+            {
+              "ko": "2027-01-12T20:00Z"
+            },
+            {
+              "ko": "2027-02-02T20:00Z"
+            }
+          ]
         }
       ],
       "done": [
@@ -3264,7 +3302,10 @@
       "scan": {
         "SF": {
           "on": "2026-12-17",
-          "days": []
+          "days": [
+            "20270112",
+            "20270202"
+          ]
         }
       }
     },
