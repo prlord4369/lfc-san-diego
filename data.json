@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T03:28:59Z",
+  "updated": "2026-12-17T12:16:30Z",
   "venue": {
     "name": "Whiskey Girl",
     "address": "702 Fifth Ave (at G St), Gaslamp Quarter, San Diego, CA 92101",
@@ -893,7 +893,7 @@
       "watchAt": "whiskeygirl",
       "usLocked": false,
       "us": "NBC / NBCSN / Peacock",
-      "usUrl": "https://worldsoccertalk.com/premier-league-tv-schedule/",
+      "usUrl": "https://www.nbcsports.com/pressbox/press-releases/first-place-arsenal-host-manchester-united-this-sunday-dec-20-at-11-30-a-m-et-on-nbc-peacock-and-telemundo-as-premier-league-festive-fixtures-kicks-off",
       "h2h": [
         {
           "date": "2026-09-15",
@@ -1312,7 +1312,7 @@
       "pos": "DF",
       "status": "out",
       "issue": "Knee",
-      "detail": "He has missed the Porto and Leeds games and is ruled out of the Bournemouth tie. Iraola has no timescale and will reassess after that match.",
+      "detail": "He missed the Bournemouth win and is still managed day-to-day with knee swelling, so he is out for the Tottenham game. Iraola has not given a return date.",
       "source": "Liverpool FC",
       "url": "https://www.liverpoolfc.com/news/lfc-injury-update-virgil-van-dijk-ryan-gravenberch-and-wataru-endo",
       "reported": "2026-12-15"
@@ -1321,8 +1321,8 @@
       "player": "Ryan Gravenberch",
       "pos": "MF",
       "status": "out",
-      "issue": "Injury",
-      "detail": "He is ruled out of the Bournemouth game and last played at the end of October. No firm return date has been given.",
+      "issue": "Heel",
+      "detail": "He has not played since the end of October and still feels pain when wearing boots, so he is out against Tottenham. No firm return date has been set.",
       "source": "Liverpool FC",
       "url": "https://www.liverpoolfc.com/news/lfc-injury-update-virgil-van-dijk-ryan-gravenberch-and-wataru-endo",
       "reported": "2026-12-15"
@@ -1332,7 +1332,7 @@
       "pos": "MF",
       "status": "out",
       "issue": "Soleus",
-      "detail": "He has been out since the November international break with a soleus problem. Iraola's plan points to a return around the start of January.",
+      "detail": "He has a soleus problem picked up at the November international break and has not started training with the squad. His return is pointed at around the start of January.",
       "source": "Liverpool FC",
       "url": "https://www.liverpoolfc.com/news/lfc-injury-update-virgil-van-dijk-ryan-gravenberch-and-wataru-endo",
       "reported": "2026-12-15"
@@ -1342,7 +1342,7 @@
       "pos": "DF",
       "status": "out",
       "issue": "ACL",
-      "detail": "He is not in the Bournemouth plan as he builds up minutes with the U21s. He is the first of the long-term absentees expected to be available again.",
+      "detail": "He is still building up minutes with the U21s after an ACL injury and is expected to be the first long-term absentee back. He is not part of the Tottenham plans.",
       "source": "Liverpool FC",
       "url": "https://www.liverpoolfc.com/news/andoni-iraolas-update-on-conor-bradley-hugo-ekitike-and-giovanni-leoni",
       "reported": "2026-12-15"
@@ -1352,7 +1352,7 @@
       "pos": "DF",
       "status": "out",
       "issue": "Knee",
-      "detail": "He is still recovering from a long-term knee problem and is due back after Leoni. No first-team return date has been set.",
+      "detail": "He is recovering from a long-term knee problem, is training alone, and is due back after Leoni. No first-team return date has been set.",
       "source": "Liverpool FC",
       "url": "https://www.liverpoolfc.com/news/andoni-iraolas-update-on-conor-bradley-hugo-ekitike-and-giovanni-leoni",
       "reported": "2026-12-15"
@@ -1362,22 +1362,51 @@
       "pos": "FW",
       "status": "out",
       "issue": "Long-term injury",
-      "detail": "He is still sidelined and, per Iraola, is expected to be the last of the three long-term absentees back. He misses the Bournemouth game.",
+      "detail": "He remains sidelined and is expected to be the last of the three long-term absentees to return. He is out for the Tottenham game.",
       "source": "Liverpool FC",
       "url": "https://www.liverpoolfc.com/news/andoni-iraolas-update-on-conor-bradley-hugo-ekitike-and-giovanni-leoni",
+      "reported": "2026-12-15"
+    },
+    {
+      "player": "Vitezslav Jaros",
+      "pos": "GK",
+      "status": "out",
+      "issue": "Knee",
+      "detail": "He was listed as unavailable with a knee problem in the pre-Bournemouth team news and has not been given a return date. He remains out for the Tottenham game.",
+      "source": "This Is Anfield",
+      "url": "https://www.thisisanfield.com/2026/12/liverpool-team-news-vs-bournemouth-carabao-cup-2026/",
       "reported": "2026-12-15"
     }
   ],
   "news": [
     {
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "source": "Liverpool Echo",
-      "title": "Andoni Iraola admits Trey Nyoni is making it 'difficult' as Liverpool boss reveals best position",
-      "summary": "Andoni Iraola was speaking to the media after Liverpool's 4-2 home win over Bournemouth in the Carabao Cup quarter-finals",
-      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/andoni-iraola-admits-trey-nyoni-35066959",
+      "title": "James McConnell sets sights on more cup glory as Liverpool struggles and future plans detailed",
+      "summary": "Interview with Liverpool midfielder James McConnell after his part in helping the Reds to the Carabao Cup semi-final",
+      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/james-mcconnell-sets-sights-more-35068886",
       "amp": true,
-      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35066964.ece/ALTERNATES/s615/1_Liverpool-v-AFC-Bournemouth-Carabao-Cup-Quarter-Final-Anfield.jpg",
-      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35066964.ece/ALTERNATES/s1200/1_Liverpool-v-AFC-Bournemouth-Carabao-Cup-Quarter-Final-Anfield.jpg"
+      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35069065.ece/ALTERNATES/s615/0_GettyImages-2309549063.jpg",
+      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35069065.ece/ALTERNATES/s1200/0_GettyImages-2309549063.jpg"
+    },
+    {
+      "date": "2026-12-17",
+      "source": "Sky Sports",
+      "title": "Believe the hype: Nguomha and Williams-Barnett shining ahead of Anfield clash",
+      "summary": "Two of England's most exciting young talents will be on show when Liverpool's Rio Ngumoha and Tottenham Hotspur's Luca Williams-Barnett face off on Saturday, live on Sky.",
+      "url": "https://www.skysports.com/football/news/11669/13624379/rio-ngumoha-and-luca-williams-barnett-to-showcase-talent-of-englands-next-generation-when-liverpool-host-spurs",
+      "img": "https://e1.365dm.com/26/12/768x432/skysports-rio-ngumoha-luca-williams-barnett_7434371.jpg?20261216094143",
+      "big": "https://e1.365dm.com/26/12/1600x900/skysports-rio-ngumoha-luca-williams-barnett_7434371.jpg?20261216094143"
+    },
+    {
+      "date": "2026-12-17",
+      "source": "Liverpool Echo",
+      "title": "National media hail Liverpool's 'unlikely lads' and spot 'amazed' Florian Wirtz reaction in Bournemouth win",
+      "summary": "A look at how the national media reacted to Liverpool's 4-2 win over Bournemouth in the Carabao Cup quarter-finals",
+      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/national-media-hail-liverpools-unlikely-35067670",
+      "amp": true,
+      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35067990.ece/ALTERNATES/s615/0_GettyImages-2310239844.jpg",
+      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35067990.ece/ALTERNATES/s1200/0_GettyImages-2310239844.jpg"
     },
     {
       "date": "2026-12-16",
@@ -1387,16 +1416,6 @@
       "url": "https://www.bbc.co.uk/sport/football/articles/ckp800ld82mpo",
       "img": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/c045/live/78ac0f40-f9a8-11f1-ab69-eba21f5145db.jpg",
       "big": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/c045/live/78ac0f40-f9a8-11f1-ab69-eba21f5145db.jpg"
-    },
-    {
-      "date": "2026-12-16",
-      "source": "Liverpool Echo",
-      "title": "Andoni Iraola explains wildcard Liverpool move and rejects accusation",
-      "summary": "Andoni Iraola reflects on the performance of Victor Munoz as he scores twice in Liverpool's 4-2 win over Bournemouth in the Carabao Cup quarter-final",
-      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/andoni-iraola-explains-wildcard-liverpool-35066651",
-      "amp": true,
-      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35066969.ece/ALTERNATES/s615/0_JS427048963.jpg",
-      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35066969.ece/ALTERNATES/s1200/0_JS427048963.jpg"
     },
     {
       "date": "2026-12-16",
@@ -1411,7 +1430,7 @@
       "date": "2026-12-16",
       "source": "The Guardian",
       "title": "Muñoz at the double as Liverpool sweep aside Bournemouth to reach Carabao Cup semis",
-      "summary": "Frustrations that had built up over several weeks were vented in 22 ­minutes at Anfield as Liverpool reached the League Cup semi-finals for a 21st time.",
+      "summary": "Frustrations that had built up over several weeks were vented in 22 minutes at Anfield as Liverpool reached the League Cup semi-finals for a 21st time.",
       "url": "https://www.theguardian.com/football/2026/dec/16/liverpool-bournemouth-carabao-cup-quarter-final-match-report",
       "img": "https://i.guim.co.uk/img/media/595e332ff7a11fa3e5bed6c18e7449bcd93e456a/384_0_2427_1942/master/2427.jpg?width=460&quality=85&auto=format&fit=max&s=dae4ae0e9f2f406eeb6d30d8dbb75140",
       "big": "https://i.guim.co.uk/img/media/595e332ff7a11fa3e5bed6c18e7449bcd93e456a/384_0_2427_1942/master/2427.jpg?width=700&quality=85&auto=format&fit=max&s=67f860c0c42caf0bc99021f97ea8c60d"
@@ -1433,15 +1452,6 @@
       "url": "https://www.bbc.co.uk/sport/football/articles/cqn4e9kmmd7ro",
       "img": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/e711/live/107f62c0-f95b-11f1-b36e-f5b06db2f034.jpg",
       "big": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/e711/live/107f62c0-f95b-11f1-b36e-f5b06db2f034.jpg"
-    },
-    {
-      "date": "2026-12-16",
-      "source": "Sky Sports",
-      "title": "Liverpool eye Monaco midfielder previously targeted by Chelsea",
-      "summary": "Liverpool are interested in Monaco midfielder Lamine Camara and will consider making a move in January.",
-      "url": "https://www.skysports.com/football/news/11669/13624483/liverpool-transfer-news-club-interested-in-monaco-midfielder-lamine-camara-ahead-of-january-window",
-      "img": "https://e1.365dm.com/26/09/768x432/skysports-lamine-camara-monaco_7338521.jpg?20260902095102",
-      "big": "https://e1.365dm.com/26/09/1600x900/skysports-lamine-camara-monaco_7338521.jpg?20260902095102"
     },
     {
       "date": "2026-12-16",
@@ -2806,11 +2816,11 @@
     "headlinesFor": null,
     "checked": "2026-12-17"
   },
-  "fullUpdated": "2026-12-16T12:16:22Z",
+  "fullUpdated": "2026-12-17T12:16:29Z",
   "health": {
-    "football-data.org": "2026-12-17T03:28:51Z",
-    "News feeds": "2026-12-17T03:28:55Z",
-    "Claude": "2026-12-16T12:16:22Z"
+    "football-data.org": "2026-12-17T12:15:45Z",
+    "News feeds": "2026-12-17T12:15:48Z",
+    "Claude": "2026-12-17T12:16:29Z"
   },
   "cups": {
     "lc": {
