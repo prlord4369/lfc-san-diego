@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T23:30:49Z",
+  "updated": "2026-12-17T01:22:36Z",
   "venue": {
     "name": "Whiskey Girl",
     "address": "702 Fifth Ave (at G St), Gaslamp Quarter, San Diego, CA 92101",
@@ -354,10 +354,10 @@
         "espn": true
       }
     ],
-    "checked": "2026-12-16"
+    "checked": "2026-12-17"
   },
   "table": {
-    "asof": "2026-12-16",
+    "asof": "2026-12-17",
     "source": "Premier League",
     "url": "https://www.premierleague.com/en/tables",
     "rows": [
@@ -1371,9 +1371,47 @@
   "news": [
     {
       "date": "2026-12-16",
+      "source": "Liverpool Echo",
+      "title": "Andoni Iraola admits Trey Nyoni is making it 'difficult' as Liverpool boss reveals best position",
+      "summary": "Andoni Iraola was speaking to the media after Liverpool's 4-2 home win over Bournemouth in the Carabao Cup quarter-finals",
+      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/andoni-iraola-admits-trey-nyoni-35066959",
+      "amp": true,
+      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35066964.ece/ALTERNATES/s615/1_Liverpool-v-AFC-Bournemouth-Carabao-Cup-Quarter-Final-Anfield.jpg",
+      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35066964.ece/ALTERNATES/s1200/1_Liverpool-v-AFC-Bournemouth-Carabao-Cup-Quarter-Final-Anfield.jpg"
+    },
+    {
+      "date": "2026-12-16",
+      "source": "BBC Sport",
+      "title": "'Special' Nyoni impresses as youngsters bring excitement back to Anfield",
+      "summary": "Teenager Trey Nyoni's breakout season continues as he scores a special individual goal to put Liverpool into the EFL Cup semi-finals.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/ckp800ld82mpo",
+      "img": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/c045/live/78ac0f40-f9a8-11f1-ab69-eba21f5145db.jpg",
+      "big": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/c045/live/78ac0f40-f9a8-11f1-ab69-eba21f5145db.jpg"
+    },
+    {
+      "date": "2026-12-16",
+      "source": "Liverpool Echo",
+      "title": "Andoni Iraola explains wildcard Liverpool move and rejects accusation",
+      "summary": "Andoni Iraola reflects on the performance of Victor Munoz as he scores twice in Liverpool's 4-2 win over Bournemouth in the Carabao Cup quarter-final",
+      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/andoni-iraola-explains-wildcard-liverpool-35066651",
+      "amp": true,
+      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35066969.ece/ALTERNATES/s615/0_JS427048963.jpg",
+      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35066969.ece/ALTERNATES/s1200/0_JS427048963.jpg"
+    },
+    {
+      "date": "2026-12-16",
+      "source": "Sky Sports",
+      "title": "Redknapp: Nyoni could be Liverpool's No 6 for next decade",
+      "summary": "Jamie Redknapp believes Trey Nyoni is already making himself \"almost indispensable\" in the Liverpool midfield and has tipped the teenager to establish himself as the club's No 6…",
+      "url": "https://www.skysports.com/football/news/11669/13624655/trey-nyoni-could-be-liverpools-no-6-for-next-decade-after-outstanding-performance-vs-bournemouth-says-jamie-redknapp",
+      "img": "https://e0.365dm.com/26/12/768x432/skysports-trey-nyoni-liverpool_7435014.jpg?20261216213614",
+      "big": "https://e0.365dm.com/26/12/1600x900/skysports-trey-nyoni-liverpool_7435014.jpg?20261216213614"
+    },
+    {
+      "date": "2026-12-16",
       "source": "The Guardian",
       "title": "Muñoz at the double as Liverpool sweep aside Bournemouth to reach Carabao Cup semis",
-      "summary": "The lineup may have changed but Liverpool vented frustrations that have been stored up over several weeks to reach the League Cup semi-finals for a 21st time.",
+      "summary": "Frustrations that had built up over several weeks were vented in 22 ­minutes at Anfield as Liverpool reached the League Cup semi-finals for a 21st time.",
       "url": "https://www.theguardian.com/football/2026/dec/16/liverpool-bournemouth-carabao-cup-quarter-final-match-report",
       "img": "https://i.guim.co.uk/img/media/595e332ff7a11fa3e5bed6c18e7449bcd93e456a/384_0_2427_1942/master/2427.jpg?width=460&quality=85&auto=format&fit=max&s=dae4ae0e9f2f406eeb6d30d8dbb75140",
       "big": "https://i.guim.co.uk/img/media/595e332ff7a11fa3e5bed6c18e7449bcd93e456a/384_0_2427_1942/master/2427.jpg?width=700&quality=85&auto=format&fit=max&s=67f860c0c42caf0bc99021f97ea8c60d"
@@ -1440,42 +1478,6 @@
       "url": "https://www.theguardian.com/football/2026/dec/15/hugo-ekitike-achilles-injury-rehab-liverpool-andoni-iraola",
       "img": "https://i.guim.co.uk/img/media/3a25ceadcf542b8cedb19986d296ad70fa907974/480_0_4598_3678/master/4598.jpg?width=460&quality=85&auto=format&fit=max&s=373ace97d8a05dabefd97be996c57db5",
       "big": "https://i.guim.co.uk/img/media/3a25ceadcf542b8cedb19986d296ad70fa907974/480_0_4598_3678/master/4598.jpg?width=700&quality=85&auto=format&fit=max&s=8df9b6eb5e196572451e494276db9a9c"
-    },
-    {
-      "date": "2026-12-14",
-      "source": "BBC Sport",
-      "title": "The Irishman thriving in Norway after leaving Liverpool",
-      "summary": "Trent Kone-Doherty speaks to BBC Sport about leaving Liverpool, his move to Norway and his ambitions to play for the Republic of Ireland.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cm0l321z6lj7o",
-      "img": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/e433/live/ee710b10-f3fc-11f1-a443-271e54337b63.jpg",
-      "big": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/e433/live/ee710b10-f3fc-11f1-a443-271e54337b63.jpg"
-    },
-    {
-      "date": "2026-12-14",
-      "source": "The Guardian",
-      "title": "Premier League: 10 talking points from the weekend’s action",
-      "summary": "Bruno Guimarães snaps back, Alexander Isak is suffering and can Marcus Rashford be Manchester United’s saviour?",
-      "url": "https://www.theguardian.com/football/2026/dec/14/premier-league-10-talking-points-from-the-weekends-action",
-      "img": "https://i.guim.co.uk/img/media/c112291b2e2031334e402be7dd0898daba0ce38d/0_0_5000_4000/master/5000.jpg?width=460&quality=85&auto=format&fit=max&s=2122c3e9ecf4f01cb896f6da80df02af",
-      "big": "https://i.guim.co.uk/img/media/c112291b2e2031334e402be7dd0898daba0ce38d/0_0_5000_4000/master/5000.jpg?width=700&quality=85&auto=format&fit=max&s=dcf88fbcf178c55a21eadeb7fb260f3e"
-    },
-    {
-      "date": "2026-12-12",
-      "source": "BBC Sport",
-      "title": "Liverpool's goalscoring problems prove costly for Iraola",
-      "summary": "Liverpool failed to score at Anfield for the fourth time in the Premier League this season in the draw with Leeds. Do they have a goal problem?",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cx5y102nv08ro",
-      "img": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/a6ea/live/5df31740-f668-11f1-87da-8f7c42777607.jpg",
-      "big": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/a6ea/live/5df31740-f668-11f1-87da-8f7c42777607.jpg"
-    },
-    {
-      "date": "2026-12-12",
-      "source": "Sky Sports",
-      "title": "Boos heard at Anfield as Liverpool held to goalless draw by Leeds",
-      "summary": "There were boos from sections of the Anfield crowd as Liverpool drew 0-0 with Leeds and extended their winless streak in all competitions to three matches.",
-      "url": "https://www.skysports.com/football/liverpool-vs-leeds-united/report/559591",
-      "img": "https://e2.365dm.com/26/12/768x432/skysports-liverpool-alexander-isak_7431466.jpg?20261212171717",
-      "big": "https://e2.365dm.com/26/12/1600x900/skysports-liverpool-alexander-isak_7431466.jpg?20261212171717"
     }
   ],
   "outlets": [
@@ -1505,7 +1507,7 @@
     }
   ],
   "clTable": {
-    "asof": "2026-12-16",
+    "asof": "2026-12-17",
     "source": "UEFA",
     "url": "https://www.uefa.com/uefachampionsleague/standings/",
     "rows": [
@@ -1995,7 +1997,7 @@
         "big": "assets/club/gallery/1nooFS74KndHa9YGcfERu2LT1jEcYoH0X-1600.jpg"
       }
     ],
-    "checked": "2026-12-16"
+    "checked": "2026-12-17"
   },
   "venues": {
     "whiskeygirl": {
@@ -2802,12 +2804,12 @@
     ],
     "headlines": [],
     "headlinesFor": null,
-    "checked": "2026-12-16"
+    "checked": "2026-12-17"
   },
   "fullUpdated": "2026-12-16T12:16:22Z",
   "health": {
-    "football-data.org": "2026-12-16T23:30:44Z",
-    "News feeds": "2026-12-16T23:30:47Z",
+    "football-data.org": "2026-12-17T01:22:28Z",
+    "News feeds": "2026-12-17T01:22:34Z",
     "Claude": "2026-12-16T12:16:22Z"
   },
   "cups": {
@@ -3245,7 +3247,7 @@
       ],
       "scan": {
         "QF": {
-          "on": "2026-12-16",
+          "on": "2026-12-17",
           "days": [
             "20261215",
             "20261216",
@@ -3645,7 +3647,7 @@
       "done": [],
       "scan": {
         "R3": {
-          "on": "2026-12-16",
+          "on": "2026-12-17",
           "days": [
             "20270108",
             "20270109",
