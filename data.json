@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T15:30:56Z",
+  "updated": "2026-12-18T17:31:00Z",
   "venue": {
     "name": "Whiskey Girl",
     "address": "702 Fifth Ave (at G St), Gaslamp Quarter, San Diego, CA 92101",
@@ -1409,6 +1409,34 @@
   "news": [
     {
       "date": "2026-12-18",
+      "source": "BBC Sport",
+      "title": "Nyoni - the teenage midfielder who saved Liverpool a fortune",
+      "summary": "Liverpool's teenage midfielder Trey Nyoni discusses how he has exceeded his own expectations this season, scoring the \"perfect goal\" and working under Andoni Iraola.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm70221j90ypo",
+      "img": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/7adc/live/c7ff8190-fa29-11f1-89f2-4ff09550d950.jpg",
+      "big": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/7adc/live/c7ff8190-fa29-11f1-89f2-4ff09550d950.jpg"
+    },
+    {
+      "date": "2026-12-18",
+      "source": "The Guardian",
+      "title": "Trey Nyoni revels in ‘perfect goal’ as part of rapid rise at Liverpool",
+      "summary": "Teenage midfielder is increasingly an important part of Andoni Iraola’s side and well and truly shone in midweek",
+      "url": "https://www.theguardian.com/football/2026/dec/18/trey-nyoni-rapid-liverpool-rise-puts-pressure-dominik-szoboszlai-ryan-gravenberch",
+      "img": "https://i.guim.co.uk/img/media/984ab1c8500a967dcaa3bb07d9c058ea905df889/626_164_3090_2473/master/3090.jpg?width=460&quality=85&auto=format&fit=max&s=bd998a4a91576b4a1bbc61aedaf445b7",
+      "big": "https://i.guim.co.uk/img/media/984ab1c8500a967dcaa3bb07d9c058ea905df889/626_164_3090_2473/master/3090.jpg?width=700&quality=85&auto=format&fit=max&s=72638089315433474d5079bf2db9306b"
+    },
+    {
+      "date": "2026-12-18",
+      "source": "Liverpool Echo",
+      "title": "Trey Nyoni makes 'ahead of schedule' Liverpool admission as he thanks Andoni Iraola - and Arne Slot",
+      "summary": "Interview with Liverpool midfielder Trey Nyoni on his gratitude to Andoni Iraola and Arne Slot, his long-term plan and why he feels he's ahead of schedule",
+      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/trey-nyoni-makes-ahead-schedule-35076337",
+      "amp": true,
+      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35076314.ece/ALTERNATES/s615/1_GettyImages-2309566222.jpg",
+      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35076314.ece/ALTERNATES/s1200/1_GettyImages-2309566222.jpg"
+    },
+    {
+      "date": "2026-12-18",
       "source": "Liverpool Echo",
       "title": "Andoni Iraola refuses to rule out Liverpool January transfers and responds to Lamine Camara question",
       "summary": "Liverpool head coach Andoni Iraola was speaking in his pre-match press conference ahead of Saturday's game against Tottenham Hotspur",
@@ -1416,16 +1444,6 @@
       "amp": true,
       "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35075614.ece/ALTERNATES/s615/0_Liverpool-v-AFC-Bournemouth-Carabao-Cup-Quarter-Final.jpg",
       "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35075614.ece/ALTERNATES/s1200/0_Liverpool-v-AFC-Bournemouth-Carabao-Cup-Quarter-Final.jpg"
-    },
-    {
-      "date": "2026-12-18",
-      "source": "Liverpool Echo",
-      "title": "Andoni Iraola makes 'difficult' Virgil van Dijk Liverpool injury admission before Tottenham clash",
-      "summary": "Andoni Iraola with a Liverpool injury update on captain Virgil van Dijk and midfielder Ryan Gravenberch ahead of the Premier League match at home to Tottenham Hotspur",
-      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/andoni-iraola-makes-difficult-virgil-35075428",
-      "amp": true,
-      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35075435.ece/ALTERNATES/s615/1_Iraola.png",
-      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35075435.ece/ALTERNATES/s1200/1_Iraola.png"
     },
     {
       "date": "2026-12-18",
@@ -1498,24 +1516,6 @@
       "url": "https://www.theguardian.com/football/2026/dec/16/liverpool-bournemouth-carabao-cup-quarter-final-match-report",
       "img": "https://i.guim.co.uk/img/media/595e332ff7a11fa3e5bed6c18e7449bcd93e456a/384_0_2427_1942/master/2427.jpg?width=460&quality=85&auto=format&fit=max&s=dae4ae0e9f2f406eeb6d30d8dbb75140",
       "big": "https://i.guim.co.uk/img/media/595e332ff7a11fa3e5bed6c18e7449bcd93e456a/384_0_2427_1942/master/2427.jpg?width=700&quality=85&auto=format&fit=max&s=67f860c0c42caf0bc99021f97ea8c60d"
-    },
-    {
-      "date": "2026-12-16",
-      "source": "BBC Sport",
-      "title": "Arsenal won title despite most injuries in Europe",
-      "summary": "Arsenal won the Premier League title last season despite having more injuries than any other team in Europe's top-five leagues.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cqn4e9kmmd7ro",
-      "img": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/e711/live/107f62c0-f95b-11f1-b36e-f5b06db2f034.jpg",
-      "big": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/e711/live/107f62c0-f95b-11f1-b36e-f5b06db2f034.jpg"
-    },
-    {
-      "date": "2026-12-16",
-      "source": "BBC Sport",
-      "title": "Van Dijk challenge on Welbeck should have been penalty - panel",
-      "summary": "Chelsea should have been awarded a spot-kick on VAR review in their 3-0 victory over Liverpool, the KMI Panel has ruled.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmvg2643w43do",
-      "img": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/aab5/live/31668de0-f93a-11f1-a6e4-e9bb739c70df.jpg",
-      "big": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/aab5/live/31668de0-f93a-11f1-a6e4-e9bb739c70df.jpg"
     }
   ],
   "outlets": [
@@ -2846,8 +2846,8 @@
   },
   "fullUpdated": "2026-12-18T12:16:36Z",
   "health": {
-    "football-data.org": "2026-12-18T15:30:47Z",
-    "News feeds": "2026-12-18T15:30:53Z",
+    "football-data.org": "2026-12-18T17:30:51Z",
+    "News feeds": "2026-12-18T17:30:57Z",
     "Claude": "2026-12-18T12:16:36Z"
   },
   "cups": {
