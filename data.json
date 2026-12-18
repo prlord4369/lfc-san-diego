@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T23:30:56Z",
+  "updated": "2026-12-18T02:39:27Z",
   "venue": {
     "name": "Whiskey Girl",
     "address": "702 Fifth Ave (at G St), Gaslamp Quarter, San Diego, CA 92101",
@@ -356,10 +356,10 @@
         "espn": true
       }
     ],
-    "checked": "2026-12-17"
+    "checked": "2026-12-18"
   },
   "table": {
-    "asof": "2026-12-17",
+    "asof": "2026-12-18",
     "source": "Premier League",
     "url": "https://www.premierleague.com/en/tables",
     "rows": [
@@ -1383,6 +1383,15 @@
   "news": [
     {
       "date": "2026-12-17",
+      "source": "The Guardian",
+      "title": "Premier League: 10 things to look out for this weekend",
+      "summary": "Buoyant Hull head for City, Sunderland’s Malick Fofana needs time, and Chelsea will have a dead-ball plan for Villa",
+      "url": "https://www.theguardian.com/football/2026/dec/18/premier-league-10-things-to-look-out-for-this-weekend",
+      "img": "https://i.guim.co.uk/img/media/8e40a1c998c8d2a23ca9091384adc1a31a9b7fd5/0_0_5000_4000/master/5000.jpg?width=460&quality=85&auto=format&fit=max&s=93ea438b0240955c9db2e5521a883760",
+      "big": "https://i.guim.co.uk/img/media/8e40a1c998c8d2a23ca9091384adc1a31a9b7fd5/0_0_5000_4000/master/5000.jpg?width=700&quality=85&auto=format&fit=max&s=bd279efd0f017c5a3988b497b50c0918"
+    },
+    {
+      "date": "2026-12-17",
       "source": "BBC Sport",
       "title": "Man City to face Everton, Liverpool land Palace in EFL Cup semis",
       "summary": "Holders Manchester City will face Everton in the semi-finals of the Carabao Cup, with Liverpool taking on Crystal Palace.",
@@ -1481,15 +1490,6 @@
       "url": "https://www.theguardian.com/football/2026/dec/16/liverpool-squad-andoni-iraola-premier-league-europe-cups-opta",
       "img": "https://i.guim.co.uk/img/media/f9432f00249417b250174207423a951a1ad178bb/243_0_2500_2000/master/2500.jpg?width=460&quality=85&auto=format&fit=max&s=02009b8f8c7a69810cb31e092eb7406f",
       "big": "https://i.guim.co.uk/img/media/f9432f00249417b250174207423a951a1ad178bb/243_0_2500_2000/master/2500.jpg?width=700&quality=85&auto=format&fit=max&s=66fa1fccff6e6b7ac6fc9fe9f4eaef2a"
-    },
-    {
-      "date": "2026-12-15",
-      "source": "BBC Sport",
-      "title": "Why Liverpool and Iraola must restore Anfield fear factor",
-      "summary": "Liverpool have struggled at home this season but this week gives Andoni Iraola's side the chance to end the year at Anfield on a high.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c3702l1rr5k0o",
-      "img": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/5d71/live/007161d0-f8ac-11f1-94a5-a7bbb50a8a75.jpg",
-      "big": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/5d71/live/007161d0-f8ac-11f1-94a5-a7bbb50a8a75.jpg"
     }
   ],
   "outlets": [
@@ -1519,7 +1519,7 @@
     }
   ],
   "clTable": {
-    "asof": "2026-12-17",
+    "asof": "2026-12-18",
     "source": "UEFA",
     "url": "https://www.uefa.com/uefachampionsleague/standings/",
     "rows": [
@@ -2009,7 +2009,7 @@
         "big": "assets/club/gallery/1nooFS74KndHa9YGcfERu2LT1jEcYoH0X-1600.jpg"
       }
     ],
-    "checked": "2026-12-17"
+    "checked": "2026-12-18"
   },
   "venues": {
     "whiskeygirl": {
@@ -2816,12 +2816,12 @@
     ],
     "headlines": [],
     "headlinesFor": null,
-    "checked": "2026-12-17"
+    "checked": "2026-12-18"
   },
   "fullUpdated": "2026-12-17T12:16:29Z",
   "health": {
-    "football-data.org": "2026-12-17T23:30:48Z",
-    "News feeds": "2026-12-17T23:30:52Z",
+    "football-data.org": "2026-12-18T02:39:19Z",
+    "News feeds": "2026-12-18T02:39:22Z",
     "Claude": "2026-12-17T12:16:29Z"
   },
   "cups": {
@@ -3301,7 +3301,7 @@
       ],
       "scan": {
         "SF": {
-          "on": "2026-12-17",
+          "on": "2026-12-18",
           "days": [
             "20270112",
             "20270202"
@@ -3700,7 +3700,7 @@
       "done": [],
       "scan": {
         "R3": {
-          "on": "2026-12-17",
+          "on": "2026-12-18",
           "days": [
             "20270108",
             "20270109",
