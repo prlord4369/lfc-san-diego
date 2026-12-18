@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T02:39:27Z",
+  "updated": "2026-12-18T12:16:38Z",
   "venue": {
     "name": "Whiskey Girl",
     "address": "702 Fifth Ave (at G St), Gaslamp Quarter, San Diego, CA 92101",
@@ -894,7 +894,7 @@
       "venueClosed": false,
       "watchAt": "whiskeygirl",
       "usLocked": false,
-      "us": "NBC / NBCSN / Peacock",
+      "us": "NBC / Peacock",
       "usUrl": "https://www.nbcsports.com/pressbox/press-releases/first-place-arsenal-host-manchester-united-this-sunday-dec-20-at-11-30-a-m-et-on-nbc-peacock-and-telemundo-as-premier-league-festive-fixtures-kicks-off",
       "h2h": [
         {
@@ -1013,7 +1013,9 @@
         "w": 59,
         "d": 22,
         "l": 19
-      }
+      },
+      "us": "NBC / Peacock",
+      "usUrl": "https://www.nbcsports.com/soccer/news/premier-league-schedule-for-2026-27-season-released"
     },
     {
       "kickoff": "2026-12-30T20:15:00Z",
@@ -1104,6 +1106,18 @@
       "usLocked": false
     },
     {
+      "opp": "Crystal Palace",
+      "watchAt": "whiskeygirl",
+      "venueClosed": false,
+      "usLocked": false,
+      "ha": "H",
+      "comp": "Carabao Cup SF",
+      "scope": "domestic",
+      "kickoff": "2027-01-11T12:00:00Z",
+      "dateTbc": true,
+      "tbc": true
+    },
+    {
       "kickoff": "2027-01-16T15:00:00Z",
       "opp": "Crystal Palace",
       "ha": "H",
@@ -1153,6 +1167,18 @@
       "venueClosed": false,
       "watchAt": "shakespeares",
       "usLocked": false
+    },
+    {
+      "opp": "Crystal Palace",
+      "watchAt": "whiskeygirl",
+      "venueClosed": false,
+      "usLocked": false,
+      "ha": "A",
+      "comp": "Carabao Cup SF",
+      "scope": "domestic",
+      "kickoff": "2027-02-01T12:00:00Z",
+      "dateTbc": true,
+      "tbc": true
     },
     {
       "kickoff": "2027-02-06T15:00:00Z",
@@ -1312,75 +1338,93 @@
     {
       "player": "Virgil van Dijk",
       "pos": "DF",
-      "status": "out",
+      "status": "doubt",
       "issue": "Knee",
-      "detail": "He missed the Bournemouth win and is still managed day-to-day with knee swelling, so he is out for the Tottenham game. Iraola has not given a return date.",
-      "source": "Liverpool FC",
-      "url": "https://www.liverpoolfc.com/news/lfc-injury-update-virgil-van-dijk-ryan-gravenberch-and-wataru-endo",
-      "reported": "2026-12-15"
+      "detail": "He missed the Leeds and Bournemouth games and is described as a significant doubt for Tottenham. Iraola has not given a return date.",
+      "source": "Liverpool.com",
+      "url": "https://www.liverpool.com/liverpool-fc-news/features/11-players-risk-missing-liverpool-35072923",
+      "reported": "2026-12-18"
     },
     {
       "player": "Ryan Gravenberch",
       "pos": "MF",
       "status": "out",
       "issue": "Heel",
-      "detail": "He has not played since the end of October and still feels pain when wearing boots, so he is out against Tottenham. No firm return date has been set.",
-      "source": "Liverpool FC",
-      "url": "https://www.liverpoolfc.com/news/lfc-injury-update-virgil-van-dijk-ryan-gravenberch-and-wataru-endo",
-      "reported": "2026-12-15"
+      "detail": "He is training on his own and still feels pain in boots, so he is not available. He could be back in contention over the festive period.",
+      "source": "Liverpool.com",
+      "url": "https://www.liverpool.com/liverpool-fc-news/features/11-players-risk-missing-liverpool-35072923",
+      "reported": "2026-12-18"
     },
     {
       "player": "Wataru Endo",
       "pos": "MF",
       "status": "out",
-      "issue": "Soleus",
-      "detail": "He has a soleus problem picked up at the November international break and has not started training with the squad. His return is pointed at around the start of January.",
-      "source": "Liverpool FC",
-      "url": "https://www.liverpoolfc.com/news/lfc-injury-update-virgil-van-dijk-ryan-gravenberch-and-wataru-endo",
-      "reported": "2026-12-15"
+      "issue": "Muscle",
+      "detail": "He is still recovering from a muscle complaint and is expected to return in January.",
+      "source": "Liverpool.com",
+      "url": "https://www.liverpool.com/liverpool-fc-news/features/11-players-risk-missing-liverpool-35072923",
+      "reported": "2026-12-18"
     },
     {
       "player": "Giovanni Leoni",
       "pos": "DF",
       "status": "out",
       "issue": "ACL",
-      "detail": "He is still building up minutes with the U21s after an ACL injury and is expected to be the first long-term absentee back. He is not part of the Tottenham plans.",
-      "source": "Liverpool FC",
-      "url": "https://www.liverpoolfc.com/news/andoni-iraolas-update-on-conor-bradley-hugo-ekitike-and-giovanni-leoni",
-      "reported": "2026-12-15"
+      "detail": "He has played friendlies and is closing in on a comeback but is still short of full fitness. He is expected to be the first of the long-term absentees back.",
+      "source": "Liverpool.com",
+      "url": "https://www.liverpool.com/liverpool-fc-news/features/11-players-risk-missing-liverpool-35072923",
+      "reported": "2026-12-18"
     },
     {
       "player": "Conor Bradley",
       "pos": "DF",
       "status": "out",
       "issue": "Knee",
-      "detail": "He is recovering from a long-term knee problem, is training alone, and is due back after Leoni. No first-team return date has been set.",
-      "source": "Liverpool FC",
-      "url": "https://www.liverpoolfc.com/news/andoni-iraolas-update-on-conor-bradley-hugo-ekitike-and-giovanni-leoni",
-      "reported": "2026-12-15"
+      "detail": "He is still on the long-term injury list after knee surgery and is training alone. He is due back after Leoni, with no first-team date set.",
+      "source": "Liverpool.com",
+      "url": "https://www.liverpool.com/liverpool-fc-news/features/11-players-risk-missing-liverpool-35072923",
+      "reported": "2026-12-18"
     },
     {
       "player": "Hugo Ekitike",
       "pos": "FW",
       "status": "out",
-      "issue": "Long-term injury",
-      "detail": "He remains sidelined and is expected to be the last of the three long-term absentees to return. He is out for the Tottenham game.",
-      "source": "Liverpool FC",
-      "url": "https://www.liverpoolfc.com/news/andoni-iraolas-update-on-conor-bradley-hugo-ekitike-and-giovanni-leoni",
-      "reported": "2026-12-15"
+      "issue": "Achilles",
+      "detail": "He remains on the long-term injury list after a ruptured Achilles and is expected to be the last of the three long-term absentees back.",
+      "source": "Liverpool.com",
+      "url": "https://www.liverpool.com/liverpool-fc-news/features/11-players-risk-missing-liverpool-35072923",
+      "reported": "2026-12-18"
     },
     {
       "player": "Vitezslav Jaros",
       "pos": "GK",
       "status": "out",
       "issue": "Knee",
-      "detail": "He was listed as unavailable with a knee problem in the pre-Bournemouth team news and has not been given a return date. He remains out for the Tottenham game.",
+      "detail": "He is due to return from a serious knee injury but is not yet available. He has no confirmed return date.",
       "source": "This Is Anfield",
-      "url": "https://www.thisisanfield.com/2026/12/liverpool-team-news-vs-bournemouth-carabao-cup-2026/",
-      "reported": "2026-12-15"
+      "url": "https://www.thisisanfield.com/2026/12/ottenham-injury-boost-van-dijk-mac-allister-lfc-news/",
+      "reported": "2026-12-18"
     }
   ],
   "news": [
+    {
+      "date": "2026-12-18",
+      "source": "Sky Sports",
+      "title": "How are Iraola and De Zerbi's Liverpool and Spurs projects progressing?",
+      "summary": "Liverpool face Spurs, live on Sky Sports at Anfield on Saturday, in a meeting between two sides in transition.",
+      "url": "https://www.skysports.com/football/news/11669/13625006/liverpool-vs-spurs-two-clubs-in-transition-meet-as-andoni-iraola-and-roberto-de-zerbi-try-to-make-their-mark",
+      "img": "https://e2.365dm.com/26/12/768x432/skysports-liverpool-spurs_7436453.jpg?20261218112837",
+      "big": "https://e2.365dm.com/26/12/1600x900/skysports-liverpool-spurs_7436453.jpg?20261218112837"
+    },
+    {
+      "date": "2026-12-18",
+      "source": "BBC Sport",
+      "title": "Araujo opens up on Barca struggles, sleeping tablets and Reds move",
+      "summary": "Ronald Araujo's parents would wrap cloth bandages around his ankles to stop him being kicked, now he's becoming a favourite at Liverpool.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmewvvdgnk5ko",
+      "img": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/c340/live/f9f2ea30-f9fb-11f1-8fa1-a54610e984de.jpg",
+      "big": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/c340/live/f9f2ea30-f9fb-11f1-8fa1-a54610e984de.jpg"
+    },
     {
       "date": "2026-12-17",
       "source": "The Guardian",
@@ -1402,40 +1446,11 @@
     {
       "date": "2026-12-17",
       "source": "Sky Sports",
-      "title": "Carabao Cup semis confirmed with a possible Merseyside derby final!",
+      "title": "Carabao Cup semis confirmed as four HUGE fixture pile-ups revealed",
       "summary": "An all-Merseyside Carabao Cup final is possible after Everton and Liverpool were kept apart in the semi-final draw.",
       "url": "https://www.skysports.com/football/news/11669/13624995/carabao-cup-semi-final-draw-everton-play-man-city-liverpool-draw-crystal-palace-in-last-four",
       "img": "https://e0.365dm.com/26/08/768x432/skysports-carabao-cup-trophy_7311954.jpg?20260801184714",
       "big": "https://e0.365dm.com/26/08/1600x900/skysports-carabao-cup-trophy_7311954.jpg?20260801184714"
-    },
-    {
-      "date": "2026-12-17",
-      "source": "Liverpool Echo",
-      "title": "Liverpool set for second cash boost after FIFA payment as £47m transfer 'annoys' Man Utd",
-      "summary": "Liverpool are looking to bank some more cash after reaching the Carabao Cup semi-finals on Wednesday night thanks to a convincing win over Bournemouth",
-      "url": "https://www.liverpoolecho.co.uk/sport/football/transfer-news/liverpool-january-transfer-window-united-35072098",
-      "amp": true,
-      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35072188.ece/ALTERNATES/s615/0_GettyImages-2309568566.jpg",
-      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35072188.ece/ALTERNATES/s1200/0_GettyImages-2309568566.jpg"
-    },
-    {
-      "date": "2026-12-17",
-      "source": "Liverpool Echo",
-      "title": "Liverpool hit by suspensions as pair walk Premier League disciplinary tightrope",
-      "summary": "Two Liverpool players will miss the Carabao Cup semi-final first leg while one of them, along with a team-mate, has to be careful in the Premier League",
-      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-hit-suspensions-pair-walk-35070063",
-      "amp": true,
-      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35070249.ece/ALTERNATES/s615/0_GettyImages-2309560885.jpg",
-      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35070249.ece/ALTERNATES/s1200/0_GettyImages-2309560885.jpg"
-    },
-    {
-      "date": "2026-12-17",
-      "source": "Sky Sports",
-      "title": "PL Predictions: How will your team fare this weekend?",
-      "summary": "Our top tipster Lewis Jones, aka Jones Knows, provides his analysis and betting insight across the Premier League.",
-      "url": "https://www.skysports.com/football/news/11669/13624095/premier-league-predictions-jones-knows-best-bets-liverpool-vs-tottenham-arsenal-vs-manchester-united-and-more",
-      "img": "https://e0.365dm.com/26/10/768x432/skysports-premier-league-predictions_7385438.jpg?20261024123906",
-      "big": "https://e0.365dm.com/26/10/1600x900/skysports-premier-league-predictions_7385438.jpg?20261024123906"
     },
     {
       "date": "2026-12-17",
@@ -1490,6 +1505,15 @@
       "url": "https://www.theguardian.com/football/2026/dec/16/liverpool-squad-andoni-iraola-premier-league-europe-cups-opta",
       "img": "https://i.guim.co.uk/img/media/f9432f00249417b250174207423a951a1ad178bb/243_0_2500_2000/master/2500.jpg?width=460&quality=85&auto=format&fit=max&s=02009b8f8c7a69810cb31e092eb7406f",
       "big": "https://i.guim.co.uk/img/media/f9432f00249417b250174207423a951a1ad178bb/243_0_2500_2000/master/2500.jpg?width=700&quality=85&auto=format&fit=max&s=66fa1fccff6e6b7ac6fc9fe9f4eaef2a"
+    },
+    {
+      "date": "2026-12-15",
+      "source": "The Guardian",
+      "title": "Ekitiké’s Liverpool return delayed as Iraola rules out January stopgap signing",
+      "summary": "Forward has been out since April after rupturing tendon",
+      "url": "https://www.theguardian.com/football/2026/dec/15/hugo-ekitike-achilles-injury-rehab-liverpool-andoni-iraola",
+      "img": "https://i.guim.co.uk/img/media/3a25ceadcf542b8cedb19986d296ad70fa907974/480_0_4598_3678/master/4598.jpg?width=460&quality=85&auto=format&fit=max&s=373ace97d8a05dabefd97be996c57db5",
+      "big": "https://i.guim.co.uk/img/media/3a25ceadcf542b8cedb19986d296ad70fa907974/480_0_4598_3678/master/4598.jpg?width=700&quality=85&auto=format&fit=max&s=8df9b6eb5e196572451e494276db9a9c"
     }
   ],
   "outlets": [
@@ -2818,11 +2842,11 @@
     "headlinesFor": null,
     "checked": "2026-12-18"
   },
-  "fullUpdated": "2026-12-17T12:16:29Z",
+  "fullUpdated": "2026-12-18T12:16:36Z",
   "health": {
-    "football-data.org": "2026-12-18T02:39:19Z",
-    "News feeds": "2026-12-18T02:39:22Z",
-    "Claude": "2026-12-17T12:16:29Z"
+    "football-data.org": "2026-12-18T12:15:50Z",
+    "News feeds": "2026-12-18T12:15:54Z",
+    "Claude": "2026-12-18T12:16:36Z"
   },
   "cups": {
     "lc": {
