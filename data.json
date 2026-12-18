@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T12:16:38Z",
+  "updated": "2026-12-18T15:30:56Z",
   "venue": {
     "name": "Whiskey Girl",
     "address": "702 Fifth Ave (at G St), Gaslamp Quarter, San Diego, CA 92101",
@@ -961,6 +961,8 @@
       "venueClosed": false,
       "watchAt": "whiskeygirl",
       "usLocked": false,
+      "us": "NBC / Peacock",
+      "usUrl": "https://www.nbcsports.com/soccer/news/premier-league-schedule-for-2026-27-season-released",
       "h2h": [
         {
           "date": "2017-02-04",
@@ -1010,12 +1012,10 @@
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png"
       },
       "forecast": {
-        "w": 59,
+        "w": 60,
         "d": 22,
-        "l": 19
-      },
-      "us": "NBC / Peacock",
-      "usUrl": "https://www.nbcsports.com/soccer/news/premier-league-schedule-for-2026-27-season-released"
+        "l": 18
+      }
     },
     {
       "kickoff": "2026-12-30T20:15:00Z",
@@ -1409,6 +1409,26 @@
   "news": [
     {
       "date": "2026-12-18",
+      "source": "Liverpool Echo",
+      "title": "Andoni Iraola refuses to rule out Liverpool January transfers and responds to Lamine Camara question",
+      "summary": "Liverpool head coach Andoni Iraola was speaking in his pre-match press conference ahead of Saturday's game against Tottenham Hotspur",
+      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/andoni-iraola-refuses-rule-out-35075453",
+      "amp": true,
+      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35075614.ece/ALTERNATES/s615/0_Liverpool-v-AFC-Bournemouth-Carabao-Cup-Quarter-Final.jpg",
+      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35075614.ece/ALTERNATES/s1200/0_Liverpool-v-AFC-Bournemouth-Carabao-Cup-Quarter-Final.jpg"
+    },
+    {
+      "date": "2026-12-18",
+      "source": "Liverpool Echo",
+      "title": "Andoni Iraola makes 'difficult' Virgil van Dijk Liverpool injury admission before Tottenham clash",
+      "summary": "Andoni Iraola with a Liverpool injury update on captain Virgil van Dijk and midfielder Ryan Gravenberch ahead of the Premier League match at home to Tottenham Hotspur",
+      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/andoni-iraola-makes-difficult-virgil-35075428",
+      "amp": true,
+      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35075435.ece/ALTERNATES/s615/1_Iraola.png",
+      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35075435.ece/ALTERNATES/s1200/1_Iraola.png"
+    },
+    {
+      "date": "2026-12-18",
       "source": "Sky Sports",
       "title": "How are Iraola and De Zerbi's Liverpool and Spurs projects progressing?",
       "summary": "Liverpool face Spurs, live on Sky Sports at Anfield on Saturday, in a meeting between two sides in transition.",
@@ -1496,24 +1516,6 @@
       "url": "https://www.bbc.co.uk/sport/football/articles/cmvg2643w43do",
       "img": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/aab5/live/31668de0-f93a-11f1-a6e4-e9bb739c70df.jpg",
       "big": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/aab5/live/31668de0-f93a-11f1-a6e4-e9bb739c70df.jpg"
-    },
-    {
-      "date": "2026-12-16",
-      "source": "The Guardian",
-      "title": "Do Liverpool have a big enough squad to compete on all fronts?",
-      "summary": "Andoni Iraola is relying on a small pool of players to compete in the Premier League, Europe and domestic cups",
-      "url": "https://www.theguardian.com/football/2026/dec/16/liverpool-squad-andoni-iraola-premier-league-europe-cups-opta",
-      "img": "https://i.guim.co.uk/img/media/f9432f00249417b250174207423a951a1ad178bb/243_0_2500_2000/master/2500.jpg?width=460&quality=85&auto=format&fit=max&s=02009b8f8c7a69810cb31e092eb7406f",
-      "big": "https://i.guim.co.uk/img/media/f9432f00249417b250174207423a951a1ad178bb/243_0_2500_2000/master/2500.jpg?width=700&quality=85&auto=format&fit=max&s=66fa1fccff6e6b7ac6fc9fe9f4eaef2a"
-    },
-    {
-      "date": "2026-12-15",
-      "source": "The Guardian",
-      "title": "Ekitiké’s Liverpool return delayed as Iraola rules out January stopgap signing",
-      "summary": "Forward has been out since April after rupturing tendon",
-      "url": "https://www.theguardian.com/football/2026/dec/15/hugo-ekitike-achilles-injury-rehab-liverpool-andoni-iraola",
-      "img": "https://i.guim.co.uk/img/media/3a25ceadcf542b8cedb19986d296ad70fa907974/480_0_4598_3678/master/4598.jpg?width=460&quality=85&auto=format&fit=max&s=373ace97d8a05dabefd97be996c57db5",
-      "big": "https://i.guim.co.uk/img/media/3a25ceadcf542b8cedb19986d296ad70fa907974/480_0_4598_3678/master/4598.jpg?width=700&quality=85&auto=format&fit=max&s=8df9b6eb5e196572451e494276db9a9c"
     }
   ],
   "outlets": [
@@ -2844,8 +2846,8 @@
   },
   "fullUpdated": "2026-12-18T12:16:36Z",
   "health": {
-    "football-data.org": "2026-12-18T12:15:50Z",
-    "News feeds": "2026-12-18T12:15:54Z",
+    "football-data.org": "2026-12-18T15:30:47Z",
+    "News feeds": "2026-12-18T15:30:53Z",
     "Claude": "2026-12-18T12:16:36Z"
   },
   "cups": {
