@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T20:00:56Z",
+  "updated": "2026-12-18T23:30:13Z",
   "venue": {
     "name": "Whiskey Girl",
     "address": "702 Fifth Ave (at G St), Gaslamp Quarter, San Diego, CA 92101",
@@ -947,8 +947,8 @@
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png"
       },
       "forecast": {
-        "w": 52,
-        "d": 24,
+        "w": 51,
+        "d": 25,
         "l": 24
       }
     },
@@ -1458,7 +1458,7 @@
       "date": "2026-12-18",
       "source": "BBC Sport",
       "title": "Araujo opens up on Barca struggles, sleeping tablets and Reds move",
-      "summary": "Ronald Araujo's parents would wrap cloth bandages around his ankles to stop him being kicked, now he's becoming a favourite at Liverpool.",
+      "summary": "Ronald Araujo's parents would wrap cloth bandages around his ankles to stop him being kicked. Now he's becoming a favourite at Liverpool.",
       "url": "https://www.bbc.co.uk/sport/football/articles/cmewvvdgnk5ko",
       "img": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/c340/live/f9f2ea30-f9fb-11f1-8fa1-a54610e984de.jpg",
       "big": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/c340/live/f9f2ea30-f9fb-11f1-8fa1-a54610e984de.jpg"
@@ -2846,8 +2846,8 @@
   },
   "fullUpdated": "2026-12-18T12:16:36Z",
   "health": {
-    "football-data.org": "2026-12-18T20:00:52Z",
-    "News feeds": "2026-12-18T20:00:55Z",
+    "football-data.org": "2026-12-18T23:30:06Z",
+    "News feeds": "2026-12-18T23:30:10Z",
     "Claude": "2026-12-18T12:16:36Z"
   },
   "cups": {
