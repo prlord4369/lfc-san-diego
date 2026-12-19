@@ -1704,7 +1704,7 @@ a.fm-sq:hover { outline: 2px solid var(--fg); outline-offset: 1px; }
 .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 .h2h-list a.sc { color: inherit; text-decoration: none; }
 .h2h-list a.sc:hover { text-decoration: underline; }
-/* Festive season, Dec 1 – Jan 3 (owner, 2026-12-18, option C of mockups/festive/): lights under the title bar,
+/* Festive season, Dec 10 – Jan 4 (owner, 2026-12-18, option C of mockups/festive/): lights under the title bar,
    snow in the next-match banner, a greeting above the welcome heading. Added by the "festive" script at the end. */
 .fx-lights { position: absolute; left: 0; right: 0; bottom: -11px; height: 22px; pointer-events: none; overflow: hidden; z-index: 1; }
 .fx-lights svg { position: absolute; inset: 0 0 auto 0; width: 100%; height: 12px; }
@@ -5576,12 +5576,13 @@ window.lfcCarouselMotion = function () {
 })();
 </script>
 <script>
-/* Festive season (owner, 2026-12-18, option C of mockups/festive/): every year from Dec 1 to Jan 3, San Diego date.
+/* Festive season (owner, 2026-12-18, option C of mockups/festive/): every year from Dec 10 to Jan 4, San Diego date
+   (owner, 2026-12-19; was Dec 1 to Jan 3, then briefly Dec 15).
    Lights under the title bar, snow in the next-match banner, "Happy Holidays from LFC San Diego" above the welcome
    heading. "Reduce motion": lights don't twinkle, snow stands still. Test any day with ?festive=1 in the address. */
 (function () {
   var pt = new Date(new Date().toLocaleString("en-US", { timeZone: "America/Los_Angeles" }));
-  var on = pt.getMonth() === 11 || (pt.getMonth() === 0 && pt.getDate() <= 3);
+  var on = (pt.getMonth() === 11 && pt.getDate() >= 10) || (pt.getMonth() === 0 && pt.getDate() <= 4);
   if (/[?&]festive=1\b/.test(location.search)) on = true;
   if (/[?&]thanksgiving=1\b/.test(location.search)) on = false;   // testing Thanksgiving shows it on its own
   if (/[?&]july4=1\b/.test(location.search)) on = false;   // and Independence Day too
