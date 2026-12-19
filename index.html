@@ -1726,7 +1726,18 @@ a.fm-sq:hover { outline: 2px solid var(--fg); outline-offset: 1px; }
   background: color-mix(in srgb, #d9822b 16%, transparent); color: #8a420c; font: 700 .78rem/1.2 var(--font-body); letter-spacing: .08em; text-transform: uppercase; }
 :root[data-theme="dark"] .tg-greet { color: #f0b35e; background: rgba(240,179,94,.13); }
 @media (max-width: 480px) { .tg-greet { font-size: .68rem; letter-spacing: .04em; padding-inline: 10px; } }
-.tg-greet svg { width: 18px; height: 18px; flex: none; }</style>
+.tg-greet svg { width: 18px; height: 18px; flex: none; }
+.j4-bunting { position: absolute; left: 0; right: 0; bottom: -16px; height: 18px; pointer-events: none; overflow: hidden; z-index: 1; }
+.j4-bunting svg { display: block; filter: drop-shadow(0 1px 1.5px rgba(0,0,0,.45)); }
+.j4-fx { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 0; }
+.hero.j4-on .wrap { z-index: 1; }
+.j4-greet { display: inline-flex; align-items: center; gap: 8px; margin: 0 0 8px; padding: 5px 12px 4px; border-radius: 999px;
+  background: color-mix(in srgb, #2a4fb8 12%, transparent); color: #1d3c8f; font: 700 .78rem/1.2 var(--font-body); letter-spacing: .08em; text-transform: uppercase; }
+:root[data-theme="dark"] .j4-greet { color: #8db8ff; background: rgba(141,184,255,.13); }
+@media (max-width: 480px) { .j4-greet { font-size: .68rem; letter-spacing: .04em; padding-inline: 10px; } }
+.j4-greet svg { width: 18px; height: 18px; flex: none; }
+.j4-greet svg.flag { width: 26px; height: 15px; border-radius: 2px; }
+@media (max-width: 480px) { .j4-greet { font-size: .63rem; letter-spacing: .02em; gap: 6px; padding-inline: 9px; } .j4-greet svg.flag { width: 21px; height: 12px; } }</style>
 
 </head>
 <body>
@@ -5545,6 +5556,7 @@ window.lfcCarouselMotion = function () {
   var on = pt.getMonth() === 11 || (pt.getMonth() === 0 && pt.getDate() <= 3);
   if (/[?&]festive=1\b/.test(location.search)) on = true;
   if (/[?&]thanksgiving=1\b/.test(location.search)) on = false;   // testing Thanksgiving shows it on its own
+  if (/[?&]july4=1\b/.test(location.search)) on = false;   // and Independence Day too
   if (!on) return;
   var still = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
 
@@ -5662,6 +5674,7 @@ window.lfcCarouselMotion = function () {
   var nov1 = new Date(pt.getFullYear(), 10, 1).getDay(), tday = 1 + (4 - nov1 + 7) % 7 + 21;   // the fourth Thursday
   var on = pt.getMonth() === 10 && pt.getDate() >= tday - 3 && pt.getDate() <= Math.min(tday + 3, 30);
   if (/[?&]thanksgiving=1\b/.test(location.search)) on = true;
+  if (/[?&]july4=1\b/.test(location.search)) on = false;
   if (!on) return;
   var still = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
   var COLS = ["#d9822b", "#c4561d", "#e0a526", "#a8401b", "#c98a2e"];
@@ -5780,5 +5793,122 @@ window.lfcCarouselMotion = function () {
     h.parentNode.insertBefore(g, h);
   }
 })();
-</script></body>
+</script><script>
+/* Independence Day (owner, 2026-12-19, fireworks option of mockups/july4/): every year July 1–5, San Diego date.
+   Still red / white / blue bunting along the title bar's bottom edge, fireworks in the next-match banner (slowed once,
+   owner: less hectic), "Happy Independence Day from LFC San Diego" with a small US flag above the welcome heading.
+   "Reduce motion": a few still bursts. Test any day with ?july4=1 (which also switches the festive look off). */
+(function () {
+  var pt = new Date(new Date().toLocaleString("en-US", { timeZone: "America/Los_Angeles" }));
+  var on = pt.getMonth() === 6 && pt.getDate() <= 5;
+  if (/[?&]july4=1\b/.test(location.search)) on = true;
+  if (!on) return;
+  var still = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var STAR = "M12 2.5l2.8 6.1 6.7.7-5 4.5 1.4 6.6L12 17l-5.9 3.4 1.4-6.6-5-4.5 6.7-.7z";
+
+  // bunting: still swags of blue / white / red fabric hanging from the title bar's bottom edge, a rosette where they meet
+  var top = document.querySelector("header.top");
+  if (top) {
+    var box = document.createElement("div"); box.className = "j4-bunting"; box.setAttribute("aria-hidden", "true");
+    top.appendChild(box);
+    var lastW = 0;
+    var bunting = function () {
+      var W = top.clientWidth; if (W === lastW) return; lastW = W;
+      var SW = W < 600 ? 84 : 112, D = 13, n = Math.ceil(W / SW) + 1, sw = "", ro = "";
+      var swag = function (x0, d, c) { return "<path d=\"M" + x0 + " 0Q" + (x0 + SW / 2) + " " + (2 * d) + " " + (x0 + SW) + " 0z\" fill=\"" + c + "\"/>"; };
+      for (var i = 0; i < n; i++) {
+        var x0 = i * SW - SW / 2, xm = x0 + SW / 2;
+        sw += swag(x0, D, "#c8102e") + swag(x0, D * .64, "#ffffff") + swag(x0, D * .32, "#1f3f9e");
+        for (var s = -2; s <= 2; s++) sw += "<circle cx=\"" + (xm + s * SW / 8) + "\" cy=\"" + (D * .32 * (1 - Math.pow(s / 4, 2)) * .55).toFixed(1) + "\" r=\".9\" fill=\"#fff\"/>";
+        for (var p = 1; p < 8; p++) {   // pleat lines
+          var px = x0 + p * SW / 8, py = D * 4 * (p / 8) * (1 - p / 8);
+          sw += "<path d=\"M" + px.toFixed(1) + " 0L" + (xm + (px - xm) * 1.06).toFixed(1) + " " + py.toFixed(1) + "\" stroke=\"rgba(0,0,0,.14)\" stroke-width=\".8\"/>";
+        }
+        var cx = x0 + SW;
+        ro += "<path d=\"M" + (cx - 2) + " 6l-1.6 9 2.2-1.6M" + (cx + 2) + " 6l1.6 9-2.2-1.6\" fill=\"none\" stroke=\"#c8102e\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/>" +
+          "<circle cx=\"" + cx + "\" cy=\"5\" r=\"5.4\" fill=\"#1f3f9e\" stroke=\"#fff\" stroke-width=\"1.3\"/>" +
+          "<path d=\"" + STAR + "\" fill=\"#fff\" transform=\"translate(" + cx + " 5) scale(.27) translate(-12 -12)\"/>";
+      }
+      box.innerHTML = "<svg viewBox=\"0 0 " + W + " 18\" width=\"" + W + "\" height=\"18\">" + sw + ro + "</svg>";
+    };
+    bunting(); window.addEventListener("resize", bunting);
+  }
+
+  // banner: fireworks behind the content; paused while off screen
+  var hero = document.getElementById("top");
+  if (hero && hero.classList.contains("hero")) {
+    hero.classList.add("j4-on");
+    var cv = document.createElement("canvas"); cv.className = "j4-fx"; cv.setAttribute("aria-hidden", "true");
+    hero.insertBefore(cv, hero.firstChild);
+    var ctx = cv.getContext("2d"), W = 0, H = 0, dpr = Math.min(2, window.devicePixelRatio || 1), seen = true, run = false;
+    var COLS = ["#ffd45c", "#ffffff", "#7cc4ff", "#ffb3c1", "#c9d6ff"], parts = [], rockets = [], next = 0;
+    var size = function () {
+      if (hero.clientWidth === W && hero.clientHeight === H) return;
+      W = hero.clientWidth; H = hero.clientHeight; cv.width = W * dpr; cv.height = H * dpr; ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      if (still) staticDraw();
+    };
+    var burst = function (x, y) {
+      var c = COLS[(Math.random() * COLS.length) | 0], c2 = Math.random() < .4 ? COLS[(Math.random() * COLS.length) | 0] : c, n = 70 + (Math.random() * 24 | 0), sp = 2.1 + Math.random() * 1.05;
+      for (var i = 0; i < n; i++) {
+        var a = i / n * 6.28 + Math.random() * .1, v = sp * (.75 + Math.random() * .3);
+        parts.push({ x: x, y: y, vx: Math.cos(a) * v, vy: Math.sin(a) * v, life: 1, fade: .005 + Math.random() * .0035, c: i % 2 ? c : c2 });
+      }
+    };
+    var launch = function () {
+      var x = W * (.08 + Math.random() * .84), ty = H * (.12 + Math.random() * .4);
+      rockets.push({ x: x, y: H, ty: ty, vy: -(3.6 + Math.random() * 1.4), tx: x + (Math.random() - .5) * 40 });
+    };
+    var staticDraw = function () {
+      ctx.clearRect(0, 0, W, H);
+      [[.14, .22], [.86, .3], [.3, .5], [.7, .14]].forEach(function (b, k) {   // a few still bursts
+        var c = COLS[k % COLS.length];
+        for (var i = 0; i < 40; i++) { var a = i / 40 * 6.28, r = 34; ctx.strokeStyle = c; ctx.globalAlpha = .55; ctx.lineWidth = 1.6;
+          ctx.beginPath(); ctx.moveTo(b[0] * W + Math.cos(a) * r * .55, b[1] * H + Math.sin(a) * r * .55); ctx.lineTo(b[0] * W + Math.cos(a) * r, b[1] * H + Math.sin(a) * r); ctx.stroke(); }
+      });
+      ctx.globalAlpha = 1;
+    };
+    var frame = function (t) {
+      ctx.clearRect(0, 0, W, H);
+      if (t > next) { launch(); next = t + 1300 + Math.random() * 1500; }
+      ctx.lineCap = "round";
+      for (var r = rockets.length - 1; r >= 0; r--) {
+        var k = rockets[r], ox = k.x, oy = k.y;
+        k.y += k.vy; k.vy *= .99; k.x += (k.tx - k.x) * .015;
+        ctx.strokeStyle = "rgba(255,230,180,.8)"; ctx.lineWidth = 2; ctx.beginPath(); ctx.moveTo(ox, oy + 10); ctx.lineTo(k.x, k.y); ctx.stroke();
+        if (k.y <= k.ty || k.vy > -.9) { burst(k.x, k.y); rockets.splice(r, 1); }
+      }
+      for (var i = parts.length - 1; i >= 0; i--) {
+        var p = parts[i], px = p.x, py = p.y;
+        p.vx *= .982; p.vy = p.vy * .982 + .018; p.x += p.vx; p.y += p.vy; p.life -= p.fade;
+        if (p.life <= 0) { parts.splice(i, 1); continue; }
+        ctx.globalAlpha = Math.min(1, p.life * 1.4); ctx.strokeStyle = p.c; ctx.lineWidth = 2.2;
+        ctx.beginPath(); ctx.moveTo(px - p.vx * 2.5, py - p.vy * 2.5); ctx.lineTo(p.x, p.y); ctx.stroke();
+      }
+      ctx.globalAlpha = 1;
+    };
+    var loop = function (t) { if (!seen || document.hidden) { run = false; return; } frame(t); requestAnimationFrame(loop); };
+    var go = function () { if (!still && !run && seen && !document.hidden) { run = true; requestAnimationFrame(loop); } };
+    size(); window.addEventListener("resize", size); setInterval(size, 1000);
+    if ("IntersectionObserver" in window) new IntersectionObserver(function (es) { seen = es[0].isIntersecting; go(); }).observe(hero);
+    document.addEventListener("visibilitychange", go);
+    go();
+  }
+
+  // greeting above the welcome heading, with the Stars and Stripes
+  var h = document.getElementById("welcome-h");
+  if (h) {
+    var g = document.createElement("p"); g.className = "j4-greet";
+    // the Stars and Stripes, simplified to 7 stripes and 12 stars so it stays crisp at this size
+    var fl = "", sh = 16 / 7;
+    for (var k = 0; k < 7; k++) fl += "<rect y=\"" + (k * sh).toFixed(3) + "\" width=\"28\" height=\"" + sh.toFixed(3) + "\" fill=\"" + (k % 2 ? "#fff" : "#c8102e") + "\"/>";
+    fl += "<rect width=\"12\" height=\"" + (4 * sh).toFixed(3) + "\" fill=\"#1f3f9e\"/>";
+    for (var sy = 0; sy < 3; sy++) for (var sx = 0; sx < 4; sx++) fl += "<circle cx=\"" + (1.7 + sx * 2.85 + (sy % 2) * .7).toFixed(2) + "\" cy=\"" + (1.6 + sy * 2.85).toFixed(2) + "\" r=\".62\" fill=\"#fff\"/>";
+    g.innerHTML = "<svg class=\"flag\" viewBox=\"0 0 28 16\" aria-hidden=\"true\"><defs><clipPath id=\"j4-fl\"><rect width=\"28\" height=\"16\" rx=\"1.6\"/></clipPath></defs><g clip-path=\"url(#j4-fl)\">" + fl +
+      "</g><rect x=\".3\" y=\".3\" width=\"27.4\" height=\"15.4\" rx=\"1.4\" fill=\"none\" stroke=\"rgba(0,0,0,.22)\" stroke-width=\".6\"/></svg>" +
+      "Happy Independence Day from LFC San Diego";
+    h.parentNode.insertBefore(g, h);
+  }
+})();
+</script>
+</body>
 </html>
