@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T15:30:52Z",
+  "updated": "2026-12-19T17:30:54Z",
   "venue": {
     "name": "Whiskey Girl",
     "address": "702 Fifth Ave (at G St), Gaslamp Quarter, San Diego, CA 92101",
@@ -587,36 +587,6 @@
     "week": 16,
     "weeks": 38,
     "next": {
-      "Leeds United": {
-        "ko": "2026-12-19T15:00:00Z",
-        "opp": "Fulham",
-        "ha": "H"
-      },
-      "Fulham": {
-        "ko": "2026-12-19T15:00:00Z",
-        "opp": "Leeds United",
-        "ha": "A"
-      },
-      "Manchester City": {
-        "ko": "2026-12-19T15:00:00Z",
-        "opp": "Hull City",
-        "ha": "H"
-      },
-      "Hull City": {
-        "ko": "2026-12-19T15:00:00Z",
-        "opp": "Manchester City",
-        "ha": "A"
-      },
-      "AFC Bournemouth": {
-        "ko": "2026-12-19T15:00:00Z",
-        "opp": "Coventry City",
-        "ha": "H"
-      },
-      "Coventry City": {
-        "ko": "2026-12-19T15:00:00Z",
-        "opp": "AFC Bournemouth",
-        "ha": "A"
-      },
       "Liverpool": {
         "ko": "2026-12-19T17:30:00Z",
         "opp": "Tottenham Hotspur",
@@ -1002,8 +972,8 @@
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png"
       },
       "forecast": {
-        "w": 61,
-        "d": 21,
+        "w": 60,
+        "d": 22,
         "l": 18
       }
     },
@@ -1074,6 +1044,7 @@
       "venueClosed": false,
       "watchAt": "whiskeygirl",
       "usLocked": false,
+      "h2h": [],
       "ground": {
         "name": "Anfield",
         "city": "Liverpool",
@@ -1084,8 +1055,7 @@
         "color": "87cced",
         "alt": "ffffff",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png"
-      },
-      "h2h": []
+      }
     },
     {
       "kickoff": "2027-01-05T20:15:00Z",
@@ -1398,6 +1368,26 @@
   ],
   "news": [
     {
+      "date": "2026-12-19",
+      "source": "Liverpool Echo",
+      "title": "Lucas Leiva makes Liverpool title prediction as he hails 'fantastic' young talent",
+      "summary": "The former Liverpool favourite hails Trey Nyoni, praises Florian Wirtz's character and backs the club's under-fire full-backs to succeed",
+      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/lucas-leiva-makes-liverpool-title-35076685",
+      "amp": true,
+      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35077880.ece/ALTERNATES/s615/0_GettyImages-1789590884.jpg",
+      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35077880.ece/ALTERNATES/s1200/0_GettyImages-1789590884.jpg"
+    },
+    {
+      "date": "2026-12-19",
+      "source": "Liverpool Echo",
+      "title": "Newcastle star named as ideal Liverpool transfer solution as £40m man given advice",
+      "summary": "Stephen Warnock has offered advice for Milos Kerkez to improve his game but feels his old club could upgrade in the transfer market",
+      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/newcastle-star-named-ideal-liverpool-35074542",
+      "amp": true,
+      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35077848.ece/ALTERNATES/s615/0_GettyImages-2309545611.jpg",
+      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35077848.ece/ALTERNATES/s1200/0_GettyImages-2309545611.jpg"
+    },
+    {
       "date": "2026-12-18",
       "source": "BBC Sport",
       "title": "Nyoni - the teenage midfielder who saved Liverpool a fortune",
@@ -1486,24 +1476,6 @@
       "url": "https://www.theguardian.com/football/2026/dec/16/liverpool-bournemouth-carabao-cup-quarter-final-match-report",
       "img": "https://i.guim.co.uk/img/media/595e332ff7a11fa3e5bed6c18e7449bcd93e456a/384_0_2427_1942/master/2427.jpg?width=460&quality=85&auto=format&fit=max&s=dae4ae0e9f2f406eeb6d30d8dbb75140",
       "big": "https://i.guim.co.uk/img/media/595e332ff7a11fa3e5bed6c18e7449bcd93e456a/384_0_2427_1942/master/2427.jpg?width=700&quality=85&auto=format&fit=max&s=67f860c0c42caf0bc99021f97ea8c60d"
-    },
-    {
-      "date": "2026-12-16",
-      "source": "BBC Sport",
-      "title": "Arsenal won title despite most injuries in Europe",
-      "summary": "Arsenal won the Premier League title last season despite having more injuries than any other team in Europe's top-five leagues.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cqn4e9kmmd7ro",
-      "img": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/e711/live/107f62c0-f95b-11f1-b36e-f5b06db2f034.jpg",
-      "big": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/e711/live/107f62c0-f95b-11f1-b36e-f5b06db2f034.jpg"
-    },
-    {
-      "date": "2026-12-16",
-      "source": "The Guardian",
-      "title": "Do Liverpool have a big enough squad to compete on all fronts?",
-      "summary": "Andoni Iraola is relying on a small pool of players to compete in the Premier League, Europe and domestic cups",
-      "url": "https://www.theguardian.com/football/2026/dec/16/liverpool-squad-andoni-iraola-premier-league-europe-cups-opta",
-      "img": "https://i.guim.co.uk/img/media/f9432f00249417b250174207423a951a1ad178bb/243_0_2500_2000/master/2500.jpg?width=460&quality=85&auto=format&fit=max&s=02009b8f8c7a69810cb31e092eb7406f",
-      "big": "https://i.guim.co.uk/img/media/f9432f00249417b250174207423a951a1ad178bb/243_0_2500_2000/master/2500.jpg?width=700&quality=85&auto=format&fit=max&s=66fa1fccff6e6b7ac6fc9fe9f4eaef2a"
     }
   ],
   "outlets": [
@@ -2834,8 +2806,8 @@
   },
   "fullUpdated": "2026-12-19T12:16:29Z",
   "health": {
-    "football-data.org": "2026-12-19T15:30:47Z",
-    "News feeds": "2026-12-19T15:30:50Z",
+    "football-data.org": "2026-12-19T17:30:50Z",
+    "News feeds": "2026-12-19T17:30:53Z",
     "Claude": "2026-12-19T12:16:29Z"
   },
   "cups": {
