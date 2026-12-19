@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T19:31:21Z",
+  "updated": "2026-12-19T20:00:57Z",
   "venue": {
     "name": "Whiskey Girl",
     "address": "702 Fifth Ave (at G St), Gaslamp Quarter, San Diego, CA 92101",
@@ -1000,6 +1000,7 @@
     },
     {
       "opp": "Nottingham Forest",
+      "timeLocked": false,
       "ha": "A",
       "comp": "FA Cup R3",
       "scope": "domestic",
@@ -1010,11 +1011,12 @@
     },
     {
       "opp": "Crystal Palace",
+      "timeLocked": false,
       "ha": "H",
       "comp": "Carabao Cup SF",
       "scope": "domestic",
       "tbc": true,
-      "kickoff": "2027-01-11T12:00:00Z",
+      "kickoff": "2027-01-12T20:00:00Z",
       "venueClosed": false,
       "watchAt": "whiskeygirl",
       "usLocked": false
@@ -1072,11 +1074,12 @@
     },
     {
       "opp": "Crystal Palace",
+      "timeLocked": false,
       "ha": "A",
       "comp": "Carabao Cup SF",
       "scope": "domestic",
       "tbc": true,
-      "kickoff": "2027-02-01T12:00:00Z",
+      "kickoff": "2027-02-02T20:00:00Z",
       "venueClosed": false,
       "watchAt": "whiskeygirl",
       "usLocked": false
@@ -1300,6 +1303,24 @@
   "news": [
     {
       "date": "2026-12-19",
+      "source": "The Guardian",
+      "title": "Gakpo double punishes Tottenham as Liverpool stay in touch at the top",
+      "summary": "Cody Gakpo showed Tottenham – and Dominic Solanke in particular – what they lack in front of goal with two clinical finishes to push Liverpool up to third in the Premier League…",
+      "url": "https://www.theguardian.com/football/2026/dec/19/liverpool-tottenham-premier-league-match-report",
+      "img": "https://i.guim.co.uk/img/media/01d22a835401c885d27d323b741ebc35c57700fe/525_398_4289_3431/master/4289.jpg?width=460&quality=85&auto=format&fit=max&s=3b5933969c406f9b1902da359d93aa2f",
+      "big": "https://i.guim.co.uk/img/media/01d22a835401c885d27d323b741ebc35c57700fe/525_398_4289_3431/master/4289.jpg?width=700&quality=85&auto=format&fit=max&s=fd0b5a59c4b7658e9d370c06d38cb790"
+    },
+    {
+      "date": "2026-12-19",
+      "source": "Sky Sports",
+      "title": "Gakpo hits double to haunt Spurs again as Liverpool go third",
+      "summary": "Cody Gakpo's double ensured Liverpool moved up to third in the Premier League after a 2-1 victory over Tottenham at Anfield.",
+      "url": "https://www.skysports.com/football/liverpool-vs-tottenham-hotspur/report/559600",
+      "img": "https://e2.365dm.com/26/12/768x432/skysports-cody-gakpo-liverpool_7437753.jpg?20261219181406",
+      "big": "https://e2.365dm.com/26/12/1600x900/skysports-cody-gakpo-liverpool_7437753.jpg?20261219181406"
+    },
+    {
+      "date": "2026-12-19",
       "source": "BBC Sport",
       "title": "Gakpo stars while Solanke flops - player ratings for Liverpool v Spurs",
       "summary": "How Liverpool and Tottenham's players rated in their Premier League match at Anfield.",
@@ -1387,24 +1408,6 @@
       "url": "https://www.skysports.com/football/news/11669/13624995/carabao-cup-semi-final-draw-everton-play-man-city-liverpool-draw-crystal-palace-in-last-four",
       "img": "https://e0.365dm.com/26/08/768x432/skysports-carabao-cup-trophy_7311954.jpg?20260801184714",
       "big": "https://e0.365dm.com/26/08/1600x900/skysports-carabao-cup-trophy_7311954.jpg?20260801184714"
-    },
-    {
-      "date": "2026-12-17",
-      "source": "Sky Sports",
-      "title": "Should Liverpool have kept Robertson with Kerkez still struggling?",
-      "summary": "Andy Robertson's return to Anfield with Tottenham Hotspur on Saturday may only reinforce the nagging feeling that Liverpool made a mistake in offloading the experienced left-back…",
-      "url": "https://www.skysports.com/football/news/11669/13624521/were-liverpool-too-quick-moving-andy-robertson-on-with-milos-kerkez-still-struggling-to-convince-at-anfield",
-      "img": "https://e1.365dm.com/26/12/768x432/skysports-premier-league-liverpool_7434543.jpg?20261216125554",
-      "big": "https://e1.365dm.com/26/12/1600x900/skysports-premier-league-liverpool_7434543.jpg?20261216125554"
-    },
-    {
-      "date": "2026-12-16",
-      "source": "BBC Sport",
-      "title": "'Special' Nyoni impresses as youngsters bring excitement back to Anfield",
-      "summary": "Teenager Trey Nyoni's breakout season continues as he scores a special individual goal to put Liverpool into the EFL Cup semi-finals.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/ckp800ld82mpo",
-      "img": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/c045/live/78ac0f40-f9a8-11f1-ab69-eba21f5145db.jpg",
-      "big": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/c045/live/78ac0f40-f9a8-11f1-ab69-eba21f5145db.jpg"
     }
   ],
   "outlets": [
@@ -2735,8 +2738,8 @@
   },
   "fullUpdated": "2026-12-19T12:16:29Z",
   "health": {
-    "football-data.org": "2026-12-19T19:31:01Z",
-    "News feeds": "2026-12-19T19:31:05Z",
+    "football-data.org": "2026-12-19T20:00:51Z",
+    "News feeds": "2026-12-19T20:00:56Z",
     "Claude": "2026-12-19T12:16:29Z"
   },
   "cups": {
