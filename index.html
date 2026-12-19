@@ -1737,7 +1737,26 @@ a.fm-sq:hover { outline: 2px solid var(--fg); outline-offset: 1px; }
 @media (max-width: 480px) { .j4-greet { font-size: .68rem; letter-spacing: .04em; padding-inline: 10px; } }
 .j4-greet svg { width: 18px; height: 18px; flex: none; }
 .j4-greet svg.flag { width: 26px; height: 15px; border-radius: 2px; }
-@media (max-width: 480px) { .j4-greet { font-size: .63rem; letter-spacing: .02em; gap: 6px; padding-inline: 9px; } .j4-greet svg.flag { width: 21px; height: 12px; } }</style>
+@media (max-width: 480px) { .j4-greet { font-size: .63rem; letter-spacing: .02em; gap: 6px; padding-inline: 9px; } .j4-greet svg.flag { width: 21px; height: 12px; } }
+.hx-bar { position: absolute; left: 0; right: 0; bottom: -16px; height: 30px; pointer-events: none; overflow: hidden; z-index: 1; }
+.hx-bar svg { display: block; filter: drop-shadow(0 1px 1.5px rgba(0,0,0,.45)); }
+.hx-bar .lan { animation: hx-flick 3.4s ease-in-out infinite; }
+@keyframes hx-flick { 0%, 100% { opacity: 1; } 45% { opacity: .82; } 55% { opacity: .95; } }
+@media (prefers-reduced-motion: reduce) { .hx-bar .lan { animation: none; } }
+.hx-fx { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 0; }
+.hero.hx-on .wrap { z-index: 1; }
+.hx-greet { display: inline-flex; align-items: center; gap: 8px; margin: 0 0 8px; padding: 5px 12px 4px; border-radius: 999px;
+  font: 700 .78rem/1.2 var(--font-body); letter-spacing: .08em; text-transform: uppercase; }
+@media (max-width: 480px) { .hx-greet { font-size: .66rem; letter-spacing: .03em; padding-inline: 10px; } }
+.hx-greet svg { width: 18px; height: 18px; flex: none; }
+.hx-greet.halloween { color: #a44708; background: color-mix(in srgb, #e8741c 15%, transparent); }
+.hx-greet.remember { color: #3d3f45; background: color-mix(in srgb, #6b6f78 13%, transparent); }
+.hx-greet.birthday { color: #a10d24; background: color-mix(in srgb, #c8102e 10%, transparent); }
+.hx-greet.stpat { color: #13693a; background: color-mix(in srgb, #169b4f 13%, transparent); }
+:root[data-theme="dark"] .hx-greet.halloween { color: #ffa65c; background: rgba(255,166,92,.13); }
+:root[data-theme="dark"] .hx-greet.remember { color: #c9ccd3; background: rgba(201,204,211,.12); }
+:root[data-theme="dark"] .hx-greet.birthday { color: #ff8a9b; background: rgba(255,138,155,.13); }
+:root[data-theme="dark"] .hx-greet.stpat { color: #6fd08c; background: rgba(111,208,140,.12); }</style>
 
 </head>
 <body>
@@ -5557,6 +5576,7 @@ window.lfcCarouselMotion = function () {
   if (/[?&]festive=1\b/.test(location.search)) on = true;
   if (/[?&]thanksgiving=1\b/.test(location.search)) on = false;   // testing Thanksgiving shows it on its own
   if (/[?&]july4=1\b/.test(location.search)) on = false;   // and Independence Day too
+  if (/[?&]holiday=\w/.test(location.search)) on = false;   // and the other holidays
   if (!on) return;
   var still = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
 
@@ -5674,7 +5694,7 @@ window.lfcCarouselMotion = function () {
   var nov1 = new Date(pt.getFullYear(), 10, 1).getDay(), tday = 1 + (4 - nov1 + 7) % 7 + 21;   // the fourth Thursday
   var on = pt.getMonth() === 10 && pt.getDate() >= tday - 3 && pt.getDate() <= Math.min(tday + 3, 30);
   if (/[?&]thanksgiving=1\b/.test(location.search)) on = true;
-  if (/[?&]july4=1\b/.test(location.search)) on = false;
+  if (/[?&](july4=1|holiday=\w)/.test(location.search)) on = false;
   if (!on) return;
   var still = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
   var COLS = ["#d9822b", "#c4561d", "#e0a526", "#a8401b", "#c98a2e"];
@@ -5802,6 +5822,7 @@ window.lfcCarouselMotion = function () {
   var pt = new Date(new Date().toLocaleString("en-US", { timeZone: "America/Los_Angeles" }));
   var on = pt.getMonth() === 6 && pt.getDate() <= 5;
   if (/[?&]july4=1\b/.test(location.search)) on = true;
+  if (/[?&](thanksgiving=1|holiday=\w)/.test(location.search)) on = false;
   if (!on) return;
   var still = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
   var STAR = "M12 2.5l2.8 6.1 6.7.7-5 4.5 1.4 6.6L12 17l-5.9 3.4 1.4-6.6-5-4.5 6.7-.7z";
@@ -5906,6 +5927,204 @@ window.lfcCarouselMotion = function () {
     g.innerHTML = "<svg class=\"flag\" viewBox=\"0 0 28 16\" aria-hidden=\"true\"><defs><clipPath id=\"j4-fl\"><rect width=\"28\" height=\"16\" rx=\"1.6\"/></clipPath></defs><g clip-path=\"url(#j4-fl)\">" + fl +
       "</g><rect x=\".3\" y=\".3\" width=\"27.4\" height=\"15.4\" rx=\"1.4\" fill=\"none\" stroke=\"rgba(0,0,0,.22)\" stroke-width=\".6\"/></svg>" +
       "Happy Independence Day from LFC San Diego";
+    h.parentNode.insertBefore(g, h);
+  }
+})();
+</script>
+<script>
+/* Other holidays (owner, 2026-12-19, from mockups/holidays/; Halloween and birthday dates Claude's suggestion):
+   Halloween Oct 25–31 (jack-o'-lanterns under the title bar, bats in the banner), Remembrance & Veterans Day from
+   Remembrance Sunday (second Sunday of November) to Nov 11, owner; when that Sunday is the 12th–14th, Nov 11 to the Sunday (no title-bar decoration, a still
+   row of poppies along the banner's bottom edge, owner's "B"), Liverpool FC's birthday June 3 (founded 1892; pennants,
+   confetti, "Happy 135th birthday"), St Patrick's Day March 14–17, owner (shamrock vine, falling shamrocks). San Diego date.
+   Test any day with ?holiday=halloween | remember | birthday | stpat (switches the other looks off). */
+(function () {
+  var pt = new Date(new Date().toLocaleString("en-US", { timeZone: "America/Los_Angeles" }));
+  var M = pt.getMonth(), D = pt.getDate(), Y = pt.getFullYear(), hol = "";
+  var sun1 = 1 + (7 - new Date(Y, 10, 1).getDay()) % 7, remSun = sun1 + 7;   // Remembrance Sunday
+  if (M === 9 && D >= 25) hol = "halloween";
+  else if (M === 10 && D >= Math.min(remSun, 11) && D <= Math.max(remSun, 11)) hol = "remember";
+  else if (M === 5 && D === 3) hol = "birthday";
+  else if (M === 2 && D >= 14 && D <= 17) hol = "stpat";
+  var tm = /[?&]holiday=(halloween|remember|birthday|stpat)\b/.exec(location.search); if (tm) hol = tm[1];
+  if (!hol) return;
+  var still = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  // shapes (24 x 24)
+  var HEART = "M12 12C9 9.5 7.6 7.8 7.6 6.2A2.3 2.3 0 0 1 12 5.2 2.3 2.3 0 0 1 16.4 6.2C16.4 7.8 15 9.5 12 12z";
+  var shamrock = function (fill, stem) {
+    return "<g fill=\"" + fill + "\"><path d=\"" + HEART + "\"/><path d=\"" + HEART + "\" transform=\"rotate(120 12 12)\"/><path d=\"" + HEART + "\" transform=\"rotate(240 12 12)\"/></g>" +
+      (stem ? "<path d=\"M12 12.5c.6 3.4 1.8 6.2 3.8 8.6\" fill=\"none\" stroke=\"" + fill + "\" stroke-width=\"1.6\" stroke-linecap=\"round\"/>" : "");
+  };
+  var BAT = "M12 10.5C10.8 8.6 9 8 6.6 8.4c.7 1 .8 2 .4 2.8-1.4-.8-3.4-.8-5.5.4 1.9.8 3.1 2.2 3.5 4 1.2-1 2.8-1.2 4.2-.6.4-1.2 1.4-1.8 2.8-1.6 1.4-.2 2.4.4 2.8 1.6 1.4-.6 3-.4 4.2.6.4-1.8 1.6-3.2 3.5-4-2.1-1.2-4.1-1.2-5.5-.4-.4-.8-.3-1.8.4-2.8C15 8 13.2 8.6 12 10.5zM11 10.9l-.4-1.6.9.8h1l.9-.8-.4 1.6z";
+  var FACE = "<path d=\"M7 12.6l2.4-1.4.4 2.6z\"/><path d=\"M17 12.6l-2.4-1.4-.4 2.6z\"/><path d=\"M6.8 16.2c1.4 1.8 3.2 2.6 5.2 2.6s3.8-.8 5.2-2.6l-1.6.4-.9 1-.9-1.1-1.8.6-1.8-.6-.9 1.1-.9-1z\"/>";
+  var BODY = "<ellipse cx=\"7.6\" cy=\"14.6\" rx=\"5.6\" ry=\"6.3\"/><ellipse cx=\"16.4\" cy=\"14.6\" rx=\"5.6\" ry=\"6.3\"/><ellipse cx=\"12\" cy=\"14.5\" rx=\"4\" ry=\"6.7\"/>";
+  var pumpkin = function (body, face) {
+    if (face === "cut")   // one colour, face cut out (for the greeting)
+      return "<defs><mask id=\"hx-face\"><rect width=\"24\" height=\"24\" fill=\"#fff\"/><g fill=\"#000\">" + FACE + "</g></mask></defs>" +
+        "<g fill=\"currentColor\" mask=\"url(#hx-face)\">" + BODY + "</g><path d=\"M12 8.2c0-2 .6-3.6 2.2-4.8\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\"/>";
+    return "<g fill=\"" + body + "\">" + BODY + "</g><path d=\"M12 8.2c0-2 .6-3.6 2.2-4.8\" fill=\"none\" stroke=\"#3d6b2a\" stroke-width=\"2\" stroke-linecap=\"round\"/><g fill=\"" + face + "\">" + FACE + "</g>";
+  };
+  var POPPY = "<g><circle cx=\"8.6\" cy=\"9\" r=\"5.2\" fill=\"#c8161d\"/><circle cx=\"15.4\" cy=\"9\" r=\"5.2\" fill=\"#d71920\"/><circle cx=\"8.6\" cy=\"15\" r=\"5.2\" fill=\"#d71920\"/><circle cx=\"15.4\" cy=\"15\" r=\"5.2\" fill=\"#e0262c\"/>" +
+    "<circle cx=\"12\" cy=\"12\" r=\"2.7\" fill=\"#111\"/></g>";
+  var CAKE = "<g fill=\"currentColor\"><rect x=\"11.1\" y=\"5.2\" width=\"1.8\" height=\"5\" rx=\".5\"/><path d=\"M12 1.2c1.3 1.5 1.6 2.6 1 3.4-.6.6-1.4.6-2 0-.6-.8-.3-1.9 1-3.4z\"/>" +
+    "<path d=\"M4 11.4h16a1 1 0 0 1 1 1v2.2c-1.4 1.2-2.6 1.2-4 0-1.4 1.2-2.6 1.2-4 0-1.4 1.2-2.6 1.2-4 0-1.4 1.2-2.6 1.2-4 0-.6.5-1.2.8-2 .9v-3.1a1 1 0 0 1 1-1z\"/>" +
+    "<path d=\"M3 17.1c1.1.1 2-.3 3-.9 1.4 1.1 2.6 1.1 4 0 1.4 1.1 2.6 1.1 4 0 1.4 1.1 2.6 1.1 4 0 1 .6 1.9 1 3 .9V20H3z\"/><rect x=\"1.5\" y=\"20.6\" width=\"21\" height=\"1.6\" rx=\".8\"/></g>";
+
+  // 1. title bar
+  var top = document.querySelector("header.top");
+  var barFor = {
+    halloween: function (W) {   // a pumpkin vine: twisting stem, curly tendrils, broad leaves, glowing jack-o'-lanterns growing on it
+      var sd = 11, rnd = function () { sd = (sd * 9301 + 49297) % 233280; return sd / 233280; };
+      var LEAFP = "M12 3c1.5 1.6 3.3 1.6 4.6.6-.2 1.8.6 3.2 2.4 3.8-1.4 1-1.8 2.6-1 4.4-1.8-.2-3.2.6-3.8 2.2L12 21l-2.2-7c-.6-1.6-2-2.4-3.8-2.2.8-1.8.4-3.4-1-4.4 1.8-.6 2.6-2 2.4-3.8C8.7 4.6 10.5 4.6 12 3z";
+      var vy = function (x) { return 6 + 2.2 * Math.sin(x / 23) + 1.2 * Math.sin(x / 9.5); };
+      var av = [], tb = top.getBoundingClientRect();   // no leaves rising over the crest or the menu button
+      ["header.top img", ".menu-btn"].forEach(function (q) { var e = document.querySelector(q); if (e) { var r = e.getBoundingClientRect(); av.push([r.left - tb.left - 8, r.right - tb.left + 8]); } });
+      var vine = "M-4 " + vy(-4).toFixed(1);
+      for (var x = 0; x <= W + 8; x += 4) vine += " L" + x + " " + vy(x).toFixed(1);
+      var leaves = "", tend = "", pumps = "";
+      for (var lx = 8; lx < W + 20; lx += 26 + rnd() * 16) {   // leaves on short stalks, mostly above the stem
+        var up = rnd() < .75 && !av.some(function (r) { return lx > r[0] && lx < r[1]; }), sc = .5 + rnd() * .18, ang = (up ? 0 : 180) + (rnd() - .5) * 70, ly = vy(lx);
+        leaves += "<g transform=\"translate(" + lx.toFixed(1) + " " + ly.toFixed(1) + ") rotate(" + ang.toFixed(0) + ") scale(" + sc.toFixed(2) + ") translate(-12 -21)\">" +
+          "<path d=\"" + LEAFP + "\" fill=\"" + ["#3f7d2c", "#4f9033", "#2f6624", "#6f8f2c"][(rnd() * 4) | 0] + "\"/>" +
+          "<path d=\"M12 20V7M12 14 8 9M12 14l4-5\" fill=\"none\" stroke=\"rgba(0,0,0,.25)\" stroke-width=\"1\"/></g>";
+        if (rnd() < .6) {   // a tendril curling off the stem
+          var tx = lx + 8 + rnd() * 6, ty = vy(tx), dir = rnd() < .5 ? -1 : 1;
+          tend += "<path d=\"M" + tx.toFixed(1) + " " + ty.toFixed(1) + "c1.5 " + (dir * -3) + " 5 " + (dir * -3.5) + " 5.5 " + (dir * -1) + "s-1.6 " + (dir * 2.6) + "-3.2 " + (dir * 1.6) + " .2 " + (dir * -2) + " 1.3 " + (dir * -1.6) + "\" fill=\"none\" stroke=\"#6b9a3a\" stroke-width=\".9\" stroke-linecap=\"round\"/>";
+        }
+      }
+      var gap = W < 600 ? 92 : 124;
+      for (var px = gap * .45, k = 0; px < W + 20; px += gap * (.75 + rnd() * .5), k++) {   // jack-o'-lanterns hanging from the stem, mixed sizes
+        var ps = .56 + rnd() * .14, py = vy(px) - 5 * ps;
+        pumps += "<g class=\"lan\" style=\"animation-delay:" + (-(k * 1.3) % 3.4).toFixed(1) + "s\" transform=\"translate(" + (px - 12 * ps).toFixed(1) + " " + py.toFixed(1) + ") scale(" + ps.toFixed(2) + ")\" filter=\"url(#hx-glow)\">" + pumpkin("#f07a1a", "#ffd66b") + "</g>";
+      }
+      return "<defs><filter id=\"hx-glow\" x=\"-50%\" y=\"-50%\" width=\"200%\" height=\"200%\"><feGaussianBlur stdDeviation=\"1.2\" result=\"b\"/><feMerge><feMergeNode in=\"b\"/><feMergeNode in=\"SourceGraphic\"/></feMerge></filter></defs>" +
+        leaves + "<path d=\"" + vine + "\" fill=\"none\" stroke=\"#3b5a22\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>" +
+        "<path d=\"" + vine + "\" fill=\"none\" stroke=\"#7fa346\" stroke-width=\".7\" transform=\"translate(0 -.6)\" opacity=\".7\"/>" + tend + pumps;
+    },    birthday: function (W) {   // pennant bunting in white and gold (red would vanish on the bar)
+      var G = W < 600 ? 15 : 18, n = Math.ceil(W / G) + 1, s = "", cord = "M0 2";
+      for (var i = 0; i < n; i++) {
+        var x = i * G; cord += " L" + (x + G) + " 2";
+        s += "<path d=\"M" + (x + 2) + " 2h" + (G - 4) + "l-" + ((G - 4) / 2) + " 13z\" fill=\"" + ["#ffffff", "#f5c24c", "#ffffff", "#1c1c1c"][i % 4] + "\"/>";
+      }
+      return "<path d=\"" + cord + "\" stroke=\"#f1e6c8\" stroke-width=\"1.2\"/>" + s;
+    },
+    stpat: function (W) {   // a vine of shamrocks
+      var G = W < 600 ? 20 : 24, n = Math.ceil(W / G) + 1, s = "", cord = "M0 4";
+      for (var i = 0; i < n; i++) {
+        var x = i * G; cord += " Q" + (x + G / 2) + " " + (i % 2 ? 7 : 1) + " " + (x + G) + " 4";
+        var c = ["#1fa65a", "#36c26f", "#178a49"][i % 3];
+        s += "<g transform=\"translate(" + (x + G / 2 - 7) + " " + (i % 2 ? 4 : 1) + ") rotate(" + ((i * 37) % 50 - 25) + " 7 7) scale(.6)\">" + shamrock(c, true) + "</g>";
+      }
+      return "<path d=\"" + cord + "\" fill=\"none\" stroke=\"#1d4d2a\" stroke-width=\"1.4\"/>" + s;
+    }
+  };
+  if (top && barFor[hol]) {
+    var box = document.createElement("div"); box.className = "hx-bar"; box.setAttribute("aria-hidden", "true"); top.appendChild(box);
+    var lastW = 0, drawBar = function () { var W = top.clientWidth; if (W === lastW) return; lastW = W; box.innerHTML = "<svg viewBox=\"0 0 " + W + " 30\" width=\"" + W + "\" height=\"30\"><g transform=\"translate(0 8)\">" + barFor[hol](W) + "</g></svg>"; };
+    drawBar(); window.addEventListener("resize", drawBar);
+  }
+
+  // 2. banner: bats (Halloween), confetti (birthday), shamrocks (St Patrick's); nothing for Remembrance
+  var hero = document.getElementById("top");
+  if (hero && hero.classList.contains("hero") && hol !== "remember") {
+    hero.classList.add("hx-on");
+    var cv = document.createElement("canvas"); cv.className = "hx-fx"; cv.setAttribute("aria-hidden", "true"); hero.insertBefore(cv, hero.firstChild);
+    var ctx = cv.getContext("2d"), W = 0, H = 0, dpr = Math.min(2, window.devicePixelRatio || 1), seen = true, run = false, items = [];
+    var bat = new Path2D(BAT), clover = new Path2D(), heart = new Path2D(HEART);
+    [0, 120, 240].forEach(function (a) { var m = new DOMMatrix().translate(12, 12).rotate(a).translate(-12, -12); clover.addPath(heart, m); });
+    var make = {
+      halloween: function (any) { var dir = Math.random() < .5 ? 1 : -1; return { x: any ? Math.random() * W : (dir > 0 ? -30 : W + 30), y: H * (.08 + Math.random() * .75), dir: dir, s: .7 + Math.random() * .7, r: 24 + Math.random() * 12, ph: Math.random() * 6.28, fs: .11 + Math.random() * .05, wob: Math.random() * 6.28 }; },
+      birthday: function (any) { return { x: Math.random() * W, y: any ? Math.random() * H : -8, s: .7 + Math.random() * .9, w: 4 + Math.random() * 3, h: 7 + Math.random() * 4, a: Math.random() * 6.28, va: (Math.random() - .5) * .12, f: Math.random() * 6.28, d: Math.random() * 6.28, c: ["#ffffff", "#f5c24c", "#ffd9de", "#fff3c4", "#9fd8ff"][(Math.random() * 5) | 0] }; },
+      stpat: function (any) { return { x: Math.random() * W, y: any ? Math.random() * H : -14, s: .35 + Math.random() * .5, r: 7 + Math.random() * 6, a: Math.random() * 6.28, va: (Math.random() - .5) * .03, d: Math.random() * 6.28, f: Math.random() * 6.28, c: ["#2fbf68", "#57d688", "#1f9e55", "#e9f7ee"][(Math.random() * 4) | 0] }; }
+    };
+    var per = { halloween: 60000, birthday: 9000, stpat: 22000 };
+    var size = function () {
+      if (hero.clientWidth === W && hero.clientHeight === H) return;
+      W = hero.clientWidth; H = hero.clientHeight; cv.width = W * dpr; cv.height = H * dpr; ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      var want = Math.max(hol === "halloween" ? 5 : 8, Math.round(W * H / per[hol]));
+      while (items.length < want) items.push(make[hol](true)); items.length = want;
+      if (still) draw(false);
+    };
+    var draw = function (move) {
+      ctx.clearRect(0, 0, W, H);
+      for (var i = 0; i < items.length; i++) {
+        var o = items[i];
+        if (hol === "halloween") {
+          if (move) { o.x += o.dir * o.s; o.wob += .02; o.y += Math.sin(o.wob) * .5; o.ph += o.fs; if (o.x < -40 || o.x > W + 40) items[i] = o = make.halloween(false); }
+          var flap = still ? .8 : .55 + .45 * Math.abs(Math.sin(o.ph));
+          ctx.save(); ctx.translate(o.x, o.y); ctx.scale(o.dir * o.r / 24, o.r / 24 * flap); ctx.translate(-12, -12);
+          ctx.globalAlpha = 1; ctx.shadowColor = "rgba(255,150,60,.55)"; ctx.shadowBlur = 6; ctx.fillStyle = "#12070a"; ctx.fill(bat); ctx.restore();
+        } else if (hol === "birthday") {
+          if (move) { o.y += o.s; o.a += o.va; o.f += .08; o.d += .02; o.x += Math.sin(o.d) * .5; if (o.y > H + 10) items[i] = o = make.birthday(false); }
+          ctx.save(); ctx.translate(o.x, o.y); ctx.rotate(o.a); ctx.scale(1, Math.max(.15, Math.abs(Math.cos(o.f))));
+          ctx.globalAlpha = .9; ctx.fillStyle = o.c; ctx.fillRect(-o.w / 2, -o.h / 2, o.w, o.h); ctx.restore();
+        } else {
+          if (move) { o.y += o.s; o.a += o.va; o.d += .012; o.f += .025; o.x += Math.sin(o.d) * .5; if (o.y > H + 14) items[i] = o = make.stpat(false); }
+          ctx.save(); ctx.translate(o.x, o.y); ctx.rotate(o.a); ctx.scale(o.r / 12 * Math.max(.3, Math.abs(Math.cos(o.f))), o.r / 12); ctx.translate(-12, -12);
+          ctx.globalAlpha = .85; ctx.fillStyle = o.c; ctx.fill(clover); ctx.restore();
+        }
+      }
+      ctx.globalAlpha = 1;
+    };
+    var loop = function () { if (!seen || document.hidden) { run = false; return; } draw(true); requestAnimationFrame(loop); };
+    var go = function () { if (!still && !run && seen && !document.hidden) { run = true; requestAnimationFrame(loop); } };
+    size(); window.addEventListener("resize", size); setInterval(size, 1000);
+    if ("IntersectionObserver" in window) new IntersectionObserver(function (es) { seen = es[0].isIntersecting; go(); }).observe(hero);
+    document.addEventListener("visibilitychange", go);
+    go();
+  }
+
+  // Remembrance: a still row of poppies along the banner's bottom edge, inside its padding (no movement)
+  if (hero && hero.classList.contains("hero") && hol === "remember") {
+    hero.classList.add("hx-on");
+    var rc = document.createElement("canvas"); rc.className = "hx-fx"; rc.setAttribute("aria-hidden", "true"); hero.insertBefore(rc, hero.firstChild);
+    var rx = rc.getContext("2d"), RW = 0, RH = 0, rd = Math.min(2, window.devicePixelRatio || 1), row = [];
+    var poppy = function (x, y, r, tilt) {   // four petals, black centre, soft dark shadow so it shows on the red
+      rx.save(); rx.translate(x, y); rx.rotate(tilt);
+      rx.shadowColor = "rgba(0,0,0,.55)"; rx.shadowBlur = r * .5; rx.shadowOffsetY = r * .12;
+      [[-.36, -.34, "#b5121b"], [.36, -.34, "#c8161d"], [-.36, .34, "#d71920"], [.36, .34, "#e3262d"]].forEach(function (p) {
+        rx.beginPath(); rx.arc(p[0] * r, p[1] * r, r * .58, 0, 6.28); rx.fillStyle = p[2]; rx.fill();
+      });
+      rx.shadowColor = "transparent";
+      rx.beginPath(); rx.arc(0, 0, r * .3, 0, 6.28); rx.fillStyle = "#111"; rx.fill();
+      rx.fillStyle = "rgba(255,255,255,.12)"; rx.beginPath(); rx.arc(-r * .5, -r * .5, r * .22, 0, 6.28); rx.fill();
+      rx.restore();
+    };
+    var rsize = function () {
+      if (hero.clientWidth === RW && hero.clientHeight === RH) return;
+      RW = hero.clientWidth; RH = hero.clientHeight; rc.width = RW * rd; rc.height = RH * rd; rx.setTransform(rd, 0, 0, rd, 0, 0);
+      row = []; var gap = RW < 720 ? 36 : 44, n = Math.ceil(RW / gap) + 1, sd = 3;
+      var rnd = function () { sd = (sd * 9301 + 49297) % 233280; return sd / 233280; };
+      for (var i = 0; i < n; i++) row.push({ x: i * gap + (rnd() - .5) * 10, dy: rnd() * 4, r: (RW < 720 ? 7.5 : 9) + rnd() * 2, t: (rnd() - .5) * .8, la: (rnd() - .5) * 1.2 });
+      rx.clearRect(0, 0, RW, RH);
+      row.forEach(function (q) {
+        var yy = RH - 11 - q.dy * .5;
+        rx.save(); rx.translate(q.x + q.r * .9, yy + q.r * .5); rx.rotate(q.la); rx.fillStyle = "#24502a";
+        rx.beginPath(); rx.ellipse(0, 0, q.r * .9, q.r * .32, 0, 0, 6.28); rx.fill(); rx.restore();
+        poppy(q.x, yy, q.r, q.t);
+      });
+    };
+    rsize(); window.addEventListener("resize", rsize); setInterval(rsize, 1000);   // the banner's height changes as data arrives
+  }
+
+  // 3. greeting
+  var h = document.getElementById("welcome-h");
+  if (h) {
+    var yrs = Y - 1892, ord = function (n) { var s = ["th", "st", "nd", "rd"], v = n % 100; return n + (s[(v - 20) % 10] || s[v] || s[0]); };
+    var icon = {
+      halloween: "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\">" + pumpkin("currentColor", "cut") + "</svg>",
+      remember: "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\">" + POPPY + "</svg>",
+      birthday: "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\">" + CAKE + "</svg>",
+      stpat: "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\">" + shamrock("currentColor", true) + "</svg>"
+    }[hol];
+    var text = {
+      halloween: "Happy Halloween from LFC San Diego",
+      remember: "Remembrance &amp; Veterans Day",
+      birthday: "Happy " + ord(yrs) + " birthday, Liverpool FC",
+      stpat: "Happy St Patrick's Day from LFC San Diego"
+    }[hol];
+    var g = document.createElement("p"); g.className = "hx-greet " + hol; g.innerHTML = icon + text;
     h.parentNode.insertBefore(g, h);
   }
 })();
