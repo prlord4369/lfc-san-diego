@@ -5934,8 +5934,8 @@ window.lfcCarouselMotion = function () {
 <script>
 /* Other holidays (owner, 2026-12-19, from mockups/holidays/; Halloween and birthday dates Claude's suggestion):
    Halloween Oct 25–31 (jack-o'-lanterns under the title bar, bats in the banner), Remembrance & Veterans Day from
-   Remembrance Sunday (second Sunday of November) to Nov 11, owner; when that Sunday is the 12th–14th, Nov 11 to the Sunday (no title-bar decoration, a still
-   row of poppies along the banner's bottom edge, owner's "B"), Liverpool FC's birthday June 3 (founded 1892; pennants,
+   Remembrance Sunday (second Sunday of November) to Nov 11, owner; when that Sunday is the 12th–14th, Nov 11 to the Sunday (no title-bar decoration, a row of
+   poppies along the banner's bottom edge and a few petals drifting slowly down, owner's "C"), Liverpool FC's birthday June 3 (founded 1892; pennants,
    confetti, "Happy 135th birthday"), St Patrick's Day March 14–17, owner (shamrock vine, falling shamrocks). San Diego date.
    Test any day with ?holiday=halloween | remember | birthday | stpat (switches the other looks off). */
 (function () {
@@ -6075,11 +6075,12 @@ window.lfcCarouselMotion = function () {
     go();
   }
 
-  // Remembrance: a still row of poppies along the banner's bottom edge, inside its padding (no movement)
+  // Remembrance: a row of poppies along the banner's bottom edge, inside its padding, and a few petals drifting slowly
+  // down (owner's "C"). "Reduce motion": the petals stand still.
   if (hero && hero.classList.contains("hero") && hol === "remember") {
     hero.classList.add("hx-on");
     var rc = document.createElement("canvas"); rc.className = "hx-fx"; rc.setAttribute("aria-hidden", "true"); hero.insertBefore(rc, hero.firstChild);
-    var rx = rc.getContext("2d"), RW = 0, RH = 0, rd = Math.min(2, window.devicePixelRatio || 1), row = [];
+    var rx = rc.getContext("2d"), RW = 0, RH = 0, rd = Math.min(2, window.devicePixelRatio || 1), row = [], petals = [], rseen = true, rrun = false;
     var poppy = function (x, y, r, tilt) {   // four petals, black centre, soft dark shadow so it shows on the red
       rx.save(); rx.translate(x, y); rx.rotate(tilt);
       rx.shadowColor = "rgba(0,0,0,.55)"; rx.shadowBlur = r * .5; rx.shadowOffsetY = r * .12;
@@ -6091,13 +6092,16 @@ window.lfcCarouselMotion = function () {
       rx.fillStyle = "rgba(255,255,255,.12)"; rx.beginPath(); rx.arc(-r * .5, -r * .5, r * .22, 0, 6.28); rx.fill();
       rx.restore();
     };
-    var rsize = function () {
-      if (hero.clientWidth === RW && hero.clientHeight === RH) return;
-      RW = hero.clientWidth; RH = hero.clientHeight; rc.width = RW * rd; rc.height = RH * rd; rx.setTransform(rd, 0, 0, rd, 0, 0);
-      row = []; var gap = RW < 720 ? 36 : 44, n = Math.ceil(RW / gap) + 1, sd = 3;
-      var rnd = function () { sd = (sd * 9301 + 49297) % 233280; return sd / 233280; };
-      for (var i = 0; i < n; i++) row.push({ x: i * gap + (rnd() - .5) * 10, dy: rnd() * 4, r: (RW < 720 ? 7.5 : 9) + rnd() * 2, t: (rnd() - .5) * .8, la: (rnd() - .5) * 1.2 });
+    var petal = function (any) { return { x: Math.random() * RW, y: any ? Math.random() * RH : -10, s: .22 + Math.random() * .25, r: 5 + Math.random() * 3, a: Math.random() * 6.28, va: (Math.random() - .5) * .02, d: Math.random() * 6.28, f: Math.random() * 6.28 }; };
+    var rdraw = function (move) {
       rx.clearRect(0, 0, RW, RH);
+      for (var i = 0; i < petals.length; i++) {
+        var p = petals[i];
+        if (move) { p.y += p.s; p.a += p.va; p.d += .01; p.f += .02; p.x += Math.sin(p.d) * .35; if (p.y > RH + 10) petals[i] = p = petal(false); }
+        rx.save(); rx.translate(p.x, p.y); rx.rotate(p.a); rx.scale(Math.max(.3, Math.abs(Math.cos(p.f))), 1);
+        rx.shadowColor = "rgba(0,0,0,.5)"; rx.shadowBlur = 3; rx.fillStyle = "#e0262c";
+        rx.beginPath(); rx.ellipse(0, 0, p.r, p.r * .78, 0, 0, 6.28); rx.fill(); rx.restore();
+      }
       row.forEach(function (q) {
         var yy = RH - 11 - q.dy * .5;
         rx.save(); rx.translate(q.x + q.r * .9, yy + q.r * .5); rx.rotate(q.la); rx.fillStyle = "#24502a";
@@ -6105,7 +6109,22 @@ window.lfcCarouselMotion = function () {
         poppy(q.x, yy, q.r, q.t);
       });
     };
+    var rsize = function () {
+      if (hero.clientWidth === RW && hero.clientHeight === RH) return;
+      RW = hero.clientWidth; RH = hero.clientHeight; rc.width = RW * rd; rc.height = RH * rd; rx.setTransform(rd, 0, 0, rd, 0, 0);
+      row = []; var gap = RW < 720 ? 36 : 44, n = Math.ceil(RW / gap) + 1, sd = 3;
+      var rnd = function () { sd = (sd * 9301 + 49297) % 233280; return sd / 233280; };
+      for (var i = 0; i < n; i++) row.push({ x: i * gap + (rnd() - .5) * 10, dy: rnd() * 4, r: (RW < 720 ? 7.5 : 9) + rnd() * 2, t: (rnd() - .5) * .8, la: (rnd() - .5) * 1.2 });
+      var want = Math.max(6, Math.round(RW * RH / 45000));
+      while (petals.length < want) petals.push(petal(true)); petals.length = want;
+      if (still || !rrun) rdraw(false);
+    };
+    var rloop = function () { if (!rseen || document.hidden) { rrun = false; return; } rdraw(true); requestAnimationFrame(rloop); };
+    var rgo = function () { if (!still && !rrun && rseen && !document.hidden) { rrun = true; requestAnimationFrame(rloop); } };
     rsize(); window.addEventListener("resize", rsize); setInterval(rsize, 1000);   // the banner's height changes as data arrives
+    if ("IntersectionObserver" in window) new IntersectionObserver(function (es) { rseen = es[0].isIntersecting; rgo(); }).observe(hero);
+    document.addEventListener("visibilitychange", rgo);
+    rgo();
   }
 
   // 3. greeting
