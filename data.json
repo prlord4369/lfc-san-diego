@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T20:21:13Z",
+  "updated": "2026-12-19T22:54:45Z",
   "venue": {
     "name": "Whiskey Girl",
     "address": "702 Fifth Ave (at G St), Gaslamp Quarter, San Diego, CA 92101",
@@ -1303,9 +1303,47 @@
   "news": [
     {
       "date": "2026-12-19",
+      "source": "Liverpool Echo",
+      "title": "Ex-Liverpool duo agree with furious James Maddison that Tottenham should have had penalty",
+      "summary": "Another refereeing row is brewing following Liverpool's 2-1 victory over Tottenham at Anfield",
+      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-spurs-barcola-udogie-penalty-35080452",
+      "amp": true,
+      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35080428.ece/ALTERNATES/s615/0_GettyImages-2310726013.jpg",
+      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35080428.ece/ALTERNATES/s1200/0_GettyImages-2310726013.jpg"
+    },
+    {
+      "date": "2026-12-19",
+      "source": "BBC Sport",
+      "title": "Two-goal Gakpo offers Liverpool timely reminder of quality",
+      "summary": "Liverpool's win over Tottenham showed that Cody Gakpo is still a valuable asset for Andoni Iraola's side.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cr5y1yz7g0k3o",
+      "img": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/0112/live/24de22a0-fbeb-11f1-a108-ebdb8a0af33b.jpg",
+      "big": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/0112/live/24de22a0-fbeb-11f1-a108-ebdb8a0af33b.jpg"
+    },
+    {
+      "date": "2026-12-19",
+      "source": "The Guardian",
+      "title": "Unhappy De Zerbi says Spurs denied ‘clear penalty’ in defeat at Liverpool",
+      "summary": "Head coach confronts referee after the match",
+      "url": "https://www.theguardian.com/football/2026/dec/19/unhappy-de-zerbi-says-spurs-denied-clear-penalty-in-defeat-at-liverpool",
+      "img": "https://i.guim.co.uk/img/media/970c14047b5e5cce5cb68f41e2539f3d2a41a155/264_0_3600_2880/master/3600.jpg?width=460&quality=85&auto=format&fit=max&s=620147d49a62ae5706740fb6a7e4729c",
+      "big": "https://i.guim.co.uk/img/media/970c14047b5e5cce5cb68f41e2539f3d2a41a155/264_0_3600_2880/master/3600.jpg?width=700&quality=85&auto=format&fit=max&s=cff556c2a576183c4e94740166ff41e1"
+    },
+    {
+      "date": "2026-12-19",
+      "source": "Liverpool Echo",
+      "title": "Andoni Iraola pays tribute to Dominik Szoboszlai for what Liverpool captain did against Tottenham",
+      "summary": "Andoni Iraola hails Dominik Szoboszlai for battling through illness to captain Liverpool in their 2-1 Premier League win at home to Tottenham Hotspur",
+      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/andoni-iraola-pays-tribute-dominik-35079816",
+      "amp": true,
+      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35080322.ece/ALTERNATES/s615/0_GettyImages-2310718997.jpg",
+      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35080322.ece/ALTERNATES/s1200/0_GettyImages-2310718997.jpg"
+    },
+    {
+      "date": "2026-12-19",
       "source": "The Guardian",
       "title": "Gakpo double punishes Tottenham as Liverpool stay in touch at the top",
-      "summary": "Cody Gakpo showed Tottenham – and Dominic Solanke in particular – what they lack in front of goal with two clinical finishes to push Liverpool up to third, at least overnight…",
+      "summary": "Tottenham wanted Cody Gakpo in the summer but the Netherlands international did not want them. It was the same story at Anfield, where Gakpo spurned Spurs’ advances once again.",
       "url": "https://www.theguardian.com/football/2026/dec/19/liverpool-tottenham-premier-league-match-report",
       "img": "https://i.guim.co.uk/img/media/f01556341c1beba8a2379e6be3f86ac91e794e9a/429_174_3342_2674/master/3342.jpg?width=460&quality=85&auto=format&fit=max&s=da864c81b8f85920cf2630bc9581d495",
       "big": "https://i.guim.co.uk/img/media/f01556341c1beba8a2379e6be3f86ac91e794e9a/429_174_3342_2674/master/3342.jpg?width=700&quality=85&auto=format&fit=max&s=7c1de9e9f40207d39469e87a56614f55"
@@ -1327,24 +1365,6 @@
       "url": "https://www.bbc.co.uk/sport/football/articles/crkgvg1k3qdyo",
       "img": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/3047/live/74ef73b0-fbdd-11f1-b5f9-8b264c658e18.jpg",
       "big": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/3047/live/74ef73b0-fbdd-11f1-b5f9-8b264c658e18.jpg"
-    },
-    {
-      "date": "2026-12-19",
-      "source": "Liverpool Echo",
-      "title": "Cody Gakpo responds to Roberto De Zerbi's comments about him in perfect way",
-      "summary": "The Liverpool winger showed the Tottenham boss why he is such a coveted player ahead of the transfer window",
-      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-gakpo-de-zerbi-spurs-35079999",
-      "amp": true
-    },
-    {
-      "date": "2026-12-19",
-      "source": "Liverpool Echo",
-      "title": "Lucas Leiva makes Liverpool title prediction as he hails 'fantastic' young talent",
-      "summary": "The former Liverpool favourite hails Trey Nyoni, praises Florian Wirtz's character and backs the club's under-fire full-backs to succeed",
-      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/lucas-leiva-makes-liverpool-title-35076685",
-      "amp": true,
-      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35077880.ece/ALTERNATES/s615/0_GettyImages-1789590884.jpg",
-      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35077880.ece/ALTERNATES/s1200/0_GettyImages-1789590884.jpg"
     },
     {
       "date": "2026-12-18",
@@ -1390,24 +1410,6 @@
       "url": "https://www.theguardian.com/football/2026/dec/18/premier-league-10-things-to-look-out-for-this-weekend",
       "img": "https://i.guim.co.uk/img/media/8e40a1c998c8d2a23ca9091384adc1a31a9b7fd5/0_0_5000_4000/master/5000.jpg?width=460&quality=85&auto=format&fit=max&s=93ea438b0240955c9db2e5521a883760",
       "big": "https://i.guim.co.uk/img/media/8e40a1c998c8d2a23ca9091384adc1a31a9b7fd5/0_0_5000_4000/master/5000.jpg?width=700&quality=85&auto=format&fit=max&s=bd279efd0f017c5a3988b497b50c0918"
-    },
-    {
-      "date": "2026-12-17",
-      "source": "BBC Sport",
-      "title": "Man City to face Everton, Liverpool land Palace in EFL Cup semis",
-      "summary": "Holders Manchester City will face Everton in the semi-finals of the Carabao Cup, with Liverpool taking on Crystal Palace.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cklyeeld5eg3o",
-      "img": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/72ad/live/7f70b710-fa5a-11f1-8842-a7f17367fb32.jpg",
-      "big": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/72ad/live/7f70b710-fa5a-11f1-8842-a7f17367fb32.jpg"
-    },
-    {
-      "date": "2026-12-17",
-      "source": "Sky Sports",
-      "title": "Carabao Cup semis confirmed as four HUGE fixture pile-ups revealed",
-      "summary": "An all-Merseyside Carabao Cup final is possible after Everton and Liverpool were kept apart in the semi-final draw.",
-      "url": "https://www.skysports.com/football/news/11669/13624995/carabao-cup-semi-final-draw-everton-play-man-city-liverpool-draw-crystal-palace-in-last-four",
-      "img": "https://e0.365dm.com/26/08/768x432/skysports-carabao-cup-trophy_7311954.jpg?20260801184714",
-      "big": "https://e0.365dm.com/26/08/1600x900/skysports-carabao-cup-trophy_7311954.jpg?20260801184714"
     }
   ],
   "outlets": [
@@ -2738,8 +2740,8 @@
   },
   "fullUpdated": "2026-12-19T12:16:29Z",
   "health": {
-    "football-data.org": "2026-12-19T20:21:03Z",
-    "News feeds": "2026-12-19T20:21:09Z",
+    "football-data.org": "2026-12-19T22:54:39Z",
+    "News feeds": "2026-12-19T22:54:44Z",
     "Claude": "2026-12-19T12:16:29Z"
   },
   "cups": {
