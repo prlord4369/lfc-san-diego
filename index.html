@@ -1042,6 +1042,8 @@ footer .wrap { padding-block: 22px; font-size: .8rem; color: var(--muted); displ
   .hero .scoreline .sc { grid-column: 1 / -1; justify-content: center; margin-bottom: 18px; }
   .hero .scoreline .evs ul { grid-row: 2; align-self: start; }
   .hero .scoreline .evs ul + ul { grid-column: 2; }
+  /* each side's goals and cards centred under its own crest and name (alignScore moves them under the pin) */
+  .hero .scoreline .evs ul:first-child, .hero .scoreline .evs ul + ul { text-align: center; }
   .ring { width: 66px; height: 66px; }
   .ring .rt { font-size: 1.45rem; }
   .ring .rt.long { font-size: 1.05rem; }
@@ -3004,6 +3006,8 @@ function render(data) {
       sc.style.transform = "";
       if (ring) ring.style.transform = "";
       for (var i = 0; i < nums.length; i++) nums[i].style.transform = "";
+      var evl = document.querySelectorAll(".hero .scoreline .evs ul");
+      for (var e = 0; e < evl.length; e++) evl[e].style.transform = "";
       var pins = [].filter.call(document.querySelectorAll(".hero .xpin"), function (x) { return x.getBoundingClientRect().width; });
       if (nums.length !== 2 || pins.length !== 2 || !ring) return;
       var mid = function (el) { var b = el.getBoundingClientRect(); return b.left + b.width / 2; };
@@ -3021,7 +3025,12 @@ function render(data) {
         if (rg && j === 0) dx = Math.min(dx, rg.left - 8 - n.right);
         if (rg && j === 1) dx = Math.max(dx, rg.right + 8 - n.left);
         nums[j].style.transform = "translateX(" + Math.round(dx) + "px)";
+        // 721–1279 px: each side's events sit beside its number, so they move with it (they overlapped it, 2026-12-19)
+        if (window.innerWidth > 720 && evl[j]) evl[j].style.transform = "translateX(" + Math.round(dx) + "px)";
       }
+      // phones: the events lists sit under the score, one per half; centre each under its team's pin (owner, 2026-12-19)
+      if (window.innerWidth <= 720 && evl.length === 2)
+        for (var k = 0; k < 2; k++) evl[k].style.transform = "translateX(" + Math.round(mid(pins[k]) - mid(evl[k])) + "px)";
     }
     window.addEventListener("resize", alignScore);
     if (document.fonts && document.fonts.ready) document.fonts.ready.then(alignScore);
