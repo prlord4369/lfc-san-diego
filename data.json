@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T12:16:31Z",
+  "updated": "2026-12-19T15:30:52Z",
   "venue": {
     "name": "Whiskey Girl",
     "address": "702 Fifth Ave (at G St), Gaslamp Quarter, San Diego, CA 92101",
@@ -377,13 +377,13 @@
       {
         "pos": 2,
         "team": "Manchester City",
-        "p": 15,
+        "p": 16,
         "w": 8,
-        "d": 4,
+        "d": 5,
         "l": 3,
         "gf": 30,
         "ga": 20,
-        "pts": 28
+        "pts": 29
       },
       {
         "pos": 3,
@@ -410,38 +410,49 @@
       {
         "pos": 5,
         "team": "Brentford",
-        "p": 15,
+        "p": 16,
         "w": 6,
         "d": 7,
-        "l": 2,
-        "gf": 28,
-        "ga": 13,
+        "l": 3,
+        "gf": 29,
+        "ga": 17,
         "pts": 25
       },
       {
         "pos": 6,
         "team": "Hull City",
-        "p": 15,
+        "p": 16,
         "w": 6,
-        "d": 6,
+        "d": 7,
         "l": 3,
         "gf": 21,
         "ga": 14,
-        "pts": 24
+        "pts": 25
       },
       {
         "pos": 7,
         "team": "Leeds United",
-        "p": 15,
+        "p": 16,
         "w": 6,
-        "d": 6,
+        "d": 7,
         "l": 3,
         "gf": 19,
         "ga": 12,
-        "pts": 24
+        "pts": 25
       },
       {
         "pos": 8,
+        "team": "Newcastle United",
+        "p": 16,
+        "w": 7,
+        "d": 4,
+        "l": 5,
+        "gf": 25,
+        "ga": 21,
+        "pts": 25
+      },
+      {
+        "pos": 9,
         "team": "Chelsea",
         "p": 15,
         "w": 7,
@@ -452,7 +463,18 @@
         "pts": 23
       },
       {
-        "pos": 9,
+        "pos": 10,
+        "team": "AFC Bournemouth",
+        "p": 16,
+        "w": 6,
+        "d": 5,
+        "l": 5,
+        "gf": 21,
+        "ga": 21,
+        "pts": 23
+      },
+      {
+        "pos": 11,
         "team": "Aston Villa",
         "p": 15,
         "w": 5,
@@ -460,28 +482,6 @@
         "l": 3,
         "gf": 27,
         "ga": 23,
-        "pts": 22
-      },
-      {
-        "pos": 10,
-        "team": "Newcastle United",
-        "p": 15,
-        "w": 6,
-        "d": 4,
-        "l": 5,
-        "gf": 21,
-        "ga": 20,
-        "pts": 22
-      },
-      {
-        "pos": 11,
-        "team": "AFC Bournemouth",
-        "p": 15,
-        "w": 6,
-        "d": 4,
-        "l": 5,
-        "gf": 21,
-        "ga": 21,
         "pts": 22
       },
       {
@@ -508,6 +508,17 @@
       },
       {
         "pos": 14,
+        "team": "Coventry City",
+        "p": 16,
+        "w": 5,
+        "d": 1,
+        "l": 10,
+        "gf": 16,
+        "ga": 33,
+        "pts": 16
+      },
+      {
+        "pos": 15,
         "team": "Nottingham Forest",
         "p": 15,
         "w": 3,
@@ -518,26 +529,15 @@
         "pts": 15
       },
       {
-        "pos": 15,
-        "team": "Coventry City",
-        "p": 15,
-        "w": 5,
-        "d": 0,
-        "l": 10,
-        "gf": 16,
-        "ga": 33,
-        "pts": 15
-      },
-      {
         "pos": 16,
         "team": "Fulham",
-        "p": 15,
+        "p": 16,
         "w": 2,
-        "d": 7,
+        "d": 8,
         "l": 6,
         "gf": 15,
         "ga": 20,
-        "pts": 13
+        "pts": 14
       },
       {
         "pos": 17,
@@ -587,16 +587,6 @@
     "week": 16,
     "weeks": 38,
     "next": {
-      "Brentford": {
-        "ko": "2026-12-19T12:30:00Z",
-        "opp": "Newcastle United",
-        "ha": "H"
-      },
-      "Newcastle United": {
-        "ko": "2026-12-19T12:30:00Z",
-        "opp": "Brentford",
-        "ha": "A"
-      },
       "Leeds United": {
         "ko": "2026-12-19T15:00:00Z",
         "opp": "Fulham",
@@ -1083,7 +1073,19 @@
       "scope": "domestic",
       "venueClosed": false,
       "watchAt": "whiskeygirl",
-      "usLocked": false
+      "usLocked": false,
+      "ground": {
+        "name": "Anfield",
+        "city": "Liverpool",
+        "country": "England"
+      },
+      "oppKit": {
+        "id": "388",
+        "color": "87cced",
+        "alt": "ffffff",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png"
+      },
+      "h2h": []
     },
     {
       "kickoff": "2027-01-05T20:15:00Z",
@@ -1396,24 +1398,6 @@
   ],
   "news": [
     {
-      "date": "2026-12-19",
-      "source": "Liverpool Echo",
-      "title": "Newcastle star named as ideal Liverpool transfer solution as £40m man given advice",
-      "summary": "Stephen Warnock has offered advice for Milos Kerkez to improve his game but feels his old club could upgrade in the transfer market",
-      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/newcastle-star-named-ideal-liverpool-35074542",
-      "amp": true,
-      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35077848.ece/ALTERNATES/s615/0_GettyImages-2309545611.jpg",
-      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35077848.ece/ALTERNATES/s1200/0_GettyImages-2309545611.jpg"
-    },
-    {
-      "date": "2026-12-18",
-      "source": "Liverpool Echo",
-      "title": "Andoni Iraola on what made Liverpool change Trey Nyoni plan before £30m interest",
-      "summary": "Andoni Iraola on Trey Nyoni's rise at Liverpool and why a decision to keep him was taken during the pre-season period",
-      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/andoni-iraola-what-made-liverpool-35077102",
-      "amp": true
-    },
-    {
       "date": "2026-12-18",
       "source": "BBC Sport",
       "title": "Nyoni - the teenage midfielder who saved Liverpool a fortune",
@@ -1502,6 +1486,24 @@
       "url": "https://www.theguardian.com/football/2026/dec/16/liverpool-bournemouth-carabao-cup-quarter-final-match-report",
       "img": "https://i.guim.co.uk/img/media/595e332ff7a11fa3e5bed6c18e7449bcd93e456a/384_0_2427_1942/master/2427.jpg?width=460&quality=85&auto=format&fit=max&s=dae4ae0e9f2f406eeb6d30d8dbb75140",
       "big": "https://i.guim.co.uk/img/media/595e332ff7a11fa3e5bed6c18e7449bcd93e456a/384_0_2427_1942/master/2427.jpg?width=700&quality=85&auto=format&fit=max&s=67f860c0c42caf0bc99021f97ea8c60d"
+    },
+    {
+      "date": "2026-12-16",
+      "source": "BBC Sport",
+      "title": "Arsenal won title despite most injuries in Europe",
+      "summary": "Arsenal won the Premier League title last season despite having more injuries than any other team in Europe's top-five leagues.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqn4e9kmmd7ro",
+      "img": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/e711/live/107f62c0-f95b-11f1-b36e-f5b06db2f034.jpg",
+      "big": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/e711/live/107f62c0-f95b-11f1-b36e-f5b06db2f034.jpg"
+    },
+    {
+      "date": "2026-12-16",
+      "source": "The Guardian",
+      "title": "Do Liverpool have a big enough squad to compete on all fronts?",
+      "summary": "Andoni Iraola is relying on a small pool of players to compete in the Premier League, Europe and domestic cups",
+      "url": "https://www.theguardian.com/football/2026/dec/16/liverpool-squad-andoni-iraola-premier-league-europe-cups-opta",
+      "img": "https://i.guim.co.uk/img/media/f9432f00249417b250174207423a951a1ad178bb/243_0_2500_2000/master/2500.jpg?width=460&quality=85&auto=format&fit=max&s=02009b8f8c7a69810cb31e092eb7406f",
+      "big": "https://i.guim.co.uk/img/media/f9432f00249417b250174207423a951a1ad178bb/243_0_2500_2000/master/2500.jpg?width=700&quality=85&auto=format&fit=max&s=66fa1fccff6e6b7ac6fc9fe9f4eaef2a"
     }
   ],
   "outlets": [
@@ -2832,8 +2834,8 @@
   },
   "fullUpdated": "2026-12-19T12:16:29Z",
   "health": {
-    "football-data.org": "2026-12-19T12:15:46Z",
-    "News feeds": "2026-12-19T12:15:51Z",
+    "football-data.org": "2026-12-19T15:30:47Z",
+    "News feeds": "2026-12-19T15:30:50Z",
     "Claude": "2026-12-19T12:16:29Z"
   },
   "cups": {
