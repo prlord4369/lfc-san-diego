@@ -1718,7 +1718,15 @@ a.fm-sq:hover { outline: 2px solid var(--fg); outline-offset: 1px; }
 :root[data-theme="dark"] .fx-greet { color: #6fd08c; background: rgba(111,208,140,.12); }
 @media (max-width: 480px) { .fx-greet { font-size: .68rem; letter-spacing: .04em; padding-inline: 10px; } }
 .fx-greet svg { width: 18px; height: 18px; flex: none; }
-</style>
+.tg-garland { position: absolute; left: 0; right: 0; bottom: -24px; height: 46px; pointer-events: none; overflow: hidden; z-index: 1; }
+.tg-garland svg { display: block; filter: drop-shadow(0 1px 1.5px rgba(0,0,0,.4)); }
+.tg-leaves { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 0; }
+.hero.tg-on .wrap { z-index: 1; }
+.tg-greet { display: inline-flex; align-items: center; gap: 8px; margin: 0 0 8px; padding: 5px 12px 4px; border-radius: 999px;
+  background: color-mix(in srgb, #d9822b 16%, transparent); color: #8a420c; font: 700 .78rem/1.2 var(--font-body); letter-spacing: .08em; text-transform: uppercase; }
+:root[data-theme="dark"] .tg-greet { color: #f0b35e; background: rgba(240,179,94,.13); }
+@media (max-width: 480px) { .tg-greet { font-size: .68rem; letter-spacing: .04em; padding-inline: 10px; } }
+.tg-greet svg { width: 18px; height: 18px; flex: none; }</style>
 
 </head>
 <body>
@@ -5536,6 +5544,7 @@ window.lfcCarouselMotion = function () {
   var pt = new Date(new Date().toLocaleString("en-US", { timeZone: "America/Los_Angeles" }));
   var on = pt.getMonth() === 11 || (pt.getMonth() === 0 && pt.getDate() <= 3);
   if (/[?&]festive=1\b/.test(location.search)) on = true;
+  if (/[?&]thanksgiving=1\b/.test(location.search)) on = false;   // testing Thanksgiving shows it on its own
   if (!on) return;
   var still = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
 
@@ -5642,5 +5651,134 @@ window.lfcCarouselMotion = function () {
   }
 })();
 </script>
-</body>
+<script>
+/* Thanksgiving (owner, 2026-12-19, option C of mockups/thanksgiving/ with the pumpkin): every year from the Monday of
+   Thanksgiving week (the fourth Thursday of November) to the Sunday after, never past Nov 30 (the festive look starts
+   Dec 1), San Diego date. A still autumn garland along the title bar's bottom edge, leaves falling in the next-match
+   banner (a few settle along its bottom edge, inside its padding), "Happy Thanksgiving from LFC San Diego" with a
+   pumpkin above the welcome heading. "Reduce motion": the leaves stand still. Test any day with ?thanksgiving=1. */
+(function () {
+  var pt = new Date(new Date().toLocaleString("en-US", { timeZone: "America/Los_Angeles" }));
+  var nov1 = new Date(pt.getFullYear(), 10, 1).getDay(), tday = 1 + (4 - nov1 + 7) % 7 + 21;   // the fourth Thursday
+  var on = pt.getMonth() === 10 && pt.getDate() >= tday - 3 && pt.getDate() <= Math.min(tday + 3, 30);
+  if (/[?&]thanksgiving=1\b/.test(location.search)) on = true;
+  if (!on) return;
+  var still = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var COLS = ["#d9822b", "#c4561d", "#e0a526", "#a8401b", "#c98a2e"];
+  var LEAF = "M12 1.5c-1.2 2.3-2.6 3.4-4.3 3.6.6 1.2.7 2.3.2 3.4-1.6-.9-3.3-1-5.1-.4 1 1.4 1.4 2.8 1.1 4.2 1.9.1 3.4.8 4.4 2.1L7 18.6l1 .9 3-2.6v5.6h2v-5.6l3 2.6 1-.9-1.3-4.2c1-1.3 2.5-2 4.4-2.1-.3-1.4.1-2.8 1.1-4.2-1.8-.6-3.5-.5-5.1.4-.5-1.1-.4-2.2.2-3.4-1.7-.2-3.1-1.3-4.3-3.6z";
+
+  // a still autumn garland draped along the title bar's bottom edge: swags of pine and leaves,
+  // pine cones where the swags meet, acorns and berry clusters tucked in
+  var top = document.querySelector("header.top");
+  if (top) {
+    var box = document.createElement("div"); box.className = "tg-garland"; box.setAttribute("aria-hidden", "true");
+    top.appendChild(box);
+    var OVAL = "M12 2C6.5 7 6.5 15 12 22 17.5 15 17.5 7 12 2z";
+    var lastW = 0;
+    var garland = function () {
+      var w = top.clientWidth; if (w === lastW) return; lastW = w;
+      var seed = 7, rnd = function () { seed = (seed * 9301 + 49297) % 233280; return seed / 233280; };
+      var G = 1.3, SW = w < 600 ? 96 : 132, n = Math.ceil(w / G / SW) + 1, Y = 15.5, DROOP = 1.5, back = "", front = "", cones = "";
+      var leafAt = function (x, y, s, a, c, shape) {
+        return "<path d=\"" + shape + "\" fill=\"" + c + "\" transform=\"translate(" + x.toFixed(1) + " " + y.toFixed(1) + ") rotate(" + a.toFixed(0) + ") scale(" + s.toFixed(2) + ") translate(-12 -12)\"/>";
+      };
+      for (var i = 0; i < n; i++) {
+        var x0 = i * SW - SW / 2;
+        // the swag: a curve of pine needles with leaves over it
+        for (var t = 0; t <= 1.001; t += 0.06) {
+          var x = x0 + t * SW, y = Y + DROOP * 4 * t * (1 - t);
+          for (var k = 0; k < 3; k++) {   // needle tufts
+            var a = rnd() * 6.28, L = 5 + rnd() * 4;
+            back += "<line x1=\"" + x.toFixed(1) + "\" y1=\"" + y.toFixed(1) + "\" x2=\"" + (x + Math.cos(a) * L).toFixed(1) + "\" y2=\"" + (y + Math.sin(a) * L * .7).toFixed(1) + "\"/>";
+          }
+          if (rnd() < .75) front += leafAt(x + (rnd() - .5) * 6, y + (rnd() - .5) * 2, .42 + rnd() * .2, rnd() * 360, COLS[(rnd() * 5) | 0], rnd() < .6 ? LEAF : OVAL);
+          if (rnd() < .12) {   // berries
+            var bx = x + (rnd() - .5) * 8, by = y + 1 + rnd() * 2;
+            front += "<g fill=\"#8e1b2c\"><circle cx=\"" + bx.toFixed(1) + "\" cy=\"" + by.toFixed(1) + "\" r=\"1.9\"/><circle cx=\"" + (bx + 3).toFixed(1) + "\" cy=\"" + (by + 1).toFixed(1) + "\" r=\"1.7\"/><circle cx=\"" + (bx + 1.2).toFixed(1) + "\" cy=\"" + (by + 3).toFixed(1) + "\" r=\"1.7\"/></g>";
+          } else if (rnd() < .08) {   // acorn
+            var ax = x + (rnd() - .5) * 6, ay = y + 2;
+            front += "<g transform=\"translate(" + ax.toFixed(1) + " " + ay.toFixed(1) + ") rotate(" + ((rnd() - .5) * 40).toFixed(0) + ")\"><ellipse cx=\"0\" cy=\"2.6\" rx=\"2.6\" ry=\"3.2\" fill=\"#b8843f\"/><path d=\"M-3.2 0.6a3.2 2.4 0 0 1 6.4 0z\" fill=\"#6e4a26\"/><path d=\"M0-1.6v-1.6\" stroke=\"#6e4a26\" stroke-width=\"1\"/></g>";
+          }
+        }
+        // pine cone (with two leaves fanned behind) where two swags meet
+        var cx = x0 + SW, cy = Y + 1, sc = "";
+        for (var r = 0; r < 4; r++) for (var c = -1; c <= 1; c++) {
+          if (r === 3 && c !== 0) continue;
+          sc += "<path d=\"M" + (c * 2.4 - 1.6).toFixed(1) + " " + (r * 2.6 - 3).toFixed(1) + "q1.6 2 3.2 0\"/>";
+        }
+        cones += leafAt(cx - 7, cy - 1.5, .55, -60, COLS[i % 5], LEAF) + leafAt(cx + 7, cy - 1.5, .55, 60, COLS[(i + 2) % 5], LEAF) +
+          "<g transform=\"translate(" + cx + " " + cy + ")\"><ellipse cx=\"0\" cy=\"2\" rx=\"4.6\" ry=\"7\" fill=\"#6b4423\"/><g fill=\"none\" stroke=\"#3f2612\" stroke-width=\".9\">" + sc + "</g><ellipse cx=\"-1.4\" cy=\"-.5\" rx=\"1.2\" ry=\"3.4\" fill=\"#8d6038\" opacity=\".6\"/></g>";
+      }
+      box.innerHTML = "<svg viewBox=\"0 0 " + w + " 46\" width=\"" + w + "\" height=\"46\"><g class=\"gl\" transform=\"translate(0 22) scale(" + G + ") translate(0 -16)\"><g stroke=\"#2f5a2a\" stroke-width=\"1.3\" stroke-linecap=\"round\">" + back + "</g>" + front + cones + "</g></svg>";
+    };
+    garland(); window.addEventListener("resize", garland);
+  }
+
+  // leaves tumbling down the banner; a few come to rest along the bottom edge (inside the padding)
+  var hero = document.getElementById("top");
+  if (hero && hero.classList.contains("hero")) {
+    hero.classList.add("tg-on");
+    var cv = document.createElement("canvas"); cv.className = "tg-leaves"; cv.setAttribute("aria-hidden", "true");
+    hero.insertBefore(cv, hero.firstChild);
+    var ctx = cv.getContext("2d"), leaves = [], rest = [], W = 0, H = 0, dpr = Math.min(2, window.devicePixelRatio || 1), seen = true, run = false;
+    var P = new Path2D(LEAF);
+    var leaf = function (any) {
+      return { x: Math.random() * W, y: any ? Math.random() * H : -14, r: 7 + Math.random() * 6, s: .35 + Math.random() * .55,
+        d: Math.random() * 6.28, a: Math.random() * 6.28, va: (Math.random() - .5) * .04, c: COLS[(Math.random() * 5) | 0], f: Math.random() * 6.28 };
+    };
+    var maxRest = function () { return Math.round(W / (W < 720 ? 22 : 18)); };
+    var restAt = function (x, c, r) { return { x: x, y: H - 3 - Math.random() * (W < 720 ? 5 : 7), r: r * .85, a: (Math.random() - .5) * 2.4 + 1.57, c: c, sq: .45 + Math.random() * .2 }; };
+    var size = function () {
+      if (hero.clientWidth === W && hero.clientHeight === H) return;
+      var wC = hero.clientWidth !== W;
+      W = hero.clientWidth; H = hero.clientHeight; cv.width = W * dpr; cv.height = H * dpr; ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      if (wC) { rest = []; var n = Math.round(maxRest() * (still ? .8 : .3)); for (var i = 0; i < n; i++) rest.push(restAt(Math.random() * W, COLS[(Math.random() * 5) | 0], 7 + Math.random() * 6)); }
+      rest.forEach(function (l) { l.y = H - 3 - Math.random() * (W < 720 ? 5 : 7); });
+      var want = Math.round(W * H / 24000);
+      leaves.forEach(function (l) { if (l.x > W) l.x = Math.random() * W; if (l.y > H) l.y = Math.random() * H; });
+      while (leaves.length < want) leaves.push(leaf(true)); leaves.length = Math.min(leaves.length, want);
+      if (still) draw();
+    };
+    var paint = function (x, y, r, a, c, sx) {
+      ctx.save(); ctx.translate(x, y); ctx.rotate(a); ctx.scale(r / 12 * sx, r / 12); ctx.translate(-12, -12);
+      ctx.fillStyle = c; ctx.fill(P); ctx.restore();
+    };
+    var draw = function () {
+      ctx.clearRect(0, 0, W, H);
+      ctx.globalAlpha = .95;
+      for (var j = 0; j < rest.length; j++) { var q = rest[j]; paint(q.x, q.y, q.r, q.a, q.c, q.sq * 1.6); }
+      ctx.globalAlpha = .85;
+      for (var i = 0; i < leaves.length; i++) {
+        var l = leaves[i];
+        if (!still) {
+          l.y += l.s; l.d += .012; l.x += Math.sin(l.d) * .6; l.a += l.va + Math.sin(l.d) * .01; l.f += .03;
+          if (l.y >= H - 6) {
+            if (rest.length < maxRest()) rest.push(restAt(l.x, l.c, l.r));
+            leaves[i] = l = leaf(false);
+          }
+        }
+        paint(l.x, l.y, l.r, l.a, l.c, Math.max(.25, Math.abs(Math.cos(l.f))));   // the flip as it tumbles
+      }
+      ctx.globalAlpha = 1;
+    };
+    var loop = function () { if (!seen || document.hidden) { run = false; return; } draw(); requestAnimationFrame(loop); };
+    var go = function () { if (!still && !run && seen && !document.hidden) { run = true; requestAnimationFrame(loop); } };
+    size(); window.addEventListener("resize", size); setInterval(size, 1000);
+    if (still) draw();
+    if ("IntersectionObserver" in window) new IntersectionObserver(function (es) { seen = es[0].isIntersecting; go(); }).observe(hero);
+    document.addEventListener("visibilitychange", go);
+    go();
+  }
+
+  // greeting above the welcome heading, with a pumpkin
+  var h = document.getElementById("welcome-h");
+  if (h) {
+    var g = document.createElement("p"); g.className = "tg-greet";
+    g.innerHTML = "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><defs><mask id=\"tg-pk\"><rect width=\"24\" height=\"24\" fill=\"#fff\"/><ellipse cx=\"12\" cy=\"14.5\" rx=\"4.2\" ry=\"7\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.4\"/></mask></defs>" +
+      "<g fill=\"currentColor\"><g mask=\"url(#tg-pk)\"><ellipse cx=\"7.6\" cy=\"14.6\" rx=\"5.6\" ry=\"6.3\"/><ellipse cx=\"16.4\" cy=\"14.6\" rx=\"5.6\" ry=\"6.3\"/></g><ellipse cx=\"12\" cy=\"14.5\" rx=\"3.4\" ry=\"6.5\"/></g>" +
+      "<path d=\"M12 8c0-2 .6-3.6 2.2-4.8\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M13.4 5.4c1.6-.9 3.4-.6 4.4.6-1.5.9-3.2.8-4.4-.6z\" fill=\"currentColor\"/></svg>Happy Thanksgiving from LFC San Diego";
+    h.parentNode.insertBefore(g, h);
+  }
+})();
+</script></body>
 </html>
