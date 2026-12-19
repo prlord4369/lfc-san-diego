@@ -392,5 +392,21 @@
   ],
   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
   "card": true
+ },
+ {
+  "id": "2026-12-19-tottenham-hotspur",
+  "date": "2026-12-19",
+  "kickoff": "2026-12-19T17:30:00Z",
+  "comp": "Premier League",
+  "opp": "Tottenham Hotspur",
+  "ha": "H",
+  "score": "2-1",
+  "r": "W",
+  "scorers": [
+   "Gakpo"
+  ],
+  "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
+  "card": true,
+  "pos": "3rd in the PL"
  }
 ]

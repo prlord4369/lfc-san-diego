@@ -1,0 +1,619 @@
+{
+ "id": "2026-12-19-tottenham-hotspur",
+ "espn": "401879200",
+ "league": "eng.1",
+ "comp": "Premier League",
+ "kickoff": "2026-12-19T17:30:00Z",
+ "ha": "H",
+ "opp": "Tottenham Hotspur",
+ "oppAbbr": "TOT",
+ "oppLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
+ "ground": {
+  "name": "Anfield",
+  "city": "Liverpool",
+  "country": "England"
+ },
+ "score": {
+  "lfc": 2,
+  "opp": 1
+ },
+ "r": "W",
+ "ht": {
+  "lfc": 1,
+  "opp": 0
+ },
+ "aet": false,
+ "events": [
+  {
+   "min": "35'",
+   "side": "lfc",
+   "kind": "yellow",
+   "player": "Milos Kerkez"
+  },
+  {
+   "min": "37'",
+   "side": "lfc",
+   "kind": "goal",
+   "player": "Cody Gakpo",
+   "assist": "Florian Wirtz"
+  },
+  {
+   "min": "48'",
+   "side": "lfc",
+   "kind": "yellow",
+   "player": "Jérémy Jacquet"
+  },
+  {
+   "min": "55'",
+   "side": "opp",
+   "kind": "goal",
+   "player": "James Maddison",
+   "assist": "Mohammed Kudus"
+  },
+  {
+   "min": "59'",
+   "side": "opp",
+   "kind": "yellow",
+   "player": "Mohammed Kudus"
+  },
+  {
+   "min": "61'",
+   "side": "opp",
+   "kind": "yellow",
+   "player": "Mateus Fernandes"
+  },
+  {
+   "min": "70'",
+   "side": "opp",
+   "kind": "yellow",
+   "player": "Mathys Tel"
+  },
+  {
+   "min": "71'",
+   "side": "opp",
+   "kind": "sub",
+   "player": "Omar Marmoush",
+   "off": "Mathys Tel"
+  },
+  {
+   "min": "71'",
+   "side": "opp",
+   "kind": "sub",
+   "player": "Destiny Udogie",
+   "off": "Andy Robertson"
+  },
+  {
+   "min": "76'",
+   "side": "lfc",
+   "kind": "yellow",
+   "player": "Alisson Becker"
+  },
+  {
+   "min": "77'",
+   "side": "lfc",
+   "kind": "yellow",
+   "player": "Ronald Araujo"
+  },
+  {
+   "min": "77'",
+   "side": "lfc",
+   "kind": "sub",
+   "player": "Víctor Muñoz",
+   "off": "Alexander Isak"
+  },
+  {
+   "min": "78'",
+   "side": "lfc",
+   "kind": "sub",
+   "player": "Jeremie Frimpong",
+   "off": "Dominik Szoboszlai"
+  },
+  {
+   "min": "83'",
+   "side": "lfc",
+   "kind": "goal",
+   "player": "Cody Gakpo",
+   "assist": "Bradley Barcola"
+  },
+  {
+   "min": "88'",
+   "side": "lfc",
+   "kind": "sub",
+   "player": "Rio Ngumoha",
+   "off": "Cody Gakpo"
+  },
+  {
+   "min": "88'",
+   "side": "lfc",
+   "kind": "sub",
+   "player": "Joe Gomez",
+   "off": "Bradley Barcola"
+  },
+  {
+   "min": "89'",
+   "side": "opp",
+   "kind": "sub",
+   "player": "Dejan Kulusevski",
+   "off": "Dominic Solanke"
+  },
+  {
+   "min": "89'",
+   "side": "opp",
+   "kind": "sub",
+   "player": "Lucas Bergvall",
+   "off": "Pedro Porro"
+  },
+  {
+   "min": "90'+6'",
+   "side": "lfc",
+   "kind": "sub",
+   "player": "James McConnell",
+   "off": "Florian Wirtz"
+  }
+ ],
+ "stats": [
+  {
+   "label": "Possession",
+   "lfc": 47.0,
+   "opp": 53.0,
+   "unit": "%"
+  },
+  {
+   "label": "Shots",
+   "lfc": 21,
+   "opp": 18,
+   "unit": ""
+  },
+  {
+   "label": "On target",
+   "lfc": 7,
+   "opp": 7,
+   "unit": ""
+  },
+  {
+   "label": "Corners",
+   "lfc": 7,
+   "opp": 5,
+   "unit": ""
+  },
+  {
+   "label": "Pass accuracy",
+   "lfc": 84,
+   "opp": 88,
+   "unit": "%"
+  },
+  {
+   "label": "Saves",
+   "lfc": 6,
+   "opp": 5,
+   "unit": ""
+  },
+  {
+   "label": "Fouls",
+   "lfc": 13,
+   "opp": 13,
+   "unit": ""
+  },
+  {
+   "label": "Offsides",
+   "lfc": 2,
+   "opp": 1,
+   "unit": ""
+  },
+  {
+   "label": "Yellow cards",
+   "lfc": 4,
+   "opp": 3,
+   "unit": ""
+  }
+ ],
+ "lineups": {
+  "lfc": {
+   "name": "Liverpool",
+   "formation": "4-2-3-1",
+   "xi": [
+    {
+     "no": "1",
+     "name": "Becker",
+     "full": "Alisson Becker",
+     "pos": "G",
+     "place": 1
+    },
+    {
+     "no": "5",
+     "name": "Jacquet",
+     "full": "Jérémy Jacquet",
+     "pos": "CD-L",
+     "place": 6
+    },
+    {
+     "no": "33",
+     "name": "Araujo",
+     "full": "Ronald Araujo",
+     "pos": "CD-R",
+     "place": 5
+    },
+    {
+     "no": "6",
+     "name": "Kerkez",
+     "full": "Milos Kerkez",
+     "pos": "LB",
+     "place": 3
+    },
+    {
+     "no": "8",
+     "name": "Szoboszlai",
+     "full": "Dominik Szoboszlai",
+     "pos": "RB",
+     "place": 2,
+     "on": {
+      "no": "30",
+      "name": "Frimpong",
+      "full": "Jeremie Frimpong",
+      "at": "78'"
+     }
+    },
+    {
+     "no": "7",
+     "name": "Wirtz",
+     "full": "Florian Wirtz",
+     "pos": "AM",
+     "place": 10,
+     "on": {
+      "no": "53",
+      "name": "McConnell",
+      "full": "James McConnell",
+      "at": "90'+6'"
+     }
+    },
+    {
+     "no": "42",
+     "name": "Nyoni",
+     "full": "Trey Nyoni",
+     "pos": "LM",
+     "place": 4
+    },
+    {
+     "no": "10",
+     "name": "Mac Allister",
+     "full": "Alexis Mac Allister",
+     "pos": "RM",
+     "place": 8
+    },
+    {
+     "no": "9",
+     "name": "Isak",
+     "full": "Alexander Isak",
+     "pos": "F",
+     "place": 9,
+     "on": {
+      "no": "23",
+      "name": "Muñoz",
+      "full": "Víctor Muñoz",
+      "at": "77'"
+     }
+    },
+    {
+     "no": "18",
+     "name": "Gakpo",
+     "full": "Cody Gakpo",
+     "pos": "AM-L",
+     "place": 11,
+     "on": {
+      "no": "73",
+      "name": "Ngumoha",
+      "full": "Rio Ngumoha",
+      "at": "88'"
+     }
+    },
+    {
+     "no": "29",
+     "name": "Barcola",
+     "full": "Bradley Barcola",
+     "pos": "AM-R",
+     "place": 7,
+     "on": {
+      "no": "2",
+      "name": "Gomez",
+      "full": "Joe Gomez",
+      "at": "88'"
+     }
+    }
+   ],
+   "subs": [
+    {
+     "no": "23",
+     "name": "Muñoz",
+     "full": "Víctor Muñoz",
+     "pos": "SUB",
+     "place": 0,
+     "came": {
+      "at": "77'",
+      "for": "Isak"
+     }
+    },
+    {
+     "no": "73",
+     "name": "Ngumoha",
+     "full": "Rio Ngumoha",
+     "pos": "SUB",
+     "place": 0,
+     "came": {
+      "at": "88'",
+      "for": "Gakpo"
+     }
+    },
+    {
+     "no": "2",
+     "name": "Gomez",
+     "full": "Joe Gomez",
+     "pos": "SUB",
+     "place": 0,
+     "came": {
+      "at": "88'",
+      "for": "Barcola"
+     }
+    },
+    {
+     "no": "30",
+     "name": "Frimpong",
+     "full": "Jeremie Frimpong",
+     "pos": "SUB",
+     "place": 0,
+     "came": {
+      "at": "78'",
+      "for": "Szoboszlai"
+     }
+    },
+    {
+     "no": "21",
+     "name": "Tsimikas",
+     "full": "Kostas Tsimikas",
+     "pos": "SUB",
+     "place": 0
+    },
+    {
+     "no": "67",
+     "name": "Koumas",
+     "full": "Lewis Koumas",
+     "pos": "SUB",
+     "place": 0
+    },
+    {
+     "no": "25",
+     "name": "Mamardashvili",
+     "full": "Giorgi Mamardashvili",
+     "pos": "SUB",
+     "place": 0
+    },
+    {
+     "no": "53",
+     "name": "McConnell",
+     "full": "James McConnell",
+     "pos": "SUB",
+     "place": 0,
+     "came": {
+      "at": "90'+6'",
+      "for": "Wirtz"
+     }
+    },
+    {
+     "no": "14",
+     "name": "Chiesa",
+     "full": "Federico Chiesa",
+     "pos": "SUB",
+     "place": 0
+    }
+   ]
+  },
+  "opp": {
+   "name": "Tottenham Hotspur",
+   "formation": "4-2-3-1",
+   "xi": [
+    {
+     "no": "31",
+     "name": "Kinsky",
+     "full": "Antonín Kinsky",
+     "pos": "G",
+     "place": 1
+    },
+    {
+     "no": "37",
+     "name": "van de Ven",
+     "full": "Micky van de Ven",
+     "pos": "CD-L",
+     "place": 6
+    },
+    {
+     "no": "6",
+     "name": "van Hecke",
+     "full": "Jan Paul van Hecke",
+     "pos": "CD-R",
+     "place": 5
+    },
+    {
+     "no": "3",
+     "name": "Robertson",
+     "full": "Andy Robertson",
+     "pos": "LB",
+     "place": 3,
+     "on": {
+      "no": "13",
+      "name": "Udogie",
+      "full": "Destiny Udogie",
+      "at": "71'"
+     }
+    },
+    {
+     "no": "23",
+     "name": "Porro",
+     "full": "Pedro Porro",
+     "pos": "RB",
+     "place": 2,
+     "on": {
+      "no": "15",
+      "name": "Bergvall",
+      "full": "Lucas Bergvall",
+      "at": "89'"
+     }
+    },
+    {
+     "no": "10",
+     "name": "Maddison",
+     "full": "James Maddison",
+     "pos": "AM",
+     "place": 10
+    },
+    {
+     "no": "18",
+     "name": "Fernandes",
+     "full": "Mateus Fernandes",
+     "pos": "LM",
+     "place": 4
+    },
+    {
+     "no": "16",
+     "name": "Tonali",
+     "full": "Sandro Tonali",
+     "pos": "RM",
+     "place": 8
+    },
+    {
+     "no": "19",
+     "name": "Solanke",
+     "full": "Dominic Solanke",
+     "pos": "F",
+     "place": 9,
+     "on": {
+      "no": "21",
+      "name": "Kulusevski",
+      "full": "Dejan Kulusevski",
+      "at": "89'"
+     }
+    },
+    {
+     "no": "11",
+     "name": "Tel",
+     "full": "Mathys Tel",
+     "pos": "AM-L",
+     "place": 11,
+     "on": {
+      "no": "22",
+      "name": "Marmoush",
+      "full": "Omar Marmoush",
+      "at": "71'"
+     }
+    },
+    {
+     "no": "20",
+     "name": "Kudus",
+     "full": "Mohammed Kudus",
+     "pos": "AM-R",
+     "place": 7
+    }
+   ],
+   "subs": [
+    {
+     "no": "8",
+     "name": "Gallagher",
+     "full": "Conor Gallagher",
+     "pos": "SUB",
+     "place": 0
+    },
+    {
+     "no": "22",
+     "name": "Marmoush",
+     "full": "Omar Marmoush",
+     "pos": "SUB",
+     "place": 0,
+     "came": {
+      "at": "71'",
+      "for": "Tel"
+     }
+    },
+    {
+     "no": "30",
+     "name": "Bentancur",
+     "full": "Rodrigo Bentancur",
+     "pos": "SUB",
+     "place": 0
+    },
+    {
+     "no": "21",
+     "name": "Kulusevski",
+     "full": "Dejan Kulusevski",
+     "pos": "SUB",
+     "place": 0,
+     "came": {
+      "at": "89'",
+      "for": "Solanke"
+     }
+    },
+    {
+     "no": "15",
+     "name": "Bergvall",
+     "full": "Lucas Bergvall",
+     "pos": "SUB",
+     "place": 0,
+     "came": {
+      "at": "89'",
+      "for": "Porro"
+     }
+    },
+    {
+     "no": "5",
+     "name": "Senesi",
+     "full": "Marcos Senesi",
+     "pos": "SUB",
+     "place": 0
+    },
+    {
+     "no": "46",
+     "name": "Gunter",
+     "full": "Luca Gunter",
+     "pos": "SUB",
+     "place": 0
+    },
+    {
+     "no": "14",
+     "name": "Gray",
+     "full": "Archie Gray",
+     "pos": "SUB",
+     "place": 0
+    },
+    {
+     "no": "13",
+     "name": "Udogie",
+     "full": "Destiny Udogie",
+     "pos": "SUB",
+     "place": 0,
+     "came": {
+      "at": "71'",
+      "for": "Robertson"
+     }
+    }
+   ]
+  }
+ },
+ "table": {
+  "comp": "Premier League",
+  "pos": 3,
+  "of": 20,
+  "pts": 29,
+  "played": 16,
+  "w": 8,
+  "d": 5,
+  "l": 3,
+  "before": 5
+ },
+ "links": [
+  {
+   "source": "BBC Sport",
+   "title": "Gakpo stars while Solanke flops - player ratings for Liverpool v Spurs",
+   "url": "https://www.bbc.co.uk/sport/football/articles/crkgvg1k3qdyo"
+  }
+ ],
+ "story": "Liverpool beat Tottenham Hotspur 2-1 at Anfield, a win that lifted them from fifth to third in the Premier League. Cody Gakpo put Liverpool ahead in the 37th minute, with Florian Wirtz providing the assist, and that was the score at half-time. James Maddison levelled for Tottenham in the 55th minute, set up by Mohammed Kudus. Gakpo scored again in the 83rd minute, assisted by Bradley Barcola, to restore Liverpool's lead. Liverpool had 47.0% of the possession but took 21 shots to Tottenham's 18, and each side put seven on target. Alisson made six saves and Antonín Kinsky five. With the shots on target level at seven apiece, it took Gakpo's second goal to separate the two sides.",
+ "storyV": 8,
+ "storyChecked": true
+}
