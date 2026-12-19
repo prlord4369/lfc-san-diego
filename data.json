@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T02:33:02Z",
+  "updated": "2026-12-19T12:16:31Z",
   "venue": {
     "name": "Whiskey Girl",
     "address": "702 Fifth Ave (at G St), Gaslamp Quarter, San Diego, CA 92101",
@@ -947,9 +947,9 @@
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png"
       },
       "forecast": {
-        "w": 51,
+        "w": 50,
         "d": 25,
-        "l": 24
+        "l": 25
       }
     },
     {
@@ -1107,15 +1107,14 @@
     },
     {
       "opp": "Crystal Palace",
-      "watchAt": "whiskeygirl",
-      "venueClosed": false,
-      "usLocked": false,
       "ha": "H",
       "comp": "Carabao Cup SF",
       "scope": "domestic",
+      "tbc": true,
       "kickoff": "2027-01-11T12:00:00Z",
-      "dateTbc": true,
-      "tbc": true
+      "venueClosed": false,
+      "watchAt": "whiskeygirl",
+      "usLocked": false
     },
     {
       "kickoff": "2027-01-16T15:00:00Z",
@@ -1170,15 +1169,14 @@
     },
     {
       "opp": "Crystal Palace",
-      "watchAt": "whiskeygirl",
-      "venueClosed": false,
-      "usLocked": false,
       "ha": "A",
       "comp": "Carabao Cup SF",
       "scope": "domestic",
+      "tbc": true,
       "kickoff": "2027-02-01T12:00:00Z",
-      "dateTbc": true,
-      "tbc": true
+      "venueClosed": false,
+      "watchAt": "whiskeygirl",
+      "usLocked": false
     },
     {
       "kickoff": "2027-02-06T15:00:00Z",
@@ -1340,9 +1338,9 @@
       "pos": "DF",
       "status": "doubt",
       "issue": "Knee",
-      "detail": "He missed the Leeds and Bournemouth games and is described as a significant doubt for Tottenham. Iraola has not given a return date.",
+      "detail": "He has missed the last few matches after a minor knee injury at Chelsea and is a doubt for Tottenham. Andoni Iraola says he is improving but it will be difficult for him to return.",
       "source": "Liverpool.com",
-      "url": "https://www.liverpool.com/liverpool-fc-news/features/11-players-risk-missing-liverpool-35072923",
+      "url": "https://www.liverpool.com/liverpool-fc-news/features/van-dijk-injury-latest-tottenham-35074861",
       "reported": "2026-12-18"
     },
     {
@@ -1350,9 +1348,9 @@
       "pos": "MF",
       "status": "out",
       "issue": "Heel",
-      "detail": "He is training on his own and still feels pain in boots, so he is not available. He could be back in contention over the festive period.",
+      "detail": "He has not been with the group and is ruled out of the Tottenham game, still feeling pain when wearing boots. Iraola says he is improving but there is no return date.",
       "source": "Liverpool.com",
-      "url": "https://www.liverpool.com/liverpool-fc-news/features/11-players-risk-missing-liverpool-35072923",
+      "url": "https://www.liverpool.com/liverpool-fc-news/features/van-dijk-injury-latest-tottenham-35074861",
       "reported": "2026-12-18"
     },
     {
@@ -1360,9 +1358,9 @@
       "pos": "MF",
       "status": "out",
       "issue": "Muscle",
-      "detail": "He is still recovering from a muscle complaint and is expected to return in January.",
+      "detail": "He is still recovering from a muscle problem and is not expected back until January.",
       "source": "Liverpool.com",
-      "url": "https://www.liverpool.com/liverpool-fc-news/features/11-players-risk-missing-liverpool-35072923",
+      "url": "https://www.liverpool.com/liverpool-fc-news/features/van-dijk-injury-latest-tottenham-35074861",
       "reported": "2026-12-18"
     },
     {
@@ -1370,9 +1368,9 @@
       "pos": "DF",
       "status": "out",
       "issue": "ACL",
-      "detail": "He has played friendlies and is closing in on a comeback but is still short of full fitness. He is expected to be the first of the long-term absentees back.",
+      "detail": "He has featured for the under-21s while recovering from an ACL injury and is expected to be the first long-term absentee back, though he is not yet fully fit.",
       "source": "Liverpool.com",
-      "url": "https://www.liverpool.com/liverpool-fc-news/features/11-players-risk-missing-liverpool-35072923",
+      "url": "https://www.liverpool.com/liverpool-fc-news/features/van-dijk-injury-latest-tottenham-35074861",
       "reported": "2026-12-18"
     },
     {
@@ -1380,9 +1378,9 @@
       "pos": "DF",
       "status": "out",
       "issue": "Knee",
-      "detail": "He is still on the long-term injury list after knee surgery and is training alone. He is due back after Leoni, with no first-team date set.",
+      "detail": "He is still waiting to play for the academy sides after knee surgery and has no first-team return date yet.",
       "source": "Liverpool.com",
-      "url": "https://www.liverpool.com/liverpool-fc-news/features/11-players-risk-missing-liverpool-35072923",
+      "url": "https://www.liverpool.com/liverpool-fc-news/features/van-dijk-injury-latest-tottenham-35074861",
       "reported": "2026-12-18"
     },
     {
@@ -1390,42 +1388,30 @@
       "pos": "FW",
       "status": "out",
       "issue": "Achilles",
-      "detail": "He remains on the long-term injury list after a ruptured Achilles and is expected to be the last of the three long-term absentees back.",
+      "detail": "He has been out since April with an Achilles problem and there is hope he can feature at the end of January if his recovery goes to plan.",
       "source": "Liverpool.com",
-      "url": "https://www.liverpool.com/liverpool-fc-news/features/11-players-risk-missing-liverpool-35072923",
-      "reported": "2026-12-18"
-    },
-    {
-      "player": "Vitezslav Jaros",
-      "pos": "GK",
-      "status": "out",
-      "issue": "Knee",
-      "detail": "He is due to return from a serious knee injury but is not yet available. He has no confirmed return date.",
-      "source": "This Is Anfield",
-      "url": "https://www.thisisanfield.com/2026/12/ottenham-injury-boost-van-dijk-mac-allister-lfc-news/",
+      "url": "https://www.liverpool.com/liverpool-fc-news/features/van-dijk-injury-latest-tottenham-35074861",
       "reported": "2026-12-18"
     }
   ],
   "news": [
     {
-      "date": "2026-12-18",
+      "date": "2026-12-19",
       "source": "Liverpool Echo",
-      "title": "Wife of Liverpool player launches legal complaint as 'breast surgery' row kicks off",
-      "summary": "A Liverpool's star's wife is looking to take legal action following a breast surgery row, explaining that fals claims have ruined her 'honour, human dignity, and reputation'",
-      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/dominik-szoboszlai-wife-breast-surgery-35077330",
+      "title": "Newcastle star named as ideal Liverpool transfer solution as £40m man given advice",
+      "summary": "Stephen Warnock has offered advice for Milos Kerkez to improve his game but feels his old club could upgrade in the transfer market",
+      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/newcastle-star-named-ideal-liverpool-35074542",
       "amp": true,
-      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35077374.ece/ALTERNATES/s615/0_0ef0d37b-cc15-44bb-ab84-b2b732ffa981.jpg",
-      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35077374.ece/ALTERNATES/s1200/0_0ef0d37b-cc15-44bb-ab84-b2b732ffa981.jpg"
+      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35077848.ece/ALTERNATES/s615/0_GettyImages-2309545611.jpg",
+      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35077848.ece/ALTERNATES/s1200/0_GettyImages-2309545611.jpg"
     },
     {
       "date": "2026-12-18",
       "source": "Liverpool Echo",
-      "title": "Roberto De Zerbi drops cryptic hint about Tottenham interest in Liverpool star",
-      "summary": "Tottenham Hotspur head coach Roberto De Zerbi was speaking in his pre-match press conference as his side prepare to face Liverpool at Anfield",
-      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/roberto-de-zerbi-drops-cryptic-35076325",
-      "amp": true,
-      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35076570.ece/ALTERNATES/s615/0_Liverpool-v-Leeds-United-Premier-League-202627.jpg",
-      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35076570.ece/ALTERNATES/s1200/0_Liverpool-v-Leeds-United-Premier-League-202627.jpg"
+      "title": "Andoni Iraola on what made Liverpool change Trey Nyoni plan before £30m interest",
+      "summary": "Andoni Iraola on Trey Nyoni's rise at Liverpool and why a decision to keep him was taken during the pre-season period",
+      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/andoni-iraola-what-made-liverpool-35077102",
+      "amp": true
     },
     {
       "date": "2026-12-18",
@@ -2844,11 +2830,11 @@
     "headlinesFor": null,
     "checked": "2026-12-19"
   },
-  "fullUpdated": "2026-12-18T12:16:36Z",
+  "fullUpdated": "2026-12-19T12:16:29Z",
   "health": {
-    "football-data.org": "2026-12-19T02:32:53Z",
-    "News feeds": "2026-12-19T02:32:58Z",
-    "Claude": "2026-12-18T12:16:36Z"
+    "football-data.org": "2026-12-19T12:15:46Z",
+    "News feeds": "2026-12-19T12:15:51Z",
+    "Claude": "2026-12-19T12:16:29Z"
   },
   "cups": {
     "lc": {
