@@ -1704,7 +1704,7 @@ a.fm-sq:hover { outline: 2px solid var(--fg); outline-offset: 1px; }
 .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 .h2h-list a.sc { color: inherit; text-decoration: none; }
 .h2h-list a.sc:hover { text-decoration: underline; }
-/* Festive season, Dec 10 – Jan 4 (owner, 2026-12-18, option C of mockups/festive/): lights under the title bar,
+/* Festive season, Dec 10–30 (owner, 2026-12-18, option C of mockups/festive/): lights under the title bar,
    snow in the next-match banner, a greeting above the welcome heading. Added by the "festive" script at the end. */
 .fx-lights { position: absolute; left: 0; right: 0; bottom: -11px; height: 22px; pointer-events: none; overflow: hidden; z-index: 1; }
 .fx-lights svg { position: absolute; inset: 0 0 auto 0; width: 100%; height: 12px; }
@@ -5576,13 +5576,13 @@ window.lfcCarouselMotion = function () {
 })();
 </script>
 <script>
-/* Festive season (owner, 2026-12-18, option C of mockups/festive/): every year from Dec 10 to Jan 4, San Diego date
+/* Festive season (owner, 2026-12-18, option C of mockups/festive/): every year from Dec 10 to Dec 30, San Diego date
    (owner, 2026-12-19; was Dec 1 to Jan 3, then briefly Dec 15).
    Lights under the title bar, snow in the next-match banner, "Happy Holidays from LFC San Diego" above the welcome
    heading. "Reduce motion": lights don't twinkle, snow stands still. Test any day with ?festive=1 in the address. */
 (function () {
   var pt = new Date(new Date().toLocaleString("en-US", { timeZone: "America/Los_Angeles" }));
-  var on = (pt.getMonth() === 11 && pt.getDate() >= 10) || (pt.getMonth() === 0 && pt.getDate() <= 4);
+  var on = pt.getMonth() === 11 && pt.getDate() >= 10 && pt.getDate() <= 30;   // Dec 31 - Jan 1 is New Year's
   if (/[?&]festive=1\b/.test(location.search)) on = true;
   if (/[?&]thanksgiving=1\b/.test(location.search)) on = false;   // testing Thanksgiving shows it on its own
   if (/[?&]july4=1\b/.test(location.search)) on = false;   // and Independence Day too
@@ -5826,7 +5826,7 @@ window.lfcCarouselMotion = function () {
 </script><script>
 /* Independence Day (owner, 2026-12-19, fireworks option of mockups/july4/): every year July 1–5, San Diego date.
    Still red / white / blue bunting along the title bar's bottom edge, fireworks in the next-match banner (slowed once,
-   owner: less hectic), "Happy Independence Day from LFC San Diego" with a small US flag above the welcome heading.
+   owner: less hectic; 2026-12-20, owner: volleys of usually two, about twice as many, most going up at an angle), "Happy Independence Day from LFC San Diego" with a small US flag above the welcome heading.
    "Reduce motion": a few still bursts. Test any day with ?july4=1 (which also switches the festive look off). */
 (function () {
   var pt = new Date(new Date().toLocaleString("en-US", { timeZone: "America/Los_Angeles" }));
@@ -5885,9 +5885,13 @@ window.lfcCarouselMotion = function () {
         parts.push({ x: x, y: y, vx: Math.cos(a) * v, vy: Math.sin(a) * v, life: 1, fade: .005 + Math.random() * .0035, c: i % 2 ? c : c2 });
       }
     };
-    var launch = function () {
-      var x = W * (.08 + Math.random() * .84), ty = H * (.12 + Math.random() * .4);
-      rockets.push({ x: x, y: H, ty: ty, vy: -(3.6 + Math.random() * 1.4), tx: x + (Math.random() - .5) * 40 });
+    var launch = function () {   // a volley of usually two rockets (sometimes one or three), most at an angle (up to ~30°, mostly leaning in), a few straight up
+      var vol = Math.random() < .2 ? 1 : Math.random() < .75 ? 2 : 3;
+      for (var q = 0; q < vol; q++) {
+        var x = W * (.08 + Math.random() * .84), ang = Math.random() < .3 ? (Math.random() - .5) * .12 : (.18 + Math.random() * .34) * (x < W / 2 ? 1 : -1) * (Math.random() < .2 ? -1 : 1);
+        var vy0 = -(3.4 + Math.random() * 1.6);
+        rockets.push({ x: x, y: H + q * 25, ty: H * (.1 + Math.random() * .45), vy: vy0, vx: -vy0 * Math.tan(ang), arc: (Math.random() - .5) * .004 });
+      }
     };
     var staticDraw = function () {
       ctx.clearRect(0, 0, W, H);
@@ -5900,12 +5904,14 @@ window.lfcCarouselMotion = function () {
     };
     var frame = function (t) {
       ctx.clearRect(0, 0, W, H);
-      if (t > next) { launch(); next = t + 1300 + Math.random() * 1500; }
+      if (t > next) { launch(); next = t + 1100 + Math.random() * 1300; }
       ctx.lineCap = "round";
       for (var r = rockets.length - 1; r >= 0; r--) {
         var k = rockets[r], ox = k.x, oy = k.y;
-        k.y += k.vy; k.vy *= .99; k.x += (k.tx - k.x) * .015;
-        ctx.strokeStyle = "rgba(255,230,180,.8)"; ctx.lineWidth = 2; ctx.beginPath(); ctx.moveTo(ox, oy + 10); ctx.lineTo(k.x, k.y); ctx.stroke();
+        k.y += k.vy; k.vy *= .99; k.x += k.vx; k.vx = k.vx * .99 + k.arc * -k.vy;
+        var sl = 10 / Math.max(.5, Math.hypot(k.vx, k.vy));   // the trail follows the rocket's own direction
+        ctx.strokeStyle = "rgba(255,230,180,.8)"; ctx.lineWidth = 2; ctx.beginPath(); ctx.moveTo(ox - k.vx * sl, oy - k.vy * sl); ctx.lineTo(k.x, k.y); ctx.stroke();
+        if (k.x < -20 || k.x > W + 20) { rockets.splice(r, 1); continue; }
         if (k.y <= k.ty || k.vy > -.9) { burst(k.x, k.y); rockets.splice(r, 1); }
       }
       for (var i = parts.length - 1; i >= 0; i--) {
