@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T23:31:11Z",
+  "updated": "2026-12-20T02:16:44Z",
   "venue": {
     "name": "Whiskey Girl",
     "address": "702 Fifth Ave (at G St), Gaslamp Quarter, San Diego, CA 92101",
@@ -356,10 +356,10 @@
         "espn": true
       }
     ],
-    "checked": "2026-12-19"
+    "checked": "2026-12-20"
   },
   "table": {
-    "asof": "2026-12-19",
+    "asof": "2026-12-20",
     "source": "Premier League",
     "url": "https://www.premierleague.com/en/tables",
     "rows": [
@@ -1304,6 +1304,16 @@
     {
       "date": "2026-12-19",
       "source": "Liverpool Echo",
+      "title": "Andoni Iraola makes Cody Gakpo admission as he sidesteps Liverpool transfer question",
+      "summary": "Andoni Iraola was speaking to the media after Liverpool's 2-1 home win over Tottenham Hotspur in the Premier League",
+      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/andoni-iraola-makes-cody-gakpo-35079820",
+      "amp": true,
+      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35080459.ece/ALTERNATES/s615/0_GettyImages-2310730464.jpg",
+      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35080459.ece/ALTERNATES/s1200/0_GettyImages-2310730464.jpg"
+    },
+    {
+      "date": "2026-12-19",
+      "source": "Liverpool Echo",
       "title": "Ex-Liverpool duo agree with furious James Maddison that Tottenham should have had penalty",
       "summary": "Another refereeing row is brewing following Liverpool's 2-1 victory over Tottenham at Anfield",
       "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-spurs-barcola-udogie-penalty-35080452",
@@ -1328,16 +1338,6 @@
       "url": "https://www.theguardian.com/football/2026/dec/19/unhappy-de-zerbi-says-spurs-denied-clear-penalty-in-defeat-at-liverpool",
       "img": "https://i.guim.co.uk/img/media/970c14047b5e5cce5cb68f41e2539f3d2a41a155/264_0_3600_2880/master/3600.jpg?width=460&quality=85&auto=format&fit=max&s=620147d49a62ae5706740fb6a7e4729c",
       "big": "https://i.guim.co.uk/img/media/970c14047b5e5cce5cb68f41e2539f3d2a41a155/264_0_3600_2880/master/3600.jpg?width=700&quality=85&auto=format&fit=max&s=cff556c2a576183c4e94740166ff41e1"
-    },
-    {
-      "date": "2026-12-19",
-      "source": "Liverpool Echo",
-      "title": "Andoni Iraola pays tribute to Dominik Szoboszlai for what Liverpool captain did against Tottenham",
-      "summary": "Andoni Iraola hails Dominik Szoboszlai for battling through illness to captain Liverpool in their 2-1 Premier League win at home to Tottenham Hotspur",
-      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/andoni-iraola-pays-tribute-dominik-35079816",
-      "amp": true,
-      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35080322.ece/ALTERNATES/s615/0_GettyImages-2310718997.jpg",
-      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35080322.ece/ALTERNATES/s1200/0_GettyImages-2310718997.jpg"
     },
     {
       "date": "2026-12-19",
@@ -1439,7 +1439,7 @@
     }
   ],
   "clTable": {
-    "asof": "2026-12-19",
+    "asof": "2026-12-20",
     "source": "UEFA",
     "url": "https://www.uefa.com/uefachampionsleague/standings/",
     "rows": [
@@ -1929,7 +1929,7 @@
         "big": "assets/club/gallery/1nooFS74KndHa9YGcfERu2LT1jEcYoH0X-1600.jpg"
       }
     ],
-    "checked": "2026-12-19"
+    "checked": "2026-12-20"
   },
   "venues": {
     "whiskeygirl": {
@@ -2736,12 +2736,12 @@
     ],
     "headlines": [],
     "headlinesFor": null,
-    "checked": "2026-12-19"
+    "checked": "2026-12-20"
   },
   "fullUpdated": "2026-12-19T12:16:29Z",
   "health": {
-    "football-data.org": "2026-12-19T23:31:06Z",
-    "News feeds": "2026-12-19T23:31:09Z",
+    "football-data.org": "2026-12-20T02:16:34Z",
+    "News feeds": "2026-12-20T02:16:38Z",
     "Claude": "2026-12-19T12:16:29Z"
   },
   "cups": {
@@ -3221,7 +3221,7 @@
       ],
       "scan": {
         "SF": {
-          "on": "2026-12-19",
+          "on": "2026-12-20",
           "days": [
             "20270112",
             "20270202"
@@ -3620,7 +3620,7 @@
       "done": [],
       "scan": {
         "R3": {
-          "on": "2026-12-19",
+          "on": "2026-12-20",
           "days": [
             "20270108",
             "20270109",
