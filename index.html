@@ -1758,7 +1758,9 @@ a.fm-sq:hover { outline: 2px solid var(--fg); outline-offset: 1px; }
 :root[data-theme="dark"] .hx-greet.halloween { color: #ffa65c; background: rgba(255,166,92,.13); }
 :root[data-theme="dark"] .hx-greet.remember { color: #c9ccd3; background: rgba(201,204,211,.12); }
 :root[data-theme="dark"] .hx-greet.birthday { color: #ff8a9b; background: rgba(255,138,155,.13); }
-:root[data-theme="dark"] .hx-greet.stpat { color: #6fd08c; background: rgba(111,208,140,.12); }</style>
+:root[data-theme="dark"] .hx-greet.stpat { color: #6fd08c; background: rgba(111,208,140,.12); }
+.hx-greet.newyear { color: #7d5800; background: color-mix(in srgb, #e0a823 17%, transparent); }
+:root[data-theme="dark"] .hx-greet.newyear { color: #f5c24c; background: rgba(245,194,76,.13); }</style>
 
 </head>
 <body>
@@ -5952,8 +5954,10 @@ window.lfcCarouselMotion = function () {
    Halloween Oct 25–31 (jack-o'-lanterns under the title bar, bats in the banner), Remembrance & Veterans Day from
    Remembrance Sunday (second Sunday of November) to Nov 11, owner; when that Sunday is the 12th–14th, Nov 11 to the Sunday (no title-bar decoration, a row of
    poppies along the banner's bottom edge and a few petals drifting slowly down, owner's "C"), Liverpool FC's birthday June 3 (founded 1892; pennants,
-   confetti, "Happy 135th birthday"), St Patrick's Day March 14–17, owner (shamrock vine, falling shamrocks). San Diego date.
-   Test any day with ?holiday=halloween | remember | birthday | stpat (switches the other looks off). */
+   confetti, "Happy 135th birthday"), St Patrick's Day March 14–17, owner (shamrock vine, falling shamrocks), New Year Dec 31 – Jan 1
+   (owner, 2026-12-20, from mockups/newyear/: a party scatter of trumpet horns, year headbands and curly streamers under the
+   title bar, gold fireworks in the banner, "Happy New Year"). San Diego date.
+   Test any day with ?holiday=halloween | remember | birthday | stpat | newyear (switches the other looks off). */
 (function () {
   var pt = new Date(new Date().toLocaleString("en-US", { timeZone: "America/Los_Angeles" }));
   var M = pt.getMonth(), D = pt.getDate(), Y = pt.getFullYear(), hol = "";
@@ -5962,8 +5966,10 @@ window.lfcCarouselMotion = function () {
   else if (M === 10 && D >= Math.min(remSun, 11) && D <= Math.max(remSun, 11)) hol = "remember";
   else if (M === 5 && D === 3) hol = "birthday";
   else if (M === 2 && D >= 14 && D <= 17) hol = "stpat";
-  var tm = /[?&]holiday=(halloween|remember|birthday|stpat)\b/.exec(location.search); if (tm) hol = tm[1];
+  else if ((M === 11 && D === 31) || (M === 0 && D === 1)) hol = "newyear";
+  var tm = /[?&]holiday=(halloween|remember|birthday|stpat|newyear)\b/.exec(location.search); if (tm) hol = tm[1];
   if (!hol) return;
+  var SPARK = "M12 1.5c.8 5.6 2.4 8.4 10.5 10.5-8.1 2.1-9.7 4.9-10.5 10.5-.8-5.6-2.4-8.4-10.5-10.5C9.6 9.9 11.2 7.1 12 1.5z";
   var still = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
 
   // shapes (24 x 24)
@@ -6025,6 +6031,55 @@ window.lfcCarouselMotion = function () {
       }
       return "<path d=\"" + cord + "\" stroke=\"#f1e6c8\" stroke-width=\"1.2\"/>" + s;
     },
+    newyear: function (W) {   // a party scatter along the bar's bottom edge (y 6): trumpet horns, year headbands and curly streamers at
+      // random spacing (a clear gap after each), sizes and angles, confetti in the gaps; low, flat pieces only under the crest and menu button
+      var sd = 5, rnd = function () { sd = (sd * 9301 + 49297) % 233280; return sd / 233280; };
+      var yr = M === 11 ? Y + 1 : Y, E = 6, out = "", conf = "", av = [], tb = top.getBoundingClientRect(), dg = String(yr).split("");
+      ["header.top img", ".menu-btn"].forEach(function (q) { var e = document.querySelector(q); if (e) { var r = e.getBoundingClientRect(); av.push([r.left - tb.left - 18, r.right - tb.left + 18]); } });
+      var clear = function (x, pad) { return !av.some(function (r) { return x > r[0] - pad && x < r[1] + pad; }); };
+      var HC = [["#f5c24c", "#ffffff"], ["#ffffff", "#3d8fd6"], ["#e6e8ee", "#d9a92e"], ["#3d8fd6", "#ffffff"], ["#2fbf8f", "#ffffff"]];
+      var CC = ["#f5c24c", "#ffffff", "#3d8fd6", "#e6e8ee", "#2fbf8f", "#ffd45c"];
+      var horn = function (x, y, sc, rot, flip, c) { var L = 30;
+        return "<g transform=\"translate(" + x.toFixed(1) + " " + y.toFixed(1) + ") rotate(" + rot.toFixed(0) + ") scale(" + (flip * sc).toFixed(2) + " " + sc.toFixed(2) + ") translate(-15 0)\">" +
+          "<path d=\"M0 -1.3L" + (L * .62) + " -1.8C" + (L * .82) + " -2 " + (L * .92) + " -3.6 " + L + " -6.2V6.2C" + (L * .92) + " 3.6 " + (L * .82) + " 2 " + (L * .62) + " 1.8L0 1.3z\" fill=\"" + c[0] + "\" stroke=\"rgba(0,0,0,.3)\" stroke-width=\".5\"/>" +
+          "<path d=\"M" + (L * .14) + " -1.4V1.4M" + (L * .3) + " -1.5V1.5M" + (L * .46) + " -1.65V1.65M" + (L * .62) + " -1.8V1.8\" stroke=\"" + c[1] + "\" stroke-width=\"1.8\"/>" +
+          "<ellipse cx=\"" + L + "\" cy=\"0\" rx=\"1.3\" ry=\"6.2\" fill=\"" + c[1] + "\" stroke=\"rgba(0,0,0,.3)\" stroke-width=\".5\"/>" +
+          "<rect x=\"-4\" y=\"-1.6\" width=\"4.4\" height=\"3.2\" rx=\"1.2\" fill=\"#ffffff\"/>" +
+          "<path d=\"M" + (L + 1) + " -6l2.6-2.2M" + (L + 1.4) + " -3l3.2-1M" + (L + 1.4) + " 0h3.4M" + (L + 1.4) + " 3l3.2 1M" + (L + 1) + " 6l2.6 2.2\" stroke=\"#f5c24c\" stroke-width=\"1\" stroke-linecap=\"round\"/></g>"; };
+      var spring = function (x0, y0, x1, y1) { var d = "M" + x0 + " " + y0; for (var t = 1; t <= 10; t++) { var f = t / 10; d += " L" + (x0 + (x1 - x0) * f + (t % 2 ? 1.4 : -1.4)).toFixed(1) + " " + (y0 + (y1 - y0) * f).toFixed(1); } return "<path d=\"" + d + "\" fill=\"none\" stroke=\"#e6e8ee\" stroke-width=\".8\"/>"; };
+      var band = function (x, y, sc, rot) { var hb = "";
+        [[-9, 1.6, -10], [-3, -1.4, -3.5], [3, -1.4, 3.5], [9, 1.6, 10]].forEach(function (q, j) { hb += "<text x=\"" + q[0] + "\" y=\"" + q[1] + "\" transform=\"rotate(" + q[2] + " " + q[0] + " " + (q[1] - 3) + ")\">" + dg[j] + "</text>"; });
+        return "<g transform=\"translate(" + x.toFixed(1) + " " + y.toFixed(1) + ") rotate(" + rot.toFixed(0) + ") scale(" + sc.toFixed(2) + ")\">" + spring(-14, 6, -19, -9) + spring(14, 6, 19, -9) +
+          "<path d=\"" + SPARK + "\" fill=\"#fff3c4\" transform=\"translate(-19 -10) scale(.36) translate(-12 -12)\"/><path d=\"" + SPARK + "\" fill=\"#ffd45c\" transform=\"translate(19 -10) scale(.36) translate(-12 -12)\"/>" +
+          "<path d=\"M-16 8Q0 -2 16 8\" fill=\"none\" stroke=\"#b8871f\" stroke-width=\"3.6\" stroke-linecap=\"round\"/><path d=\"M-16 8Q0 -2 16 8\" fill=\"none\" stroke=\"#f5c24c\" stroke-width=\"2.2\" stroke-linecap=\"round\"/>" +
+          "<path d=\"M-16 8Q0 -2 16 8\" fill=\"none\" stroke=\"#fff1c2\" stroke-width=\".8\" stroke-dasharray=\".6 2.2\"/>" +
+          "<g font-family=\"'Arial Black', Arial, sans-serif\" font-weight=\"900\" font-size=\"8.6\" text-anchor=\"middle\" fill=\"#ffd45c\" stroke=\"#7d5800\" stroke-width=\".5\" paint-order=\"stroke\">" + hb + "</g></g>"; };
+      var curl = function (x, c) {   // a short curly ribbon dropping off the edge
+        var L = 6 + rnd() * 4, ph = rnd() * 6.28, d = "M" + x.toFixed(1) + " " + (E - 6), w = 1.8 + rnd();
+        for (var y = E - 6; y <= E + L; y += .5) d += " L" + (x + Math.sin(y / 1.5 + ph) * w * Math.min(1, (y - E + 6) / 4)).toFixed(1) + " " + y;
+        return "<path d=\"" + d + "\" fill=\"none\" stroke=\"" + c + "\" stroke-width=\"1.7\" stroke-linecap=\"round\"/>"; };
+      var lastBand = -1, spans = [], prevR = -99;
+      for (var hx = 14 + rnd() * 20, n = 0; hx < W - 12; n++) {   // each piece starts a clear gap (6–16 px) after the last one ends
+        var pick = rnd(), low = !clear(hx, 0), kind, half, sc = .75 + rnd() * .3;
+        if (!low && pick < .2 && n - lastBand > 3 && clear(hx, 20)) { kind = "band"; half = 24 * sc; }
+        else if (pick < .72) { kind = "horn"; half = 22 * sc; }
+        else { kind = "curl"; half = 6; }
+        hx = Math.max(hx, prevR + 8 + rnd() * 10 + half);
+        if (hx > W - 8) break;
+        if (kind === "band") { out += band(hx, E + 1 + rnd() * 2, sc, (rnd() - .5) * 30); lastBand = n; }
+        else if (kind === "horn") out += horn(hx, E + (low ? 2 : (rnd() - .5) * 3), sc, (rnd() - .5) * (low ? 14 : 50), rnd() < .5 ? -1 : 1, HC[(rnd() * HC.length) | 0]);
+        else out += curl(hx - 2, CC[(rnd() * CC.length) | 0]) + curl(hx + 3, CC[(rnd() * CC.length) | 0]);
+        spans.push([hx - half, hx + half]); prevR = hx + half;
+        hx += half + (rnd() < .25 ? 20 + rnd() * 30 : 0);   // now and then a wider break
+      }
+      var free = function (x) { return !spans.some(function (q) { return x > q[0] - 2 && x < q[1] + 2; }); };
+      for (var cx = 0; cx < W; cx += 4 + rnd() * 8) {   // confetti strewn along the edge, only in the gaps
+        if (!free(cx)) continue;
+        var cy = (clear(cx, 0) ? E - 7 : E - 1) + rnd() * (clear(cx, 0) ? 13 : 7), r = rnd();
+        conf += r < .7 ? "<rect x=\"-1.8\" y=\"-.9\" width=\"" + (2.6 + rnd() * 2).toFixed(1) + "\" height=\"1.8\" fill=\"" + CC[(rnd() * CC.length) | 0] + "\" transform=\"translate(" + cx.toFixed(1) + " " + cy.toFixed(1) + ") rotate(" + (rnd() * 180 | 0) + ")\" opacity=\".9\"/>"
+          : "<circle cx=\"" + cx.toFixed(1) + "\" cy=\"" + cy.toFixed(1) + "\" r=\"" + (.8 + rnd() * .7).toFixed(1) + "\" fill=\"" + CC[(rnd() * CC.length) | 0] + "\"/>";
+      }        return conf + out;
+    },
     stpat: function (W) {   // a vine of shamrocks
       var G = W < 600 ? 20 : 24, n = Math.ceil(W / G) + 1, s = "", cord = "M0 4";
       for (var i = 0; i < n; i++) {
@@ -6043,7 +6098,7 @@ window.lfcCarouselMotion = function () {
 
   // 2. banner: bats (Halloween), confetti (birthday), shamrocks (St Patrick's); nothing for Remembrance
   var hero = document.getElementById("top");
-  if (hero && hero.classList.contains("hero") && hol !== "remember") {
+  if (hero && hero.classList.contains("hero") && hol !== "remember" && hol !== "newyear") {
     hero.classList.add("hx-on");
     var cv = document.createElement("canvas"); cv.className = "hx-fx"; cv.setAttribute("aria-hidden", "true"); hero.insertBefore(cv, hero.firstChild);
     var ctx = cv.getContext("2d"), W = 0, H = 0, dpr = Math.min(2, window.devicePixelRatio || 1), seen = true, run = false, items = [];
@@ -6143,6 +6198,59 @@ window.lfcCarouselMotion = function () {
     rgo();
   }
 
+  // New Year: gold, silver and white fireworks in the banner, in volleys, most going up at an angle (as July 4's since 2026-12-20).
+  // "Reduce motion": a few still bursts.
+  if (hero && hero.classList.contains("hero") && hol === "newyear") {
+    hero.classList.add("hx-on");
+    var nc = document.createElement("canvas"); nc.className = "hx-fx"; nc.setAttribute("aria-hidden", "true"); hero.insertBefore(nc, hero.firstChild);
+    var nx = nc.getContext("2d"), NW = 0, NH = 0, nd = Math.min(2, window.devicePixelRatio || 1), nseen = true, nrun = false;
+    var GOLD = ["#ffd45c", "#ffffff", "#f5c24c", "#fff1c2", "#e6e8ee"], parts = [], rockets = [], next = 0;
+    var burst = function (x, y) {
+      var c = GOLD[(Math.random() * GOLD.length) | 0], c2 = GOLD[(Math.random() * GOLD.length) | 0], n = 70 + (Math.random() * 24 | 0), sp = 2.1 + Math.random() * 1.05;
+      for (var i = 0; i < n; i++) { var a = i / n * 6.28 + Math.random() * .1, v = sp * (.75 + Math.random() * .3);
+        parts.push({ x: x, y: y, vx: Math.cos(a) * v, vy: Math.sin(a) * v, life: 1, fade: .005 + Math.random() * .0035, c: i % 2 ? c : c2, tw: Math.random() < .3 }); }
+    };
+    var nsize = function () {
+      if (hero.clientWidth === NW && hero.clientHeight === NH) return;
+      NW = hero.clientWidth; NH = hero.clientHeight; nc.width = NW * nd; nc.height = NH * nd; nx.setTransform(nd, 0, 0, nd, 0, 0);
+      if (still) ndraw(0, false);
+    };
+    var ndraw = function (t, move) {
+      nx.clearRect(0, 0, NW, NH);
+      if (!move) {   // reduce motion: a few still bursts
+        [[.14, .24], [.86, .3], [.32, .5], [.7, .16]].forEach(function (b, k) { nx.strokeStyle = GOLD[k]; nx.globalAlpha = .6; nx.lineWidth = 1.6;
+          for (var i = 0; i < 40; i++) { var a = i / 40 * 6.28; nx.beginPath(); nx.moveTo(b[0] * NW + Math.cos(a) * 19, b[1] * NH + Math.sin(a) * 19); nx.lineTo(b[0] * NW + Math.cos(a) * 34, b[1] * NH + Math.sin(a) * 34); nx.stroke(); } });
+        nx.globalAlpha = 1; return;
+      }
+      if (t > next) {   // a volley of usually two rockets (sometimes one or three), most at an angle (up to ~30°, mostly leaning in), a few straight up
+        var vol = Math.random() < .2 ? 1 : Math.random() < .75 ? 2 : 3;
+        for (var q = 0; q < vol; q++) {
+          var lx = NW * (.08 + Math.random() * .84), ang = Math.random() < .3 ? (Math.random() - .5) * .12 : (.18 + Math.random() * .34) * (lx < NW / 2 ? 1 : -1) * (Math.random() < .2 ? -1 : 1);
+          var vy0 = -(3.4 + Math.random() * 1.6);
+          rockets.push({ x: lx, y: NH + q * 25, ty: NH * (.1 + Math.random() * .45), vy: vy0, vx: -vy0 * Math.tan(ang), arc: (Math.random() - .5) * .004 });
+        }
+        next = t + 1100 + Math.random() * 1300; }
+      nx.lineCap = "round";
+      for (var r = rockets.length - 1; r >= 0; r--) { var k = rockets[r], ox = k.x, oy = k.y; k.y += k.vy; k.vy *= .99; k.x += k.vx; k.vx = k.vx * .99 + k.arc * -k.vy;
+        var sl = 10 / Math.max(.5, Math.hypot(k.vx, k.vy));   // the trail follows the rocket's own direction
+        nx.strokeStyle = "rgba(255,230,180,.8)"; nx.lineWidth = 2; nx.beginPath(); nx.moveTo(ox - k.vx * sl, oy - k.vy * sl); nx.lineTo(k.x, k.y); nx.stroke();
+        if (k.x < -20 || k.x > NW + 20) { rockets.splice(r, 1); continue; }
+        if (k.y <= k.ty || k.vy > -.9) { burst(k.x, k.y); rockets.splice(r, 1); } }
+      for (var i = parts.length - 1; i >= 0; i--) { var p = parts[i], px = p.x, py = p.y;
+        p.vx *= .982; p.vy = p.vy * .982 + .018; p.x += p.vx; p.y += p.vy; p.life -= p.fade;
+        if (p.life <= 0) { parts.splice(i, 1); continue; }
+        nx.globalAlpha = Math.min(1, p.life * 1.4) * (p.tw && p.life < .5 ? .4 + .6 * Math.abs(Math.sin(t / 60 + i)) : 1); nx.strokeStyle = p.c; nx.lineWidth = 2.2;
+        nx.beginPath(); nx.moveTo(px - p.vx * 2.5, py - p.vy * 2.5); nx.lineTo(p.x, p.y); nx.stroke(); }
+      nx.globalAlpha = 1;
+    };
+    var nloop = function (t) { if (!nseen || document.hidden) { nrun = false; return; } ndraw(t, true); requestAnimationFrame(nloop); };
+    var ngo = function () { if (!still && !nrun && nseen && !document.hidden) { nrun = true; requestAnimationFrame(nloop); } };
+    nsize(); window.addEventListener("resize", nsize); setInterval(nsize, 1000);
+    if ("IntersectionObserver" in window) new IntersectionObserver(function (es) { nseen = es[0].isIntersecting; ngo(); }).observe(hero);
+    document.addEventListener("visibilitychange", ngo);
+    ngo();
+  }
+
   // 3. greeting
   var h = document.getElementById("welcome-h");
   if (h) {
@@ -6151,13 +6259,15 @@ window.lfcCarouselMotion = function () {
       halloween: "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\">" + pumpkin("currentColor", "cut") + "</svg>",
       remember: "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\">" + POPPY + "</svg>",
       birthday: "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\">" + CAKE + "</svg>",
-      stpat: "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\">" + shamrock("currentColor", true) + "</svg>"
+      stpat: "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\">" + shamrock("currentColor", true) + "</svg>",
+      newyear: "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><g fill=\"currentColor\"><path d=\"" + SPARK + "\" transform=\"translate(9 13) scale(.7) translate(-12 -12)\"/><path d=\"" + SPARK + "\" transform=\"translate(18.5 5.5) scale(.38) translate(-12 -12)\"/><path d=\"" + SPARK + "\" transform=\"translate(19 18) scale(.26) translate(-12 -12)\"/></g></svg>"
     }[hol];
     var text = {
       halloween: "Happy Halloween from LFC San Diego",
       remember: "Remembrance &amp; Veterans Day",
       birthday: "Happy " + ord(yrs) + " birthday, Liverpool FC",
-      stpat: "Happy St Patrick's Day from LFC San Diego"
+      stpat: "Happy St Patrick's Day from LFC San Diego",
+      newyear: "Happy New Year from LFC San Diego"
     }[hol];
     var g = document.createElement("p"); g.className = "hx-greet " + hol; g.innerHTML = icon + text;
     h.parentNode.insertBefore(g, h);
