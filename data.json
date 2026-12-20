@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T02:16:44Z",
+  "updated": "2026-12-20T12:16:26Z",
   "venue": {
     "name": "Whiskey Girl",
     "address": "702 Fifth Ave (at G St), Gaslamp Quarter, San Diego, CA 92101",
@@ -903,9 +903,9 @@
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png"
       },
       "forecast": {
-        "w": 60,
+        "w": 61,
         "d": 22,
-        "l": 18
+        "l": 17
       }
     },
     {
@@ -1000,18 +1000,17 @@
     },
     {
       "opp": "Nottingham Forest",
-      "timeLocked": false,
       "ha": "A",
       "comp": "FA Cup R3",
       "scope": "domestic",
       "kickoff": "2027-01-09T17:15:00Z",
       "venueClosed": false,
       "watchAt": "whiskeygirl",
-      "usLocked": false
+      "usLocked": false,
+      "timeLocked": false
     },
     {
       "opp": "Crystal Palace",
-      "timeLocked": false,
       "ha": "H",
       "comp": "Carabao Cup SF",
       "scope": "domestic",
@@ -1019,7 +1018,8 @@
       "kickoff": "2027-01-12T20:00:00Z",
       "venueClosed": false,
       "watchAt": "whiskeygirl",
-      "usLocked": false
+      "usLocked": false,
+      "timeLocked": false
     },
     {
       "kickoff": "2027-01-16T15:00:00Z",
@@ -1074,7 +1074,6 @@
     },
     {
       "opp": "Crystal Palace",
-      "timeLocked": false,
       "ha": "A",
       "comp": "Carabao Cup SF",
       "scope": "domestic",
@@ -1082,7 +1081,8 @@
       "kickoff": "2027-02-02T20:00:00Z",
       "venueClosed": false,
       "watchAt": "whiskeygirl",
-      "usLocked": false
+      "usLocked": false,
+      "timeLocked": false
     },
     {
       "kickoff": "2027-02-06T15:00:00Z",
@@ -1240,86 +1240,101 @@
   ],
   "injuries": [
     {
+      "player": "Ronald Araujo",
+      "pos": "DF",
+      "status": "out",
+      "issue": "Suspension",
+      "detail": "He was booked against Tottenham, taking his Premier League yellow card total to five, so he misses the Hull City trip. He is also suspended for the first leg of the Carabao Cup semi-final against Crystal Palace.",
+      "reported": "2026-12-19",
+      "source": "Liverpool.com",
+      "url": "https://www.liverpool.com/liverpool-fc-news/features/liverpool-tottenham-live-score-updates-35079038",
+      "suspension": "yellows",
+      "yellows": 5,
+      "banFrom": "2026-12-19",
+      "banGames": 1,
+      "banComp": "domestic"
+    },
+    {
       "player": "Virgil van Dijk",
       "pos": "DF",
       "status": "doubt",
       "issue": "Knee",
-      "detail": "He has missed the last few matches after a minor knee injury at Chelsea and is a doubt for Tottenham. Andoni Iraola says he is improving but it will be difficult for him to return.",
+      "detail": "He missed the Tottenham win and the three games before it, but Andoni Iraola expects him to be available for Hull and says he is improving.",
+      "reported": "2026-12-19",
       "source": "Liverpool.com",
-      "url": "https://www.liverpool.com/liverpool-fc-news/features/van-dijk-injury-latest-tottenham-35074861",
-      "reported": "2026-12-18"
+      "url": "https://www.liverpool.com/liverpool-fc-news/features/virgil-vandijk-injury-latest-iraola-35080580"
     },
     {
       "player": "Ryan Gravenberch",
       "pos": "MF",
       "status": "out",
       "issue": "Heel",
-      "detail": "He has not been with the group and is ruled out of the Tottenham game, still feeling pain when wearing boots. Iraola says he is improving but there is no return date.",
-      "source": "Liverpool.com",
-      "url": "https://www.liverpool.com/liverpool-fc-news/features/van-dijk-injury-latest-tottenham-35074861",
-      "reported": "2026-12-18"
+      "detail": "He is still not training with the group and still feels pain in boots, with no return date set.",
+      "reported": "2026-12-18",
+      "source": "Liverpool FC",
+      "url": "https://www.liverpoolfc.com/news/liverpools-injury-list-suspensions-and-availability"
     },
     {
       "player": "Wataru Endo",
       "pos": "MF",
       "status": "out",
       "issue": "Muscle",
-      "detail": "He is still recovering from a muscle problem and is not expected back until January.",
+      "detail": "He is still recovering from a muscle complaint and is expected back in January.",
+      "reported": "2026-12-18",
       "source": "Liverpool.com",
-      "url": "https://www.liverpool.com/liverpool-fc-news/features/van-dijk-injury-latest-tottenham-35074861",
-      "reported": "2026-12-18"
+      "url": "https://www.liverpool.com/liverpool-fc-news/features/11-players-risk-missing-liverpool-35072923"
     },
     {
       "player": "Giovanni Leoni",
       "pos": "DF",
       "status": "out",
       "issue": "ACL",
-      "detail": "He has featured for the under-21s while recovering from an ACL injury and is expected to be the first long-term absentee back, though he is not yet fully fit.",
-      "source": "Liverpool.com",
-      "url": "https://www.liverpool.com/liverpool-fc-news/features/van-dijk-injury-latest-tottenham-35074861",
-      "reported": "2026-12-18"
+      "detail": "He has played 105 minutes for the under-21s after his ACL injury and is closing in on a return, but is not yet first-team ready.",
+      "reported": "2026-12-19",
+      "source": "This Is Anfield",
+      "url": "https://www.thisisanfield.com/2026/12/hugo-ekitike-liverpool-injury-return-update/"
     },
     {
       "player": "Conor Bradley",
       "pos": "DF",
       "status": "out",
       "issue": "Knee",
-      "detail": "He is still waiting to play for the academy sides after knee surgery and has no first-team return date yet.",
-      "source": "Liverpool.com",
-      "url": "https://www.liverpool.com/liverpool-fc-news/features/van-dijk-injury-latest-tottenham-35074861",
-      "reported": "2026-12-18"
+      "detail": "He is still working back from knee surgery and has no first-team return date, with more academy and friendly minutes needed first.",
+      "reported": "2026-12-19",
+      "source": "This Is Anfield",
+      "url": "https://www.thisisanfield.com/2026/12/hugo-ekitike-liverpool-injury-return-update/"
     },
     {
       "player": "Hugo Ekitike",
       "pos": "FW",
       "status": "out",
       "issue": "Achilles",
-      "detail": "He has been out since April with an Achilles problem and there is hope he can feature at the end of January if his recovery goes to plan.",
-      "source": "Liverpool.com",
-      "url": "https://www.liverpool.com/liverpool-fc-news/features/van-dijk-injury-latest-tottenham-35074861",
-      "reported": "2026-12-18"
+      "detail": "He has resumed outdoor work after his April Achilles rupture and is targeting a return next month, but he is not yet being considered for the first team.",
+      "reported": "2026-12-19",
+      "source": "This Is Anfield",
+      "url": "https://www.thisisanfield.com/2026/12/hugo-ekitike-liverpool-injury-return-update/"
     }
   ],
   "news": [
     {
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "source": "Liverpool Echo",
-      "title": "Andoni Iraola makes Cody Gakpo admission as he sidesteps Liverpool transfer question",
-      "summary": "Andoni Iraola was speaking to the media after Liverpool's 2-1 home win over Tottenham Hotspur in the Premier League",
-      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/andoni-iraola-makes-cody-gakpo-35079820",
+      "title": "Andy Robertson offers Liverpool contract hint and explains 'different factors' behind exit",
+      "summary": "Former Liverpool defender Andy Robertson says there were \"different factors\" around the decision to leave as a free agent to join Tottenham Hotspur",
+      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/andy-robertson-offers-liverpool-contract-35081233",
       "amp": true,
-      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35080459.ece/ALTERNATES/s615/0_GettyImages-2310730464.jpg",
-      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35080459.ece/ALTERNATES/s1200/0_GettyImages-2310730464.jpg"
+      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35081220.ece/ALTERNATES/s615/0_GettyImages-2310722007.jpg",
+      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35081220.ece/ALTERNATES/s1200/0_GettyImages-2310722007.jpg"
     },
     {
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "source": "Liverpool Echo",
-      "title": "Ex-Liverpool duo agree with furious James Maddison that Tottenham should have had penalty",
-      "summary": "Another refereeing row is brewing following Liverpool's 2-1 victory over Tottenham at Anfield",
-      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-spurs-barcola-udogie-penalty-35080452",
+      "title": "National media highlight Liverpool's 'odd reality' as Cody Gakpo transfer point made",
+      "summary": "A look at how the national media reflected Liverpool's 2-1 win over Tottenham Hotspur on Saturday",
+      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/national-media-highlight-liverpools-odd-35080962",
       "amp": true,
-      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35080428.ece/ALTERNATES/s615/0_GettyImages-2310726013.jpg",
-      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35080428.ece/ALTERNATES/s1200/0_GettyImages-2310726013.jpg"
+      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35080937.ece/ALTERNATES/s615/0_GettyImages-2310723682.jpg",
+      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35080937.ece/ALTERNATES/s1200/0_GettyImages-2310723682.jpg"
     },
     {
       "date": "2026-12-19",
@@ -2738,11 +2753,11 @@
     "headlinesFor": null,
     "checked": "2026-12-20"
   },
-  "fullUpdated": "2026-12-19T12:16:29Z",
+  "fullUpdated": "2026-12-20T12:16:23Z",
   "health": {
-    "football-data.org": "2026-12-20T02:16:34Z",
-    "News feeds": "2026-12-20T02:16:38Z",
-    "Claude": "2026-12-19T12:16:29Z"
+    "football-data.org": "2026-12-20T12:15:52Z",
+    "News feeds": "2026-12-20T12:15:57Z",
+    "Claude": "2026-12-20T12:16:23Z"
   },
   "cups": {
     "lc": {
