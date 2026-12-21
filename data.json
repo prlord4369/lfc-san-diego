@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T20:01:04Z",
+  "updated": "2026-12-21T22:43:55Z",
   "venue": {
     "name": "Whiskey Girl",
     "address": "702 Fifth Ave (at G St), Gaslamp Quarter, San Diego, CA 92101",
@@ -431,6 +431,17 @@
       },
       {
         "pos": 7,
+        "team": "Aston Villa",
+        "p": 16,
+        "w": 6,
+        "d": 7,
+        "l": 3,
+        "gf": 29,
+        "ga": 23,
+        "pts": 25
+      },
+      {
+        "pos": 8,
         "team": "Newcastle United",
         "p": 16,
         "w": 7,
@@ -441,7 +452,7 @@
         "pts": 25
       },
       {
-        "pos": 8,
+        "pos": 9,
         "team": "Hull City",
         "p": 16,
         "w": 6,
@@ -452,25 +463,14 @@
         "pts": 24
       },
       {
-        "pos": 9,
+        "pos": 10,
         "team": "Chelsea",
         "p": 16,
         "w": 7,
-        "d": 3,
-        "l": 6,
+        "d": 2,
+        "l": 7,
         "gf": 30,
-        "ga": 27,
-        "pts": 24
-      },
-      {
-        "pos": 10,
-        "team": "Aston Villa",
-        "p": 16,
-        "w": 5,
-        "d": 8,
-        "l": 3,
-        "gf": 27,
-        "ga": 23,
+        "ga": 29,
         "pts": 23
       },
       {
@@ -584,17 +584,107 @@
         "pts": 11
       }
     ],
-    "week": 16,
+    "week": 17,
     "weeks": 38,
     "next": {
-      "Chelsea": {
-        "ko": "2026-12-21T20:00:00Z",
-        "opp": "Aston Villa",
+      "Aston Villa": {
+        "ko": "2026-12-26T12:30:00Z",
+        "opp": "Leeds United",
         "ha": "H"
       },
-      "Aston Villa": {
-        "ko": "2026-12-21T20:00:00Z",
+      "Leeds United": {
+        "ko": "2026-12-26T12:30:00Z",
+        "opp": "Aston Villa",
+        "ha": "A"
+      },
+      "Everton": {
+        "ko": "2026-12-26T15:00:00Z",
+        "opp": "Sunderland",
+        "ha": "H"
+      },
+      "Sunderland": {
+        "ko": "2026-12-26T15:00:00Z",
+        "opp": "Everton",
+        "ha": "A"
+      },
+      "Fulham": {
+        "ko": "2026-12-26T15:00:00Z",
+        "opp": "Brighton & Hove Albion",
+        "ha": "H"
+      },
+      "Brighton & Hove Albion": {
+        "ko": "2026-12-26T15:00:00Z",
+        "opp": "Fulham",
+        "ha": "A"
+      },
+      "Tottenham Hotspur": {
+        "ko": "2026-12-26T15:00:00Z",
+        "opp": "AFC Bournemouth",
+        "ha": "H"
+      },
+      "AFC Bournemouth": {
+        "ko": "2026-12-26T15:00:00Z",
+        "opp": "Tottenham Hotspur",
+        "ha": "A"
+      },
+      "Ipswich Town": {
+        "ko": "2026-12-26T15:00:00Z",
+        "opp": "Brentford",
+        "ha": "H"
+      },
+      "Brentford": {
+        "ko": "2026-12-26T15:00:00Z",
+        "opp": "Ipswich Town",
+        "ha": "A"
+      },
+      "Hull City": {
+        "ko": "2026-12-26T17:30:00Z",
+        "opp": "Liverpool",
+        "ha": "H"
+      },
+      "Liverpool": {
+        "ko": "2026-12-26T17:30:00Z",
+        "opp": "Hull City",
+        "ha": "A"
+      },
+      "Newcastle United": {
+        "ko": "2026-12-26T20:00:00Z",
+        "opp": "Manchester City",
+        "ha": "H"
+      },
+      "Manchester City": {
+        "ko": "2026-12-26T20:00:00Z",
+        "opp": "Newcastle United",
+        "ha": "A"
+      },
+      "Coventry City": {
+        "ko": "2026-12-27T14:00:00Z",
         "opp": "Chelsea",
+        "ha": "H"
+      },
+      "Chelsea": {
+        "ko": "2026-12-27T14:00:00Z",
+        "opp": "Coventry City",
+        "ha": "A"
+      },
+      "Manchester United": {
+        "ko": "2026-12-27T16:30:00Z",
+        "opp": "Nottingham Forest",
+        "ha": "H"
+      },
+      "Nottingham Forest": {
+        "ko": "2026-12-27T16:30:00Z",
+        "opp": "Manchester United",
+        "ha": "A"
+      },
+      "Crystal Palace": {
+        "ko": "2026-12-27T19:00:00Z",
+        "opp": "Arsenal",
+        "ha": "H"
+      },
+      "Arsenal": {
+        "ko": "2026-12-27T19:00:00Z",
+        "opp": "Crystal Palace",
         "ha": "A"
       }
     }
@@ -2720,8 +2810,8 @@
   },
   "fullUpdated": "2026-12-21T12:16:26Z",
   "health": {
-    "football-data.org": "2026-12-21T20:00:54Z",
-    "News feeds": "2026-12-21T20:01:02Z",
+    "football-data.org": "2026-12-21T22:43:47Z",
+    "News feeds": "2026-12-21T22:43:52Z",
     "Claude": "2026-12-21T12:16:26Z"
   },
   "cups": {
