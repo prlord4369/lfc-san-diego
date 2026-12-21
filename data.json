@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T17:30:56Z",
+  "updated": "2026-12-21T20:01:04Z",
   "venue": {
     "name": "Whiskey Girl",
     "address": "702 Fifth Ave (at G St), Gaslamp Quarter, San Diego, CA 92101",
@@ -454,16 +454,27 @@
       {
         "pos": 9,
         "team": "Chelsea",
-        "p": 15,
+        "p": 16,
         "w": 7,
-        "d": 2,
+        "d": 3,
         "l": 6,
         "gf": 30,
         "ga": 27,
-        "pts": 23
+        "pts": 24
       },
       {
         "pos": 10,
+        "team": "Aston Villa",
+        "p": 16,
+        "w": 5,
+        "d": 8,
+        "l": 3,
+        "gf": 27,
+        "ga": 23,
+        "pts": 23
+      },
+      {
+        "pos": 11,
         "team": "AFC Bournemouth",
         "p": 16,
         "w": 6,
@@ -472,17 +483,6 @@
         "gf": 22,
         "ga": 22,
         "pts": 23
-      },
-      {
-        "pos": 11,
-        "team": "Aston Villa",
-        "p": 15,
-        "w": 5,
-        "d": 7,
-        "l": 3,
-        "gf": 27,
-        "ga": 23,
-        "pts": 22
       },
       {
         "pos": 12,
@@ -1284,22 +1284,22 @@
     {
       "date": "2026-12-21",
       "source": "Liverpool Echo",
+      "title": "Rio Ngumoha facing decision over Liverpool ambition as contract clock ticks",
+      "summary": "Liverpool want Rio Ngumoha to sign a new long-term contract and the longer the situation remains unresolved the greater the fear among supporters",
+      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/rio-ngumoha-facing-decision-over-35086318",
+      "amp": true,
+      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35087140.ece/ALTERNATES/s615/0_GettyImages-2309956206.jpg",
+      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35087140.ece/ALTERNATES/s1200/0_GettyImages-2309956206.jpg"
+    },
+    {
+      "date": "2026-12-21",
+      "source": "Liverpool Echo",
       "title": "Romeo Lavia makes Liverpool transfer claim and taunts supporters - 'find it funny'",
       "summary": "Former Liverpool target Romeo Lavia has responded to comments from Reds supporters over his move to Chelsea in 2023",
       "url": "https://www.liverpoolecho.co.uk/sport/football/romeo-lavia-makes-liverpool-transfer-35084966",
       "amp": true,
       "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35084999.ece/ALTERNATES/s615/0_GettyImages-2308392667.jpg",
       "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35084999.ece/ALTERNATES/s1200/0_GettyImages-2308392667.jpg"
-    },
-    {
-      "date": "2026-12-21",
-      "source": "Liverpool Echo",
-      "title": "Bradley Barcola told he 'has to learn' as Liverpool winger prediction made",
-      "summary": "Liverpool winger Bradley Barcola and defender Jeremy Jacquet have had differing experiences since completing summer transfers to Anfield",
-      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/bradley-barcola-told-has-learn-35084521",
-      "amp": true,
-      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35084678.ece/ALTERNATES/s615/0_GettyImages-2309978410.jpg",
-      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35084678.ece/ALTERNATES/s1200/0_GettyImages-2309978410.jpg"
     },
     {
       "date": "2026-12-21",
@@ -2720,8 +2720,8 @@
   },
   "fullUpdated": "2026-12-21T12:16:26Z",
   "health": {
-    "football-data.org": "2026-12-21T17:30:49Z",
-    "News feeds": "2026-12-21T17:30:52Z",
+    "football-data.org": "2026-12-21T20:00:54Z",
+    "News feeds": "2026-12-21T20:01:02Z",
     "Claude": "2026-12-21T12:16:26Z"
   },
   "cups": {
