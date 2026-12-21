@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T12:16:27Z",
+  "updated": "2026-12-21T15:30:54Z",
   "venue": {
     "name": "Whiskey Girl",
     "address": "702 Fifth Ave (at G St), Gaslamp Quarter, San Diego, CA 92101",
@@ -863,9 +863,9 @@
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png"
       },
       "forecast": {
-        "w": 62,
+        "w": 63,
         "d": 21,
-        "l": 17
+        "l": 16
       }
     },
     {
@@ -926,9 +926,9 @@
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png"
       },
       "forecast": {
-        "w": 41,
+        "w": 40,
         "d": 24,
-        "l": 35
+        "l": 36
       }
     },
     {
@@ -1283,32 +1283,32 @@
   "news": [
     {
       "date": "2026-12-21",
+      "source": "Liverpool Echo",
+      "title": "Romeo Lavia makes Liverpool transfer claim and taunts supporters - 'find it funny'",
+      "summary": "Former Liverpool target Romeo Lavia has responded to comments from Reds supporters over his move to Chelsea in 2023",
+      "url": "https://www.liverpoolecho.co.uk/sport/football/romeo-lavia-makes-liverpool-transfer-35084966",
+      "amp": true,
+      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35084999.ece/ALTERNATES/s615/0_GettyImages-2308392667.jpg",
+      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35084999.ece/ALTERNATES/s1200/0_GettyImages-2308392667.jpg"
+    },
+    {
+      "date": "2026-12-21",
+      "source": "Liverpool Echo",
+      "title": "Bradley Barcola told he 'has to learn' as Liverpool winger prediction made",
+      "summary": "Liverpool winger Bradley Barcola and defender Jeremy Jacquet have had differing experiences since completing summer transfers to Anfield",
+      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/bradley-barcola-told-has-learn-35084521",
+      "amp": true,
+      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35084678.ece/ALTERNATES/s615/0_GettyImages-2309978410.jpg",
+      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35084678.ece/ALTERNATES/s1200/0_GettyImages-2309978410.jpg"
+    },
+    {
+      "date": "2026-12-21",
       "source": "BBC Sport",
       "title": "I block critics on social media - Kerkez",
       "summary": "Liverpool's Milos Kerkez on dealing with social media criticism, how he is improving as a defender, and life under Andoni Iraola.",
       "url": "https://www.bbc.co.uk/sport/football/articles/c6177gn1ppw9o",
       "img": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/f8e2/live/cb4d1090-fd37-11f1-bbf3-2f61110603a9.jpg",
       "big": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/f8e2/live/cb4d1090-fd37-11f1-bbf3-2f61110603a9.jpg"
-    },
-    {
-      "date": "2026-12-21",
-      "source": "Liverpool Echo",
-      "title": "Milos Kerkez hits back at Liverpool assists criticism and explains social media blocking spree",
-      "summary": "Interview with Milos Kerkez as the Liverpool defender hits back over lack of assists and his social media blocking sprees",
-      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/milos-kerkez-hits-back-over-35082510",
-      "amp": true,
-      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35082514.ece/ALTERNATES/s615/1_GettyImages-2310834821.jpg",
-      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35082514.ece/ALTERNATES/s1200/1_GettyImages-2310834821.jpg"
-    },
-    {
-      "date": "2026-12-21",
-      "source": "Liverpool Echo",
-      "title": "Ronald Araujo drops Liverpool transfer hint and explains how mind has been changed",
-      "summary": "Ronald Araujo has been an impressive performer for Liverpool since making a loan transfer from Barcelona in the summer",
-      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/ronald-araujo-drops-liverpool-transfer-35083612",
-      "amp": true,
-      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35083695.ece/ALTERNATES/s615/1_GettyImages-2310204839.jpg",
-      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35083695.ece/ALTERNATES/s1200/1_GettyImages-2310204839.jpg"
     },
     {
       "date": "2026-12-20",
@@ -2720,8 +2720,8 @@
   },
   "fullUpdated": "2026-12-21T12:16:26Z",
   "health": {
-    "football-data.org": "2026-12-21T12:15:53Z",
-    "News feeds": "2026-12-21T12:15:58Z",
+    "football-data.org": "2026-12-21T15:30:49Z",
+    "News feeds": "2026-12-21T15:30:53Z",
     "Claude": "2026-12-21T12:16:26Z"
   },
   "cups": {
