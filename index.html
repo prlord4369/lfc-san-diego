@@ -13,6 +13,16 @@ function ptZone(d) {
     .filter(function (x) { return x.type === "timeZoneName"; })[0];
   return p && /^P[SD]T$/.test(p.value) ? p.value : "PT";
 }
+// Two-legged cup ties (2026-12-21): the first leg's result when a game (its competition, opponent and "2027-02-02" date)
+// is a second leg, as {lfc, opp, ha}; null for any other game. The Champions League rounds need their names on the games.
+function lfcLeg1(comp, opp, date, results) {
+  if (!/^(Carabao Cup SF|Champions League (Play-?offs?|R16|QF|SF))$/i.test(comp || "")) return null;
+  var m = (results || []).filter(function (r) {
+    return r.comp === comp && r.opp === opp && r.date < date && Date.parse(date) - Date.parse(r.date) < 45 * 864e5;
+  })[0];
+  var g = m && /^(\d+)-(\d+)$/.exec(m.score);
+  return g ? { lfc: +g[1], opp: +g[2], ha: m.ha } : null;
+}
 </script>
 <style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}
 /* ===== History page (#history): Liverpool Legends by decade + Trophy cabinet ===== */
@@ -1032,6 +1042,13 @@ footer .wrap { padding-block: 22px; font-size: .8rem; color: var(--muted); displ
 .hero .scoreline .evs li { font-size: .86rem; }
 .hero .scoreline .st, .hero .scoreline .lt, .hero .scoreline .rp-go { grid-column: 1 / -1; justify-self: center; }
 .hero .scoreline .st { margin-top: 10px; }
+/* Second leg of a cup tie (2026-12-21, option A of mockups/aggregate/): the first leg's score above the countdown, then
+   "Liverpool lead 3–2 on aggregate" under the live score */
+.hero .leg1 { order: 3; font-weight: 700; margin-top: 10px; }
+.hero.scoring .leg1 { display: none; }
+.hero .scoreline .agg { grid-column: 1 / -1; justify-self: center; text-align: center; font: 700 1.12rem/1.3 var(--font-body);
+  margin-top: 8px; letter-spacing: 0; text-transform: none; color: #fff; }
+.hero .scoreline .agg small { display: block; font-weight: 500; font-size: .86rem; opacity: .85; margin-top: 3px; }
 .hero .scoreline .st.vh { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; margin: 0; }
 .ring { position: relative; width: 92px; height: 92px; flex: none; }
 .ring svg { position: absolute; inset: 0; width: 100%; height: 100%; transform: rotate(-90deg); }
@@ -1862,7 +1879,8 @@ a.fm-sq:hover { outline: 2px solid var(--fg); outline-offset: 1px; }
       <h1 id="next-title">Liverpool <span class="v">v</span> —</h1>
       <div class="meta" id="next-meta"></div>
       <div class="local" id="next-local"></div>
-      <div class="fc" id="next-fc" hidden></div>
+      <div class="leg1" id="next-leg1" hidden></div>
+<div class="fc" id="next-fc" hidden></div>
       <div class="watchgrp" id="next-tv" hidden></div>
       <div class="h2h" id="next-h2h" hidden></div>
     </div>
@@ -2577,6 +2595,22 @@ function render(data) {
     document.getElementById("derby-stamp").toggleAttribute("hidden", !derby);   // an <svg> has no .hidden property
     document.getElementById("top").classList.toggle("derby", derby);
     document.getElementById("top").classList.toggle("big", isBig(next));
+    // Second leg of a cup tie: the first leg's score, and the aggregate during the game (aggLine)
+    var leg1 = lfcLeg1(next.comp, next.opp, next.kickoff.slice(0, 10), data.results);
+    var leg1Text = leg1 ? "1st leg: " + (leg1.ha === "H" ? "Liverpool " + leg1.lfc + "–" + leg1.opp + " " + esc(next.opp)
+      : esc(next.opp) + " " + leg1.opp + "–" + leg1.lfc + " Liverpool") : "";
+    document.getElementById("next-leg1").innerHTML = leg1Text;
+    document.getElementById("next-leg1").hidden = !leg1;
+    var aggLine = function (s, pens) {
+      if (!leg1) return "";
+      var us = leg1.lfc + Number((home ? s.home : s.away).score), them = leg1.opp + Number((home ? s.away : s.home).score);
+      if (isNaN(us) || isNaN(them)) return "";
+      var hi = Math.max(us, them) + "–" + Math.min(us, them), ahead = us > them ? "Liverpool" : esc(next.opp), done = s.status === "FINISHED";
+      var t = us !== them ? ahead + (done ? " win " : " lead ") + hi + " on aggregate"
+        : done && pens && pens.home !== pens.away ? ((pens.home > pens.away) === home ? "Liverpool" : esc(next.opp)) + " go through (" + hi + " on agg)"
+        : "Level at " + hi + " on aggregate";
+      return "<div class=\"agg\">" + t + "<small>" + leg1Text + "</small></div>";
+    };
     // Enamel pins (see .xpin): each crest (ESPN's picture, as it is) as a silver pin, only when the update has the
     // opponent's (oppKit.logo; a plain ESPN address only, as it also goes into a CSS mask). Home team on the left.
     // Under 1280 px small pins above the names; 1280 px and wider large ones either side of the banner.
@@ -2991,7 +3025,7 @@ function render(data) {
           // shoot-out goals on the outer side: "(4) 1" left, "1 (3)" right (owner, 2026-12-16)
           "<span class=\"sc\"><span>" + (pens ? "<span class=\"pens\">(" + esc(pens.home) + ")</span> " : "") + "<b class=\"gl\">" + esc(s.home.score) + "</b></span>" + ring +
           "<span><b class=\"gl\">" + esc(s.away.score) + "</b>" + pk(pens && pens.away) + "</span></span>" +
-          "<span class=\"st" + (stHide ? " vh" : "") + "\">" + esc(state) + "</span>" + matchEvents(s.events) + (s.status === "FINISHED" ? repButton() : "") +
+          "<span class=\"st" + (stHide ? " vh" : "") + "\">" + esc(state) + "</span>" + aggLine(s, pens) + matchEvents(s.events) + (s.status === "FINISHED" ? repButton() : "") +
           (useLt ? "<div class=\"lt\" id=\"lt-live\"" + (ltHtml ? "" : " hidden") + ">" + ltHtml + "</div>" : "") + "</div>";
         if (useLt) { ltWire(document.getElementById("lt-live")); liveTable(); }
         alignScore();
@@ -3473,7 +3507,7 @@ function render(data) {
           new Intl.DateTimeFormat("en-US", { timeZone: "UTC", weekday: "short" }).format(dt) + "</small></div>" +
         "<div><div class=\"opp\">" + teamLink(r.opp) + "</div><div class=\"sub\"><span class=\"ha " + esc(r.ha) + "\">" + (r.ha === "H" ? "HOME" : r.ha === "A" ? "AWAY" : "NEUTRAL") + "</span>" +
           "<span class=\"comp" + compChip(r.comp) + "\">" + esc(r.comp + (r.round ? " · " + r.round : "")) + "</span>" +
-          (r.pens ? "<span>" + (res === "W" ? "Won" : "Lost") + " on penalties</span>" : "") + "</div></div>" +
+          (r.pens ? "<span>" + (+String(r.pens).split("-")[0] > +String(r.pens).split("-")[1] ? "Won" : "Lost") + " on penalties</span>" : "") + "</div></div>" +
         "<div class=\"t rs-t\"><span class=\"rs-score\">" + (r.pens ? resultScore(r) : esc(String(r.score).replace("-", "–"))) + "</span>" +
           "<span class=\"fm-b " + res + "\">" + res + "</span>" +
           (repHref(r.date) ? "<a class=\"rs-rep\" href=\"" + repHref(r.date) + "\" aria-label=\"Match report: " + esc((r.ha === "H" ? "v " : "@ ") + r.opp) + "\">Report</a>" : "") + "</div>" +
@@ -3879,11 +3913,17 @@ function render(data) {
         "<td class=\"res\">" + (f.dateTbc ? "Date TBC" : fmt(f.d, { hour: "numeric", minute: "2-digit" }) + " " + ptZone(f.d) + (f.tbc ? " (TBC)" : "")) + "</td></tr>";
     })).reverse();  // newest first: the upcoming tie on top, then results from the latest round back
     var last = played[played.length - 1], tie = coming[0];
+    // Out after the last game? A second leg goes by the aggregate, then the shoot-out, not by that night's result
+    var out = !!last && last.r === "L", l1 = last && lfcLeg1(last.comp, last.opp, last.date, data.results);
+    if (l1) {
+      var lg = String(last.score).split("-"), lp = String(last.pens || "").split("-"), diff = l1.lfc + Number(lg[0]) - l1.opp - Number(lg[1]);
+      out = diff ? diff < 0 : lp.length === 2 ? Number(lp[0]) < Number(lp[1]) : out;
+    }
     var status = tie ? "<p class=\"cup-status alive\">Still in: next tie " + (tie.ha === "H" ? "v " : "@ ") + esc(tie.opp) + ", " +
         (tie.dateTbc ? "week of " + fmt(tie.d, { month: "short", day: "numeric" }) + " (date to be confirmed)"
           : fmt(tie.d, { weekday: "short", month: "short", day: "numeric" })) + ".</p>"
-      : last && last.r === "L" ? "<p class=\"cup-status out\">Knocked out by " + esc(last.opp) + ".</p>"
-      : last ? "<p class=\"cup-status alive\">Through to the next round. Waiting for the draw.</p>"
+      : out ? "<p class=\"cup-status out\">Knocked out by " + esc(last.opp) + ".</p>"
+      : last ? "<p class=\"cup-status alive\">" + (/ Final$/.test(last.comp) ? "Winners." : / SF$/.test(last.comp) ? "Through to the final." : "Through to the next round. Waiting for the draw.") + "</p>"
       : "<p class=\"cup-status\">" + notStarted + "</p>";
     var bk = cupBracket(key);   // the bracket replaces the table of Liverpool's games (owner, 2026-12-15); the table is the fallback
     return status + bk + (rows.length && !bk ? "<div class=\"lt-wrap\"><table class=\"lt\"><thead><tr><th style=\"text-align:left\">Round</th>" +
@@ -4665,7 +4705,9 @@ function render(data) {
       { t: "<b class=\"out\">Lost the final</b>" + (shoot(last) ? " on penalties after " + sc(last) : ", " + sc(last)) + " v " + short(last.opp) };
     if (prev && prev.opp === last.opp) {
       var a = prev.score[0] + last.score[0], b = prev.score[1] + last.score[1];
-      if (last.r === "L" || a < b) return { t: "<b class=\"out\">Knocked out by " + esc(short(last.opp)) + "</b>, " + a + "–" + b + " on aggregate" + (a === b ? ", on penalties" : "") };
+      var thr = typeof last.through === "boolean" ? last.through : last.r !== "L";   // level on aggregate: the shoot-out
+      return a < b || (a === b && !thr) ? { t: "<b class=\"out\">Knocked out by " + esc(short(last.opp)) + "</b>, " + a + "–" + b + " on aggregate" + (a === b ? ", on penalties" : "") }
+        : { t: "Last tie: " + esc(short(last.opp)) + ", " + a + "–" + b + " on aggregate" };
     }
     if (last.r === "L") { var r = rndOf(last.comp); return { t: "<b class=\"out\">Out" + (r ? " in the " + RND[r] : "") + "</b>" + (shoot(last) ? " on penalties after " : ", ") + sc(last) + " " + vs(last) }; }
     return { t: "Last game: " + sc(last) + " " + vs(last) };
@@ -4959,6 +5001,12 @@ function render(data) {
       tiles += "<a class=\"rp-tile\" href=\"#standings-" + (T.comp === "Champions League" ? "cl" : "pl") + "\"><small>" + (T.comp === "Champions League" ? "UCL · league phase" : esc(T.comp)) + "</small><b>" + ord(T.pos) + "</b> <em>" + move + "</em></a>" +
         "<div class=\"rp-tile\"><small>Points</small><b>" + T.pts + "</b> <em>" + got + "</em></div>" +
         "<div class=\"rp-tile\"><small>Record</small><b>" + T.w + "-" + T.d + "-" + T.l + "</b> <em>W-D-L · " + T.played + " games</em></div>";
+    } else if (R.leg) {
+      // Two-legged tie (`leg` from update.py): after the first leg how the tie stands, after the second who went through
+      var lead = R.score.lfc - R.score.opp, LG = R.leg, legTab = /^Carabao/.test(R.comp) ? "lc" : "cl";
+      tiles += "<a class=\"rp-tile\" href=\"#standings-" + legTab + "\"><small>" + esc(R.comp) + (LG.n === 2 ? " · 2nd leg" : " · 1st leg") + "</small><b>" +
+        (LG.n === 2 ? (LG.through == null ? "Aggregate" : LG.through ? "Through" : "Knocked out") + "</b> <em>" + LG.agg.lfc + "–" + LG.agg.opp + " on aggregate" + (R.pens ? ", on penalties" : "")
+          : (lead > 0 ? "Ahead " : lead < 0 ? "Behind " : "Level ") + R.score.lfc + "–" + R.score.opp + "</b> <em>with one leg to play") + "</em></a>";
     } else if (!/^(Premier|Champions)/.test(R.comp)) {
       var final = /final$/i.test(R.comp) && !/(quarter|semi)/i.test(R.comp);
       var out = R.r === "W" ? (final ? "Winners" : "Through") : "Knocked out";
