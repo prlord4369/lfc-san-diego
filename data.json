@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T02:33:48Z",
+  "updated": "2026-12-21T12:16:27Z",
   "venue": {
     "name": "Whiskey Girl",
     "address": "702 Fifth Ave (at G St), Gaslamp Quarter, San Diego, CA 92101",
@@ -1209,7 +1209,7 @@
       "pos": "DF",
       "status": "out",
       "issue": "Suspension",
-      "detail": "He was booked against Tottenham, taking his Premier League yellow card total to five, so he misses the Hull City trip. He is also suspended for the first leg of the Carabao Cup semi-final against Crystal Palace.",
+      "detail": "He picked up his fifth Premier League yellow card against Tottenham, so he misses the Hull City trip. He is also suspended for the first leg of the Carabao Cup semi-final against Crystal Palace.",
       "reported": "2026-12-19",
       "source": "Liverpool.com",
       "url": "https://www.liverpool.com/liverpool-fc-news/features/liverpool-tottenham-live-score-updates-35079038",
@@ -1224,18 +1224,18 @@
       "pos": "DF",
       "status": "doubt",
       "issue": "Knee",
-      "detail": "He missed the Tottenham win and the three games before it, but Andoni Iraola expects him to be available for Hull and says he is improving.",
-      "reported": "2026-12-19",
+      "detail": "He has missed four matches with a knee problem, but Andoni Iraola says he is improving and hopes to use him at Hull on Boxing Day.",
+      "reported": "2026-12-20",
       "source": "Liverpool.com",
-      "url": "https://www.liverpool.com/liverpool-fc-news/features/virgil-vandijk-injury-latest-iraola-35080580"
+      "url": "https://www.liverpool.com/liverpool-fc-news/features/liverpool-injury-latest-return-vandijk-35080882"
     },
     {
       "player": "Ryan Gravenberch",
       "pos": "MF",
       "status": "out",
       "issue": "Heel",
-      "detail": "He is still not training with the group and still feels pain in boots, with no return date set.",
-      "reported": "2026-12-18",
+      "detail": "He is still not training with the group because of pain when wearing boots, and no return date has been set.",
+      "reported": "2026-12-20",
       "source": "Liverpool FC",
       "url": "https://www.liverpoolfc.com/news/liverpools-injury-list-suspensions-and-availability"
     },
@@ -1254,17 +1254,17 @@
       "pos": "DF",
       "status": "out",
       "issue": "ACL",
-      "detail": "He has played 105 minutes for the under-21s after his ACL injury and is closing in on a return, but is not yet first-team ready.",
-      "reported": "2026-12-19",
-      "source": "This Is Anfield",
-      "url": "https://www.thisisanfield.com/2026/12/hugo-ekitike-liverpool-injury-return-update/"
+      "detail": "He is nearing a return from ACL surgery, but the club wants at least one more friendly before he features for the first team.",
+      "reported": "2026-12-20",
+      "source": "Liverpool FC",
+      "url": "https://www.liverpoolfc.com/news/liverpools-injury-list-suspensions-and-availability"
     },
     {
       "player": "Conor Bradley",
       "pos": "DF",
       "status": "out",
       "issue": "Knee",
-      "detail": "He is still working back from knee surgery and has no first-team return date, with more academy and friendly minutes needed first.",
+      "detail": "He is still working back from knee surgery and has no first-team return date.",
       "reported": "2026-12-19",
       "source": "This Is Anfield",
       "url": "https://www.thisisanfield.com/2026/12/hugo-ekitike-liverpool-injury-return-update/"
@@ -1274,7 +1274,7 @@
       "pos": "FW",
       "status": "out",
       "issue": "Achilles",
-      "detail": "He has resumed outdoor work after his April Achilles rupture and is targeting a return next month, but he is not yet being considered for the first team.",
+      "detail": "He has resumed outdoor work after his April Achilles rupture and targets a return next month, but he is not yet being considered for the first team.",
       "reported": "2026-12-19",
       "source": "This Is Anfield",
       "url": "https://www.thisisanfield.com/2026/12/hugo-ekitike-liverpool-injury-return-update/"
@@ -1282,24 +1282,42 @@
   ],
   "news": [
     {
-      "date": "2026-12-20",
+      "date": "2026-12-21",
+      "source": "BBC Sport",
+      "title": "I block critics on social media - Kerkez",
+      "summary": "Liverpool's Milos Kerkez on dealing with social media criticism, how he is improving as a defender, and life under Andoni Iraola.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6177gn1ppw9o",
+      "img": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/f8e2/live/cb4d1090-fd37-11f1-bbf3-2f61110603a9.jpg",
+      "big": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/f8e2/live/cb4d1090-fd37-11f1-bbf3-2f61110603a9.jpg"
+    },
+    {
+      "date": "2026-12-21",
       "source": "Liverpool Echo",
-      "title": "Andy Robertson offers Liverpool contract hint and explains 'different factors' behind exit",
-      "summary": "Former Liverpool defender Andy Robertson says there were \"different factors\" around the decision to leave as a free agent to join Tottenham Hotspur",
-      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/andy-robertson-offers-liverpool-contract-35081233",
+      "title": "Milos Kerkez hits back at Liverpool assists criticism and explains social media blocking spree",
+      "summary": "Interview with Milos Kerkez as the Liverpool defender hits back over lack of assists and his social media blocking sprees",
+      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/milos-kerkez-hits-back-over-35082510",
       "amp": true,
-      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35081220.ece/ALTERNATES/s615/0_GettyImages-2310722007.jpg",
-      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35081220.ece/ALTERNATES/s1200/0_GettyImages-2310722007.jpg"
+      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35082514.ece/ALTERNATES/s615/1_GettyImages-2310834821.jpg",
+      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35082514.ece/ALTERNATES/s1200/1_GettyImages-2310834821.jpg"
+    },
+    {
+      "date": "2026-12-21",
+      "source": "Liverpool Echo",
+      "title": "Ronald Araujo drops Liverpool transfer hint and explains how mind has been changed",
+      "summary": "Ronald Araujo has been an impressive performer for Liverpool since making a loan transfer from Barcelona in the summer",
+      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/ronald-araujo-drops-liverpool-transfer-35083612",
+      "amp": true,
+      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35083695.ece/ALTERNATES/s615/1_GettyImages-2310204839.jpg",
+      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35083695.ece/ALTERNATES/s1200/1_GettyImages-2310204839.jpg"
     },
     {
       "date": "2026-12-20",
-      "source": "Liverpool Echo",
-      "title": "National media highlight Liverpool's 'odd reality' as Cody Gakpo transfer point made",
-      "summary": "A look at how the national media reflected Liverpool's 2-1 win over Tottenham Hotspur on Saturday",
-      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/national-media-highlight-liverpools-odd-35080962",
-      "amp": true,
-      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35080937.ece/ALTERNATES/s615/0_GettyImages-2310723682.jpg",
-      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35080937.ece/ALTERNATES/s1200/0_GettyImages-2310723682.jpg"
+      "source": "The Guardian",
+      "title": "Premier League: 10 talking points from the weekend’s action",
+      "summary": "Manchester United make life difficult for Arsenal, Gianluigi Donnarumma has a mare and Brighton eye title tilt",
+      "url": "https://www.theguardian.com/football/2026/dec/21/premier-league-10-talking-points-from-the-weekend-action",
+      "img": "https://i.guim.co.uk/img/media/a31c15ee796309acba583f4394236a2240823e70/0_0_5000_4000/master/5000.jpg?width=460&quality=85&auto=format&fit=max&s=67096d5512d5e631ce852ca0ebee7f8d",
+      "big": "https://i.guim.co.uk/img/media/a31c15ee796309acba583f4394236a2240823e70/0_0_5000_4000/master/5000.jpg?width=700&quality=85&auto=format&fit=max&s=a5c29f941a74809c40dd93f983e8f370"
     },
     {
       "date": "2026-12-19",
@@ -1372,24 +1390,6 @@
       "url": "https://www.skysports.com/football/news/11669/13625006/liverpool-vs-spurs-two-clubs-in-transition-meet-as-andoni-iraola-and-roberto-de-zerbi-try-to-make-their-mark",
       "img": "https://e2.365dm.com/26/12/768x432/skysports-liverpool-spurs_7436453.jpg?20261218112837",
       "big": "https://e2.365dm.com/26/12/1600x900/skysports-liverpool-spurs_7436453.jpg?20261218112837"
-    },
-    {
-      "date": "2026-12-18",
-      "source": "BBC Sport",
-      "title": "Araujo opens up on Barca struggles, sleeping tablets and Reds move",
-      "summary": "Ronald Araujo's parents would wrap cloth bandages around his ankles to stop him being kicked. Now he's becoming a favourite at Liverpool.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmewvvdgnk5ko",
-      "img": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/c340/live/f9f2ea30-f9fb-11f1-8fa1-a54610e984de.jpg",
-      "big": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/c340/live/f9f2ea30-f9fb-11f1-8fa1-a54610e984de.jpg"
-    },
-    {
-      "date": "2026-12-17",
-      "source": "The Guardian",
-      "title": "Premier League: 10 things to look out for this weekend",
-      "summary": "Buoyant Hull head for City, Sunderland’s Malick Fofana needs time, and Chelsea will have a dead-ball plan for Villa",
-      "url": "https://www.theguardian.com/football/2026/dec/18/premier-league-10-things-to-look-out-for-this-weekend",
-      "img": "https://i.guim.co.uk/img/media/8e40a1c998c8d2a23ca9091384adc1a31a9b7fd5/0_0_5000_4000/master/5000.jpg?width=460&quality=85&auto=format&fit=max&s=93ea438b0240955c9db2e5521a883760",
-      "big": "https://i.guim.co.uk/img/media/8e40a1c998c8d2a23ca9091384adc1a31a9b7fd5/0_0_5000_4000/master/5000.jpg?width=700&quality=85&auto=format&fit=max&s=bd279efd0f017c5a3988b497b50c0918"
     }
   ],
   "outlets": [
@@ -2718,11 +2718,11 @@
     "headlinesFor": null,
     "checked": "2026-12-21"
   },
-  "fullUpdated": "2026-12-20T12:16:23Z",
+  "fullUpdated": "2026-12-21T12:16:26Z",
   "health": {
-    "football-data.org": "2026-12-21T02:33:41Z",
-    "News feeds": "2026-12-21T02:33:43Z",
-    "Claude": "2026-12-20T12:16:23Z"
+    "football-data.org": "2026-12-21T12:15:53Z",
+    "News feeds": "2026-12-21T12:15:58Z",
+    "Claude": "2026-12-21T12:16:26Z"
   },
   "cups": {
     "lc": {
