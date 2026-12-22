@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T20:01:19Z",
+  "updated": "2026-12-22T23:31:16Z",
   "venue": {
     "name": "Whiskey Girl",
     "address": "702 Fifth Ave (at G St), Gaslamp Quarter, San Diego, CA 92101",
@@ -1051,7 +1051,55 @@
       "scope": "domestic",
       "venueClosed": false,
       "watchAt": "whiskeygirl",
-      "usLocked": false
+      "usLocked": false,
+      "ground": {
+        "name": "Stadium of Light",
+        "city": "Sunderland",
+        "country": "England"
+      },
+      "oppKit": {
+        "id": "366",
+        "color": "eb172b",
+        "alt": "ffb6c1",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png"
+      },
+      "h2h": [
+        {
+          "date": "2026-12-02",
+          "ha": "H",
+          "score": "2-1",
+          "r": "W",
+          "comp": "Premier League"
+        },
+        {
+          "date": "2026-07-25",
+          "ha": "H",
+          "score": "4-2",
+          "r": "W",
+          "comp": "Club Friendly"
+        },
+        {
+          "date": "2026-02-11",
+          "ha": "A",
+          "score": "1-0",
+          "r": "W",
+          "comp": "Premier League"
+        },
+        {
+          "date": "2025-12-03",
+          "ha": "H",
+          "score": "1-1",
+          "r": "D",
+          "comp": "Premier League"
+        },
+        {
+          "date": "2017-01-02",
+          "ha": "A",
+          "score": "2-2",
+          "r": "D",
+          "comp": "2016/2017 English Premier League"
+        }
+      ]
     },
     {
       "opp": "Nottingham Forest",
@@ -1374,6 +1422,25 @@
     {
       "date": "2026-12-22",
       "source": "Liverpool Echo",
+      "title": "Rio Ngumoha drops fresh hint on Liverpool future as message sent to supporters",
+      "summary": "Rio Ngumoha has dropped a fresh hint over his future at Liverpool amid ongoing transfer interest from Bayern Munich",
+      "url": "https://www.liverpoolecho.co.uk/sport/football/transfer-news/liverpool-rio-ngumoha-bayern-munich-35093815",
+      "amp": true,
+      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35093816.ece/ALTERNATES/s615/0_Screenshot-2026-12-22-223203.png",
+      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35093816.ece/ALTERNATES/s1200/0_Screenshot-2026-12-22-223203.png"
+    },
+    {
+      "date": "2026-12-22",
+      "source": "The Guardian",
+      "title": "‘I prefer to lose than be dishonest’: De Zerbi claims Spurs will not play-act for penalties",
+      "summary": "Italian feels side deserved spot-kick against Liverpool",
+      "url": "https://www.theguardian.com/football/2026/dec/22/roberto-de-zerbi-spurs-not-play-act-penalties",
+      "img": "https://i.guim.co.uk/img/media/10b110367433e8304760ed712257378fce558143/1151_235_2765_2212/master/2765.jpg?width=460&quality=85&auto=format&fit=max&s=bff8319a437ae5793ee3da48e00082de",
+      "big": "https://i.guim.co.uk/img/media/10b110367433e8304760ed712257378fce558143/1151_235_2765_2212/master/2765.jpg?width=700&quality=85&auto=format&fit=max&s=a180807dd26feefd4e2a21fc528585a4"
+    },
+    {
+      "date": "2026-12-22",
+      "source": "Liverpool Echo",
       "title": "Giovanni Leoni has two Liverpool targets in January as defender ends 15-month injury wait",
       "summary": "Giovanni Leoni is back in first-team training with Liverpool after suffering serious knee injury in September 2025",
       "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/giovanni-leoni-two-liverpool-targets-35092337",
@@ -1389,16 +1456,6 @@
       "url": "https://www.skysports.com/football/news/11669/13626432/premier-league-fixtures-on-sky-sports-arsenal-vs-liverpool-and-man-utd-vs-arsenal-among-live-games",
       "img": "https://e1.365dm.com/26/10/768x432/skysports-premier-league-badges_7380864.jpg?20261019161220",
       "big": "https://e1.365dm.com/26/10/1600x900/skysports-premier-league-badges_7380864.jpg?20261019161220"
-    },
-    {
-      "date": "2026-12-22",
-      "source": "Liverpool Echo",
-      "title": "Liverpool games at Arsenal and Tottenham Hotspur moved after Premier League decision",
-      "summary": "Four Liverpool Premier League games have been altered following the latest raft of television changes",
-      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-games-arsenal-tottenham-hotspur-35092045",
-      "amp": true,
-      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article19159524.ece/ALTERNATES/s615/1_GettyImages-839824806.jpg",
-      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article19159524.ece/ALTERNATES/s1200/1_GettyImages-839824806.jpg"
     },
     {
       "date": "2026-12-21",
@@ -1471,15 +1528,6 @@
       "url": "https://www.bbc.co.uk/sport/football/articles/cm70221j90ypo",
       "img": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/7adc/live/c7ff8190-fa29-11f1-89f2-4ff09550d950.jpg",
       "big": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/7adc/live/c7ff8190-fa29-11f1-89f2-4ff09550d950.jpg"
-    },
-    {
-      "date": "2026-12-18",
-      "source": "The Guardian",
-      "title": "Trey Nyoni revels in ‘perfect goal’ as part of rapid rise at Liverpool",
-      "summary": "Teenage midfielder is increasingly an important part of Andoni Iraola’s side and well and truly shone in midweek",
-      "url": "https://www.theguardian.com/football/2026/dec/18/trey-nyoni-rapid-liverpool-rise-puts-pressure-dominik-szoboszlai-ryan-gravenberch",
-      "img": "https://i.guim.co.uk/img/media/984ab1c8500a967dcaa3bb07d9c058ea905df889/626_164_3090_2473/master/3090.jpg?width=460&quality=85&auto=format&fit=max&s=bd998a4a91576b4a1bbc61aedaf445b7",
-      "big": "https://i.guim.co.uk/img/media/984ab1c8500a967dcaa3bb07d9c058ea905df889/626_164_3090_2473/master/3090.jpg?width=700&quality=85&auto=format&fit=max&s=72638089315433474d5079bf2db9306b"
     }
   ],
   "outlets": [
@@ -2810,8 +2858,8 @@
   },
   "fullUpdated": "2026-12-22T12:16:19Z",
   "health": {
-    "football-data.org": "2026-12-22T20:01:10Z",
-    "News feeds": "2026-12-22T20:01:17Z",
+    "football-data.org": "2026-12-22T23:31:08Z",
+    "News feeds": "2026-12-22T23:31:14Z",
     "Claude": "2026-12-22T12:16:19Z"
   },
   "cups": {
