@@ -1265,7 +1265,22 @@ footer .wrap { padding-block: 22px; font-size: .8rem; color: var(--muted); displ
 .nm-bar .nm-k { color: #f5c24c; font-size: .7rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; }
 .nm-bar .nm-go { color: #f5c24c; font-size: 1.05rem; }
 .nm-bar:hover b { text-decoration: underline; text-underline-offset: 3px; }
-@media (max-width: 480px) { .nm-bar .nm-where { display: none; } }
+/* The bar's name shows on phones too (owner, 2026-12-22); only the very narrowest leave it out, where it wouldn't fit */
+@media (max-width: 480px) { .nm-bar { column-gap: 5px; padding-inline: 10px; } }
+@media (max-width: 345px) { .nm-bar .nm-where { display: none; } }
+/* Closing band at the end of the home page (#join) */
+.join { background: var(--red); color: #fff; }
+.join[hidden], html:not(.ft-on) .join { display: none; }   /* like the footer: in once the page above it is drawn */
+.join .wrap { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 18px 32px; padding-block: 26px; }
+.join h2 { margin: 0 0 4px; font: 800 1.9rem/1 var(--font-display); text-transform: uppercase; color: #fff; }
+.join p { margin: 0; font-size: .98rem; }
+.join .do { display: flex; align-items: center; flex-wrap: wrap; gap: 12px; }
+.join .btn { background: #fff; color: #a50d25; border-color: #fff; }
+.join .btn:hover { background: #1c1d22; border-color: #1c1d22; color: #fff; }
+.join .soc { color: #fff; border-color: rgba(255,255,255,.75); background: none; }
+.join .soc:hover { background: #fff; color: #a50d25; }
+.join .soc:focus-visible, .join .btn:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
+@media (max-width: 720px) { .join .do { width: 100%; } .join .btn { flex: 1 0 100%; justify-content: center; text-align: center; } }
 .tw-sum { display: grid; gap: 8px; margin-top: 16px; padding: 12px 14px; border: 1px solid var(--line); border-left: 4px solid var(--red);
   border-radius: 6px; color: inherit; text-decoration: none; background: var(--surface); }
 .tw-sum:hover { border-color: var(--red); }
@@ -1944,6 +1959,24 @@ a.fm-sq:hover { outline: 2px solid var(--fg); outline-offset: 1px; }
     <section class="otd" id="otd" aria-label="On this day" hidden></section>
   </div>
 </main>
+
+<!-- Closing band (owner, 2026-12-22): the home page ends on the club, not the news; same links as the welcome section -->
+<section class="join" id="join" aria-labelledby="join-h" hidden>
+  <div class="wrap">
+    <div><h2 id="join-h">Come and watch with us</h2><p>New faces are always welcome.</p></div>
+    <div class="do">
+        <a class="btn" href="#watch">Find us on match day</a>
+        <a class="soc" href="https://www.instagram.com/thelfcsd/" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram">
+          <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5"/><circle cx="12" cy="12" r="4.3"/><circle cx="17.6" cy="6.4" r="1.2" fill="currentColor" stroke="none"/></svg></a>
+        <a class="soc" href="https://www.facebook.com/TheLFCSD/" target="_blank" rel="noopener" aria-label="Facebook" title="Facebook">
+          <svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M9.101 23.691v-7.98H6.627v-3.667h2.474v-1.58c0-4.085 1.848-5.978 5.858-5.978.401 0 .955.042 1.468.103a8.68 8.68 0 0 1 1.141.195v3.325a8.623 8.623 0 0 0-.653-.036 26.805 26.805 0 0 0-.733-.009c-.707 0-1.259.096-1.675.309a1.686 1.686 0 0 0-.679.622c-.258.42-.374.995-.374 1.752v1.297h3.919l-.386 2.103-.287 1.564h-3.246v8.245C19.396 23.238 24 18.179 24 12.044c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.628 3.874 10.35 9.101 11.647Z"/></svg></a>
+        <a class="soc" href="https://twitter.com/TheLFCSD" target="_blank" rel="noopener" aria-label="X (Twitter)" title="X (Twitter)">
+          <svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"/></svg></a>
+        <a class="soc" href="mailto:lfcsandiego@gmail.com" aria-label="Email us at lfcsandiego@gmail.com" title="Email us">
+          <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><rect x="2.5" y="4.5" width="19" height="15" rx="2.5"/><path d="M3.5 6.5 12 13l8.5-6.5"/></svg></a>
+    </div>
+  </div>
+</section>
 
 <div class="squad-view" id="fixtures-view" hidden>
   <div class="wrap">
@@ -2797,7 +2830,7 @@ function render(data) {
     };
     // After full time, a "Match report →" button under the score. The update saves the report ~15 minutes after the
     // final whistle, so until its file exists the button says "coming soon" (the file is checked every 2 minutes).
-    var repId = reportId(next.kickoff.slice(0, 10), next.opp), repSeen = !!repByDate[next.kickoff.slice(0, 10)], repAsked = 0;
+    var repId = reportId(next.kickoff.slice(0, 10), next.opp), repSeen = !!repByDate[next.kickoff.slice(0, 10)], repAsked = 0, finalLine = "";
     var repButtonHtml = function () {
       return repSeen ? "<a class=\"rp-go\" href=\"#report-" + repId + "\">Match report →</a>" : "<span class=\"rp-go wait\">Match report coming soon</span>";
     };
@@ -2809,6 +2842,7 @@ function render(data) {
           repSeen = true;
           var b = document.querySelector(".scoreline .rp-go");
           if (b) b.outerHTML = repButtonHtml();
+          if (finalLine) resultLine(finalLine, "#report-" + repId);
         }).catch(function () { /* try again on the next poll */ });
       }
       return repButtonHtml();
@@ -3029,6 +3063,13 @@ function render(data) {
           (useLt ? "<div class=\"lt\" id=\"lt-live\"" + (ltHtml ? "" : " hidden") + ">" + ltHtml + "</div>" : "") + "</div>";
         if (useLt) { ltWire(document.getElementById("lt-live")); liveTable(); }
         alignScore();
+        // Full time: the result in the line under the title bar as well
+        if (s.status === "FINISHED") {
+          var fOpp = SHORT_NAMES[next.opp] || next.opp, fs = function (t, p) { return t.score + (pens ? " (" + p + ")" : ""); };
+          finalLine = (next.ha === "H" ? "Liverpool" : fOpp) + " " + fs(s.home, pens && pens.home) + "–" + fs(s.away, pens && pens.away) + " " +
+            (next.ha === "H" ? fOpp : "Liverpool");
+          resultLine(finalLine, repSeen ? "#report-" + repId : "");
+        }
       }).catch(function () { /* keep showing whatever is on screen */ });
     };
     // Live score lined up with the pins (owner, 2026-12-16): the ring exactly midway between the two pins (a "2" is
@@ -3177,6 +3218,19 @@ function render(data) {
     nm.dataset.on = "1";   // route() shows it on the home page only
     var timer = setInterval(check, 60000); check();
   })();
+  // Today's result in that line instead (owner, 2026-12-22): from the final whistle while the banner holds the game (from
+  // the live score), then from the saved result until midnight PT. Opens the match report; until there is one, #match.
+  function resultLine(line, repHash) {
+    var nm = document.getElementById("nm-bar"), key = line + repHash;
+    if (nm.dataset.res === key) return;   // asked every 30 seconds: redraw only when something changed
+    nm.dataset.res = key;
+    nm.href = repHash || "#match";
+    nm.innerHTML = "<span class=\"nm-k\">Full time</span><b>" + esc(line) + "</b><span class=\"nm-br\"></span><span class=\"nm-t\">" +
+      (repHash ? "Match report</span><span class=\"nm-go\" aria-hidden=\"true\">›</span>" : "Match report coming soon</span>");
+    nm.setAttribute("aria-label", "Full time: " + line + (repHash ? ". Read the match report" : ". Match report coming soon"));
+    nm.dataset.on = "1";
+    nm.hidden = document.getElementById("top").hidden;   // home page only, as in route()
+  }
   var compTag = function (c) {
     var t = /^Premier/.test(c) ? ["", "PL"] : /^Champions/.test(c) ? ["ucl", "UCL"] : /^(Carabao|League Cup)/.test(c) ? ["cup", "Carabao"]
       : /^FA Cup/.test(c) ? ["cup", "FA Cup"] : ["", c];
@@ -3262,6 +3316,7 @@ function render(data) {
           : oc + "<b>" + esc(rOpp) + "</b><em>" + esc(them + "–" + us) + "</em><b>Liverpool</b>" + lfc;
         var who = rep ? rep.scorers.map(function (s) { return s === "og" ? "own goal" : s; }).join(", ") : "";
         card.href = rep ? "#report-" + rep.id : "#results";
+        resultLine(lastRes.ha === "H" ? "Liverpool " + us + "–" + them + " " + rOpp : rOpp + " " + them + "–" + us + " Liverpool", rep ? "#report-" + rep.id : "");
         card.className = "rc-card " + lastRes.r;
         card.setAttribute("aria-label", "Today's result: " + (lastRes.ha === "H" ? "Liverpool " + us + ", " + lastRes.opp + " " + them
           : lastRes.opp + " " + them + ", Liverpool " + us) + (rep ? ". Read the match report" : ". Match report coming soon"));
@@ -4177,7 +4232,7 @@ function render(data) {
 
   // Squad view: rendered from data.squad, shown only when the URL hash is #squad
   var sq = data.squad, sqView = document.getElementById("squad-view");
-  var mainParts = [document.getElementById("welcome"), document.getElementById("club"), document.querySelector(".hero"), document.getElementById("lineups"), document.getElementById("matchday"), document.querySelector(".form"), document.querySelector("main")];
+  var mainParts = [document.getElementById("welcome"), document.getElementById("club"), document.querySelector(".hero"), document.getElementById("lineups"), document.getElementById("matchday"), document.querySelector(".form"), document.querySelector("main"), document.getElementById("join")];
   if (sq && sq.players && sq.players.length) {
     // Names are matched without accents or capitals: the injury list may say "Victor Munoz" for the squad's "Víctor Muñoz"
     var nameKey = function (s) { return String(s || "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase().trim(); };
