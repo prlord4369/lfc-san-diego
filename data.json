@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T15:30:52Z",
+  "updated": "2026-12-22T17:30:52Z",
   "venue": {
     "name": "Whiskey Girl",
     "address": "702 Fifth Ave (at G St), Gaslamp Quarter, San Diego, CA 92101",
@@ -1373,6 +1373,25 @@
   "news": [
     {
       "date": "2026-12-22",
+      "source": "Sky Sports",
+      "title": "Arsenal's clashes with Man Utd and Liverpool among games live on Sky in February",
+      "summary": "Arsenal's heavyweight matches against Liverpool and Manchester United are among the Premier League games to be shown live on Sky Sports in February.",
+      "url": "https://www.skysports.com/football/news/11669/13626432/premier-league-fixtures-on-sky-sports-arsenal-vs-liverpool-and-man-utd-vs-arsenal-among-live-games",
+      "img": "https://e1.365dm.com/26/10/768x432/skysports-premier-league-badges_7380864.jpg?20261019161220",
+      "big": "https://e1.365dm.com/26/10/1600x900/skysports-premier-league-badges_7380864.jpg?20261019161220"
+    },
+    {
+      "date": "2026-12-22",
+      "source": "Liverpool Echo",
+      "title": "Liverpool games at Arsenal and Tottenham Hotspur moved after Premier League decision",
+      "summary": "Four Liverpool Premier League games have been altered following the latest raft of television changes",
+      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-games-arsenal-tottenham-hotspur-35092045",
+      "amp": true,
+      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article19159524.ece/ALTERNATES/s615/1_GettyImages-839824806.jpg",
+      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article19159524.ece/ALTERNATES/s1200/1_GettyImages-839824806.jpg"
+    },
+    {
+      "date": "2026-12-22",
       "source": "Liverpool Echo",
       "title": "Trent Alexander-Arnold transfer plea made as Liverpool urged to 'explore' £30m return deal",
       "summary": "Former Liverpool winger Jermaine Pennant has urged his old club to make a move to re-sign Trent Alexander-Arnold from Real Madrid as well as look for another left-back",
@@ -1380,16 +1399,6 @@
       "amp": true,
       "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35090820.ece/ALTERNATES/s615/0_GettyImages-2306542892.jpg",
       "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35090820.ece/ALTERNATES/s1200/0_GettyImages-2306542892.jpg"
-    },
-    {
-      "date": "2026-12-22",
-      "source": "Liverpool Echo",
-      "title": "Alexander Isak needs 'killer move' as Liverpool striker urged to follow Florian Wirtz - 'seems to stop'",
-      "summary": "Liverpool striker Alexander Isak has been sent some advice after going six Premier League games without scoring",
-      "url": "https://www.liverpoolecho.co.uk/sport/football/alexander-isak-needs-killer-move-35088696",
-      "amp": true,
-      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35088773.ece/ALTERNATES/s615/0_GettyImages-2310205091.jpg",
-      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35088773.ece/ALTERNATES/s1200/0_GettyImages-2310205091.jpg"
     },
     {
       "date": "2026-12-21",
@@ -1471,15 +1480,6 @@
       "url": "https://www.theguardian.com/football/2026/dec/18/trey-nyoni-rapid-liverpool-rise-puts-pressure-dominik-szoboszlai-ryan-gravenberch",
       "img": "https://i.guim.co.uk/img/media/984ab1c8500a967dcaa3bb07d9c058ea905df889/626_164_3090_2473/master/3090.jpg?width=460&quality=85&auto=format&fit=max&s=bd998a4a91576b4a1bbc61aedaf445b7",
       "big": "https://i.guim.co.uk/img/media/984ab1c8500a967dcaa3bb07d9c058ea905df889/626_164_3090_2473/master/3090.jpg?width=700&quality=85&auto=format&fit=max&s=72638089315433474d5079bf2db9306b"
-    },
-    {
-      "date": "2026-12-18",
-      "source": "Sky Sports",
-      "title": "How are Iraola and De Zerbi's Liverpool and Spurs projects progressing?",
-      "summary": "Liverpool face Spurs, live on Sky Sports at Anfield on Saturday, in a meeting between two sides in transition.",
-      "url": "https://www.skysports.com/football/news/11669/13625006/liverpool-vs-spurs-two-clubs-in-transition-meet-as-andoni-iraola-and-roberto-de-zerbi-try-to-make-their-mark",
-      "img": "https://e2.365dm.com/26/12/768x432/skysports-liverpool-spurs_7436453.jpg?20261218112837",
-      "big": "https://e2.365dm.com/26/12/1600x900/skysports-liverpool-spurs_7436453.jpg?20261218112837"
     }
   ],
   "outlets": [
@@ -2810,8 +2810,8 @@
   },
   "fullUpdated": "2026-12-22T12:16:19Z",
   "health": {
-    "football-data.org": "2026-12-22T15:30:48Z",
-    "News feeds": "2026-12-22T15:30:51Z",
+    "football-data.org": "2026-12-22T17:30:46Z",
+    "News feeds": "2026-12-22T17:30:50Z",
     "Claude": "2026-12-22T12:16:19Z"
   },
   "cups": {
@@ -2836,7 +2836,7 @@
         {
           "r": "SF",
           "name": "Semifinals",
-          "dates": "Jan 12-Feb 2"
+          "dates": "Jan 12-Feb 4"
         },
         {
           "r": "Final",
@@ -3251,37 +3251,10 @@
           "ko": "2027-01-12T20:00Z",
           "h": "Everton",
           "hid": "368",
+          "hl": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
           "a": "Man City",
           "aid": "382",
-          "hl": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
-          "al": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
-          "legs": [
-            {
-              "ko": "2027-01-12T20:00Z"
-            },
-            {
-              "ko": "2027-02-02T20:00Z"
-            }
-          ]
-        },
-        {
-          "r": "SF",
-          "id": "401945378",
-          "ko": "2027-01-12T20:00Z",
-          "h": "Liverpool",
-          "hid": "364",
-          "a": "C Palace",
-          "aid": "384",
-          "hl": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
-          "al": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
-          "legs": [
-            {
-              "ko": "2027-01-12T20:00Z"
-            },
-            {
-              "ko": "2027-02-02T20:00Z"
-            }
-          ]
+          "al": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png"
         }
       ],
       "done": [
