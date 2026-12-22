@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T04:06:43Z",
+  "updated": "2026-12-22T12:16:23Z",
   "venue": {
     "name": "Whiskey Girl",
     "address": "702 Fifth Ave (at G St), Gaslamp Quarter, San Diego, CA 92101",
@@ -903,7 +903,7 @@
       "watchAt": "whiskeygirl",
       "usLocked": false,
       "us": "NBC / Peacock",
-      "usUrl": "https://www.nbcsports.com/soccer/news/premier-league-schedule-for-2026-27-season-released",
+      "usUrl": "https://www.nbcsports.com/soccer/news/premier-league-festive-fixtures-how-to-watch-dates-details-as-holiday-season-arrives",
       "h2h": [
         {
           "date": "2017-02-04",
@@ -1016,9 +1016,9 @@
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png"
       },
       "forecast": {
-        "w": 40,
+        "w": 41,
         "d": 24,
-        "l": 36
+        "l": 35
       }
     },
     {
@@ -1068,8 +1068,8 @@
       "opp": "Crystal Palace",
       "ha": "H",
       "comp": "Carabao Cup SF",
-      "scope": "domestic",
       "tbc": true,
+      "scope": "domestic",
       "kickoff": "2027-01-12T20:00:00Z",
       "venueClosed": false,
       "watchAt": "whiskeygirl",
@@ -1131,8 +1131,8 @@
       "opp": "Crystal Palace",
       "ha": "A",
       "comp": "Carabao Cup SF",
-      "scope": "domestic",
       "tbc": true,
+      "scope": "domestic",
       "kickoff": "2027-02-02T20:00:00Z",
       "venueClosed": false,
       "watchAt": "whiskeygirl",
@@ -1299,10 +1299,10 @@
       "pos": "DF",
       "status": "out",
       "issue": "Suspension",
-      "detail": "He picked up his fifth Premier League yellow card against Tottenham, so he misses the Hull City trip. He is also suspended for the first leg of the Carabao Cup semi-final against Crystal Palace.",
+      "detail": "He picked up his fifth Premier League yellow card against Tottenham and misses the Boxing Day trip to Hull City. He is also suspended for the first leg of the Carabao Cup semi-final against Crystal Palace.",
       "reported": "2026-12-19",
-      "source": "Liverpool.com",
-      "url": "https://www.liverpool.com/liverpool-fc-news/features/liverpool-tottenham-live-score-updates-35079038",
+      "source": "Liverpool FC",
+      "url": "https://www.liverpoolfc.com/news/ronald-araujo-suspended-for-hull-city-v-liverpool",
       "suspension": "yellows",
       "yellows": 5,
       "banFrom": "2026-12-19",
@@ -1334,7 +1334,7 @@
       "pos": "MF",
       "status": "out",
       "issue": "Muscle",
-      "detail": "He is still recovering from a muscle complaint and is expected back in January.",
+      "detail": "He is still recovering from a soleus muscle injury and is expected back in January.",
       "reported": "2026-12-18",
       "source": "Liverpool.com",
       "url": "https://www.liverpool.com/liverpool-fc-news/features/11-players-risk-missing-liverpool-35072923"
@@ -1372,24 +1372,24 @@
   ],
   "news": [
     {
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "source": "Liverpool Echo",
-      "title": "Rio Ngumoha facing decision over Liverpool ambition as contract clock ticks",
-      "summary": "Liverpool want Rio Ngumoha to sign a new long-term contract and the longer the situation remains unresolved the greater the fear among supporters",
-      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/rio-ngumoha-facing-decision-over-35086318",
+      "title": "Alexander Isak needs 'killer move' as Liverpool striker urged to follow Florian Wirtz - 'seems to stop'",
+      "summary": "Liverpool striker Alexander Isak has been sent some advice after going six Premier League games without scoring",
+      "url": "https://www.liverpoolecho.co.uk/sport/football/alexander-isak-needs-killer-move-35088696",
       "amp": true,
-      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35087140.ece/ALTERNATES/s615/0_GettyImages-2309956206.jpg",
-      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35087140.ece/ALTERNATES/s1200/0_GettyImages-2309956206.jpg"
+      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35088773.ece/ALTERNATES/s615/0_GettyImages-2310205091.jpg",
+      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35088773.ece/ALTERNATES/s1200/0_GettyImages-2310205091.jpg"
     },
     {
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "source": "Liverpool Echo",
-      "title": "Romeo Lavia makes Liverpool transfer claim and taunts supporters - 'find it funny'",
-      "summary": "Former Liverpool target Romeo Lavia has responded to comments from Reds supporters over his move to Chelsea in 2023",
-      "url": "https://www.liverpoolecho.co.uk/sport/football/romeo-lavia-makes-liverpool-transfer-35084966",
+      "title": "Gary Neville and Jamie Carragher disagree over Ronald Araujo selection as Liverpool point made",
+      "summary": "Sky Sports pundits Jamie Carragher and Gary Neville have both included Liverpool players in their Premier League team of the season so far",
+      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/gary-neville-jamie-carragher-disagree-35088834",
       "amp": true,
-      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35084999.ece/ALTERNATES/s615/0_GettyImages-2308392667.jpg",
-      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35084999.ece/ALTERNATES/s1200/0_GettyImages-2308392667.jpg"
+      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35088887.ece/ALTERNATES/s615/0_GettyImages-1875294778.jpg",
+      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35088887.ece/ALTERNATES/s1200/0_GettyImages-1875294778.jpg"
     },
     {
       "date": "2026-12-21",
@@ -2808,11 +2808,11 @@
     "headlinesFor": null,
     "checked": "2026-12-22"
   },
-  "fullUpdated": "2026-12-21T12:16:26Z",
+  "fullUpdated": "2026-12-22T12:16:19Z",
   "health": {
-    "football-data.org": "2026-12-22T04:06:35Z",
-    "News feeds": "2026-12-22T04:06:39Z",
-    "Claude": "2026-12-21T12:16:26Z"
+    "football-data.org": "2026-12-22T12:15:49Z",
+    "News feeds": "2026-12-22T12:15:53Z",
+    "Claude": "2026-12-22T12:16:19Z"
   },
   "cups": {
     "lc": {
