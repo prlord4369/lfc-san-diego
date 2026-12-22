@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T12:16:23Z",
+  "updated": "2026-12-22T15:30:52Z",
   "venue": {
     "name": "Whiskey Girl",
     "address": "702 Fifth Ave (at G St), Gaslamp Quarter, San Diego, CA 92101",
@@ -1374,22 +1374,22 @@
     {
       "date": "2026-12-22",
       "source": "Liverpool Echo",
+      "title": "Trent Alexander-Arnold transfer plea made as Liverpool urged to 'explore' £30m return deal",
+      "summary": "Former Liverpool winger Jermaine Pennant has urged his old club to make a move to re-sign Trent Alexander-Arnold from Real Madrid as well as look for another left-back",
+      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/trent-alexander-arnold-transfer-plea-35090219",
+      "amp": true,
+      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35090820.ece/ALTERNATES/s615/0_GettyImages-2306542892.jpg",
+      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35090820.ece/ALTERNATES/s1200/0_GettyImages-2306542892.jpg"
+    },
+    {
+      "date": "2026-12-22",
+      "source": "Liverpool Echo",
       "title": "Alexander Isak needs 'killer move' as Liverpool striker urged to follow Florian Wirtz - 'seems to stop'",
       "summary": "Liverpool striker Alexander Isak has been sent some advice after going six Premier League games without scoring",
       "url": "https://www.liverpoolecho.co.uk/sport/football/alexander-isak-needs-killer-move-35088696",
       "amp": true,
       "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35088773.ece/ALTERNATES/s615/0_GettyImages-2310205091.jpg",
       "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35088773.ece/ALTERNATES/s1200/0_GettyImages-2310205091.jpg"
-    },
-    {
-      "date": "2026-12-22",
-      "source": "Liverpool Echo",
-      "title": "Gary Neville and Jamie Carragher disagree over Ronald Araujo selection as Liverpool point made",
-      "summary": "Sky Sports pundits Jamie Carragher and Gary Neville have both included Liverpool players in their Premier League team of the season so far",
-      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/gary-neville-jamie-carragher-disagree-35088834",
-      "amp": true,
-      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35088887.ece/ALTERNATES/s615/0_GettyImages-1875294778.jpg",
-      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35088887.ece/ALTERNATES/s1200/0_GettyImages-1875294778.jpg"
     },
     {
       "date": "2026-12-21",
@@ -2810,8 +2810,8 @@
   },
   "fullUpdated": "2026-12-22T12:16:19Z",
   "health": {
-    "football-data.org": "2026-12-22T12:15:49Z",
-    "News feeds": "2026-12-22T12:15:53Z",
+    "football-data.org": "2026-12-22T15:30:48Z",
+    "News feeds": "2026-12-22T15:30:51Z",
     "Claude": "2026-12-22T12:16:19Z"
   },
   "cups": {
