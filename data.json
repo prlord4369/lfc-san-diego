@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T17:30:52Z",
+  "updated": "2026-12-22T20:01:19Z",
   "venue": {
     "name": "Whiskey Girl",
     "address": "702 Fifth Ave (at G St), Gaslamp Quarter, San Diego, CA 92101",
@@ -1373,6 +1373,16 @@
   "news": [
     {
       "date": "2026-12-22",
+      "source": "Liverpool Echo",
+      "title": "Giovanni Leoni has two Liverpool targets in January as defender ends 15-month injury wait",
+      "summary": "Giovanni Leoni is back in first-team training with Liverpool after suffering serious knee injury in September 2025",
+      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/giovanni-leoni-two-liverpool-targets-35092337",
+      "amp": true,
+      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35093373.ece/ALTERNATES/s615/1_GettyImages-2311233644.jpg",
+      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35093373.ece/ALTERNATES/s1200/1_GettyImages-2311233644.jpg"
+    },
+    {
+      "date": "2026-12-22",
       "source": "Sky Sports",
       "title": "Arsenal's clashes with Man Utd and Liverpool among games live on Sky in February",
       "summary": "Arsenal's heavyweight matches against Liverpool and Manchester United are among the Premier League games to be shown live on Sky Sports in February.",
@@ -1389,16 +1399,6 @@
       "amp": true,
       "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article19159524.ece/ALTERNATES/s615/1_GettyImages-839824806.jpg",
       "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article19159524.ece/ALTERNATES/s1200/1_GettyImages-839824806.jpg"
-    },
-    {
-      "date": "2026-12-22",
-      "source": "Liverpool Echo",
-      "title": "Trent Alexander-Arnold transfer plea made as Liverpool urged to 'explore' £30m return deal",
-      "summary": "Former Liverpool winger Jermaine Pennant has urged his old club to make a move to re-sign Trent Alexander-Arnold from Real Madrid as well as look for another left-back",
-      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/trent-alexander-arnold-transfer-plea-35090219",
-      "amp": true,
-      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35090820.ece/ALTERNATES/s615/0_GettyImages-2306542892.jpg",
-      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35090820.ece/ALTERNATES/s1200/0_GettyImages-2306542892.jpg"
     },
     {
       "date": "2026-12-21",
@@ -2810,8 +2810,8 @@
   },
   "fullUpdated": "2026-12-22T12:16:19Z",
   "health": {
-    "football-data.org": "2026-12-22T17:30:46Z",
-    "News feeds": "2026-12-22T17:30:50Z",
+    "football-data.org": "2026-12-22T20:01:10Z",
+    "News feeds": "2026-12-22T20:01:17Z",
     "Claude": "2026-12-22T12:16:19Z"
   },
   "cups": {
