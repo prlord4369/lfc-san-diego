@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T03:35:20Z",
+  "updated": "2026-12-23T12:16:27Z",
   "venue": {
     "name": "Whiskey Girl",
     "address": "702 Fifth Ave (at G St), Gaslamp Quarter, San Diego, CA 92101",
@@ -903,7 +903,7 @@
       "watchAt": "whiskeygirl",
       "usLocked": false,
       "us": "NBC / Peacock",
-      "usUrl": "https://www.nbcsports.com/soccer/news/premier-league-festive-fixtures-how-to-watch-dates-details-as-holiday-season-arrives",
+      "usUrl": "https://www.nbcsports.com/soccer/news/premier-league-schedule-for-2026-27-season-released",
       "h2h": [
         {
           "date": "2017-02-04",
@@ -1105,8 +1105,8 @@
       "opp": "Nottingham Forest",
       "ha": "A",
       "comp": "FA Cup R3",
-      "scope": "domestic",
       "kickoff": "2027-01-09T17:15:00Z",
+      "scope": "domestic",
       "venueClosed": false,
       "watchAt": "whiskeygirl",
       "usLocked": false,
@@ -1117,8 +1117,8 @@
       "ha": "H",
       "comp": "Carabao Cup SF",
       "tbc": true,
-      "scope": "domestic",
       "kickoff": "2027-01-12T20:00:00Z",
+      "scope": "domestic",
       "venueClosed": false,
       "watchAt": "whiskeygirl",
       "usLocked": false,
@@ -1180,8 +1180,8 @@
       "ha": "A",
       "comp": "Carabao Cup SF",
       "tbc": true,
-      "scope": "domestic",
       "kickoff": "2027-02-02T20:00:00Z",
+      "scope": "domestic",
       "venueClosed": false,
       "watchAt": "whiskeygirl",
       "usLocked": false,
@@ -1347,35 +1347,36 @@
       "pos": "DF",
       "status": "out",
       "issue": "Suspension",
-      "detail": "He picked up his fifth Premier League yellow card against Tottenham and misses the Boxing Day trip to Hull City. He is also suspended for the first leg of the Carabao Cup semi-final against Crystal Palace.",
-      "reported": "2026-12-19",
+      "detail": "He picked up his fifth Premier League yellow card against Tottenham and cannot play at Hull City on Boxing Day. He is also set to miss the first leg of the Carabao Cup semi-final against Crystal Palace.",
       "source": "Liverpool FC",
-      "url": "https://www.liverpoolfc.com/news/ronald-araujo-suspended-for-hull-city-v-liverpool",
+      "url": "https://www.liverpoolfc.com/news/liverpools-injury-list-suspensions-and-availability",
+      "reported": "2026-12-20",
       "suspension": "yellows",
       "yellows": 5,
       "banFrom": "2026-12-19",
       "banGames": 1,
-      "banComp": "domestic"
+      "banComp": "domestic",
+      "banFromNote": ""
     },
     {
       "player": "Virgil van Dijk",
       "pos": "DF",
       "status": "doubt",
       "issue": "Knee",
-      "detail": "He has missed four matches with a knee problem, but Andoni Iraola says he is improving and hopes to use him at Hull on Boxing Day.",
-      "reported": "2026-12-20",
+      "detail": "He has missed the last four matches with a knee problem, and Iraola hopes to use him at Hull. He was pictured at training, but he did not appear in the later outdoor session, so his fitness remains unclear.",
       "source": "Liverpool.com",
-      "url": "https://www.liverpool.com/liverpool-fc-news/features/liverpool-injury-latest-return-vandijk-35080882"
+      "url": "https://www.liverpool.com/liverpool-fc-news/features/virgil-vandijk-injury-liverpool-training-35091724",
+      "reported": "2026-12-22"
     },
     {
       "player": "Ryan Gravenberch",
       "pos": "MF",
       "status": "out",
       "issue": "Heel",
-      "detail": "He is still not training with the group because of pain when wearing boots, and no return date has been set.",
-      "reported": "2026-12-20",
-      "source": "Liverpool FC",
-      "url": "https://www.liverpoolfc.com/news/liverpools-injury-list-suspensions-and-availability"
+      "detail": "He has not trained with the group because of pain while wearing boots, and he is expected to miss the Hull game. No return date has been set.",
+      "source": "Liverpool.com",
+      "url": "https://www.liverpool.com/liverpool-fc-news/features/virgil-vandijk-injury-liverpool-training-35091724",
+      "reported": "2026-12-22"
     },
     {
       "player": "Wataru Endo",
@@ -1383,9 +1384,9 @@
       "status": "out",
       "issue": "Muscle",
       "detail": "He is still recovering from a soleus muscle injury and is expected back in January.",
-      "reported": "2026-12-18",
       "source": "Liverpool.com",
-      "url": "https://www.liverpool.com/liverpool-fc-news/features/11-players-risk-missing-liverpool-35072923"
+      "url": "https://www.liverpool.com/liverpool-fc-news/features/11-players-risk-missing-liverpool-35072923",
+      "reported": "2026-12-18"
     },
     {
       "player": "Giovanni Leoni",
@@ -1393,29 +1394,29 @@
       "status": "out",
       "issue": "ACL",
       "detail": "He is nearing a return from ACL surgery, but the club wants at least one more friendly before he features for the first team.",
-      "reported": "2026-12-20",
       "source": "Liverpool FC",
-      "url": "https://www.liverpoolfc.com/news/liverpools-injury-list-suspensions-and-availability"
+      "url": "https://www.liverpoolfc.com/news/liverpools-injury-list-suspensions-and-availability",
+      "reported": "2026-12-20"
     },
     {
       "player": "Conor Bradley",
       "pos": "DF",
       "status": "out",
       "issue": "Knee",
-      "detail": "He is still working back from knee surgery and has no first-team return date.",
-      "reported": "2026-12-19",
-      "source": "This Is Anfield",
-      "url": "https://www.thisisanfield.com/2026/12/hugo-ekitike-liverpool-injury-return-update/"
+      "detail": "He is still working back from knee surgery and has not fully rejoined squad training. He is unlikely to be involved until the New Year.",
+      "source": "Liverpool.com",
+      "url": "https://www.liverpool.com/liverpool-fc-news/features/virgil-vandijk-injury-liverpool-training-35091724",
+      "reported": "2026-12-22"
     },
     {
       "player": "Hugo Ekitike",
       "pos": "FW",
       "status": "out",
       "issue": "Achilles",
-      "detail": "He has resumed outdoor work after his April Achilles rupture and targets a return next month, but he is not yet being considered for the first team.",
-      "reported": "2026-12-19",
-      "source": "This Is Anfield",
-      "url": "https://www.thisisanfield.com/2026/12/hugo-ekitike-liverpool-injury-return-update/"
+      "detail": "He is recovering from his April Achilles rupture and is unlikely to be involved until the New Year.",
+      "source": "Liverpool.com",
+      "url": "https://www.liverpool.com/liverpool-fc-news/features/virgil-vandijk-injury-liverpool-training-35091724",
+      "reported": "2026-12-22"
     }
   ],
   "news": [
@@ -2856,11 +2857,11 @@
     "headlinesFor": null,
     "checked": "2026-12-23"
   },
-  "fullUpdated": "2026-12-22T12:16:19Z",
+  "fullUpdated": "2026-12-23T12:16:25Z",
   "health": {
-    "football-data.org": "2026-12-23T03:35:06Z",
-    "News feeds": "2026-12-23T03:35:11Z",
-    "Claude": "2026-12-22T12:16:19Z"
+    "football-data.org": "2026-12-23T12:15:53Z",
+    "News feeds": "2026-12-23T12:15:58Z",
+    "Claude": "2026-12-23T12:16:25Z"
   },
   "cups": {
     "lc": {
