@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T17:31:08Z",
+  "updated": "2026-12-23T20:01:04Z",
   "venue": {
     "name": "Whiskey Girl",
     "address": "702 Fifth Ave (at G St), Gaslamp Quarter, San Diego, CA 92101",
@@ -1431,6 +1431,15 @@
     },
     {
       "date": "2026-12-23",
+      "source": "The Guardian",
+      "title": "Cody Gakpo divides opinion but he is a very effective player for Liverpool",
+      "summary": "The forward has never felt like a main character but his display against Spurs was a reminder of what he can do",
+      "url": "https://www.theguardian.com/football/2026/dec/23/cody-gakpo-liverpool-spurs-forward-player",
+      "img": "https://i.guim.co.uk/img/media/1dab8dd72f55fd3b0edb728e37ac04a1d71f2098/407_0_4282_3424/master/4282.jpg?width=460&quality=85&auto=format&fit=max&s=d1dc72cdc8ff574656f1894a8b9c6233",
+      "big": "https://i.guim.co.uk/img/media/1dab8dd72f55fd3b0edb728e37ac04a1d71f2098/407_0_4282_3424/master/4282.jpg?width=700&quality=85&auto=format&fit=max&s=06f3dacab4c052c6244c114bdc097d61"
+    },
+    {
+      "date": "2026-12-23",
       "source": "BBC Sport",
       "title": "Ekitike, Bradley recovery 'slower than expected' - Iraola",
       "summary": "Andoni Iraola confirms Giovanni Leoni is set to return for Liverpool but both Conor Bradley and Hugo Ekitike have suffered minor setbacks.",
@@ -1502,15 +1511,6 @@
       "url": "https://www.bbc.co.uk/sport/football/articles/cr5y1yz7g0k3o",
       "img": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/0112/live/24de22a0-fbeb-11f1-a108-ebdb8a0af33b.jpg",
       "big": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/0112/live/24de22a0-fbeb-11f1-a108-ebdb8a0af33b.jpg"
-    },
-    {
-      "date": "2026-12-19",
-      "source": "The Guardian",
-      "title": "Unhappy De Zerbi says Spurs denied ‘clear penalty’ in defeat at Liverpool",
-      "summary": "Head coach confronts referee after the match",
-      "url": "https://www.theguardian.com/football/2026/dec/19/unhappy-de-zerbi-says-spurs-denied-clear-penalty-in-defeat-at-liverpool",
-      "img": "https://i.guim.co.uk/img/media/970c14047b5e5cce5cb68f41e2539f3d2a41a155/264_0_3600_2880/master/3600.jpg?width=460&quality=85&auto=format&fit=max&s=620147d49a62ae5706740fb6a7e4729c",
-      "big": "https://i.guim.co.uk/img/media/970c14047b5e5cce5cb68f41e2539f3d2a41a155/264_0_3600_2880/master/3600.jpg?width=700&quality=85&auto=format&fit=max&s=cff556c2a576183c4e94740166ff41e1"
     },
     {
       "date": "2026-12-19",
@@ -2859,8 +2859,8 @@
   },
   "fullUpdated": "2026-12-23T12:16:25Z",
   "health": {
-    "football-data.org": "2026-12-23T17:30:56Z",
-    "News feeds": "2026-12-23T17:31:04Z",
+    "football-data.org": "2026-12-23T20:00:52Z",
+    "News feeds": "2026-12-23T20:01:02Z",
     "Claude": "2026-12-23T12:16:25Z"
   },
   "cups": {
