@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T12:16:27Z",
+  "updated": "2026-12-23T15:31:05Z",
   "venue": {
     "name": "Whiskey Girl",
     "address": "702 Fifth Ave (at G St), Gaslamp Quarter, San Diego, CA 92101",
@@ -1188,7 +1188,7 @@
       "timeLocked": false
     },
     {
-      "kickoff": "2027-02-06T15:00:00Z",
+      "kickoff": "2027-02-07T16:30:00Z",
       "opp": "Arsenal",
       "ha": "A",
       "comp": "Premier League",
@@ -1198,7 +1198,7 @@
       "usLocked": false
     },
     {
-      "kickoff": "2027-02-10T20:00:00Z",
+      "kickoff": "2027-02-10T19:30:00Z",
       "opp": "Coventry City",
       "ha": "A",
       "comp": "Premier League",
@@ -1208,7 +1208,7 @@
       "usLocked": false
     },
     {
-      "kickoff": "2027-02-20T15:00:00Z",
+      "kickoff": "2027-02-21T14:00:00Z",
       "opp": "Hull City",
       "ha": "H",
       "comp": "Premier League",
@@ -1218,7 +1218,7 @@
       "usLocked": false
     },
     {
-      "kickoff": "2027-02-27T15:00:00Z",
+      "kickoff": "2027-02-27T17:30:00Z",
       "opp": "Tottenham Hotspur",
       "ha": "A",
       "comp": "Premier League",
@@ -2859,8 +2859,8 @@
   },
   "fullUpdated": "2026-12-23T12:16:25Z",
   "health": {
-    "football-data.org": "2026-12-23T12:15:53Z",
-    "News feeds": "2026-12-23T12:15:58Z",
+    "football-data.org": "2026-12-23T15:30:54Z",
+    "News feeds": "2026-12-23T15:31:02Z",
     "Claude": "2026-12-23T12:16:25Z"
   },
   "cups": {
