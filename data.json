@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T23:30:57Z",
+  "updated": "2026-12-24T03:39:34Z",
   "venue": {
     "name": "Whiskey Girl",
     "address": "702 Fifth Ave (at G St), Gaslamp Quarter, San Diego, CA 92101",
@@ -356,10 +356,10 @@
         "espn": true
       }
     ],
-    "checked": "2026-12-23"
+    "checked": "2026-12-24"
   },
   "table": {
-    "asof": "2026-12-23",
+    "asof": "2026-12-24",
     "source": "Premier League",
     "url": "https://www.premierleague.com/en/tables",
     "rows": [
@@ -1426,8 +1426,8 @@
       "title": "Premier League news: Iraola dismisses Ngumoha Bayern links; Arteta wary of rushing Saka",
       "summary": "The Liverpool head coach has said Rio Ngumoha is in ‘a really good place’ at Anfield and he is not concerned about links with Bayern Munich",
       "url": "https://www.theguardian.com/football/2026/dec/23/premier-league-news-mikel-arteta-arsenal-bukayo-saka-injury-return-date-sunderland-liverpool",
-      "img": "https://i.guim.co.uk/img/media/05cd2466bea4b88f39f4530f5d21cb190750eeaa/0_0_6254_5002/master/6254.jpg?width=460&quality=85&auto=format&fit=max&s=06e313d90e39e97b03f26dbc94bdfbe9",
-      "big": "https://i.guim.co.uk/img/media/05cd2466bea4b88f39f4530f5d21cb190750eeaa/0_0_6254_5002/master/6254.jpg?width=700&quality=85&auto=format&fit=max&s=278eae80e7a3145d212ef9de3dcc590d"
+      "img": "https://i.guim.co.uk/img/media/f4f89413c9659fea46ebd93e47f8138fe72a08c9/282_0_3111_2489/master/3111.jpg?width=460&quality=85&auto=format&fit=max&s=6b042a2391e9bf3a79248a4360101bd5",
+      "big": "https://i.guim.co.uk/img/media/f4f89413c9659fea46ebd93e47f8138fe72a08c9/282_0_3111_2489/master/3111.jpg?width=700&quality=85&auto=format&fit=max&s=6182f154b9df0f311f1fd346ba4e4a5b"
     },
     {
       "date": "2026-12-23",
@@ -1558,7 +1558,7 @@
     }
   ],
   "clTable": {
-    "asof": "2026-12-23",
+    "asof": "2026-12-24",
     "source": "UEFA",
     "url": "https://www.uefa.com/uefachampionsleague/standings/",
     "rows": [
@@ -2048,7 +2048,7 @@
         "big": "assets/club/gallery/1nooFS74KndHa9YGcfERu2LT1jEcYoH0X-1600.jpg"
       }
     ],
-    "checked": "2026-12-23"
+    "checked": "2026-12-24"
   },
   "venues": {
     "whiskeygirl": {
@@ -2855,12 +2855,12 @@
     ],
     "headlines": [],
     "headlinesFor": null,
-    "checked": "2026-12-23"
+    "checked": "2026-12-24"
   },
   "fullUpdated": "2026-12-23T12:16:25Z",
   "health": {
-    "football-data.org": "2026-12-23T23:30:49Z",
-    "News feeds": "2026-12-23T23:30:55Z",
+    "football-data.org": "2026-12-24T03:39:23Z",
+    "News feeds": "2026-12-24T03:39:28Z",
     "Claude": "2026-12-23T12:16:25Z"
   },
   "cups": {
@@ -3340,7 +3340,7 @@
       ],
       "scan": {
         "SF": {
-          "on": "2026-12-23",
+          "on": "2026-12-24",
           "days": [
             "20270112",
             "20270113",
@@ -3741,7 +3741,7 @@
       "done": [],
       "scan": {
         "R3": {
-          "on": "2026-12-23",
+          "on": "2026-12-24",
           "days": [
             "20270108",
             "20270109",
