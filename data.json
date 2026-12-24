@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T20:00:56Z",
+  "updated": "2026-12-24T23:30:59Z",
   "venue": {
     "name": "Whiskey Girl",
     "address": "702 Fifth Ave (at G St), Gaslamp Quarter, San Diego, CA 92101",
@@ -1422,6 +1422,16 @@
     {
       "date": "2026-12-24",
       "source": "Liverpool Echo",
+      "title": "Jurgen Klopp looks dramatically different as ex-Liverpool boss loses three stone",
+      "summary": "Former Liverpool boss Jurgen Klopp has undergone a remarkable transformation since leaving Anfield and returning to Germany",
+      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-germany-jurgen-klopp-transformation-35104386",
+      "amp": true,
+      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35104266.ece/ALTERNATES/s615/0_GettyImages-2200762693jpgJur.jpg",
+      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35104266.ece/ALTERNATES/s1200/0_GettyImages-2200762693jpgJur.jpg"
+    },
+    {
+      "date": "2026-12-24",
+      "source": "Liverpool Echo",
       "title": "Alexis Mac Allister may finally get what he wants at Liverpool - but just not yet",
       "summary": "Alexis Mac Allister is in talks with Liverpool over a new contract, however, there is a reason they may take longer to conclude",
       "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/alexis-mac-allister-finally-what-35102709",
@@ -1437,16 +1447,6 @@
       "url": "https://www.bbc.co.uk/sport/football/articles/cme33101z2pzo",
       "img": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/3a63/live/d7dc3750-fd5f-11f1-b462-6bbda1ac84cb.png",
       "big": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/3a63/live/d7dc3750-fd5f-11f1-b462-6bbda1ac84cb.png"
-    },
-    {
-      "date": "2026-12-24",
-      "source": "Liverpool Echo",
-      "title": "Liverpool close in on new technical director as Julian Ward reshapes recruitment team",
-      "summary": "Liverpool are closing in on appointing Manu Fajardo from Real Betis as the club's new technical director",
-      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-close-new-technical-director-35102084",
-      "amp": true,
-      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35102088.ece/ALTERNATES/s615/1_GettyImages-2287584924.jpg",
-      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35102088.ece/ALTERNATES/s1200/1_GettyImages-2287584924.jpg"
     },
     {
       "date": "2026-12-24",
@@ -2858,8 +2858,8 @@
   },
   "fullUpdated": "2026-12-24T12:16:20Z",
   "health": {
-    "football-data.org": "2026-12-24T20:00:49Z",
-    "News feeds": "2026-12-24T20:00:54Z",
+    "football-data.org": "2026-12-24T23:30:51Z",
+    "News feeds": "2026-12-24T23:30:55Z",
     "Claude": "2026-12-24T12:16:20Z"
   },
   "cups": {
