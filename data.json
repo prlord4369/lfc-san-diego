@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T12:16:24Z",
+  "updated": "2026-12-24T15:30:59Z",
   "venue": {
     "name": "Whiskey Girl",
     "address": "702 Fifth Ave (at G St), Gaslamp Quarter, San Diego, CA 92101",
@@ -1422,6 +1422,25 @@
     {
       "date": "2026-12-24",
       "source": "BBC Sport",
+      "title": "Sutton's predictions v Everything Everything drummer Michael Spearman",
+      "summary": "BBC Sport football expert Chris Sutton takes on Everything Everything drummer Michael Spearman, plus the BBC readers and AI, with his predictions for this weekend's Premier League…",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cme33101z2pzo",
+      "img": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/3a63/live/d7dc3750-fd5f-11f1-b462-6bbda1ac84cb.png",
+      "big": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/3a63/live/d7dc3750-fd5f-11f1-b462-6bbda1ac84cb.png"
+    },
+    {
+      "date": "2026-12-24",
+      "source": "Liverpool Echo",
+      "title": "Liverpool close in on new technical director as Julian Ward reshapes recruitment team",
+      "summary": "Liverpool are closing in on appointing Manu Fajardo from Real Betis as the club's new technical director",
+      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-close-new-technical-director-35102084",
+      "amp": true,
+      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35102088.ece/ALTERNATES/s615/1_GettyImages-2287584924.jpg",
+      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35102088.ece/ALTERNATES/s1200/1_GettyImages-2287584924.jpg"
+    },
+    {
+      "date": "2026-12-24",
+      "source": "BBC Sport",
       "title": "Liverpool favour Fajardo as new technical director",
       "summary": "Real Betis sporting director Manu Fajardo is expected to become Liverpool's technical director after the January transfer window.",
       "url": "https://www.bbc.co.uk/sport/football/articles/cmwyyxrj9g3wo",
@@ -1437,16 +1456,6 @@
       "amp": true,
       "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35101222.ece/ALTERNATES/s615/0_Gettymages-2311233635.jpg",
       "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35101222.ece/ALTERNATES/s1200/0_Gettymages-2311233635.jpg"
-    },
-    {
-      "date": "2026-12-23",
-      "source": "Liverpool Echo",
-      "title": "Alan Shearer sends Hugo Ekitike Liverpool injury warning and explains Alexander Isak struggles",
-      "summary": "The Premier League's all-time leading goalscorer, Alan Shearer, has been talking Liverpool trio Hugo Ekitike, Alexander Isak and Trey Nyoni",
-      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/alan-shearer-sends-hugo-ekitike-35099477",
-      "amp": true,
-      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article34273547.ece/ALTERNATES/s615/1_GettyImages-2242028326.jpg",
-      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article34273547.ece/ALTERNATES/s1200/1_GettyImages-2242028326.jpg"
     },
     {
       "date": "2026-12-23",
@@ -1519,15 +1528,6 @@
       "url": "https://www.bbc.co.uk/sport/football/articles/cr5y1yz7g0k3o",
       "img": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/0112/live/24de22a0-fbeb-11f1-a108-ebdb8a0af33b.jpg",
       "big": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/0112/live/24de22a0-fbeb-11f1-a108-ebdb8a0af33b.jpg"
-    },
-    {
-      "date": "2026-12-19",
-      "source": "Sky Sports",
-      "title": "Gakpo hits double to haunt Spurs again as Liverpool go third",
-      "summary": "Cody Gakpo's double ensured Liverpool moved up to third in the Premier League after a 2-1 victory over Tottenham at Anfield.",
-      "url": "https://www.skysports.com/football/liverpool-vs-tottenham-hotspur/report/559600",
-      "img": "https://e0.365dm.com/26/12/768x432/skysports-cody-gakpo-liverpool_7437890.jpg?20261219195047",
-      "big": "https://e0.365dm.com/26/12/1600x900/skysports-cody-gakpo-liverpool_7437890.jpg?20261219195047"
     }
   ],
   "outlets": [
@@ -2858,8 +2858,8 @@
   },
   "fullUpdated": "2026-12-24T12:16:20Z",
   "health": {
-    "football-data.org": "2026-12-24T12:15:47Z",
-    "News feeds": "2026-12-24T12:15:52Z",
+    "football-data.org": "2026-12-24T15:30:51Z",
+    "News feeds": "2026-12-24T15:30:56Z",
     "Claude": "2026-12-24T12:16:20Z"
   },
   "cups": {
