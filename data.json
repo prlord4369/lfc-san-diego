@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T03:39:34Z",
+  "updated": "2026-12-24T12:16:24Z",
   "venue": {
     "name": "Whiskey Girl",
     "address": "702 Fifth Ave (at G St), Gaslamp Quarter, San Diego, CA 92101",
@@ -903,7 +903,7 @@
       "watchAt": "whiskeygirl",
       "usLocked": false,
       "us": "NBC / Peacock",
-      "usUrl": "https://www.nbcsports.com/soccer/news/premier-league-schedule-for-2026-27-season-released",
+      "usUrl": "https://www.nbcsports.com/pressbox/press-releases/premier-league-festive-fixtures-continue-this-weekend-with-seven-matches-on-boxing-day-sat-dec-26-and-record-three-weekend-matches-on-nbc",
       "h2h": [
         {
           "date": "2017-02-04",
@@ -1102,23 +1102,23 @@
       }
     },
     {
+      "comp": "FA Cup R3",
       "opp": "Nottingham Forest",
       "ha": "A",
-      "comp": "FA Cup R3",
-      "kickoff": "2027-01-09T17:15:00Z",
       "scope": "domestic",
+      "kickoff": "2027-01-09T17:15:00Z",
       "venueClosed": false,
       "watchAt": "whiskeygirl",
       "usLocked": false,
       "timeLocked": false
     },
     {
+      "comp": "Carabao Cup SF",
       "opp": "Crystal Palace",
       "ha": "H",
-      "comp": "Carabao Cup SF",
       "tbc": true,
-      "kickoff": "2027-01-12T20:00:00Z",
       "scope": "domestic",
+      "kickoff": "2027-01-12T20:00:00Z",
       "venueClosed": false,
       "watchAt": "whiskeygirl",
       "usLocked": false,
@@ -1176,12 +1176,12 @@
       "usLocked": false
     },
     {
+      "comp": "Carabao Cup SF",
       "opp": "Crystal Palace",
       "ha": "A",
-      "comp": "Carabao Cup SF",
       "tbc": true,
-      "kickoff": "2027-02-02T20:00:00Z",
       "scope": "domestic",
+      "kickoff": "2027-02-02T20:00:00Z",
       "venueClosed": false,
       "watchAt": "whiskeygirl",
       "usLocked": false,
@@ -1347,63 +1347,62 @@
       "pos": "DF",
       "status": "out",
       "issue": "Suspension",
-      "detail": "He picked up his fifth Premier League yellow card against Tottenham and cannot play at Hull City on Boxing Day. He is also set to miss the first leg of the Carabao Cup semi-final against Crystal Palace.",
+      "detail": "He picked up his fifth Premier League yellow card against Tottenham and misses the Hull City game. He is also set to miss the first leg of the Carabao Cup semi-final against Crystal Palace.",
       "source": "Liverpool FC",
-      "url": "https://www.liverpoolfc.com/news/liverpools-injury-list-suspensions-and-availability",
-      "reported": "2026-12-20",
+      "url": "https://www.liverpoolfc.com/news/hull-city-v-liverpool-team-news-boxing-day",
+      "reported": "2026-12-23",
       "suspension": "yellows",
       "yellows": 5,
       "banFrom": "2026-12-19",
       "banGames": 1,
-      "banComp": "domestic",
-      "banFromNote": ""
+      "banComp": "domestic"
     },
     {
       "player": "Virgil van Dijk",
       "pos": "DF",
       "status": "doubt",
       "issue": "Knee",
-      "detail": "He has missed the last four matches with a knee problem, and Iraola hopes to use him at Hull. He was pictured at training, but he did not appear in the later outdoor session, so his fitness remains unclear.",
-      "source": "Liverpool.com",
-      "url": "https://www.liverpool.com/liverpool-fc-news/features/virgil-vandijk-injury-liverpool-training-35091724",
-      "reported": "2026-12-22"
+      "detail": "He has missed the last four matches with a knee problem and had not returned to team training by Wednesday. Iraola says he is not ruled out for Hull, but his availability is still uncertain.",
+      "source": "This Is Anfield",
+      "url": "https://www.thisisanfield.com/2026/12/virgil-van-dijk-still-uncertain-for-hull-injury-latest/",
+      "reported": "2026-12-23"
     },
     {
       "player": "Ryan Gravenberch",
       "pos": "MF",
       "status": "out",
       "issue": "Heel",
-      "detail": "He has not trained with the group because of pain while wearing boots, and he is expected to miss the Hull game. No return date has been set.",
-      "source": "Liverpool.com",
-      "url": "https://www.liverpool.com/liverpool-fc-news/features/virgil-vandijk-injury-liverpool-training-35091724",
-      "reported": "2026-12-22"
+      "detail": "He is still struggling with pain while wearing boots and is set to remain out for the Hull game. No return date has been set.",
+      "source": "Liverpool FC",
+      "url": "https://www.liverpoolfc.com/news/hull-city-v-liverpool-team-news-boxing-day",
+      "reported": "2026-12-23"
     },
     {
       "player": "Wataru Endo",
       "pos": "MF",
       "status": "out",
       "issue": "Muscle",
-      "detail": "He is still recovering from a soleus muscle injury and is expected back in January.",
-      "source": "Liverpool.com",
-      "url": "https://www.liverpool.com/liverpool-fc-news/features/11-players-risk-missing-liverpool-35072923",
-      "reported": "2026-12-18"
+      "detail": "He is still recovering from a soleus muscle injury and misses the Hull game.",
+      "source": "Liverpool FC",
+      "url": "https://www.liverpoolfc.com/news/hull-city-v-liverpool-team-news-boxing-day",
+      "reported": "2026-12-23"
     },
     {
       "player": "Giovanni Leoni",
       "pos": "DF",
-      "status": "out",
+      "status": "doubt",
       "issue": "ACL",
-      "detail": "He is nearing a return from ACL surgery, but the club wants at least one more friendly before he features for the first team.",
-      "source": "Liverpool FC",
-      "url": "https://www.liverpoolfc.com/news/liverpools-injury-list-suspensions-and-availability",
-      "reported": "2026-12-20"
+      "detail": "He has returned to team training after his ACL injury and could be in the matchday squad at Hull for his first minutes, but no decision has been made.",
+      "source": "This Is Anfield",
+      "url": "https://www.thisisanfield.com/2026/12/virgil-van-dijk-still-uncertain-for-hull-injury-latest/",
+      "reported": "2026-12-23"
     },
     {
       "player": "Conor Bradley",
       "pos": "DF",
       "status": "out",
       "issue": "Knee",
-      "detail": "He is still working back from knee surgery and has not fully rejoined squad training. He is unlikely to be involved until the New Year.",
+      "detail": "He is still working back from knee surgery and is unlikely to be involved until the New Year.",
       "source": "Liverpool.com",
       "url": "https://www.liverpool.com/liverpool-fc-news/features/virgil-vandijk-injury-liverpool-training-35091724",
       "reported": "2026-12-22"
@@ -1421,6 +1420,35 @@
   ],
   "news": [
     {
+      "date": "2026-12-24",
+      "source": "BBC Sport",
+      "title": "Liverpool favour Fajardo as new technical director",
+      "summary": "Real Betis sporting director Manu Fajardo is expected to become Liverpool's technical director after the January transfer window.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmwyyxrj9g3wo",
+      "img": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/4ee7/live/a0df5480-ff85-11f1-9fa0-6d7365de9e4a.jpg",
+      "big": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/4ee7/live/a0df5480-ff85-11f1-9fa0-6d7365de9e4a.jpg"
+    },
+    {
+      "date": "2026-12-24",
+      "source": "Liverpool Echo",
+      "title": "Former Liverpool favourite makes exciting Florian Wirtz prediction - 'We know his level'",
+      "summary": "Ex-Liverpool midfielder Lucas Leiva highlights the importance of the in-form Florian Wirtz at Anfield",
+      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/former-liverpool-favourite-makes-exciting-35100624",
+      "amp": true,
+      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35101222.ece/ALTERNATES/s615/0_Gettymages-2311233635.jpg",
+      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35101222.ece/ALTERNATES/s1200/0_Gettymages-2311233635.jpg"
+    },
+    {
+      "date": "2026-12-23",
+      "source": "Liverpool Echo",
+      "title": "Alan Shearer sends Hugo Ekitike Liverpool injury warning and explains Alexander Isak struggles",
+      "summary": "The Premier League's all-time leading goalscorer, Alan Shearer, has been talking Liverpool trio Hugo Ekitike, Alexander Isak and Trey Nyoni",
+      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/alan-shearer-sends-hugo-ekitike-35099477",
+      "amp": true,
+      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article34273547.ece/ALTERNATES/s615/1_GettyImages-2242028326.jpg",
+      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article34273547.ece/ALTERNATES/s1200/1_GettyImages-2242028326.jpg"
+    },
+    {
       "date": "2026-12-23",
       "source": "The Guardian",
       "title": "Premier League news: Iraola dismisses Ngumoha Bayern links; Arteta wary of rushing Saka",
@@ -1432,7 +1460,7 @@
     {
       "date": "2026-12-23",
       "source": "The Guardian",
-      "title": "Cody Gakpo divides opinion but he is a very effective player for Liverpool",
+      "title": "Cody Gakpo divides opinion but he is an effective player for Liverpool",
       "summary": "The forward has never felt like a main character but his display against Spurs was a reminder of what he can do",
       "url": "https://www.theguardian.com/football/2026/dec/23/cody-gakpo-liverpool-spurs-forward-player",
       "img": "https://i.guim.co.uk/img/media/1dab8dd72f55fd3b0edb728e37ac04a1d71f2098/407_0_4282_3424/master/4282.jpg?width=460&quality=85&auto=format&fit=max&s=d1dc72cdc8ff574656f1894a8b9c6233",
@@ -1449,32 +1477,12 @@
     },
     {
       "date": "2026-12-22",
-      "source": "Liverpool Echo",
-      "title": "Rio Ngumoha drops fresh hint on Liverpool future as message sent to supporters",
-      "summary": "Rio Ngumoha has dropped a fresh hint over his future at Liverpool amid ongoing transfer interest from Bayern Munich",
-      "url": "https://www.liverpoolecho.co.uk/sport/football/transfer-news/liverpool-rio-ngumoha-bayern-munich-35093815",
-      "amp": true,
-      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35093816.ece/ALTERNATES/s615/0_Screenshot-2026-12-22-223203.png",
-      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35093816.ece/ALTERNATES/s1200/0_Screenshot-2026-12-22-223203.png"
-    },
-    {
-      "date": "2026-12-22",
       "source": "The Guardian",
       "title": "‘I prefer to lose than be dishonest’: De Zerbi claims Spurs will not play-act for penalties",
       "summary": "Italian feels side deserved spot-kick against Liverpool",
       "url": "https://www.theguardian.com/football/2026/dec/22/roberto-de-zerbi-spurs-not-play-act-penalties",
       "img": "https://i.guim.co.uk/img/media/10b110367433e8304760ed712257378fce558143/1151_235_2765_2212/master/2765.jpg?width=460&quality=85&auto=format&fit=max&s=bff8319a437ae5793ee3da48e00082de",
       "big": "https://i.guim.co.uk/img/media/10b110367433e8304760ed712257378fce558143/1151_235_2765_2212/master/2765.jpg?width=700&quality=85&auto=format&fit=max&s=a180807dd26feefd4e2a21fc528585a4"
-    },
-    {
-      "date": "2026-12-22",
-      "source": "Liverpool Echo",
-      "title": "Giovanni Leoni has two Liverpool targets in January as defender ends 15-month injury wait",
-      "summary": "Giovanni Leoni is back in first-team training with Liverpool after suffering serious knee injury in September 2025",
-      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/giovanni-leoni-two-liverpool-targets-35092337",
-      "amp": true,
-      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35093373.ece/ALTERNATES/s615/1_GettyImages-2311233644.jpg",
-      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35093373.ece/ALTERNATES/s1200/1_GettyImages-2311233644.jpg"
     },
     {
       "date": "2026-12-22",
@@ -1520,15 +1528,6 @@
       "url": "https://www.skysports.com/football/liverpool-vs-tottenham-hotspur/report/559600",
       "img": "https://e0.365dm.com/26/12/768x432/skysports-cody-gakpo-liverpool_7437890.jpg?20261219195047",
       "big": "https://e0.365dm.com/26/12/1600x900/skysports-cody-gakpo-liverpool_7437890.jpg?20261219195047"
-    },
-    {
-      "date": "2026-12-19",
-      "source": "BBC Sport",
-      "title": "Gakpo stars while Solanke flops - player ratings for Liverpool v Spurs",
-      "summary": "How Liverpool and Tottenham's players rated in their Premier League match at Anfield.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/crkgvg1k3qdyo",
-      "img": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/3047/live/74ef73b0-fbdd-11f1-b5f9-8b264c658e18.jpg",
-      "big": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/3047/live/74ef73b0-fbdd-11f1-b5f9-8b264c658e18.jpg"
     }
   ],
   "outlets": [
@@ -2857,11 +2856,11 @@
     "headlinesFor": null,
     "checked": "2026-12-24"
   },
-  "fullUpdated": "2026-12-23T12:16:25Z",
+  "fullUpdated": "2026-12-24T12:16:20Z",
   "health": {
-    "football-data.org": "2026-12-24T03:39:23Z",
-    "News feeds": "2026-12-24T03:39:28Z",
-    "Claude": "2026-12-23T12:16:25Z"
+    "football-data.org": "2026-12-24T12:15:47Z",
+    "News feeds": "2026-12-24T12:15:52Z",
+    "Claude": "2026-12-24T12:16:20Z"
   },
   "cups": {
     "lc": {
