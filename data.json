@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T03:20:29Z",
+  "updated": "2026-12-25T12:16:19Z",
   "venue": {
     "name": "Whiskey Girl",
     "address": "702 Fifth Ave (at G St), Gaslamp Quarter, San Diego, CA 92101",
@@ -1116,8 +1116,8 @@
       "comp": "Carabao Cup SF",
       "opp": "Crystal Palace",
       "ha": "H",
-      "tbc": true,
       "scope": "domestic",
+      "tbc": true,
       "kickoff": "2027-01-12T20:00:00Z",
       "venueClosed": false,
       "watchAt": "whiskeygirl",
@@ -1179,8 +1179,8 @@
       "comp": "Carabao Cup SF",
       "opp": "Crystal Palace",
       "ha": "A",
-      "tbc": true,
       "scope": "domestic",
+      "tbc": true,
       "kickoff": "2027-02-02T20:00:00Z",
       "venueClosed": false,
       "watchAt": "whiskeygirl",
@@ -1347,97 +1347,116 @@
       "pos": "DF",
       "status": "out",
       "issue": "Suspension",
-      "detail": "He picked up his fifth Premier League yellow card against Tottenham and misses the Hull City game. He is also set to miss the first leg of the Carabao Cup semi-final against Crystal Palace.",
-      "source": "Liverpool FC",
-      "url": "https://www.liverpoolfc.com/news/hull-city-v-liverpool-team-news-boxing-day",
-      "reported": "2026-12-23",
+      "detail": "He picked up his fifth Premier League yellow card of the season against Tottenham, which triggers a one-match ban for the Hull game.",
+      "source": "This Is Anfield",
+      "url": "https://www.thisisanfield.com/2026/12/hull-vs-liverpool-preview-team-news-lineups-tv-info-more/",
+      "reported": "2026-12-24",
       "suspension": "yellows",
       "yellows": 5,
       "banFrom": "2026-12-19",
       "banGames": 1,
-      "banComp": "domestic"
+      "banComp": "domestic",
+      "issue_note": ""
     },
     {
       "player": "Virgil van Dijk",
       "pos": "DF",
       "status": "doubt",
       "issue": "Knee",
-      "detail": "He has missed the last four matches with a knee problem and had not returned to team training by Wednesday. Iraola says he is not ruled out for Hull, but his availability is still uncertain.",
+      "detail": "He has missed the last four matches with a knee problem and had not trained with the team this week, so Iraola says the club will wait and see.",
       "source": "This Is Anfield",
       "url": "https://www.thisisanfield.com/2026/12/virgil-van-dijk-still-uncertain-for-hull-injury-latest/",
-      "reported": "2026-12-23"
+      "reported": "2026-12-24"
     },
     {
       "player": "Ryan Gravenberch",
       "pos": "MF",
       "status": "out",
       "issue": "Heel",
-      "detail": "He is still struggling with pain while wearing boots and is set to remain out for the Hull game. No return date has been set.",
+      "detail": "He is making progress but the trip to Hull is likely to come too soon, so he is out for the Boxing Day game.",
       "source": "Liverpool FC",
       "url": "https://www.liverpoolfc.com/news/hull-city-v-liverpool-team-news-boxing-day",
-      "reported": "2026-12-23"
+      "reported": "2026-12-24"
     },
     {
       "player": "Wataru Endo",
       "pos": "MF",
       "status": "out",
       "issue": "Muscle",
-      "detail": "He is still recovering from a soleus muscle injury and misses the Hull game.",
-      "source": "Liverpool FC",
-      "url": "https://www.liverpoolfc.com/news/hull-city-v-liverpool-team-news-boxing-day",
-      "reported": "2026-12-23"
+      "detail": "He is still recovering from a muscle injury and is listed out for the Hull game.",
+      "source": "ESPN",
+      "url": "https://www.espn.com/soccer/story/_/id/50871507/liverpool-vs-hull-city-team-news-injury-updates",
+      "reported": "2026-12-24"
     },
     {
       "player": "Giovanni Leoni",
       "pos": "DF",
       "status": "doubt",
       "issue": "ACL",
-      "detail": "He has returned to team training after his ACL injury and could be in the matchday squad at Hull for his first minutes, but no decision has been made.",
+      "detail": "He is back in team training after his ACL injury and could be in the matchday squad, but no decision has been made.",
       "source": "This Is Anfield",
       "url": "https://www.thisisanfield.com/2026/12/virgil-van-dijk-still-uncertain-for-hull-injury-latest/",
-      "reported": "2026-12-23"
+      "reported": "2026-12-24"
     },
     {
       "player": "Conor Bradley",
       "pos": "DF",
       "status": "out",
       "issue": "Knee",
-      "detail": "He is still working back from knee surgery and is unlikely to be involved until the New Year.",
-      "source": "Liverpool.com",
-      "url": "https://www.liverpool.com/liverpool-fc-news/features/virgil-vandijk-injury-liverpool-training-35091724",
-      "reported": "2026-12-22"
+      "detail": "He is still working back from knee surgery and Iraola says his comeback is slower than expected, so he is out for Hull.",
+      "source": "This Is Anfield",
+      "url": "https://www.thisisanfield.com/2026/12/hull-vs-liverpool-preview-team-news-lineups-tv-info-more/",
+      "reported": "2026-12-24"
     },
     {
       "player": "Hugo Ekitike",
       "pos": "FW",
       "status": "out",
       "issue": "Achilles",
-      "detail": "He is recovering from his April Achilles rupture and is unlikely to be involved until the New Year.",
-      "source": "Liverpool.com",
-      "url": "https://www.liverpool.com/liverpool-fc-news/features/virgil-vandijk-injury-liverpool-training-35091724",
-      "reported": "2026-12-22"
+      "detail": "He is recovering from his Achilles rupture and Iraola says his comeback is slower than expected, so he is out for Hull.",
+      "source": "This Is Anfield",
+      "url": "https://www.thisisanfield.com/2026/12/hull-vs-liverpool-preview-team-news-lineups-tv-info-more/",
+      "reported": "2026-12-24"
     }
   ],
   "news": [
     {
-      "date": "2026-12-24",
-      "source": "Liverpool Echo",
-      "title": "Jurgen Klopp looks dramatically different as ex-Liverpool boss loses three stone",
-      "summary": "Former Liverpool boss Jurgen Klopp has undergone a remarkable transformation since leaving Anfield and returning to Germany",
-      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-germany-jurgen-klopp-transformation-35104386",
-      "amp": true,
-      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35104266.ece/ALTERNATES/s615/0_GettyImages-2200762693jpgJur.jpg",
-      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35104266.ece/ALTERNATES/s1200/0_GettyImages-2200762693jpgJur.jpg"
+      "date": "2026-12-25",
+      "source": "The Guardian",
+      "title": "‘No doubt’: Iraola insists Szoboszlai still has a place in Liverpool’s midfield",
+      "summary": "Hungary captain filled in at right-back against Spurs",
+      "url": "https://www.theguardian.com/football/2026/dec/25/dominik-szoboszlai-liverpool-andoni-iraola-position-tactics-midfield",
+      "img": "https://i.guim.co.uk/img/media/4a98cd3f25f8479b545613a5f35de90886b0d7f9/251_0_4416_3534/master/4416.jpg?width=460&quality=85&auto=format&fit=max&s=843b4eef8a56e501375af4e00f0fd8a7",
+      "big": "https://i.guim.co.uk/img/media/4a98cd3f25f8479b545613a5f35de90886b0d7f9/251_0_4416_3534/master/4416.jpg?width=700&quality=85&auto=format&fit=max&s=bec0cccccf9ac3c424e0a767845140c4"
     },
     {
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "source": "Liverpool Echo",
-      "title": "Alexis Mac Allister may finally get what he wants at Liverpool - but just not yet",
-      "summary": "Alexis Mac Allister is in talks with Liverpool over a new contract, however, there is a reason they may take longer to conclude",
-      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/alexis-mac-allister-finally-what-35102709",
+      "title": "Andoni Iraola makes Dominik Szoboszlai admission and reveals what Liverpool star has never told him",
+      "summary": "Andoni Iraola on Dominik Szoboszlai as a solution at right-back as Liverpool prepare to be hosted by Hull City on Boxing Day",
+      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/andoni-iraola-makes-dominik-szoboszlai-35099977",
       "amp": true,
-      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35102979.ece/ALTERNATES/s615/0_GettyImages-2311233645.jpg",
-      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35102979.ece/ALTERNATES/s1200/0_GettyImages-2311233645.jpg"
+      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35100701.ece/ALTERNATES/s615/0_GettyImages-2306366771.jpg",
+      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35100701.ece/ALTERNATES/s1200/0_GettyImages-2306366771.jpg"
+    },
+    {
+      "date": "2026-12-25",
+      "source": "Liverpool Echo",
+      "title": "Lamine Camara, Alex Scott, Alejandro Balde and Man City star - Liverpool's four January transfer picks",
+      "summary": "Our Liverpool writers select the one signing they would make in the January transfer window",
+      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/lamine-camara-alex-scott-alejandro-35088331",
+      "amp": true,
+      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35099534.ece/ALTERNATES/s615/0_GettyImages-2293992959.jpg",
+      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35099534.ece/ALTERNATES/s1200/0_GettyImages-2293992959.jpg"
+    },
+    {
+      "date": "2026-12-25",
+      "source": "The Guardian",
+      "title": "‘That’s why we’re everyone’s second team’: Premier League fans assess the season so far",
+      "summary": "The Guardian’s fans’ network on 2026-27 at the halfway stage: best games, worst setbacks, and their January window wish lists",
+      "url": "https://www.theguardian.com/football/2026/dec/25/thats-why-were-everyones-second-team-premier-league-fans-assess-the-season-so-far",
+      "img": "https://i.guim.co.uk/img/media/cf56ec86ba33868815c37732d5b7ad5d9f068c8d/210_0_1832_1466/master/1832.jpg?width=460&quality=85&auto=format&fit=max&s=f4adbf6cf6c4fb091ecc099b757eaa09",
+      "big": "https://i.guim.co.uk/img/media/cf56ec86ba33868815c37732d5b7ad5d9f068c8d/210_0_1832_1466/master/1832.jpg?width=700&quality=85&auto=format&fit=max&s=794c427df8fbf52012397aa73881c04d"
     },
     {
       "date": "2026-12-24",
@@ -1486,15 +1505,6 @@
     },
     {
       "date": "2026-12-22",
-      "source": "The Guardian",
-      "title": "‘I prefer to lose than be dishonest’: De Zerbi claims Spurs will not play-act for penalties",
-      "summary": "Italian feels side deserved spot-kick against Liverpool",
-      "url": "https://www.theguardian.com/football/2026/dec/22/roberto-de-zerbi-spurs-not-play-act-penalties",
-      "img": "https://i.guim.co.uk/img/media/10b110367433e8304760ed712257378fce558143/1151_235_2765_2212/master/2765.jpg?width=460&quality=85&auto=format&fit=max&s=bff8319a437ae5793ee3da48e00082de",
-      "big": "https://i.guim.co.uk/img/media/10b110367433e8304760ed712257378fce558143/1151_235_2765_2212/master/2765.jpg?width=700&quality=85&auto=format&fit=max&s=a180807dd26feefd4e2a21fc528585a4"
-    },
-    {
-      "date": "2026-12-22",
       "source": "Sky Sports",
       "title": "Arsenal's clashes with Man Utd and Liverpool among games live on Sky in February",
       "summary": "Arsenal's heavyweight matches against Liverpool and Manchester United are among the Premier League games to be shown live on Sky Sports in February.",
@@ -1510,15 +1520,6 @@
       "url": "https://www.bbc.co.uk/sport/football/articles/c6177gn1ppw9o",
       "img": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/f8e2/live/cb4d1090-fd37-11f1-bbf3-2f61110603a9.jpg",
       "big": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/f8e2/live/cb4d1090-fd37-11f1-bbf3-2f61110603a9.jpg"
-    },
-    {
-      "date": "2026-12-20",
-      "source": "The Guardian",
-      "title": "Premier League: 10 talking points from the weekend’s action",
-      "summary": "Manchester United make life difficult for Arsenal, Gianluigi Donnarumma has a mare and Brighton eye title tilt",
-      "url": "https://www.theguardian.com/football/2026/dec/21/premier-league-10-talking-points-from-the-weekend-action",
-      "img": "https://i.guim.co.uk/img/media/a31c15ee796309acba583f4394236a2240823e70/0_0_5000_4000/master/5000.jpg?width=460&quality=85&auto=format&fit=max&s=67096d5512d5e631ce852ca0ebee7f8d",
-      "big": "https://i.guim.co.uk/img/media/a31c15ee796309acba583f4394236a2240823e70/0_0_5000_4000/master/5000.jpg?width=700&quality=85&auto=format&fit=max&s=a5c29f941a74809c40dd93f983e8f370"
     },
     {
       "date": "2026-12-19",
@@ -2854,17 +2855,24 @@
     ],
     "headlines": [
       {
+        "date": "2026-12-25T09:00Z",
+        "source": "Liverpool Echo",
+        "title": "Lamine Camara, Alex Scott, Alejandro Balde and Man City star - Liverpool's four January transfer picks",
+        "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/lamine-camara-alex-scott-alejandro-35088331",
+        "amp": true
+      },
+      {
+        "date": "2026-12-25T06:00Z",
+        "source": "Liverpool Echo",
+        "title": "Liverpool's dream transfer window as £80million duo signed to solve problem positions",
+        "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-transfer-news-camara-balde-35095440",
+        "amp": true
+      },
+      {
         "date": "2026-12-22T17:33Z",
         "source": "Liverpool Echo",
         "title": "Giovanni Leoni has two Liverpool targets in January as defender ends 15-month injury wait",
         "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/giovanni-leoni-two-liverpool-targets-35092337",
-        "amp": true
-      },
-      {
-        "date": "2026-12-22T13:00Z",
-        "source": "Liverpool Echo",
-        "title": "Trent Alexander-Arnold transfer plea made as Liverpool urged to 'explore' £30m return deal",
-        "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/trent-alexander-arnold-transfer-plea-35090219",
         "amp": true
       },
       {
@@ -2877,11 +2885,11 @@
     "headlinesFor": "2027-01",
     "checked": "2026-12-25"
   },
-  "fullUpdated": "2026-12-24T12:16:20Z",
+  "fullUpdated": "2026-12-25T12:16:18Z",
   "health": {
-    "football-data.org": "2026-12-25T03:20:13Z",
-    "News feeds": "2026-12-25T03:20:21Z",
-    "Claude": "2026-12-24T12:16:20Z"
+    "football-data.org": "2026-12-25T12:15:45Z",
+    "News feeds": "2026-12-25T12:15:50Z",
+    "Claude": "2026-12-25T12:16:18Z"
   },
   "cups": {
     "lc": {
