@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T23:30:59Z",
+  "updated": "2026-12-25T03:20:29Z",
   "venue": {
     "name": "Whiskey Girl",
     "address": "702 Fifth Ave (at G St), Gaslamp Quarter, San Diego, CA 92101",
@@ -356,10 +356,10 @@
         "espn": true
       }
     ],
-    "checked": "2026-12-24"
+    "checked": "2026-12-25"
   },
   "table": {
-    "asof": "2026-12-24",
+    "asof": "2026-12-25",
     "source": "Premier League",
     "url": "https://www.premierleague.com/en/tables",
     "rows": [
@@ -1557,7 +1557,7 @@
     }
   ],
   "clTable": {
-    "asof": "2026-12-24",
+    "asof": "2026-12-25",
     "source": "UEFA",
     "url": "https://www.uefa.com/uefachampionsleague/standings/",
     "rows": [
@@ -2047,7 +2047,7 @@
         "big": "assets/club/gallery/1nooFS74KndHa9YGcfERu2LT1jEcYoH0X-1600.jpg"
       }
     ],
-    "checked": "2026-12-24"
+    "checked": "2026-12-25"
   },
   "venues": {
     "whiskeygirl": {
@@ -2852,14 +2852,35 @@
         "src": "wiki"
       }
     ],
-    "headlines": [],
-    "headlinesFor": null,
-    "checked": "2026-12-24"
+    "headlines": [
+      {
+        "date": "2026-12-22T17:33Z",
+        "source": "Liverpool Echo",
+        "title": "Giovanni Leoni has two Liverpool targets in January as defender ends 15-month injury wait",
+        "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/giovanni-leoni-two-liverpool-targets-35092337",
+        "amp": true
+      },
+      {
+        "date": "2026-12-22T13:00Z",
+        "source": "Liverpool Echo",
+        "title": "Trent Alexander-Arnold transfer plea made as Liverpool urged to 'explore' £30m return deal",
+        "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/trent-alexander-arnold-transfer-plea-35090219",
+        "amp": true
+      },
+      {
+        "date": "2026-12-15T15:03Z",
+        "source": "The Guardian",
+        "title": "Ekitiké’s Liverpool return delayed as Iraola rules out January stopgap signing",
+        "url": "https://www.theguardian.com/football/2026/dec/15/hugo-ekitike-achilles-injury-rehab-liverpool-andoni-iraola"
+      }
+    ],
+    "headlinesFor": "2027-01",
+    "checked": "2026-12-25"
   },
   "fullUpdated": "2026-12-24T12:16:20Z",
   "health": {
-    "football-data.org": "2026-12-24T23:30:51Z",
-    "News feeds": "2026-12-24T23:30:55Z",
+    "football-data.org": "2026-12-25T03:20:13Z",
+    "News feeds": "2026-12-25T03:20:21Z",
     "Claude": "2026-12-24T12:16:20Z"
   },
   "cups": {
@@ -3339,7 +3360,7 @@
       ],
       "scan": {
         "SF": {
-          "on": "2026-12-24",
+          "on": "2026-12-25",
           "days": [
             "20270112",
             "20270113",
@@ -3740,7 +3761,7 @@
       "done": [],
       "scan": {
         "R3": {
-          "on": "2026-12-24",
+          "on": "2026-12-25",
           "days": [
             "20270108",
             "20270109",
