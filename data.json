@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T15:31:01Z",
+  "updated": "2026-12-25T17:30:55Z",
   "venue": {
     "name": "Whiskey Girl",
     "address": "702 Fifth Ave (at G St), Gaslamp Quarter, San Diego, CA 92101",
@@ -953,9 +953,9 @@
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png"
       },
       "forecast": {
-        "w": 62,
+        "w": 63,
         "d": 21,
-        "l": 17
+        "l": 16
       }
     },
     {
@@ -2887,8 +2887,8 @@
   },
   "fullUpdated": "2026-12-25T12:16:18Z",
   "health": {
-    "football-data.org": "2026-12-25T15:30:49Z",
-    "News feeds": "2026-12-25T15:30:57Z",
+    "football-data.org": "2026-12-25T17:30:48Z",
+    "News feeds": "2026-12-25T17:30:54Z",
     "Claude": "2026-12-25T12:16:18Z"
   },
   "cups": {
