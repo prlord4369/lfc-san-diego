@@ -9,7 +9,17 @@
    "ha": "A",
    "title": "Aston Villa v Liverpool · Wed, Dec 30, 12:15 PM PST",
    "line": "Watch with us at Whiskey Girl, 702 Fifth Ave, Gaslamp Quarter. Premier League, Villa Park, on USA Network.",
-   "due": "2026-12-27T19:30:00Z"
+   "due": "2026-12-27T19:30:00Z",
+   "ig": true,
+   "on": {
+    "when": "Wed, Dec 30, 12:15 PM PST",
+    "tv": "USA Network",
+    "bar": "Whiskey Girl",
+    "street": "702 Fifth Ave, Gaslamp Quarter",
+    "closed": false,
+    "ground": "Villa Park",
+    "msg": "Happy Holidays"
+   }
   },
   {
    "id": "coventry-city-home-premier-league-2026-27",
@@ -20,7 +30,17 @@
    "ha": "H",
    "title": "Liverpool v Coventry City · Sat, Jan 2, 7:00 AM PST",
    "line": "Watch with us at Whiskey Girl, 702 Fifth Ave, Gaslamp Quarter. Premier League, Anfield, on USA Network.",
-   "due": "2026-12-31T22:15:00Z"
+   "due": "2026-12-31T22:15:00Z",
+   "ig": true,
+   "on": {
+    "when": "Sat, Jan 2, 7:00 AM PST",
+    "tv": "USA Network",
+    "bar": "Whiskey Girl",
+    "street": "702 Fifth Ave, Gaslamp Quarter",
+    "closed": false,
+    "ground": "Anfield",
+    "msg": "Week 19"
+   }
   },
   {
    "id": "sunderland-away-premier-league-2026-27",
@@ -32,7 +52,17 @@
    "title": "Sunderland v Liverpool · Tue, Jan 5, 12:15 PM PST",
    "line": "Watch with us at Whiskey Girl, 702 Fifth Ave, Gaslamp Quarter. Premier League, Stadium of Light.",
    "due": "2027-01-03T17:00:00Z",
-   "noTv": true
+   "ig": true,
+   "noTv": true,
+   "on": {
+    "when": "Tue, Jan 5, 12:15 PM PST",
+    "tv": "",
+    "bar": "Whiskey Girl",
+    "street": "702 Fifth Ave, Gaslamp Quarter",
+    "closed": false,
+    "ground": "Stadium of Light",
+    "msg": "Week 20"
+   }
   },
   {
    "id": "nottingham-forest-away-fa-cup-r3-2026-27",
@@ -44,7 +74,17 @@
    "title": "Nottingham Forest v Liverpool · Sat, Jan 9, 9:15 AM PST",
    "line": "Watch with us at Whiskey Girl, 702 Fifth Ave, Gaslamp Quarter. FA Cup, City Ground.",
    "due": "2027-01-06T22:15:00Z",
-   "noTv": true
+   "ig": true,
+   "noTv": true,
+   "on": {
+    "when": "Sat, Jan 9, 9:15 AM PST",
+    "tv": "",
+    "bar": "Whiskey Girl",
+    "street": "702 Fifth Ave, Gaslamp Quarter",
+    "closed": false,
+    "ground": "City Ground",
+    "msg": "Third Round"
+   }
   }
  ],
  "credits": [
