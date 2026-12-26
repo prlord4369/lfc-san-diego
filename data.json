@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T22:29:46Z",
+  "updated": "2026-12-26T23:31:00Z",
   "venue": {
     "name": "Whiskey Girl",
     "address": "702 Fifth Ave (at G St), Gaslamp Quarter, San Diego, CA 92101",
@@ -1357,6 +1357,15 @@
   "news": [
     {
       "date": "2026-12-26",
+      "source": "Sky Sports",
+      "title": "Papers: Alexander-Arnold to reject PL return",
+      "summary": "The top stories and transfer rumours from Sunday's newspapers...",
+      "url": "https://www.skysports.com/football/news/11669/13627744/trent-alexander-arnold-is-set-to-reject-a-premier-league-return-to-fight-for-real-madrid-place-paper-talk",
+      "img": "https://e2.365dm.com/26/08/768x432/skysports-paper-talk-football_7317647.jpg?20260809160824",
+      "big": "https://e2.365dm.com/26/08/1600x900/skysports-paper-talk-football_7317647.jpg?20260809160824"
+    },
+    {
+      "date": "2026-12-26",
       "source": "BBC Sport",
       "title": "Referee made 'lot of mistakes in a row' - Liverpool angry at Hull goal",
       "summary": "Andoni Iraola says referee Darren England made \"a lot of mistakes in a row\" leading up to Hull's equaliser against Liverpool.",
@@ -1388,8 +1397,8 @@
       "title": "Ngumoha shines but Isak poor - player ratings for Hull v Liverpool",
       "summary": "How Hull and Liverpool players rated after they played out a 1-1 draw in the Premier League.",
       "url": "https://www.bbc.co.uk/sport/football/articles/cm7886yxy2qpo",
-      "img": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/dd11/live/547b7f80-015e-11f2-bc13-2bdd798e3731.jpg",
-      "big": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/dd11/live/547b7f80-015e-11f2-bc13-2bdd798e3731.jpg"
+      "img": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/fc89/live/64adb410-017a-11f2-b462-6bbda1ac84cb.jpg",
+      "big": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/fc89/live/64adb410-017a-11f2-b462-6bbda1ac84cb.jpg"
     },
     {
       "date": "2026-12-26",
@@ -1455,15 +1464,6 @@
       "url": "https://www.bbc.co.uk/sport/football/articles/cmwyyxrj9g3wo",
       "img": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/4ee7/live/a0df5480-ff85-11f1-9fa0-6d7365de9e4a.jpg",
       "big": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/4ee7/live/a0df5480-ff85-11f1-9fa0-6d7365de9e4a.jpg"
-    },
-    {
-      "date": "2026-12-23",
-      "source": "The Guardian",
-      "title": "Premier League news: Iraola dismisses Ngumoha Bayern links; Arteta wary of rushing Saka",
-      "summary": "The Liverpool head coach has said Rio Ngumoha is in ‘a really good place’ at Anfield and he is not concerned about links with Bayern Munich",
-      "url": "https://www.theguardian.com/football/2026/dec/23/premier-league-news-mikel-arteta-arsenal-bukayo-saka-injury-return-date-sunderland-liverpool",
-      "img": "https://i.guim.co.uk/img/media/f4f89413c9659fea46ebd93e47f8138fe72a08c9/282_0_3111_2489/master/3111.jpg?width=460&quality=85&auto=format&fit=max&s=6b042a2391e9bf3a79248a4360101bd5",
-      "big": "https://i.guim.co.uk/img/media/f4f89413c9659fea46ebd93e47f8138fe72a08c9/282_0_3111_2489/master/3111.jpg?width=700&quality=85&auto=format&fit=max&s=6182f154b9df0f311f1fd346ba4e4a5b"
     }
   ],
   "outlets": [
@@ -2822,8 +2822,8 @@
   },
   "fullUpdated": "2026-12-26T12:16:41Z",
   "health": {
-    "football-data.org": "2026-12-26T22:29:34Z",
-    "News feeds": "2026-12-26T22:29:42Z",
+    "football-data.org": "2026-12-26T23:30:52Z",
+    "News feeds": "2026-12-26T23:30:59Z",
     "Claude": "2026-12-26T12:16:41Z"
   },
   "cups": {
