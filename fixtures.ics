@@ -99,12 +99,12 @@ DTEND:20261230T221500Z
 SUMMARY:Aston Villa v Liverpool
 LOCATION:Whiskey Girl\, 702 Fifth Ave (at G St)\, Gaslamp Quarter\, San Di
  ego\, CA 92101
-DESCRIPTION:Premier League\, at Villa Park\nTimes can change: https://www.
- lfcsandiego.com/
+DESCRIPTION:Premier League\, at Villa Park\nTV: USA Network\nTimes can cha
+ nge: https://www.lfcsandiego.com/
 URL:https://www.lfcsandiego.com/
-DTSTAMP:20261216T220120Z
-LAST-MODIFIED:20261216T220120Z
-SEQUENCE:1
+DTSTAMP:20261226T121642Z
+LAST-MODIFIED:20261226T121642Z
+SEQUENCE:2
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-premier-league-coventry-city-h@lfcsandiego.com
@@ -113,12 +113,12 @@ DTEND:20270102T170000Z
 SUMMARY:Liverpool v Coventry City
 LOCATION:Whiskey Girl\, 702 Fifth Ave (at G St)\, Gaslamp Quarter\, San Di
  ego\, CA 92101
-DESCRIPTION:Premier League\, at Anfield\nTimes can change: https://www.lfc
- sandiego.com/
+DESCRIPTION:Premier League\, at Anfield\nTV: USA Network\nTimes can change
+ : https://www.lfcsandiego.com/
 URL:https://www.lfcsandiego.com/
-DTSTAMP:20261203T204332Z
-LAST-MODIFIED:20261203T204332Z
-SEQUENCE:0
+DTSTAMP:20261226T121642Z
+LAST-MODIFIED:20261226T121642Z
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-premier-league-sunderland-a@lfcsandiego.com

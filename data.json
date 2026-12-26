@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T03:18:24Z",
+  "updated": "2026-12-26T12:16:42Z",
   "venue": {
     "name": "Whiskey Girl",
     "address": "702 Fifth Ave (at G St), Gaslamp Quarter, San Diego, CA 92101",
@@ -953,8 +953,8 @@
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png"
       },
       "forecast": {
-        "w": 64,
-        "d": 20,
+        "w": 65,
+        "d": 19,
         "l": 16
       }
     },
@@ -1016,10 +1016,12 @@
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png"
       },
       "forecast": {
-        "w": 41,
+        "w": 40,
         "d": 24,
-        "l": 35
-      }
+        "l": 36
+      },
+      "us": "USA Network",
+      "usUrl": "https://www.nbcsports.com/soccer/news/premier-league-schedule-for-2026-27-season-released"
     },
     {
       "kickoff": "2027-01-02T15:00:00Z",
@@ -1041,7 +1043,9 @@
         "color": "87cced",
         "alt": "ffffff",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png"
-      }
+      },
+      "us": "USA Network",
+      "usUrl": "https://www.nbcsports.com/soccer/news/premier-league-schedule-for-2026-27-season-released"
     },
     {
       "kickoff": "2027-01-05T20:15:00Z",
@@ -1347,98 +1351,106 @@
       "pos": "DF",
       "status": "out",
       "issue": "Suspension",
-      "detail": "He picked up his fifth Premier League yellow card of the season against Tottenham, which triggers a one-match ban for the Hull game.",
-      "source": "This Is Anfield",
-      "url": "https://www.thisisanfield.com/2026/12/hull-vs-liverpool-preview-team-news-lineups-tv-info-more/",
-      "reported": "2026-12-24",
+      "detail": "A fifth Premier League booking against Tottenham earns him a one-match ban, so he misses the Hull game. He is due back for the match after that.",
+      "source": "Liverpool.com",
+      "url": "https://www.liverpool.com/liverpool-fc-news/features/hull-liverpool-tv-channel-stream-35086332",
+      "reported": "2026-12-26",
       "suspension": "yellows",
       "yellows": 5,
       "banFrom": "2026-12-19",
       "banGames": 1,
-      "banComp": "domestic",
-      "issue_note": ""
+      "banComp": "domestic"
     },
     {
       "player": "Virgil van Dijk",
       "pos": "DF",
       "status": "doubt",
       "issue": "Knee",
-      "detail": "He has missed the last four matches with a knee problem and had not trained with the team this week, so Iraola says the club will wait and see.",
-      "source": "This Is Anfield",
-      "url": "https://www.thisisanfield.com/2026/12/virgil-van-dijk-still-uncertain-for-hull-injury-latest/",
-      "reported": "2026-12-24"
+      "detail": "He has missed four matches with a knee problem and had not returned to team training by midweek. Iraola says the club will wait and see whether he can face Hull.",
+      "source": "Liverpool.com",
+      "url": "https://www.liverpool.com/liverpool-fc-news/features/hull-liverpool-tv-channel-stream-35086332",
+      "reported": "2026-12-26"
     },
     {
       "player": "Ryan Gravenberch",
       "pos": "MF",
       "status": "out",
       "issue": "Heel",
-      "detail": "He is making progress but the trip to Hull is likely to come too soon, so he is out for the Boxing Day game.",
-      "source": "Liverpool FC",
-      "url": "https://www.liverpoolfc.com/news/hull-city-v-liverpool-team-news-boxing-day",
-      "reported": "2026-12-24"
+      "detail": "His heel problem is improving, but he remains unable to train fully and is not expected to be ready for the Hull trip.",
+      "source": "Liverpool.com",
+      "url": "https://www.liverpool.com/liverpool-fc-news/features/hull-liverpool-tv-channel-stream-35086332",
+      "reported": "2026-12-26"
     },
     {
       "player": "Wataru Endo",
       "pos": "MF",
       "status": "out",
-      "issue": "Muscle",
-      "detail": "He is still recovering from a muscle injury and is listed out for the Hull game.",
-      "source": "ESPN",
-      "url": "https://www.espn.com/soccer/story/_/id/50871507/liverpool-vs-hull-city-team-news-injury-updates",
-      "reported": "2026-12-24"
+      "issue": "Calf",
+      "detail": "A calf strain rules him out of the Hull game, and he is not expected back until January.",
+      "source": "Liverpool.com",
+      "url": "https://www.liverpool.com/liverpool-fc-news/features/hull-liverpool-tv-channel-stream-35086332",
+      "reported": "2026-12-26"
     },
     {
       "player": "Giovanni Leoni",
       "pos": "DF",
       "status": "doubt",
       "issue": "ACL",
-      "detail": "He is back in team training after his ACL injury and could be in the matchday squad, but no decision has been made.",
-      "source": "This Is Anfield",
-      "url": "https://www.thisisanfield.com/2026/12/virgil-van-dijk-still-uncertain-for-hull-injury-latest/",
-      "reported": "2026-12-24"
+      "detail": "Back in first-team training after his ACL injury, he could be in the matchday squad for Hull, though he is unlikely to start.",
+      "source": "Liverpool.com",
+      "url": "https://www.liverpool.com/liverpool-fc-news/features/hull-liverpool-tv-channel-stream-35086332",
+      "reported": "2026-12-26"
     },
     {
       "player": "Conor Bradley",
       "pos": "DF",
       "status": "out",
       "issue": "Knee",
-      "detail": "He is still working back from knee surgery and Iraola says his comeback is slower than expected, so he is out for Hull.",
-      "source": "This Is Anfield",
-      "url": "https://www.thisisanfield.com/2026/12/hull-vs-liverpool-preview-team-news-lineups-tv-info-more/",
-      "reported": "2026-12-24"
+      "detail": "His knee comeback is taking longer than expected, so he is absent and will miss the Hull game.",
+      "source": "Liverpool.com",
+      "url": "https://www.liverpool.com/liverpool-fc-news/features/hull-liverpool-tv-channel-stream-35086332",
+      "reported": "2026-12-26"
     },
     {
       "player": "Hugo Ekitike",
       "pos": "FW",
       "status": "out",
       "issue": "Achilles",
-      "detail": "He is recovering from his Achilles rupture and Iraola says his comeback is slower than expected, so he is out for Hull.",
-      "source": "This Is Anfield",
-      "url": "https://www.thisisanfield.com/2026/12/hull-vs-liverpool-preview-team-news-lineups-tv-info-more/",
-      "reported": "2026-12-24"
+      "detail": "He is still recovering from an Achilles rupture and will miss the Hull game, with his return taking longer than hoped.",
+      "source": "Liverpool.com",
+      "url": "https://www.liverpool.com/liverpool-fc-news/features/hull-liverpool-tv-channel-stream-35086332",
+      "reported": "2026-12-26"
     }
   ],
   "news": [
     {
-      "date": "2026-12-25",
+      "date": "2026-12-26",
       "source": "Liverpool Echo",
-      "title": "Liverpool's first January transfer 'decided' as Andoni Iraola lands £100m star",
-      "summary": "Liverpool head into the January transfer window in a good position but know they could benefit from strengthening one or two areas for the remainder of the season",
-      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-andoni-iraola-january-transfer-35090121",
+      "title": "Dejan Lovren defends Mohamed Salah as Liverpool legend suffers backlash for Christmas photo",
+      "summary": "Mohamed Salah has posted a Christmas photo with his family every year since 2019, but the annual snap has sparked online criticism this year, prompting his former Liverpool…",
+      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/mo-salah-christmas-dejan-lovren-35105947",
       "amp": true,
-      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35090728.ece/ALTERNATES/s615/0_GettyImages-2309990954.jpg",
-      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35090728.ece/ALTERNATES/s1200/0_GettyImages-2309990954.jpg"
+      "img": "https://i2-prod.football.london/incoming/article35105952.ece/ALTERNATES/s615/0_HaXLNdna0AAOSWK.jpg",
+      "big": "https://i2-prod.football.london/incoming/article35105952.ece/ALTERNATES/s1200/0_HaXLNdna0AAOSWK.jpg"
     },
     {
       "date": "2026-12-25",
       "source": "Liverpool Echo",
-      "title": "Liverpool's best player, goal and game of 2026 picked out as 2027 predictions made",
-      "summary": "Our Liverpool writers hand out some end-of-year awards and share their hopes for 2027",
-      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpools-best-player-goal-game-35088326",
+      "title": "The 13 players to miss Hull vs Liverpool as Andoni Iraola hopes for huge injury boost",
+      "summary": "Liverpool travel up to Hull City this evening looking to start their festive fixtures with an important win",
+      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-hull-injury-team-news-35094178",
       "amp": true,
-      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35092643.ece/ALTERNATES/s615/1_Liverpool-FC-v-FC-Porto-UEFA-Champions-League-202627-League-Phase-MD6.jpg",
-      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35092643.ece/ALTERNATES/s1200/1_Liverpool-FC-v-FC-Porto-UEFA-Champions-League-202627-League-Phase-MD6.jpg"
+      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35094418.ece/ALTERNATES/s615/0_GettyImages-2311233673.jpg",
+      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35094418.ece/ALTERNATES/s1200/0_GettyImages-2311233673.jpg"
+    },
+    {
+      "date": "2026-12-25",
+      "source": "BBC Sport",
+      "title": "The reasons behind Liverpool's curious running stats",
+      "summary": "Liverpool are running less than their Premier League rivals but sprinting more - are they working smarter or is Andoni Iraola having to compromise?",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cx8ddj6vj82no",
+      "img": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/1e9c/live/0f557cb0-ff85-11f1-9fa0-6d7365de9e4a.jpg",
+      "big": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/1e9c/live/0f557cb0-ff85-11f1-9fa0-6d7365de9e4a.jpg"
     },
     {
       "date": "2026-12-25",
@@ -1520,15 +1532,6 @@
       "url": "https://www.bbc.co.uk/sport/football/articles/c6177gn1ppw9o",
       "img": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/f8e2/live/cb4d1090-fd37-11f1-bbf3-2f61110603a9.jpg",
       "big": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/f8e2/live/cb4d1090-fd37-11f1-bbf3-2f61110603a9.jpg"
-    },
-    {
-      "date": "2026-12-19",
-      "source": "BBC Sport",
-      "title": "Two-goal Gakpo offers Liverpool timely reminder of quality",
-      "summary": "Liverpool's win over Tottenham showed that Cody Gakpo is still a valuable asset for Andoni Iraola's side.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cr5y1yz7g0k3o",
-      "img": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/0112/live/24de22a0-fbeb-11f1-a108-ebdb8a0af33b.jpg",
-      "big": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/0112/live/24de22a0-fbeb-11f1-a108-ebdb8a0af33b.jpg"
     }
   ],
   "outlets": [
@@ -2876,13 +2879,6 @@
         "amp": true
       },
       {
-        "date": "2026-12-22T17:33Z",
-        "source": "Liverpool Echo",
-        "title": "Giovanni Leoni has two Liverpool targets in January as defender ends 15-month injury wait",
-        "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/giovanni-leoni-two-liverpool-targets-35092337",
-        "amp": true
-      },
-      {
         "date": "2026-12-15T15:03Z",
         "source": "The Guardian",
         "title": "Ekitiké’s Liverpool return delayed as Iraola rules out January stopgap signing",
@@ -2892,11 +2888,11 @@
     "headlinesFor": "2027-01",
     "checked": "2026-12-26"
   },
-  "fullUpdated": "2026-12-25T12:16:18Z",
+  "fullUpdated": "2026-12-26T12:16:41Z",
   "health": {
-    "football-data.org": "2026-12-26T03:18:10Z",
-    "News feeds": "2026-12-26T03:18:15Z",
-    "Claude": "2026-12-25T12:16:18Z"
+    "football-data.org": "2026-12-26T12:15:51Z",
+    "News feeds": "2026-12-26T12:15:57Z",
+    "Claude": "2026-12-26T12:16:41Z"
   },
   "cups": {
     "lc": {
