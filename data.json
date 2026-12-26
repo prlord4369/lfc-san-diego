@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T17:30:58Z",
+  "updated": "2026-12-26T19:31:28Z",
   "venue": {
     "name": "Whiskey Girl",
     "address": "702 Fifth Ave (at G St), Gaslamp Quarter, San Diego, CA 92101",
@@ -8,7 +8,7 @@
   "standing": {
     "position": "4th",
     "competition": "Premier League",
-    "record": "P16 W8 D5 L3 · 29 pts"
+    "record": "P17 W8 D6 L3 · 30 pts"
   },
   "squad": {
     "asof": "2026-12-13",
@@ -381,7 +381,7 @@
         "w": 10,
         "d": 3,
         "l": 4,
-        "gf": 33,
+        "gf": 36,
         "ga": 11,
         "pts": 33
       },
@@ -399,13 +399,13 @@
       {
         "pos": 4,
         "team": "Liverpool",
-        "p": 16,
+        "p": 17,
         "w": 8,
-        "d": 5,
+        "d": 6,
         "l": 3,
-        "gf": 23,
-        "ga": 16,
-        "pts": 29
+        "gf": 24,
+        "ga": 17,
+        "pts": 30
       },
       {
         "pos": 5,
@@ -442,6 +442,17 @@
       },
       {
         "pos": 8,
+        "team": "Hull City",
+        "p": 17,
+        "w": 6,
+        "d": 7,
+        "l": 4,
+        "gf": 23,
+        "ga": 17,
+        "pts": 25
+      },
+      {
+        "pos": 9,
         "team": "Newcastle United",
         "p": 16,
         "w": 7,
@@ -450,17 +461,6 @@
         "gf": 25,
         "ga": 21,
         "pts": 25
-      },
-      {
-        "pos": 9,
-        "team": "Hull City",
-        "p": 16,
-        "w": 6,
-        "d": 6,
-        "l": 4,
-        "gf": 22,
-        "ga": 16,
-        "pts": 24
       },
       {
         "pos": 10,
@@ -497,17 +497,6 @@
       },
       {
         "pos": 13,
-        "team": "Everton",
-        "p": 17,
-        "w": 4,
-        "d": 7,
-        "l": 6,
-        "gf": 18,
-        "ga": 23,
-        "pts": 19
-      },
-      {
-        "pos": 14,
         "team": "Nottingham Forest",
         "p": 16,
         "w": 4,
@@ -518,7 +507,29 @@
         "pts": 18
       },
       {
+        "pos": 14,
+        "team": "Everton",
+        "p": 17,
+        "w": 4,
+        "d": 6,
+        "l": 7,
+        "gf": 18,
+        "ga": 25,
+        "pts": 18
+      },
+      {
         "pos": 15,
+        "team": "Sunderland",
+        "p": 17,
+        "w": 4,
+        "d": 5,
+        "l": 8,
+        "gf": 16,
+        "ga": 25,
+        "pts": 17
+      },
+      {
+        "pos": 16,
         "team": "Coventry City",
         "p": 16,
         "w": 5,
@@ -529,17 +540,6 @@
         "pts": 16
       },
       {
-        "pos": 16,
-        "team": "Sunderland",
-        "p": 17,
-        "w": 3,
-        "d": 6,
-        "l": 8,
-        "gf": 14,
-        "ga": 25,
-        "pts": 15
-      },
-      {
         "pos": 17,
         "team": "Fulham",
         "p": 17,
@@ -547,7 +547,7 @@
         "d": 7,
         "l": 8,
         "gf": 15,
-        "ga": 24,
+        "ga": 27,
         "pts": 13
       },
       {
@@ -840,74 +840,17 @@
       "score": "2-1",
       "r": "W",
       "comp": "Premier League"
+    },
+    {
+      "date": "2026-12-26",
+      "opp": "Hull City",
+      "ha": "A",
+      "score": "1-1",
+      "r": "D",
+      "comp": "Premier League"
     }
   ],
   "fixtures": [
-    {
-      "kickoff": "2026-12-26T17:30:00Z",
-      "opp": "Hull City",
-      "ha": "A",
-      "comp": "Premier League",
-      "scope": "domestic",
-      "venueClosed": false,
-      "watchAt": "whiskeygirl",
-      "usLocked": false,
-      "us": "NBC / Peacock",
-      "usUrl": "https://www.nbcsports.com/pressbox/press-releases/premier-league-festive-fixtures-continue-this-weekend-with-seven-matches-on-boxing-day-sat-dec-26-and-record-three-weekend-matches-on-nbc",
-      "h2h": [
-        {
-          "date": "2017-02-04",
-          "ha": "A",
-          "score": "0-2",
-          "r": "L",
-          "comp": "2016/2017 English Premier League"
-        },
-        {
-          "date": "2016-09-24",
-          "ha": "H",
-          "score": "5-1",
-          "r": "W",
-          "comp": "2016/2017 English Premier League"
-        },
-        {
-          "date": "2015-04-28",
-          "ha": "A",
-          "score": "0-1",
-          "r": "L",
-          "comp": "Barclays Premier League"
-        },
-        {
-          "date": "2014-10-25",
-          "ha": "H",
-          "score": "0-0",
-          "r": "D",
-          "comp": "Barclays Premier League"
-        },
-        {
-          "date": "2014-01-01",
-          "ha": "H",
-          "score": "2-0",
-          "r": "W",
-          "comp": "Barclays Premier League"
-        }
-      ],
-      "ground": {
-        "name": "The MKM Stadium",
-        "city": "Hull",
-        "country": "England"
-      },
-      "oppKit": {
-        "id": "306",
-        "color": "f28800",
-        "alt": "ffffff",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png"
-      },
-      "forecast": {
-        "w": 64,
-        "d": 20,
-        "l": 16
-      }
-    },
     {
       "kickoff": "2026-12-30T20:15:00Z",
       "opp": "Aston Villa",
@@ -1350,21 +1293,6 @@
   ],
   "injuries": [
     {
-      "player": "Ronald Araujo",
-      "pos": "DF",
-      "status": "out",
-      "issue": "Suspension",
-      "detail": "A fifth Premier League booking against Tottenham earns him a one-match ban, so he misses the Hull game. He is due back for the match after that.",
-      "source": "Liverpool.com",
-      "url": "https://www.liverpool.com/liverpool-fc-news/features/hull-liverpool-tv-channel-stream-35086332",
-      "reported": "2026-12-26",
-      "suspension": "yellows",
-      "yellows": 5,
-      "banFrom": "2026-12-19",
-      "banGames": 1,
-      "banComp": "domestic"
-    },
-    {
       "player": "Virgil van Dijk",
       "pos": "DF",
       "status": "doubt",
@@ -1429,22 +1357,22 @@
     {
       "date": "2026-12-26",
       "source": "Liverpool Echo",
+      "title": "Jamie Carragher blasts 'nonsense' rule as 10-man Liverpool fume over Joe Gomez decision",
+      "summary": "Hull City equalised against Liverpool while Andoni Iraola's side were temporarily down to 10 men",
+      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-hull-joe-gomez-carragher-35107584",
+      "amp": true,
+      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35107593.ece/ALTERNATES/s615/0_GettyImages-2310809803.jpg",
+      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35107593.ece/ALTERNATES/s1200/0_GettyImages-2310809803.jpg"
+    },
+    {
+      "date": "2026-12-26",
+      "source": "Liverpool Echo",
       "title": "Dejan Lovren defends Mohamed Salah as Liverpool legend suffers backlash for Christmas photo",
       "summary": "Mohamed Salah has posted a Christmas photo with his family every year since 2019, but the annual snap has sparked online criticism this year, prompting his former Liverpool…",
       "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/mo-salah-christmas-dejan-lovren-35105947",
       "amp": true,
       "img": "https://i2-prod.football.london/incoming/article35105952.ece/ALTERNATES/s615/0_HaXLNdna0AAOSWK.jpg",
       "big": "https://i2-prod.football.london/incoming/article35105952.ece/ALTERNATES/s1200/0_HaXLNdna0AAOSWK.jpg"
-    },
-    {
-      "date": "2026-12-25",
-      "source": "Liverpool Echo",
-      "title": "The 13 players to miss Hull vs Liverpool as Andoni Iraola hopes for huge injury boost",
-      "summary": "Liverpool travel up to Hull City this evening looking to start their festive fixtures with an important win",
-      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-hull-injury-team-news-35094178",
-      "amp": true,
-      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35094418.ece/ALTERNATES/s615/0_GettyImages-2311233673.jpg",
-      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35094418.ece/ALTERNATES/s1200/0_GettyImages-2311233673.jpg"
     },
     {
       "date": "2026-12-25",
@@ -2893,8 +2821,8 @@
   },
   "fullUpdated": "2026-12-26T12:16:41Z",
   "health": {
-    "football-data.org": "2026-12-26T17:30:51Z",
-    "News feeds": "2026-12-26T17:30:56Z",
+    "football-data.org": "2026-12-26T19:30:56Z",
+    "News feeds": "2026-12-26T19:31:02Z",
     "Claude": "2026-12-26T12:16:41Z"
   },
   "cups": {

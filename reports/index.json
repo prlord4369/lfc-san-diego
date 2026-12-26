@@ -408,5 +408,20 @@
   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
   "card": true,
   "pos": "3rd in the PL"
+ },
+ {
+  "id": "2026-12-26-hull-city",
+  "date": "2026-12-26",
+  "kickoff": "2026-12-26T17:30:00Z",
+  "comp": "Premier League",
+  "opp": "Hull City",
+  "ha": "A",
+  "score": "1-1",
+  "r": "D",
+  "scorers": [
+   "Mac Allister"
+  ],
+  "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
+  "card": true
  }
 ]
