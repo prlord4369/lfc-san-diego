@@ -573,12 +573,28 @@
  "attendance": 24470,
  "links": [
   {
+   "source": "BBC Sport",
+   "title": "Ngumoha shines but Isak poor - player ratings for Hull v Liverpool",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cm7886yxy2qpo"
+  },
+  {
    "source": "The Guardian",
    "title": "Hull City 1-1 Liverpool: Premier League – live",
    "url": "https://www.theguardian.com/football/live/2026/dec/26/hull-city-v-liverpool-premier-league-live"
   }
  ],
- "story": "Liverpool drew 1-1 with Hull City at The MKM Stadium in the Premier League. Alexis Mac Allister put Liverpool ahead in stoppage time at the end of the first half, scoring from a Dominik Szoboszlai assist, and that left them 1-0 up at half-time. Hull levelled in the 60th minute when John Egan scored from a Sorba Thomas assist. Liverpool had 68.5% of the possession and 21 shots to Hull's 11, with seven on target to three. Konstantinos Tzolakis made six saves for Hull, while Alisson made two for Liverpool. Liverpool made enough chances to win it, but one goal from 21 shots and Tzolakis's six saves meant they let the lead they had held since the first half slip away.",
+ "story": "Liverpool drew 1-1 with Hull City at the MKM Stadium, a result that kept them fourth in the Premier League. Alexis Mac Allister scored in first-half stoppage time, set up by Dominik Szoboszlai, to give Liverpool a 1-0 lead at half-time. John Egan levelled for Hull City in the 60th minute, with Sorba Thomas providing the assist. Liverpool had 68.5% of the possession and 21 shots to Hull City's 11, with seven on target to three. Konstantinos Tzolakis made six saves for Hull City, and that is why such a lopsided shot count produced only one goal. Liverpool made enough chances to win, but the one they took before the break was not enough to hold the lead, and they left with a point.",
  "storyV": 8,
- "storyChecked": true
+ "storyChecked": true,
+ "table": {
+  "comp": "Premier League",
+  "pos": 4,
+  "of": 20,
+  "pts": 30,
+  "played": 17,
+  "w": 8,
+  "d": 6,
+  "l": 3,
+  "before": 4
+ }
 }

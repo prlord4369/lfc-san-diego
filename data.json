@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T19:31:28Z",
+  "updated": "2026-12-26T20:01:09Z",
   "venue": {
     "name": "Whiskey Girl",
     "address": "702 Fifth Ave (at G St), Gaslamp Quarter, San Diego, CA 92101",
@@ -587,16 +587,6 @@
     "week": 17,
     "weeks": 38,
     "next": {
-      "Hull City": {
-        "ko": "2026-12-26T17:30:00Z",
-        "opp": "Liverpool",
-        "ha": "H"
-      },
-      "Liverpool": {
-        "ko": "2026-12-26T17:30:00Z",
-        "opp": "Hull City",
-        "ha": "A"
-      },
       "Newcastle United": {
         "ko": "2026-12-26T20:00:00Z",
         "opp": "Manchester City",
@@ -1356,6 +1346,24 @@
   "news": [
     {
       "date": "2026-12-26",
+      "source": "The Guardian",
+      "title": "Liverpool left fuming as John Egan earns Hull point with controversial equaliser",
+      "summary": "Hull ain’t a bad place to be, though visitors beware – Liverpool became the latest to depart east Yorkshire without a Premier League win.",
+      "url": "https://www.theguardian.com/football/2026/dec/26/hull-liverpool-premier-league-match-report",
+      "img": "https://i.guim.co.uk/img/media/1f860a865932f1850fb730322f9e85f69c28cdfa/95_0_1758_1407/master/1758.jpg?width=460&quality=85&auto=format&fit=max&s=d0defaf9164bb21edb2874b8e52618ea",
+      "big": "https://i.guim.co.uk/img/media/1f860a865932f1850fb730322f9e85f69c28cdfa/95_0_1758_1407/master/1758.jpg?width=700&quality=85&auto=format&fit=max&s=3af099f06a52bfc2e677af387188f324"
+    },
+    {
+      "date": "2026-12-26",
+      "source": "BBC Sport",
+      "title": "Ngumoha shines but Isak poor - player ratings for Hull v Liverpool",
+      "summary": "How Hull and Liverpool players rated after they played out a 1-1 draw in the Premier League.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm7886yxy2qpo",
+      "img": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/dd11/live/547b7f80-015e-11f2-bc13-2bdd798e3731.jpg",
+      "big": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/dd11/live/547b7f80-015e-11f2-bc13-2bdd798e3731.jpg"
+    },
+    {
+      "date": "2026-12-26",
       "source": "Liverpool Echo",
       "title": "Jamie Carragher blasts 'nonsense' rule as 10-man Liverpool fume over Joe Gomez decision",
       "summary": "Hull City equalised against Liverpool while Andoni Iraola's side were temporarily down to 10 men",
@@ -1430,15 +1438,6 @@
     },
     {
       "date": "2026-12-23",
-      "source": "The Guardian",
-      "title": "Cody Gakpo divides opinion but he is an effective player for Liverpool",
-      "summary": "The forward has never felt like a main character but his display against Spurs was a reminder of what he can do",
-      "url": "https://www.theguardian.com/football/2026/dec/23/cody-gakpo-liverpool-spurs-forward-player",
-      "img": "https://i.guim.co.uk/img/media/1dab8dd72f55fd3b0edb728e37ac04a1d71f2098/407_0_4282_3424/master/4282.jpg?width=460&quality=85&auto=format&fit=max&s=d1dc72cdc8ff574656f1894a8b9c6233",
-      "big": "https://i.guim.co.uk/img/media/1dab8dd72f55fd3b0edb728e37ac04a1d71f2098/407_0_4282_3424/master/4282.jpg?width=700&quality=85&auto=format&fit=max&s=06f3dacab4c052c6244c114bdc097d61"
-    },
-    {
-      "date": "2026-12-23",
       "source": "BBC Sport",
       "title": "Ekitike, Bradley recovery 'slower than expected' - Iraola",
       "summary": "Andoni Iraola confirms Giovanni Leoni is set to return for Liverpool but both Conor Bradley and Hugo Ekitike have suffered minor setbacks.",
@@ -1454,15 +1453,6 @@
       "url": "https://www.skysports.com/football/news/11669/13626432/premier-league-fixtures-on-sky-sports-arsenal-vs-liverpool-and-man-utd-vs-arsenal-among-live-games",
       "img": "https://e1.365dm.com/26/10/768x432/skysports-premier-league-badges_7380864.jpg?20261019161220",
       "big": "https://e1.365dm.com/26/10/1600x900/skysports-premier-league-badges_7380864.jpg?20261019161220"
-    },
-    {
-      "date": "2026-12-21",
-      "source": "BBC Sport",
-      "title": "I block critics on social media - Kerkez",
-      "summary": "Liverpool's Milos Kerkez on dealing with social media criticism, how he is improving as a defender, and life under Andoni Iraola.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c6177gn1ppw9o",
-      "img": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/f8e2/live/cb4d1090-fd37-11f1-bbf3-2f61110603a9.jpg",
-      "big": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/f8e2/live/cb4d1090-fd37-11f1-bbf3-2f61110603a9.jpg"
     }
   ],
   "outlets": [
@@ -2821,8 +2811,8 @@
   },
   "fullUpdated": "2026-12-26T12:16:41Z",
   "health": {
-    "football-data.org": "2026-12-26T19:30:56Z",
-    "News feeds": "2026-12-26T19:31:02Z",
+    "football-data.org": "2026-12-26T20:00:50Z",
+    "News feeds": "2026-12-26T20:00:54Z",
     "Claude": "2026-12-26T12:16:41Z"
   },
   "cups": {
