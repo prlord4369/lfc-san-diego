@@ -1,0 +1,137 @@
+{
+ "games": [
+  {
+   "id": "aston-villa-away-premier-league-2026-27",
+   "v": "a4793305",
+   "img": "aston-villa-away-premier-league-2026-27-a4793305.jpg",
+   "kickoff": "2026-12-30T20:15:00Z",
+   "opp": "Aston Villa",
+   "ha": "A",
+   "title": "Aston Villa v Liverpool · Wed, Dec 30, 12:15 PM PST",
+   "line": "Watch with us at Whiskey Girl, 702 Fifth Ave, Gaslamp Quarter. Premier League, Villa Park, on USA Network.",
+   "due": "2026-12-27T19:30:00Z"
+  },
+  {
+   "id": "coventry-city-home-premier-league-2026-27",
+   "v": "128d8b6c",
+   "img": "coventry-city-home-premier-league-2026-27-128d8b6c.jpg",
+   "kickoff": "2027-01-02T15:00:00Z",
+   "opp": "Coventry City",
+   "ha": "H",
+   "title": "Liverpool v Coventry City · Sat, Jan 2, 7:00 AM PST",
+   "line": "Watch with us at Whiskey Girl, 702 Fifth Ave, Gaslamp Quarter. Premier League, Anfield, on USA Network.",
+   "due": "2026-12-31T22:15:00Z"
+  },
+  {
+   "id": "sunderland-away-premier-league-2026-27",
+   "v": "04cbd2a3",
+   "img": "sunderland-away-premier-league-2026-27-04cbd2a3.jpg",
+   "kickoff": "2027-01-05T20:15:00Z",
+   "opp": "Sunderland",
+   "ha": "A",
+   "title": "Sunderland v Liverpool · Tue, Jan 5, 12:15 PM PST",
+   "line": "Watch with us at Whiskey Girl, 702 Fifth Ave, Gaslamp Quarter. Premier League, Stadium of Light.",
+   "due": "2027-01-03T17:00:00Z",
+   "noTv": true
+  },
+  {
+   "id": "nottingham-forest-away-fa-cup-r3-2026-27",
+   "v": "2dba782e",
+   "img": "nottingham-forest-away-fa-cup-r3-2026-27-2dba782e.jpg",
+   "kickoff": "2027-01-09T17:15:00Z",
+   "opp": "Nottingham Forest",
+   "ha": "A",
+   "title": "Nottingham Forest v Liverpool · Sat, Jan 9, 9:15 AM PST",
+   "line": "Watch with us at Whiskey Girl, 702 Fifth Ave, Gaslamp Quarter. FA Cup, City Ground.",
+   "due": "2027-01-06T22:15:00Z",
+   "noTv": true
+  }
+ ],
+ "credits": [
+  {
+   "ground": "Anfield (day)",
+   "by": "Ruaraidh Gillies, CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Panorama_of_Anfield_with_new_main_stand_(29676137824).jpg"
+  },
+  {
+   "ground": "Anfield (sunset)",
+   "by": "Ruaraidh Gillies, CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Anfield,_7_December_2013.jpg"
+  },
+  {
+   "ground": "Anfield (night)",
+   "by": "Eirian Evans, CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Anfield,_Liverpool_Football_Club_-_geograph.org.uk_-_7681752.jpg"
+  },
+  {
+   "ground": "Villa Park",
+   "by": "Daniel, CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Villa_Park,_Birmingham_(1)_(8566067104).jpg"
+  },
+  {
+   "ground": "Stadium of Light",
+   "by": "Steve Daniels, CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:The_South_Stand_at_the_Stadium_of_Light_-_geograph.org.uk_-_6233868.jpg"
+  },
+  {
+   "ground": "Old Trafford",
+   "by": "HonorTheKing, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Stretford_End,_Old_Trafford.jpg"
+  },
+  {
+   "ground": "Selhurst Park",
+   "by": "Rockybiggs, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Selhurst_Park_Holmesdale_Stand.jpg"
+  },
+  {
+   "ground": "Emirates Stadium",
+   "by": "Bryn Holmes, CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Arsenal_Women_v_Tottenham_Hotspur_Women,_Emirates_Stadium,_Islington_-_geograph.org.uk_-_7395374.jpg"
+  },
+  {
+   "ground": "Coventry Arena",
+   "by": "Asj1977, CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Coventry_Building_Society_Arena_november_2025.jpg"
+  },
+  {
+   "ground": "Tottenham Hotspur Stadium",
+   "by": "Hzh, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:South_stand_of_Tottenham_Hotspur_Stadium,_December_2020.jpg"
+  },
+  {
+   "ground": "Craven Cottage",
+   "by": "Quintin Soloviev, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Craven_Cottage_(Fulham).jpg"
+  },
+  {
+   "ground": "Elland Road",
+   "by": "Lufc83, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Elland_Road_East_Stand.jpg"
+  },
+  {
+   "ground": "Etihad Stadium",
+   "by": "Anthony Foster, CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Etihad_Stadium_-_geograph.org.uk_-_7730122.jpg"
+  },
+  {
+   "ground": "Amex Stadium",
+   "by": "Paul Gillett, CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Amex_Stadium_-_view_towards_South_Stand_-_geograph.org.uk_-_4323778.jpg"
+  },
+  {
+   "ground": "City Ground",
+   "by": "NottinghamNinja, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:NFFC_City_Ground_Trent_End_2025.jpg"
+  },
+  {
+   "ground": "San Siro, Milan",
+   "by": "Milanellopv, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:San_Siro_MilanDerby1.jpg"
+  },
+  {
+   "ground": "Wembley",
+   "by": "Lewis Clarke, CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:London_,_Wembley_-_Wembley_Stadium_-_geograph.org.uk_-_2112482.jpg"
+  }
+ ]
+}

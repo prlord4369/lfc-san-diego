@@ -24,7 +24,9 @@ self.addEventListener("fetch", function (e) {
   var page = req.mode === "navigate";
   e.respondWith(fetch(req).then(function (res) {
     // Keep a copy of good answers; skip the big 1600 px gallery photos (only opened when a photo is tapped)
-    if (res.ok && res.type === "basic" && !/-1600\.jpg$/.test(url.pathname)) {
+    // or the match flyers; of the pages, only the home page is saved (it's the one shown offline)
+    var home = /\/(index\.html)?$/.test(url.pathname);
+    if (res.ok && res.type === "basic" && !/-1600\.jpg$|\/f\//.test(url.pathname) && (!page || home)) {
       var copy = res.clone();
       caches.open(CACHE).then(function (c) { c.put(page ? "./" : req, copy); });
     }
