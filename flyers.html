@@ -36,6 +36,7 @@ h2 { font-size: 1.15rem; line-height: 1.3; margin: 0 0 8px; }
 ul.nt { margin: 10px 0 0; padding-left: 20px; color: var(--mute); font-size: .95rem; }
 .bt { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px; }
 .bt a, .bt button { font: 600 1rem/1 inherit; font-family: inherit; font-size: 1rem; font-weight: 600; line-height: 1; min-height: 46px; padding: 0 18px; display: inline-flex; align-items: center; border-radius: 8px; border: 1px solid var(--red); background: none; color: var(--fg); text-decoration: none; cursor: pointer; }
+.igh { margin: 16px 0 0; padding-top: 12px; border-top: 1px solid var(--line); font-weight: 600; } .bt.ig { margin-top: 8px; }
 .bt .main { background: #c8102e; border-color: #c8102e; color: #fff; }
 .bt a:focus-visible, .bt button:focus-visible, summary:focus-visible { outline: 3px solid #1b7fc4; outline-offset: 2px; }
 details { color: var(--mute); font-size: .9rem; }
@@ -71,7 +72,7 @@ details a { color: inherit; }
 <main>
 <p class="adm"><b>For LFC San Diego admins only.</b> Please don't share this page. To share a game, share the club's Facebook post.</p>
 <div class="how">
-<details><summary>How to post a flyer</summary>
+<details><summary>How to post a flyer on Facebook</summary>
 <ol>
 <li>Tap the red <b>Post</b> box or the flyer in the calendar.</li>
 <li>Tap <b>Copy link</b> under the flyer.</li>
@@ -79,7 +80,7 @@ details a { color: inherit; }
 <li>Wait for the flyer picture to appear, add a message if you like, then tap <b>Post</b>.</li>
 </ol>
 <p>People who tap the flyer on Facebook go to our website.</p></details>
-<details><summary>How to schedule a flyer for later</summary>
+<details><summary>How to schedule a flyer on Facebook</summary>
 <p>For the group's admins and moderators only. It's easiest on a computer.</p>
 <ol>
 <li>Click the flyer in the calendar, then <b>Copy link</b>.</li>
@@ -89,6 +90,14 @@ details a { color: inherit; }
 <li>Click <b>Schedule</b>.</li>
 </ol>
 <p>To change or cancel it, look for <b>Scheduled posts</b> in the group's menu. Before it goes out, check here for an “Updated” note: if there is one, delete the scheduled post and make a new one with a freshly copied link. Facebook's buttons may look a little different.</p></details>
+<details><summary>How to post a flyer on Instagram</summary>
+<p>It's easiest on your phone. Instagram needs the picture itself, not the link.</p>
+<ol>
+<li>Tap the flyer in the calendar, then <b>Save for Instagram post</b> or <b>Save for Story</b>. If your phone shows its share menu, choose to save the picture.</li>
+<li><b>Post:</b> in Instagram, start a new post and pick the picture. If it's cropped to a square, switch it back to its full shape. Add the game, time and bar as your caption.</li>
+<li><b>Story:</b> start a new Story and pick the picture. To let people tap through to our website, use <b>Copy link</b> here first, then add a Link sticker in the space under the address and paste the link.</li>
+</ol>
+<p>Links in a post's caption can't be tapped. A saved picture never changes, so if an “Updated” note appears here, delete the post and use the new picture.</p></details>
 </div>
 <div id="cal"><p>Loading the calendar…</p></div>
 <div id="list" aria-live="polite"></div>
@@ -120,11 +129,13 @@ details a { color: inherit; }
       '<span class="due' + (ready && !g.tbc ? "" : " wait") + '">' + (g.tbc ? "Wait for the kick-off time" : ready ? "Ready to post now" : "Post from " + esc(full.format(due(g)))) + '</span>' +
       (g.log && g.log.length ? '<div class="upd">' + g.log.slice().reverse().map(function (c) {
         return "<p><b>Updated " + esc(full.format(new Date(c.at))) + ":</b> " + c.what.map(esc).join("; ") + "</p>"; }).join("") +
-        "<p>Posted or scheduled it before this? Take that post down and use a freshly copied link.</p></div>" : "") +
+        "<p>Posted or scheduled it before this? Take that post down, then use a freshly copied link or a newly saved picture.</p></div>" : "") +
       (notes.length ? '<ul class="nt"><li>' + notes.join("</li><li>") + "</li></ul>" : "") +
       '<div class="bt"><button type="button" class="main" data-copy="' + url + '">Copy link</button>' +
       (navigator.share && matchMedia("(pointer: coarse)").matches ? '<button type="button" data-share="' + url + '" data-title="' + esc(g.title) + '">Share</button>' : "") +
-      '<a href="f/' + g.img + '" download="' + g.id + '.jpg">Save picture</a></div></div></article>';
+      '<a href="f/' + g.img + '" download="' + g.id + '.jpg">Save picture</a></div>' +
+      (g.ig ? '<p class="igh">For Instagram</p><div class="bt ig"><a href="f/' + g.img.replace(/\.jpg$/, "-post.jpg") + '" download="' + g.id + '-instagram-post.jpg" data-save>Save for Instagram post</a>' +
+        '<a href="f/' + g.img.replace(/\.jpg$/, "-story.jpg") + '" download="' + g.id + '-instagram-story.jpg" data-save>Save for Story</a></div>' : "") + "</div></article>";
   }
   function show() { var g = games.filter(function (x) { return x.id === sel; })[0]; list.innerHTML = g ? flyer(g) : "<p>No flyers just now. The next one appears about two weeks before the game.</p>"; }
 
@@ -171,6 +182,17 @@ details a { color: inherit; }
     var b = e.target.closest("[data-copy]"), s = e.target.closest("[data-share]"), v = e.target.closest("[data-id]"), mo = e.target.closest("[data-mo]");
     if (mo) { var n = month[0] * 12 + month[1] + +mo.dataset.mo, way = mo.dataset.mo; month = [Math.floor(n / 12), n % 12]; draw(); var x = cal.querySelector('[data-mo="' + way + '"]'); if (!x.disabled) x.focus(); }
     if (v) { sel = v.dataset.id; draw(); show(); list.scrollIntoView({ block: "nearest", behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" }); }
+    // Phones: hand the picture to the share menu, where it can go to the photos (an iPhone's download goes to Files instead)
+    var sv = e.target.closest("[data-save]");
+    if (sv && navigator.canShare && window.File && matchMedia("(pointer: coarse)").matches) {
+      e.preventDefault();
+      var plain = function () { var a = document.createElement("a"); a.href = sv.href; a.download = sv.download; document.body.appendChild(a); a.click(); a.remove(); };
+      fetch(sv.href).then(function (r) { if (!r.ok) throw 0; return r.blob(); }).then(function (p) {
+        var file = new File([p], sv.download, { type: "image/jpeg" });
+        if (!navigator.canShare({ files: [file] })) return plain();
+        return navigator.share({ files: [file] }).catch(function (x) { if (x.name !== "AbortError") plain(); });
+      }).catch(plain);
+    }
     if (s) navigator.share({ title: s.dataset.title, url: s.dataset.share }).catch(function () {});
     if (!b) return;
     var done = function () { b.textContent = "Link copied"; setTimeout(function () { b.textContent = "Copy link"; }, 2000); };
