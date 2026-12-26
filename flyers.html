@@ -20,7 +20,11 @@ header div { display: flex; align-items: center; gap: 16px; }
 header img { height: 46px; width: auto; display: block; }
 h1 { font-size: 1.35rem; line-height: 1.2; margin: 0; }
 main { padding: 18px 16px 60px; }
-.how { margin: 0 0 22px; color: var(--mute); }
+.adm { margin: 0 0 14px; }
+.how { margin: 0 0 20px; background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 0 14px; }
+.how details { color: var(--fg); font-size: 1rem; } .how details + details { border-top: 1px solid var(--line); }
+.how summary { padding: 11px 0; font-weight: 600; }
+.how ol { margin: 0 0 10px; padding-left: 24px; } .how li { margin-bottom: 5px; } .how p { margin: 0 0 12px; color: var(--mute); } .how li, .how p { max-width: 70ch; }
 article { background: var(--card); border: 1px solid var(--line); border-radius: 10px; overflow: hidden; margin-bottom: 24px; }
 article img { display: block; width: 100%; height: auto; aspect-ratio: 1200 / 630; background: var(--line); }
 .in { padding: 14px 16px 16px; }
@@ -65,7 +69,27 @@ details a { color: inherit; }
 <body>
 <header><div><img src="assets/crest-osc-san-diego.webp" alt="Liverpool FC Official Supporters Club San Diego" width="136" height="46"><h1>Match flyers</h1></div></header>
 <main>
-<p class="how">Tap a flyer or a red <b>Post</b> day in the calendar, then <b>Copy link</b> and paste it into a new post in the Facebook group. The flyer appears by itself, and tapping it opens the website. To post it later, use the schedule button beside Post.</p>
+<p class="adm"><b>For LFC San Diego admins only.</b> Please don't share this page. To share a game, share the club's Facebook post.</p>
+<div class="how">
+<details><summary>How to post a flyer</summary>
+<ol>
+<li>Tap the red <b>Post</b> box or the flyer in the calendar.</li>
+<li>Tap <b>Copy link</b> under the flyer.</li>
+<li>In the Facebook group, start a new post and paste the link.</li>
+<li>Wait for the flyer picture to appear, add a message if you like, then tap <b>Post</b>.</li>
+</ol>
+<p>People who tap the flyer on Facebook go to our website.</p></details>
+<details><summary>How to schedule a flyer for later</summary>
+<p>For the group's admins and moderators only. It's easiest on a computer.</p>
+<ol>
+<li>Click the flyer in the calendar, then <b>Copy link</b>.</li>
+<li>In the Facebook group, click <b>Write something</b>, paste the link and wait for the picture to appear.</li>
+<li>Click the small calendar icon beside the <b>Post</b> button.</li>
+<li>Pick the date and time shown under the flyer (“Post from …”), or later.</li>
+<li>Click <b>Schedule</b>.</li>
+</ol>
+<p>To change or cancel it, look for <b>Scheduled posts</b> in the group's menu. Before it goes out, check here for an “Updated” note: if there is one, delete the scheduled post and make a new one with a freshly copied link. Facebook's buttons may look a little different.</p></details>
+</div>
 <div id="cal"><p>Loading the calendar…</p></div>
 <div id="list" aria-live="polite"></div>
 <details id="cr" hidden><summary>Stadium photo credits</summary><p>From Wikimedia Commons, cropped and faded for the flyers.</p><ul></ul></details>
