@@ -49,7 +49,10 @@ details a { color: inherit; }
 .mo button:disabled { opacity: .3; cursor: default; }
 .gd { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 4px; }
 .gd > b { font-size: .8rem; color: var(--mute); text-align: center; font-weight: 600; padding: 2px 0; }
-.day { min-height: 92px; border: 1px solid var(--line); border-radius: 6px; padding: 3px; min-width: 0; }
+.gd { position: relative; } .arr { position: absolute; left: 0; top: 0; pointer-events: none; }
+.ln { fill: none; stroke: var(--red); stroke-width: 2; } .hd { fill: var(--red); } .wait .ln { stroke: var(--am); } .wait .hd { fill: var(--am); }
+.day { min-height: 92px; border: 1px solid var(--line); border-radius: 6px; padding: 3px 3px 18px; min-width: 0; }
+.day.out { background: var(--bg); } .day.out > i { white-space: nowrap; } .day.out.now > i { padding: 0 5px; margin-left: -2px; }
 .day.past { opacity: .55; }
 .day > i { font-style: normal; font-size: .82rem; color: var(--mute); display: inline-block; min-width: 20px; text-align: center; line-height: 20px; }
 .day.now { border-color: var(--fg); } .day.now > i { background: var(--fg); color: var(--card); border-radius: 10px; font-weight: 700; }
@@ -64,7 +67,7 @@ details a { color: inherit; }
 .key span { display: inline-flex; align-items: center; gap: 6px; } .key em { width: 18px; height: 12px; border-radius: 3px; background: #c8102e; } .key em.g { background: var(--bg); border: 2px solid var(--mute); } .key em.n { background: none; border: 1px dashed var(--mute); }
 .ev .cd { display: none; }
 .vh { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
-@media (max-width: 620px) { main { padding: 14px 10px 50px; } .cal { padding: 8px 6px; } .gd { gap: 2px; } .day { min-height: 64px; padding: 2px; } .ev { font-size: .68rem; } .ev span { padding: 1px 2px; } .ev span { text-align: center; } .ev .wd { display: none; } .ev .cd { display: block; } .ev { font-size: .75rem; } }
+@media (max-width: 620px) { main { padding: 14px 10px 50px; } .cal { padding: 8px 6px; } .gd { gap: 2px; } .day { min-height: 64px; padding: 2px 2px 18px; } .day.out > i { font-size: .7rem; } .day.out.now > i { padding: 0 3px; margin-left: 0; } .ev { font-size: .68rem; } .ev span { padding: 1px 2px; } .ev span { text-align: center; } .ev .wd { display: none; } .ev .cd { display: block; } .ev { font-size: .75rem; } }
 @media (min-width: 621px) { header div, main { max-width: 980px; } article { max-width: 760px; margin-left: auto; margin-right: auto; } }
 </style></head>
 <body>
@@ -140,27 +143,52 @@ details a { color: inherit; }
   function show() { var g = games.filter(function (x) { return x.id === sel; })[0]; list.innerHTML = g ? flyer(g) : "<p>No flyers just now. The next one appears about two weeks before the game.</p>"; }
 
   function draw() {
-    var y = month[0], m = month[1], days = new Date(Date.UTC(y, m + 1, 0)).getUTCDate(), lead = new Date(Date.UTC(y, m, 1)).getUTCDay(), today = key(new Date()), h = "";
+    var y = month[0], m = month[1], days = new Date(Date.UTC(y, m + 1, 0)).getUTCDate(), today = key(new Date()), h = "";
     var name = new Intl.DateTimeFormat("en-US", { timeZone: "UTC", month: "long", year: "numeric" }).format(new Date(Date.UTC(y, m, 1)));
-    var n = y * 12 + m;
+    var n = y * 12 + m, DAY = 864e5, at = function (k) { return Date.parse(k + "T00:00:00Z"); }, sun = function (t) { return t - new Date(t).getUTCDay() * DAY; };
     ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"].forEach(function (d) { h += "<b>" + d + "</b>"; });
-    // This month starts at this week: weeks already gone only take up room
-    var from = 1;
-    if (today.slice(0, 7) === y + "-" + ("0" + (m + 1)).slice(-2)) from = +today.slice(8) - new Date(Date.UTC(y, m, +today.slice(8))).getUTCDay();
-    if (from > 1) lead = 0; else from = 1;
-    for (var i = 0; i < lead; i++) h += "<div></div>";
-    for (var d = from; d <= days; d++) {
-      var k = y + "-" + ("0" + (m + 1)).slice(-2) + "-" + ("0" + d).slice(-2);
-      h += '<div class="day' + (k === today ? " now" : k < today ? " past" : "") + '"><i>' + d + (k === today ? '<span class="vh"> today</span>' : "") + "</i>";
+    // Whole weeks, from this week on, with the days of the months either side; a week more where a game and its post day need it
+    var one = Date.UTC(y, m, 1), end = Date.UTC(y, m, days), week = sun(at(today)), start = Math.max(sun(one), week), stop = sun(end) + 6 * DAY;
+    games.forEach(function (g) {
+      var p = at(key(due(g))), k = at(key(new Date(g.kickoff)));
+      if (k >= one && k <= end) start = Math.min(start, Math.max(sun(p), week));
+      if (p >= one && p <= end) stop = Math.max(stop, sun(k) + 6 * DAY);
+    });
+    for (var t = start; t <= stop; t += DAY) {
+      var k = new Date(t).toISOString().slice(0, 10), out = t < one || t > end, d = +k.slice(8);
+      h += '<div class="day' + (k === today ? " now" : k < today ? " past" : "") + (out ? " out" : "") + '" data-d="' + k + '"><i>' + (out ? new Intl.DateTimeFormat("en-US", { timeZone: "UTC", month: "short" }).format(new Date(t)) + " " : "") + d + (k === today ? '<span class="vh"> today</span>' : "") + "</i>";
       // The flyer to post that day first, then that day's game
-      games.forEach(function (g) { if (key(due(g)) === k) h += '<button type="button" class="ev p' + (g.tbc ? " wait" : "") + (g.id === sel ? " on" : "") + '" data-id="' + g.id + '" aria-label="' + esc((g.tbc ? "Wait to post the flyer for " : "Post the flyer for ") + short(g)) + '"><span>' + (g.tbc ? "Wait" : "Post") + "</span>" + name2(g) + "</button>"; });
+      games.forEach(function (g) { if (key(due(g)) === k) h += '<button type="button" class="ev p' + (g.tbc ? " wait" : "") + (g.id === sel ? " on" : "") + '" data-id="' + g.id + '" aria-label="' + esc((g.tbc ? "Wait to post the flyer for " : "Post the flyer for ") + short(g) + ", game on " + md.format(new Date(g.kickoff))) + '"><span>' + (g.tbc ? "Wait" : "Post") + "</span>" + name2(g) + "</button>"; });
       games.forEach(function (g) { if (key(new Date(g.kickoff)) === k) h += '<button type="button" class="ev g' + (g.id === sel ? " on" : "") + '" data-id="' + g.id + '" aria-label="' + esc("Game day: " + g.title) + '"><img src="f/' + g.img.replace(/\.jpg$/, "-s.jpg") + '" alt="">' + name2(g) + "</button>"; });
       later.forEach(function (g) { if (key(new Date(g.kickoff)) === k) h += '<div class="ev no" title="The flyer appears about ' + md.format(new Date(Date.parse(g.kickoff) - AHEAD * 864e5)) + '">' + name2(g) + "</div>"; });
       h += "</div>";
     }
     cal.innerHTML = '<section class="cal" aria-label="Flyer calendar"><div class="mo"><button type="button" data-mo="-1" aria-label="Previous month"' + (n <= first ? " disabled" : "") + '>‹</button><h2 aria-live="polite">' + name + '</h2><button type="button" data-mo="1" aria-label="Next month"' + (n >= last ? " disabled" : "") + '>›</button></div><div class="gd">' + h +
-      '</div><div class="key"><span><em></em>Day to post it</span><span><em class="g"></em>Game day</span><span><em class="n"></em>Game to come: its flyer appears two weeks before</span></div></section>';
+      '</div><div class="key"><span><em></em>Day to post it</span><span><em class="g"></em>Game day</span><span><svg width="26" height="12" viewBox="0 0 26 12" aria-hidden="true"><path class="ln" d="M25 6H8"/><path class="hd" d="M1 6l8-5v10z"/></svg>From the game to its post day</span><span><em class="n"></em>Game to come: its flyer appears two weeks before</span></div></section>';
+    arrows();
   }
+
+  // An arrow from each game to the day its flyer is posted (owner, 2026-12-27), along the bottom of the days. They never
+  // cross: a flyer is due after the game before it. From one week to the next it runs off the side and on again.
+  function arrows() {
+    var gd = cal.querySelector(".gd"), old = gd && gd.querySelector(".arr");
+    if (!gd) return;
+    if (old) old.remove();
+    var o = gd.getBoundingClientRect(), h = "";
+    var box = function (e) { var b = e.getBoundingClientRect(); return { l: b.left - o.left, r: b.right - o.left, x: (b.left + b.right) / 2 - o.left, t: b.top - o.top, b: b.bottom - o.top }; };
+    games.forEach(function (g) {
+      var pe = gd.querySelector('.ev.p[data-id="' + g.id + '"]'), ge = gd.querySelector('.ev.g[data-id="' + g.id + '"]');
+      if (!ge || pe && pe.parentNode === ge.parentNode) return;
+      var G = box(ge), gy = box(ge.parentNode).b - 6, R = 5, line, P, py;
+      var up = function (x) { return "H" + (x + R) + "Q" + x + " " + py + " " + x + " " + (py - R) + "V" + (P.b + 8); };
+      if (pe) { P = box(pe); py = box(pe.parentNode).b - 6; }
+      line = "M" + G.x + " " + (G.b + 1) + "V" + (gy - R) + "Q" + G.x + " " + gy + " " + (G.x - R) + " " + gy;
+      line += pe && Math.abs(py - gy) < 2 ? up(P.x) : "H0" + (pe ? "M" + o.width + " " + py + up(P.x) : "");
+      h += '<g class="' + (g.tbc ? "wait" : "") + '"><path class="ln" d="' + line + '"/>' + (pe ? '<path class="hd" d="M' + P.x + " " + (P.b + 1) + 'l-5 8h10z"/>' : "") + "</g>";
+    });
+    gd.insertAdjacentHTML("beforeend", '<svg class="arr" aria-hidden="true" width="' + o.width + '" height="' + o.height + '">' + h + "</svg>");
+  }
+  addEventListener("resize", arrows);
 
   var get = function (u) { return fetch(u, { cache: "no-cache" }).then(function (r) { return r.json(); }); };
   Promise.all([get("f/index.json"), get("data.json").catch(function () { return {}; })]).then(function (r) {
