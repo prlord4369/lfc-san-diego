@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T12:16:42Z",
+  "updated": "2026-12-27T15:31:10Z",
   "venue": {
     "name": "Whiskey Girl",
     "address": "702 Fifth Ave (at G St), Gaslamp Quarter, San Diego, CA 92101",
@@ -451,6 +451,17 @@
       },
       {
         "pos": 8,
+        "team": "Chelsea",
+        "p": 17,
+        "w": 8,
+        "d": 2,
+        "l": 7,
+        "gf": 33,
+        "ga": 29,
+        "pts": 26
+      },
+      {
+        "pos": 9,
         "team": "Hull City",
         "p": 17,
         "w": 6,
@@ -461,7 +472,7 @@
         "pts": 25
       },
       {
-        "pos": 9,
+        "pos": 10,
         "team": "Newcastle United",
         "p": 17,
         "w": 7,
@@ -470,17 +481,6 @@
         "gf": 26,
         "ga": 23,
         "pts": 25
-      },
-      {
-        "pos": 10,
-        "team": "Chelsea",
-        "p": 16,
-        "w": 7,
-        "d": 2,
-        "l": 7,
-        "gf": 30,
-        "ga": 29,
-        "pts": 23
       },
       {
         "pos": 11,
@@ -540,12 +540,12 @@
       {
         "pos": 16,
         "team": "Coventry City",
-        "p": 16,
+        "p": 17,
         "w": 5,
         "d": 1,
-        "l": 10,
+        "l": 11,
         "gf": 17,
-        "ga": 34,
+        "ga": 37,
         "pts": 16
       },
       {
@@ -1402,22 +1402,22 @@
     {
       "date": "2026-12-27",
       "source": "Liverpool Echo",
+      "title": "Liverpool given another suspension as more players face disciplinary concern",
+      "summary": "Milos Kerkez will miss the Premier League visit to Aston Villa after controversial decision against Liverpool defender",
+      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-given-another-suspension-more-35108549",
+      "amp": true,
+      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35108571.ece/ALTERNATES/s615/0_GettyImages-2311831936.jpg",
+      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35108571.ece/ALTERNATES/s1200/0_GettyImages-2311831936.jpg"
+    },
+    {
+      "date": "2026-12-27",
+      "source": "Liverpool Echo",
       "title": "Alisson admits Alexander Isak needs 'help' and issues 'common sense' plea over referees",
       "summary": "Alisson Becker wants Liverpool to make life easier for Alexander Isak and has sent a clear message to Premier League officials after Hull City controversy",
       "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/alisson-admits-alexander-isak-needs-35108009",
       "amp": true,
       "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35108661.ece/ALTERNATES/s615/0_Screenshot-2026-12-27-111032.jpg",
       "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35108661.ece/ALTERNATES/s1200/0_Screenshot-2026-12-27-111032.jpg"
-    },
-    {
-      "date": "2026-12-27",
-      "source": "Liverpool Echo",
-      "title": "Dominik Szoboszlai makes 'scared' claim about referee Darren England and points to Liverpool problem",
-      "summary": "Dominik Szoboszlai has reacted after Liverpool were held to a Premier League draw at Hull City on Boxing Day",
-      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/dominik-szoboszlai-makes-scared-claim-35108307",
-      "amp": true,
-      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35108315.ece/ALTERNATES/s615/0_Screenshot-2026-12-27-093729.jpg",
-      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35108315.ece/ALTERNATES/s1200/0_Screenshot-2026-12-27-093729.jpg"
     },
     {
       "date": "2026-12-26",
@@ -2866,8 +2866,8 @@
   },
   "fullUpdated": "2026-12-27T12:16:39Z",
   "health": {
-    "football-data.org": "2026-12-27T12:15:50Z",
-    "News feeds": "2026-12-27T12:15:56Z",
+    "football-data.org": "2026-12-27T15:31:01Z",
+    "News feeds": "2026-12-27T15:31:06Z",
     "Claude": "2026-12-27T12:16:39Z"
   },
   "cups": {
