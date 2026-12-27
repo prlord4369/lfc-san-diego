@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T02:47:12Z",
+  "updated": "2026-12-27T12:16:42Z",
   "venue": {
     "name": "Whiskey Girl",
     "address": "702 Fifth Ave (at G St), Gaslamp Quarter, San Diego, CA 92101",
@@ -11,7 +11,7 @@
     "record": "P17 W8 D6 L3 · 30 pts"
   },
   "squad": {
-    "asof": "2026-12-13",
+    "asof": "2026-12-27",
     "source": "Premier League squad numbers 2026/27",
     "url": "https://www.premierleague.com/en/news/4725682/all-20-premier-league-clubs-squad-numbers-for-202627-season",
     "regUrl": "https://www.liverpoolfc.com/news/liverpool-submit-premier-league-squad-list-2026-27",
@@ -353,6 +353,15 @@
         "nat": "Senegal",
         "reg": "U21",
         "added": "2026-12-13",
+        "espn": true
+      },
+      {
+        "no": 79,
+        "name": "Will Wright",
+        "pos": "FW",
+        "nat": "England",
+        "reg": "U21",
+        "added": "2026-12-27",
         "espn": true
       }
     ],
@@ -842,7 +851,7 @@
       "watchAt": "whiskeygirl",
       "usLocked": false,
       "us": "USA Network",
-      "usUrl": "https://www.nbcsports.com/soccer/news/premier-league-schedule-for-2026-27-season-released",
+      "usUrl": "https://www.nbcsports.com/soccer/news/premier-league-festive-fixtures-how-to-watch-dates-details-as-holiday-season-arrives",
       "h2h": [
         {
           "date": "2026-05-15",
@@ -920,6 +929,11 @@
         "color": "87cced",
         "alt": "ffffff",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png"
+      },
+      "forecast": {
+        "w": 75,
+        "d": 15,
+        "l": 10
       }
     },
     {
@@ -1296,65 +1310,124 @@
     {
       "player": "Virgil van Dijk",
       "pos": "DF",
-      "status": "doubt",
+      "status": "out",
       "issue": "Knee",
-      "detail": "He has missed four matches with a knee problem and had not returned to team training by midweek. Iraola says the club will wait and see whether he can face Hull.",
+      "detail": "He missed the Hull draw and still has not returned from a minor knee problem. No firm return date has been set.",
       "source": "Liverpool.com",
-      "url": "https://www.liverpool.com/liverpool-fc-news/features/hull-liverpool-tv-channel-stream-35086332",
-      "reported": "2026-12-26"
+      "url": "https://www.liverpool.com/liverpool-fc-news/features/injury-news-barcola-gakpo-gravenberch-35108038",
+      "reported": "2027-12-27"
     },
     {
       "player": "Ryan Gravenberch",
       "pos": "MF",
       "status": "out",
       "issue": "Heel",
-      "detail": "His heel problem is improving, but he remains unable to train fully and is not expected to be ready for the Hull trip.",
+      "detail": "His heel problem has lingered for months and he is still unable to train fully. No return date has been given.",
       "source": "Liverpool.com",
-      "url": "https://www.liverpool.com/liverpool-fc-news/features/hull-liverpool-tv-channel-stream-35086332",
-      "reported": "2026-12-26"
+      "url": "https://www.liverpool.com/liverpool-fc-news/features/injury-news-barcola-gakpo-gravenberch-35108038",
+      "reported": "2026-12-27"
     },
     {
       "player": "Wataru Endo",
       "pos": "MF",
       "status": "out",
-      "issue": "Calf",
-      "detail": "A calf strain rules him out of the Hull game, and he is not expected back until January.",
+      "issue": "Foot/calf",
+      "detail": "He has been sidelined since November and is not expected back until January 2027. Earlier reports described the problem as a calf strain.",
       "source": "Liverpool.com",
-      "url": "https://www.liverpool.com/liverpool-fc-news/features/hull-liverpool-tv-channel-stream-35086332",
-      "reported": "2026-12-26"
-    },
-    {
-      "player": "Giovanni Leoni",
-      "pos": "DF",
-      "status": "doubt",
-      "issue": "ACL",
-      "detail": "Back in first-team training after his ACL injury, he could be in the matchday squad for Hull, though he is unlikely to start.",
-      "source": "Liverpool.com",
-      "url": "https://www.liverpool.com/liverpool-fc-news/features/hull-liverpool-tv-channel-stream-35086332",
-      "reported": "2026-12-26"
+      "url": "https://www.liverpool.com/liverpool-fc-news/features/injury-news-barcola-gakpo-gravenberch-35108038",
+      "reported": "2026-12-27"
     },
     {
       "player": "Conor Bradley",
       "pos": "DF",
       "status": "out",
       "issue": "Knee",
-      "detail": "His knee comeback is taking longer than expected, so he is absent and will miss the Hull game.",
+      "detail": "His knee comeback has been slowed by muscular setbacks, making a January return more likely. He has not played since his injury.",
       "source": "Liverpool.com",
-      "url": "https://www.liverpool.com/liverpool-fc-news/features/hull-liverpool-tv-channel-stream-35086332",
-      "reported": "2026-12-26"
+      "url": "https://www.liverpool.com/liverpool-fc-news/features/injury-news-barcola-gakpo-gravenberch-35108038",
+      "reported": "2026-12-27"
     },
     {
       "player": "Hugo Ekitike",
       "pos": "FW",
       "status": "out",
       "issue": "Achilles",
-      "detail": "He is still recovering from an Achilles rupture and will miss the Hull game, with his return taking longer than hoped.",
+      "detail": "His recovery from an Achilles injury is slower than expected and he has not started training with the squad. The possible return is late January 2027.",
       "source": "Liverpool.com",
-      "url": "https://www.liverpool.com/liverpool-fc-news/features/hull-liverpool-tv-channel-stream-35086332",
+      "url": "https://www.liverpool.com/liverpool-fc-news/features/injury-news-barcola-gakpo-gravenberch-35108038",
+      "reported": "2026-12-27"
+    },
+    {
+      "player": "Cody Gakpo",
+      "pos": "FW",
+      "status": "doubt",
+      "issue": "Illness/fitness",
+      "detail": "He was left out of the Hull squad with an illness or fitness concern. Liverpool.com says there is hope he can feature against Aston Villa.",
+      "source": "Liverpool.com",
+      "url": "https://www.liverpool.com/liverpool-fc-news/features/injury-news-barcola-gakpo-gravenberch-35108038",
+      "reported": "2026-12-27"
+    },
+    {
+      "player": "Bradley Barcola",
+      "pos": "FW",
+      "status": "doubt",
+      "issue": "Illness/fitness",
+      "detail": "He missed the Hull game with an illness or fitness issue that Iraola did not specify. Liverpool.com reports neither issue is thought to be serious.",
+      "source": "Liverpool.com",
+      "url": "https://liverpool.com/liverpool-fc-news/features/breaking-barcola-gakpo-liverpool-hull-35107255",
+      "reported": "2026-12-27"
+    },
+    {
+      "player": "Giovanni Leoni",
+      "pos": "DF",
+      "status": "back",
+      "issue": "ACL",
+      "detail": "He is back in full team training after an ACL injury from September 2025 and was named among the substitutes at Hull for the first time since then. He has not been confirmed as playing yet.",
+      "source": "Liverpool.com",
+      "url": "https://liverpool.com/liverpool-fc-news/features/breaking-barcola-gakpo-liverpool-hull-35107255",
+      "reported": "2026-12-27"
+    },
+    {
+      "player": "Vitezslav Jaros",
+      "pos": "GK",
+      "status": "out",
+      "issue": "Knee",
+      "detail": "He remains out with a knee problem and should return to training in January 2027.",
+      "source": "This Is Anfield",
+      "url": "https://www.thisisanfield.com/2026/12/liverpool-fc-team-news-vs-hull-2-doubts-5-injured-1-suspended/",
       "reported": "2026-12-26"
     }
   ],
   "news": [
+    {
+      "date": "2026-12-27",
+      "source": "Liverpool Echo",
+      "title": "Alisson admits Alexander Isak needs 'help' and issues 'common sense' plea over referees",
+      "summary": "Alisson Becker wants Liverpool to make life easier for Alexander Isak and has sent a clear message to Premier League officials after Hull City controversy",
+      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/alisson-admits-alexander-isak-needs-35108009",
+      "amp": true,
+      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35108661.ece/ALTERNATES/s615/0_Screenshot-2026-12-27-111032.jpg",
+      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35108661.ece/ALTERNATES/s1200/0_Screenshot-2026-12-27-111032.jpg"
+    },
+    {
+      "date": "2026-12-27",
+      "source": "Liverpool Echo",
+      "title": "Dominik Szoboszlai makes 'scared' claim about referee Darren England and points to Liverpool problem",
+      "summary": "Dominik Szoboszlai has reacted after Liverpool were held to a Premier League draw at Hull City on Boxing Day",
+      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/dominik-szoboszlai-makes-scared-claim-35108307",
+      "amp": true,
+      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35108315.ece/ALTERNATES/s615/0_Screenshot-2026-12-27-093729.jpg",
+      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35108315.ece/ALTERNATES/s1200/0_Screenshot-2026-12-27-093729.jpg"
+    },
+    {
+      "date": "2026-12-26",
+      "source": "Sky Sports",
+      "title": "'A lot of mistakes in a row' - Iraola on costly ref call in Liverpool draw",
+      "summary": "Liverpool boss Andoni Iraola says referee Darren England \"made a lot of mistakes in a row\" in the incident which saw Joe Gomez forced to leave the field before Hull City scored…",
+      "url": "https://www.skysports.com/football/news/11669/13627721/hull-1-1-liverpool-joe-gomez-and-andoni-iraola-frustrated-at-injury-incident-that-cost-reds-win",
+      "img": "https://e1.365dm.com/26/12/768x432/skysports-joe-gomez-liverpool_7442162.jpg?20261226203354",
+      "big": "https://e1.365dm.com/26/12/1600x900/skysports-joe-gomez-liverpool_7442162.jpg?20261226203354"
+    },
     {
       "date": "2026-12-26",
       "source": "Sky Sports",
@@ -1375,15 +1448,6 @@
     },
     {
       "date": "2026-12-26",
-      "source": "Sky Sports",
-      "title": "'A lot of mistakes in a row' - Iraola on costly ref call in Liverpool draw",
-      "summary": "Liverpool boss Andoni Iraola says referee Darren England \"made a lot of mistakes in a row\" in the incident which saw Joe Gomez forced to leave the field before Hull City scored…",
-      "url": "https://www.skysports.com/football/news/11669/13627721/hull-1-1-liverpool-joe-gomez-and-andoni-iraola-frustrated-at-injury-incident-that-cost-reds-win",
-      "img": "https://e1.365dm.com/26/12/768x432/skysports-joe-gomez-liverpool_7442162.jpg?20261226203354",
-      "big": "https://e1.365dm.com/26/12/1600x900/skysports-joe-gomez-liverpool_7442162.jpg?20261226203354"
-    },
-    {
-      "date": "2026-12-26",
       "source": "The Guardian",
       "title": "Liverpool’s Iraola left fuming as Egan earns Hull point with controversial goal",
       "summary": "Hull ain’t a bad place to be. Though visitors beware – Liverpool became the latest to depart East Yorkshire without a Premier League victory.",
@@ -1399,26 +1463,6 @@
       "url": "https://www.bbc.co.uk/sport/football/articles/cm7886yxy2qpo",
       "img": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/fc89/live/64adb410-017a-11f2-b462-6bbda1ac84cb.jpg",
       "big": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/fc89/live/64adb410-017a-11f2-b462-6bbda1ac84cb.jpg"
-    },
-    {
-      "date": "2026-12-26",
-      "source": "Liverpool Echo",
-      "title": "Jamie Carragher blasts 'nonsense' rule as 10-man Liverpool fume over Joe Gomez decision",
-      "summary": "Hull City equalised against Liverpool while Andoni Iraola's side were temporarily down to 10 men",
-      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-hull-joe-gomez-carragher-35107584",
-      "amp": true,
-      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35107593.ece/ALTERNATES/s615/0_GettyImages-2310809803.jpg",
-      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35107593.ece/ALTERNATES/s1200/0_GettyImages-2310809803.jpg"
-    },
-    {
-      "date": "2026-12-26",
-      "source": "Liverpool Echo",
-      "title": "Dejan Lovren defends Mohamed Salah as Liverpool legend suffers backlash for Christmas photo",
-      "summary": "Mohamed Salah has posted a Christmas photo with his family every year since 2019, but the annual snap has sparked online criticism this year, prompting his former Liverpool…",
-      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/mo-salah-christmas-dejan-lovren-35105947",
-      "amp": true,
-      "img": "https://i2-prod.football.london/incoming/article35105952.ece/ALTERNATES/s615/0_HaXLNdna0AAOSWK.jpg",
-      "big": "https://i2-prod.football.london/incoming/article35105952.ece/ALTERNATES/s1200/0_HaXLNdna0AAOSWK.jpg"
     },
     {
       "date": "2026-12-25",
@@ -2790,6 +2834,13 @@
     ],
     "headlines": [
       {
+        "date": "2026-12-27T06:00Z",
+        "source": "Liverpool Echo",
+        "title": "Trent Alexander-Arnold has been given 6 transfer green lights for shock Liverpool return",
+        "url": "https://www.liverpoolecho.co.uk/sport/football/transfer-news/liverpool-transfer-news-alexander-arnold-35106798",
+        "amp": true
+      },
+      {
         "date": "2026-12-25T18:00Z",
         "source": "Liverpool Echo",
         "title": "Liverpool's first January transfer 'decided' as Andoni Iraola lands £100m star",
@@ -2804,13 +2855,6 @@
         "amp": true
       },
       {
-        "date": "2026-12-25T06:00Z",
-        "source": "Liverpool Echo",
-        "title": "Liverpool's dream transfer window as £80million duo signed to solve problem positions",
-        "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-transfer-news-camara-balde-35095440",
-        "amp": true
-      },
-      {
         "date": "2026-12-15T15:03Z",
         "source": "The Guardian",
         "title": "Ekitiké’s Liverpool return delayed as Iraola rules out January stopgap signing",
@@ -2820,11 +2864,11 @@
     "headlinesFor": "2027-01",
     "checked": "2026-12-27"
   },
-  "fullUpdated": "2026-12-26T12:16:41Z",
+  "fullUpdated": "2026-12-27T12:16:39Z",
   "health": {
-    "football-data.org": "2026-12-27T02:47:03Z",
-    "News feeds": "2026-12-27T02:47:08Z",
-    "Claude": "2026-12-26T12:16:41Z"
+    "football-data.org": "2026-12-27T12:15:50Z",
+    "News feeds": "2026-12-27T12:15:56Z",
+    "Claude": "2026-12-27T12:16:39Z"
   },
   "cups": {
     "lc": {
