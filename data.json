@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T15:31:10Z",
+  "updated": "2026-12-27T17:30:55Z",
   "venue": {
     "name": "Whiskey Girl",
     "address": "702 Fifth Ave (at G St), Gaslamp Quarter, San Diego, CA 92101",
@@ -457,7 +457,7 @@
         "d": 2,
         "l": 7,
         "gf": 33,
-        "ga": 29,
+        "ga": 30,
         "pts": 26
       },
       {
@@ -507,13 +507,13 @@
       {
         "pos": 13,
         "team": "Nottingham Forest",
-        "p": 16,
+        "p": 17,
         "w": 4,
-        "d": 6,
+        "d": 7,
         "l": 6,
         "gf": 17,
         "ga": 21,
-        "pts": 18
+        "pts": 19
       },
       {
         "pos": 14,
@@ -544,7 +544,7 @@
         "w": 5,
         "d": 1,
         "l": 11,
-        "gf": 17,
+        "gf": 18,
         "ga": 37,
         "pts": 16
       },
@@ -572,6 +572,17 @@
       },
       {
         "pos": 19,
+        "team": "Manchester United",
+        "p": 17,
+        "w": 2,
+        "d": 6,
+        "l": 9,
+        "gf": 21,
+        "ga": 35,
+        "pts": 12
+      },
+      {
+        "pos": 20,
         "team": "Crystal Palace",
         "p": 16,
         "w": 3,
@@ -580,32 +591,11 @@
         "gf": 22,
         "ga": 38,
         "pts": 12
-      },
-      {
-        "pos": 20,
-        "team": "Manchester United",
-        "p": 16,
-        "w": 2,
-        "d": 5,
-        "l": 9,
-        "gf": 21,
-        "ga": 35,
-        "pts": 11
       }
     ],
     "week": 17,
     "weeks": 38,
     "next": {
-      "Coventry City": {
-        "ko": "2026-12-27T14:00:00Z",
-        "opp": "Chelsea",
-        "ha": "H"
-      },
-      "Chelsea": {
-        "ko": "2026-12-27T14:00:00Z",
-        "opp": "Coventry City",
-        "ha": "A"
-      },
       "Manchester United": {
         "ko": "2026-12-27T16:30:00Z",
         "opp": "Nottingham Forest",
@@ -2848,13 +2838,6 @@
         "amp": true
       },
       {
-        "date": "2026-12-25T09:00Z",
-        "source": "Liverpool Echo",
-        "title": "Lamine Camara, Alex Scott, Alejandro Balde and Man City star - Liverpool's four January transfer picks",
-        "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/lamine-camara-alex-scott-alejandro-35088331",
-        "amp": true
-      },
-      {
         "date": "2026-12-15T15:03Z",
         "source": "The Guardian",
         "title": "Ekitiké’s Liverpool return delayed as Iraola rules out January stopgap signing",
@@ -2866,8 +2849,8 @@
   },
   "fullUpdated": "2026-12-27T12:16:39Z",
   "health": {
-    "football-data.org": "2026-12-27T15:31:01Z",
-    "News feeds": "2026-12-27T15:31:06Z",
+    "football-data.org": "2026-12-27T17:30:49Z",
+    "News feeds": "2026-12-27T17:30:53Z",
     "Claude": "2026-12-27T12:16:39Z"
   },
   "cups": {
