@@ -124,7 +124,7 @@ details a { color: inherit; }
   function flyer(g) {
     var ready = due(g).getTime() <= Date.now(), notes = [], url = LIVE + g.id + "?v=" + g.v;
     if (g.tbc) notes.push("The kick-off time isn't confirmed yet. Best to wait: the flyer updates itself.");
-    if (g.noTv) notes.push("No TV channel yet. It's added to the flyer once it's announced.");
+    if (g.noTv && g.on && g.on.closed) notes.push("No TV channel yet. It's added to the flyer once it's announced.");
     return '<article><img src="f/' + g.img + '" alt="' + esc(g.title + ". " + g.line) + '" width="2400" height="1260"><div class="in"><h2>' + esc(g.title) + '</h2>' +
       '<span class="due' + (ready && !g.tbc ? "" : " wait") + '">' + (g.tbc ? "Wait for the kick-off time" : ready ? "Ready to post now" : "Post from " + esc(full.format(due(g)))) + '</span>' +
       (g.log && g.log.length ? '<div class="upd">' + g.log.slice().reverse().map(function (c) {
