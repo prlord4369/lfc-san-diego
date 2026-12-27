@@ -3352,12 +3352,16 @@ function render(data) {
   if (!fcBox.hidden) {
     var fcOpp = SHORT_NAMES[next.opp] || next.opp, fcCup = /cup/i.test(next.comp || "");
     var fcDraw = fcCup ? "Level after 90 min" : "Draw";
+    // Home team left, as in the title and crests above (owner, 2026-12-27); Liverpool stay white, the opponent dark
+    var fcBar = [fc.w + ";background:#fff", fc.d + ";background:rgba(255,255,255,.45)", fc.l + ";background:rgba(0,0,0,.4)"]
+      .map(function (s) { return "<span style=\"flex:" + s + "\"></span>"; });
+    var fcText = [["Liverpool", fc.w], [fcDraw, fc.d], [esc(fcOpp), fc.l]]
+      .map(function (s) { return "<span>" + s[0] + " <b>" + s[1] + "%</b></span>"; });
+    var fcSides = function (a) { return (next.ha === "H" ? a : a.slice().reverse()).join(""); };
     fcBox.innerHTML = "<div class=\"fc-lab\">Pre-match forecast<button type=\"button\" class=\"fc-i\" aria-expanded=\"false\" aria-controls=\"fc-about\" " +
       "aria-label=\"About this forecast\" title=\"About this forecast\">ⓘ</button></div>" +
-      "<div class=\"fc-strip\" aria-hidden=\"true\"><span style=\"flex:" + fc.w + ";background:#fff\"></span>" +
-      "<span style=\"flex:" + fc.d + ";background:rgba(255,255,255,.45)\"></span><span style=\"flex:" + fc.l + ";background:rgba(0,0,0,.4)\"></span></div>" +
-      "<div class=\"fc-row\"><span>Liverpool <b>" + fc.w + "%</b></span><span>" + fcDraw + " <b>" + fc.d + "%</b></span><span>" +
-      esc(fcOpp) + " <b>" + fc.l + "%</b></span></div>" +
+      "<div class=\"fc-strip\" aria-hidden=\"true\">" + fcSides(fcBar) + "</div>" +
+      "<div class=\"fc-row\">" + fcSides(fcText) + "</div>" +
       "<div class=\"fc-about\" id=\"fc-about\" hidden>Worked out from bookmakers' odds, with their margin removed. " +
       (fcCup ? "The odds cover 90 minutes, not extra time or penalties. " : "") + "A forecast, not a certainty.</div>";
     fcBox.querySelector(".fc-i").addEventListener("click", function () {
