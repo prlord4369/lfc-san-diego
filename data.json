@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T17:30:55Z",
+  "updated": "2026-12-27T18:51:02Z",
   "venue": {
     "name": "Whiskey Girl",
     "address": "702 Fifth Ave (at G St), Gaslamp Quarter, San Diego, CA 92101",
@@ -509,11 +509,11 @@
         "team": "Nottingham Forest",
         "p": 17,
         "w": 4,
-        "d": 7,
-        "l": 6,
+        "d": 6,
+        "l": 7,
         "gf": 17,
-        "ga": 21,
-        "pts": 19
+        "ga": 23,
+        "pts": 18
       },
       {
         "pos": 14,
@@ -550,6 +550,17 @@
       },
       {
         "pos": 17,
+        "team": "Manchester United",
+        "p": 17,
+        "w": 3,
+        "d": 5,
+        "l": 9,
+        "gf": 23,
+        "ga": 35,
+        "pts": 14
+      },
+      {
+        "pos": 18,
         "team": "Fulham",
         "p": 17,
         "w": 2,
@@ -560,7 +571,7 @@
         "pts": 13
       },
       {
-        "pos": 18,
+        "pos": 19,
         "team": "Ipswich Town",
         "p": 17,
         "w": 3,
@@ -569,17 +580,6 @@
         "gf": 18,
         "ga": 35,
         "pts": 13
-      },
-      {
-        "pos": 19,
-        "team": "Manchester United",
-        "p": 17,
-        "w": 2,
-        "d": 6,
-        "l": 9,
-        "gf": 21,
-        "ga": 35,
-        "pts": 12
       },
       {
         "pos": 20,
@@ -596,16 +596,6 @@
     "week": 17,
     "weeks": 38,
     "next": {
-      "Manchester United": {
-        "ko": "2026-12-27T16:30:00Z",
-        "opp": "Nottingham Forest",
-        "ha": "H"
-      },
-      "Nottingham Forest": {
-        "ko": "2026-12-27T16:30:00Z",
-        "opp": "Manchester United",
-        "ha": "A"
-      },
       "Crystal Palace": {
         "ko": "2026-12-27T19:00:00Z",
         "opp": "Arsenal",
@@ -2849,8 +2839,8 @@
   },
   "fullUpdated": "2026-12-27T12:16:39Z",
   "health": {
-    "football-data.org": "2026-12-27T17:30:49Z",
-    "News feeds": "2026-12-27T17:30:53Z",
+    "football-data.org": "2026-12-27T18:50:56Z",
+    "News feeds": "2026-12-27T18:50:59Z",
     "Claude": "2026-12-27T12:16:39Z"
   },
   "cups": {
