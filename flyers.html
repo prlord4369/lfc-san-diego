@@ -96,7 +96,7 @@ details a { color: inherit; }
 <details><summary>How to post a flyer on Instagram</summary>
 <p>It's easiest on your phone. Instagram needs the picture itself, not the link.</p>
 <ol>
-<li>Tap the flyer in the calendar, then <b>Save for Instagram post</b> or <b>Save for Story</b>. If your phone shows its share menu, choose to save the picture.</li>
+<li>Tap the flyer in the calendar, then <b>Save for Instagram post</b> or <b>Save for Instagram Story</b>. If your phone shows its share menu, choose to save the picture.</li>
 <li><b>Post:</b> in Instagram, start a new post and pick the picture. If it's cropped to a square, switch it back to its full shape. Add the game, time and bar as your caption.</li>
 <li><b>Story:</b> start a new Story and pick the picture. To let people tap through to our website, use <b>Copy link</b> here first, then add a Link sticker in the space under the address and paste the link.</li>
 </ol>
@@ -138,7 +138,7 @@ details a { color: inherit; }
       (navigator.share && matchMedia("(pointer: coarse)").matches ? '<button type="button" data-share="' + url + '" data-title="' + esc(g.title) + '">Share</button>' : "") +
       '<a href="f/' + g.img + '" download="' + g.id + '.jpg">Save picture</a></div>' +
       (g.ig ? '<p class="igh">For Instagram</p><div class="bt ig"><a href="f/' + g.img.replace(/\.jpg$/, "-post.jpg") + '" download="' + g.id + '-instagram-post.jpg" data-save>Save for Instagram post</a>' +
-        '<a href="f/' + g.img.replace(/\.jpg$/, "-story.jpg") + '" download="' + g.id + '-instagram-story.jpg" data-save>Save for Story</a></div>' : "") + "</div></article>";
+        '<a href="f/' + g.img.replace(/\.jpg$/, "-story.jpg") + '" download="' + g.id + '-instagram-story.jpg" data-save>Save for Instagram Story</a></div>' : "") + "</div></article>";
   }
   function show() { var g = games.filter(function (x) { return x.id === sel; })[0]; list.innerHTML = g ? flyer(g) : "<p>No flyers just now. The next one appears about two weeks before the game.</p>"; }
 
