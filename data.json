@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T03:11:58Z",
+  "updated": "2026-12-28T12:16:46Z",
   "venue": {
     "name": "Whiskey Girl",
     "address": "702 Fifth Ave (at G St), Gaslamp Quarter, San Diego, CA 92101",
@@ -593,37 +593,107 @@
         "pts": 13
       }
     ],
-    "week": 17,
+    "week": 18,
     "weeks": 38,
     "next": {
-      "Coventry City": {
-        "ko": "2026-12-27T14:00:00Z",
-        "opp": "Chelsea",
+      "Hull City": {
+        "ko": "2026-12-29T19:30:00Z",
+        "opp": "Leeds United",
         "ha": "H"
       },
-      "Chelsea": {
-        "ko": "2026-12-27T14:00:00Z",
-        "opp": "Coventry City",
+      "Leeds United": {
+        "ko": "2026-12-29T19:30:00Z",
+        "opp": "Hull City",
         "ha": "A"
       },
-      "Manchester United": {
-        "ko": "2026-12-27T16:30:00Z",
-        "opp": "Nottingham Forest",
+      "Tottenham Hotspur": {
+        "ko": "2026-12-29T19:30:00Z",
+        "opp": "Brighton & Hove Albion",
         "ha": "H"
       },
-      "Nottingham Forest": {
-        "ko": "2026-12-27T16:30:00Z",
-        "opp": "Manchester United",
+      "Brighton & Hove Albion": {
+        "ko": "2026-12-29T19:30:00Z",
+        "opp": "Tottenham Hotspur",
         "ha": "A"
       },
-      "Crystal Palace": {
-        "ko": "2026-12-27T19:00:00Z",
+      "Everton": {
+        "ko": "2026-12-29T20:15:00Z",
+        "opp": "Manchester City",
+        "ha": "H"
+      },
+      "Manchester City": {
+        "ko": "2026-12-29T20:15:00Z",
+        "opp": "Everton",
+        "ha": "A"
+      },
+      "Fulham": {
+        "ko": "2026-12-30T19:30:00Z",
         "opp": "Arsenal",
         "ha": "H"
       },
       "Arsenal": {
-        "ko": "2026-12-27T19:00:00Z",
+        "ko": "2026-12-30T19:30:00Z",
+        "opp": "Fulham",
+        "ha": "A"
+      },
+      "Coventry City": {
+        "ko": "2026-12-30T19:30:00Z",
+        "opp": "Brentford",
+        "ha": "H"
+      },
+      "Brentford": {
+        "ko": "2026-12-30T19:30:00Z",
+        "opp": "Coventry City",
+        "ha": "A"
+      },
+      "Newcastle United": {
+        "ko": "2026-12-30T19:30:00Z",
+        "opp": "Nottingham Forest",
+        "ha": "H"
+      },
+      "Nottingham Forest": {
+        "ko": "2026-12-30T19:30:00Z",
+        "opp": "Newcastle United",
+        "ha": "A"
+      },
+      "Manchester United": {
+        "ko": "2026-12-30T19:30:00Z",
+        "opp": "Sunderland",
+        "ha": "H"
+      },
+      "Sunderland": {
+        "ko": "2026-12-30T19:30:00Z",
+        "opp": "Manchester United",
+        "ha": "A"
+      },
+      "Crystal Palace": {
+        "ko": "2026-12-30T19:30:00Z",
+        "opp": "AFC Bournemouth",
+        "ha": "H"
+      },
+      "AFC Bournemouth": {
+        "ko": "2026-12-30T19:30:00Z",
         "opp": "Crystal Palace",
+        "ha": "A"
+      },
+      "Aston Villa": {
+        "ko": "2026-12-30T20:15:00Z",
+        "opp": "Liverpool",
+        "ha": "H"
+      },
+      "Liverpool": {
+        "ko": "2026-12-30T20:15:00Z",
+        "opp": "Aston Villa",
+        "ha": "A"
+      },
+      "Ipswich Town": {
+        "ko": "2026-12-30T20:15:00Z",
+        "opp": "Chelsea",
+        "ha": "H"
+      },
+      "Chelsea": {
+        "ko": "2026-12-30T20:15:00Z",
+        "opp": "Ipswich Town",
         "ha": "A"
       }
     }
@@ -901,9 +971,9 @@
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png"
       },
       "forecast": {
-        "w": 39,
+        "w": 38,
         "d": 25,
-        "l": 36
+        "l": 37
       }
     },
     {
@@ -999,8 +1069,8 @@
       "comp": "FA Cup R3",
       "opp": "Nottingham Forest",
       "ha": "A",
-      "scope": "domestic",
       "kickoff": "2027-01-09T17:15:00Z",
+      "scope": "domestic",
       "venueClosed": false,
       "watchAt": "whiskeygirl",
       "usLocked": false,
@@ -1063,9 +1133,9 @@
       "comp": "Carabao Cup SF",
       "opp": "Crystal Palace",
       "ha": "H",
-      "scope": "domestic",
       "tbc": true,
       "kickoff": "2027-01-12T20:00:00Z",
+      "scope": "domestic",
       "venueClosed": false,
       "watchAt": "whiskeygirl",
       "usLocked": false,
@@ -1129,9 +1199,9 @@
       "comp": "Carabao Cup SF",
       "opp": "Crystal Palace",
       "ha": "A",
-      "scope": "domestic",
       "tbc": true,
       "kickoff": "2027-02-02T20:00:00Z",
+      "scope": "domestic",
       "venueClosed": false,
       "watchAt": "whiskeygirl",
       "usLocked": false,
@@ -1312,112 +1382,136 @@
       "pos": "DF",
       "status": "out",
       "issue": "Knee",
-      "detail": "He missed the Hull draw and still has not returned from a minor knee problem. No firm return date has been set.",
+      "detail": "He has missed the last five matches with a knee problem and was not part of the squad for the Hull draw. No firm return date has been set.",
       "source": "Liverpool.com",
-      "url": "https://www.liverpool.com/liverpool-fc-news/features/injury-news-barcola-gakpo-gravenberch-35108038",
-      "reported": "2027-12-27"
+      "url": "https://www.liverpool.com/liverpool-fc-news/features/virgil-van-dijk-among-13-35110172",
+      "reported": "2026-12-28"
     },
     {
       "player": "Ryan Gravenberch",
       "pos": "MF",
       "status": "out",
       "issue": "Heel",
-      "detail": "His heel problem has lingered for months and he is still unable to train fully. No return date has been given.",
+      "detail": "He has not featured since late October because of a persistent heel problem and is not expected to be involved against Aston Villa.",
       "source": "Liverpool.com",
-      "url": "https://www.liverpool.com/liverpool-fc-news/features/injury-news-barcola-gakpo-gravenberch-35108038",
-      "reported": "2026-12-27"
-    },
-    {
-      "player": "Wataru Endo",
-      "pos": "MF",
-      "status": "out",
-      "issue": "Foot/calf",
-      "detail": "He has been sidelined since November and is not expected back until January 2027. Earlier reports described the problem as a calf strain.",
-      "source": "Liverpool.com",
-      "url": "https://www.liverpool.com/liverpool-fc-news/features/injury-news-barcola-gakpo-gravenberch-35108038",
-      "reported": "2026-12-27"
+      "url": "https://www.liverpool.com/liverpool-fc-news/features/virgil-van-dijk-among-13-35110172",
+      "reported": "2026-12-28"
     },
     {
       "player": "Conor Bradley",
       "pos": "DF",
       "status": "out",
       "issue": "Knee",
-      "detail": "His knee comeback has been slowed by muscular setbacks, making a January return more likely. He has not played since his injury.",
+      "detail": "He remains absent from full team training as he recovers from serious knee damage and is not expected to play against Aston Villa.",
       "source": "Liverpool.com",
-      "url": "https://www.liverpool.com/liverpool-fc-news/features/injury-news-barcola-gakpo-gravenberch-35108038",
-      "reported": "2026-12-27"
+      "url": "https://www.liverpool.com/liverpool-fc-news/features/virgil-van-dijk-among-13-35110172",
+      "reported": "2026-12-28"
     },
     {
       "player": "Hugo Ekitike",
       "pos": "FW",
       "status": "out",
       "issue": "Achilles",
-      "detail": "His recovery from an Achilles injury is slower than expected and he has not started training with the squad. The possible return is late January 2027.",
+      "detail": "He is rehabbing from an Achilles rupture from April and is not expected back for at least another six weeks.",
       "source": "Liverpool.com",
-      "url": "https://www.liverpool.com/liverpool-fc-news/features/injury-news-barcola-gakpo-gravenberch-35108038",
-      "reported": "2026-12-27"
+      "url": "https://www.liverpool.com/liverpool-fc-news/features/virgil-van-dijk-among-13-35110172",
+      "reported": "2026-12-28"
     },
     {
-      "player": "Cody Gakpo",
-      "pos": "FW",
-      "status": "doubt",
-      "issue": "Illness/fitness",
-      "detail": "He was left out of the Hull squad with an illness or fitness concern. Liverpool.com says there is hope he can feature against Aston Villa.",
+      "player": "Wataru Endo",
+      "pos": "MF",
+      "status": "out",
+      "issue": "Foot/calf",
+      "detail": "He has been sidelined since November with a soleus-type problem and is set to be out until at least January 2027.",
       "source": "Liverpool.com",
-      "url": "https://www.liverpool.com/liverpool-fc-news/features/injury-news-barcola-gakpo-gravenberch-35108038",
-      "reported": "2026-12-27"
-    },
-    {
-      "player": "Bradley Barcola",
-      "pos": "FW",
-      "status": "doubt",
-      "issue": "Illness/fitness",
-      "detail": "He missed the Hull game with an illness or fitness issue that Iraola did not specify. Liverpool.com reports neither issue is thought to be serious.",
-      "source": "Liverpool.com",
-      "url": "https://liverpool.com/liverpool-fc-news/features/breaking-barcola-gakpo-liverpool-hull-35107255",
-      "reported": "2026-12-27"
-    },
-    {
-      "player": "Giovanni Leoni",
-      "pos": "DF",
-      "status": "back",
-      "issue": "ACL",
-      "detail": "He is back in full team training after an ACL injury from September 2025 and was named among the substitutes at Hull for the first time since then. He has not been confirmed as playing yet.",
-      "source": "Liverpool.com",
-      "url": "https://liverpool.com/liverpool-fc-news/features/breaking-barcola-gakpo-liverpool-hull-35107255",
-      "reported": "2026-12-27"
+      "url": "https://www.liverpool.com/liverpool-fc-news/features/van-dijk-ekitike-injury-latest-35087377",
+      "reported": "2026-12-24"
     },
     {
       "player": "Vitezslav Jaros",
       "pos": "GK",
       "status": "out",
       "issue": "Knee",
-      "detail": "He remains out with a knee problem and should return to training in January 2027.",
+      "detail": "He remains out with a serious knee problem and should return to training in January 2027.",
       "source": "This Is Anfield",
       "url": "https://www.thisisanfield.com/2026/12/liverpool-fc-team-news-vs-hull-2-doubts-5-injured-1-suspended/",
       "reported": "2026-12-26"
+    },
+    {
+      "player": "Cody Gakpo",
+      "pos": "FW",
+      "status": "doubt",
+      "issue": "Illness/fitness",
+      "detail": "He was unavailable for the Hull game with a minor injury, and his participation against Aston Villa remains uncertain.",
+      "source": "Liverpool.com",
+      "url": "https://www.liverpool.com/liverpool-fc-news/features/virgil-van-dijk-among-13-35110172",
+      "reported": "2026-12-28"
+    },
+    {
+      "player": "Bradley Barcola",
+      "pos": "FW",
+      "status": "doubt",
+      "issue": "Illness/fitness",
+      "detail": "He was unavailable for the Hull game with a minor injury, and his participation against Aston Villa remains uncertain.",
+      "source": "Liverpool.com",
+      "url": "https://www.liverpool.com/liverpool-fc-news/features/virgil-van-dijk-among-13-35110172",
+      "reported": "2026-12-28"
+    },
+    {
+      "player": "Milos Kerkez",
+      "pos": "DF",
+      "status": "out",
+      "issue": "Suspension",
+      "detail": "He serves a one-match ban after his fifth Premier League yellow card in the draw at Hull and misses the Aston Villa game.",
+      "source": "Liverpool.com",
+      "url": "https://www.liverpool.com/liverpool-fc-news/features/virgil-van-dijk-among-13-35110172",
+      "reported": "2026-12-28",
+      "banFrom": "2026-12-26",
+      "banGames": 1,
+      "banComp": "domestic",
+      "suspension": "yellows",
+      "yellows": 5
+    },
+    {
+      "player": "Giovanni Leoni",
+      "pos": "DF",
+      "status": "back",
+      "issue": "ACL",
+      "detail": "He is back in full team training after an ACL injury from September 2025 and was named among the substitutes at the weekend for the first time since then. He has not played yet.",
+      "source": "Liverpool.com",
+      "url": "https://www.liverpool.com/liverpool-fc-news/features/virgil-van-dijk-among-13-35110172",
+      "reported": "2026-12-28"
     }
   ],
   "news": [
     {
-      "date": "2026-12-27",
-      "source": "Liverpool Echo",
-      "title": "Liverpool given another suspension as more players face disciplinary concern",
-      "summary": "Milos Kerkez will miss the Premier League visit to Aston Villa after controversial decision against Liverpool defender",
-      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-given-another-suspension-more-35108549",
-      "amp": true,
-      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35108571.ece/ALTERNATES/s615/0_GettyImages-2311831936.jpg",
-      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35108571.ece/ALTERNATES/s1200/0_GettyImages-2311831936.jpg"
+      "date": "2026-12-28",
+      "source": "BBC Sport",
+      "title": "McNulty's Premier League half-term report: How have teams fared so far?",
+      "summary": "BBC Sport chief football writer Phil McNulty gives his verdict on every Premier League team so far this season.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c64gg9rz24pxo",
+      "img": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/a812/live/9e10a450-021b-11f2-bd56-651598cca0c5.jpg",
+      "big": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/a812/live/9e10a450-021b-11f2-bd56-651598cca0c5.jpg"
     },
     {
-      "date": "2026-12-27",
+      "date": "2026-12-28",
       "source": "Liverpool Echo",
-      "title": "Alisson admits Alexander Isak needs 'help' and issues 'common sense' plea over referees",
-      "summary": "Alisson Becker wants Liverpool to make life easier for Alexander Isak and has sent a clear message to Premier League officials after Hull City controversy",
-      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/alisson-admits-alexander-isak-needs-35108009",
+      "title": "Alisson Becker lifts lid on Liverpool discussions and makes 'afraid' claim",
+      "summary": "Alisson Becker has addressed Liverpool giving away leads in recent weeks ahead of difficult Premier League trip to Aston Villa",
+      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/alisson-becker-lifts-lid-liverpool-35110460",
       "amp": true,
-      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35108661.ece/ALTERNATES/s615/0_Screenshot-2026-12-27-111032.jpg",
-      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35108661.ece/ALTERNATES/s1200/0_Screenshot-2026-12-27-111032.jpg"
+      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35110829.ece/ALTERNATES/s615/0_GettyImages-2310710990.jpg",
+      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35110829.ece/ALTERNATES/s1200/0_GettyImages-2310710990.jpg"
+    },
+    {
+      "date": "2026-12-28",
+      "source": "Liverpool Echo",
+      "title": "Wataru Endo makes New Year vow after Liverpool midfielder hits 'rock bottom'",
+      "summary": "Wataru Endo has endured a miserable time with Liverpool and Japan this year due to injury problems",
+      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/wataru-endo-makes-new-year-35110432",
+      "amp": true,
+      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35110439.ece/ALTERNATES/s615/0_GettyImages-2301624742.jpg",
+      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35110439.ece/ALTERNATES/s1200/0_GettyImages-2301624742.jpg"
     },
     {
       "date": "2026-12-26",
@@ -1499,15 +1593,6 @@
       "url": "https://www.bbc.co.uk/sport/football/articles/cme33101z2pzo",
       "img": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/3a63/live/d7dc3750-fd5f-11f1-b462-6bbda1ac84cb.png",
       "big": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/3a63/live/d7dc3750-fd5f-11f1-b462-6bbda1ac84cb.png"
-    },
-    {
-      "date": "2026-12-24",
-      "source": "BBC Sport",
-      "title": "Liverpool favour Fajardo as new technical director",
-      "summary": "Real Betis sporting director Manu Fajardo is expected to become Liverpool's technical director after the January transfer window.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmwyyxrj9g3wo",
-      "img": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/4ee7/live/a0df5480-ff85-11f1-9fa0-6d7365de9e4a.jpg",
-      "big": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/4ee7/live/a0df5480-ff85-11f1-9fa0-6d7365de9e4a.jpg"
     }
   ],
   "outlets": [
@@ -2841,13 +2926,6 @@
         "amp": true
       },
       {
-        "date": "2026-12-25T18:00Z",
-        "source": "Liverpool Echo",
-        "title": "Liverpool's first January transfer 'decided' as Andoni Iraola lands £100m star",
-        "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-andoni-iraola-january-transfer-35090121",
-        "amp": true
-      },
-      {
         "date": "2026-12-15T15:03Z",
         "source": "The Guardian",
         "title": "Ekitiké’s Liverpool return delayed as Iraola rules out January stopgap signing",
@@ -2857,11 +2935,11 @@
     "headlinesFor": "2027-01",
     "checked": "2026-12-28"
   },
-  "fullUpdated": "2026-12-27T12:16:39Z",
+  "fullUpdated": "2026-12-28T12:16:44Z",
   "health": {
-    "football-data.org": "2026-12-28T03:11:45Z",
-    "News feeds": "2026-12-28T03:11:50Z",
-    "Claude": "2026-12-27T12:16:39Z"
+    "football-data.org": "2026-12-28T12:16:00Z",
+    "News feeds": "2026-12-28T12:16:05Z",
+    "Claude": "2026-12-28T12:16:44Z"
   },
   "cups": {
     "lc": {
