@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T17:31:05Z",
+  "updated": "2026-12-28T20:01:05Z",
   "venue": {
     "name": "Whiskey Girl",
     "address": "702 Fifth Ave (at G St), Gaslamp Quarter, San Diego, CA 92101",
@@ -1087,9 +1087,9 @@
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png"
       },
       "forecast": {
-        "w": 45,
+        "w": 44,
         "d": 26,
-        "l": 29
+        "l": 30
       },
       "h2h": [
         {
@@ -1486,12 +1486,32 @@
   "news": [
     {
       "date": "2026-12-28",
+      "source": "Liverpool Echo",
+      "title": "Liverpool hit with £34million transfer blow as star's agent rules out January move",
+      "summary": "Liverpool have been given a firm 'hands-off' warning as they try to solve a problem position",
+      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-transfer-news-balde-mendes-35112200",
+      "amp": true,
+      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35112220.ece/ALTERNATES/s615/0_GettyImages-2310817403.jpg",
+      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35112220.ece/ALTERNATES/s1200/0_GettyImages-2310817403.jpg"
+    },
+    {
+      "date": "2026-12-28",
       "source": "BBC Sport",
       "title": "Sutton's predictions v superstar DJ Paul Oakenfold",
       "summary": "BBC Sport football expert Chris Sutton takes on superstar DJ Paul Oakenfold, plus the BBC readers and AI, with his predictions for the midweek Premier League fixtures.",
       "url": "https://www.bbc.co.uk/sport/football/articles/c6700jl72718o",
       "img": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/9367/live/5dfd51a0-02b7-11f2-b462-6bbda1ac84cb.png",
       "big": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/9367/live/5dfd51a0-02b7-11f2-b462-6bbda1ac84cb.png"
+    },
+    {
+      "date": "2026-12-28",
+      "source": "Liverpool Echo",
+      "title": "Liverpool sent Alejandro Balde transfer warning as three Premier League alternatives identified",
+      "summary": "Liverpool have been linked with Barcelona's out-of-favour Spain international left-back Alejandro Balde",
+      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-sent-alejandro-balde-transfer-35111465",
+      "amp": true,
+      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35111554.ece/ALTERNATES/s615/0_GettyImages-2310233533.jpg",
+      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35111554.ece/ALTERNATES/s1200/0_GettyImages-2310233533.jpg"
     },
     {
       "date": "2026-12-28",
@@ -1573,24 +1593,6 @@
       "url": "https://www.theguardian.com/football/2026/dec/25/thats-why-were-everyones-second-team-premier-league-fans-assess-the-season-so-far",
       "img": "https://i.guim.co.uk/img/media/cf56ec86ba33868815c37732d5b7ad5d9f068c8d/210_0_1832_1466/master/1832.jpg?width=460&quality=85&auto=format&fit=max&s=f4adbf6cf6c4fb091ecc099b757eaa09",
       "big": "https://i.guim.co.uk/img/media/cf56ec86ba33868815c37732d5b7ad5d9f068c8d/210_0_1832_1466/master/1832.jpg?width=700&quality=85&auto=format&fit=max&s=794c427df8fbf52012397aa73881c04d"
-    },
-    {
-      "date": "2026-12-23",
-      "source": "The Guardian",
-      "title": "Premier League news: Iraola dismisses Ngumoha Bayern links; Arteta wary of rushing Saka",
-      "summary": "The Liverpool head coach has said Rio Ngumoha is in ‘a really good place’ at Anfield and he is not concerned about links with Bayern Munich",
-      "url": "https://www.theguardian.com/football/2026/dec/23/premier-league-news-mikel-arteta-arsenal-bukayo-saka-injury-return-date-sunderland-liverpool",
-      "img": "https://i.guim.co.uk/img/media/f4f89413c9659fea46ebd93e47f8138fe72a08c9/282_0_3111_2489/master/3111.jpg?width=460&quality=85&auto=format&fit=max&s=6b042a2391e9bf3a79248a4360101bd5",
-      "big": "https://i.guim.co.uk/img/media/f4f89413c9659fea46ebd93e47f8138fe72a08c9/282_0_3111_2489/master/3111.jpg?width=700&quality=85&auto=format&fit=max&s=6182f154b9df0f311f1fd346ba4e4a5b"
-    },
-    {
-      "date": "2026-07-26",
-      "source": "Sky Sports",
-      "title": "Hull extend unbeaten home run with controversial equaliser against Liverpool",
-      "summary": "Hull extended their unbeaten home record in the Premier League this season following a controversial 1-1 draw with Liverpool.",
-      "url": "https://www.skysports.com/football/hull-city-vs-liverpool/report/559609",
-      "img": "https://e2.365dm.com/26/12/768x432/skysports-john-egan-hull-liverpool_7442075.jpg?20261226185513",
-      "big": "https://e2.365dm.com/26/12/1600x900/skysports-john-egan-hull-liverpool_7442075.jpg?20261226185513"
     }
   ],
   "outlets": [
@@ -2917,6 +2919,27 @@
     ],
     "headlines": [
       {
+        "date": "2026-12-28T18:23Z",
+        "source": "Liverpool Echo",
+        "title": "Liverpool hit with £34million transfer blow as star's agent rules out January move",
+        "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-transfer-news-balde-mendes-35112200",
+        "amp": true
+      },
+      {
+        "date": "2026-12-28T14:37Z",
+        "source": "Liverpool Echo",
+        "title": "Liverpool sent Alejandro Balde transfer warning as three Premier League alternatives identified",
+        "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-sent-alejandro-balde-transfer-35111465",
+        "amp": true
+      },
+      {
+        "date": "2026-12-27T06:00Z",
+        "source": "Liverpool Echo",
+        "title": "Trent Alexander-Arnold has been given 6 transfer green lights for shock Liverpool return",
+        "url": "https://www.liverpoolecho.co.uk/sport/football/transfer-news/liverpool-transfer-news-alexander-arnold-35106798",
+        "amp": true
+      },
+      {
         "date": "2026-12-15T15:03Z",
         "source": "The Guardian",
         "title": "Ekitiké’s Liverpool return delayed as Iraola rules out January stopgap signing",
@@ -2928,8 +2951,8 @@
   },
   "fullUpdated": "2026-12-28T12:16:44Z",
   "health": {
-    "football-data.org": "2026-12-28T17:30:59Z",
-    "News feeds": "2026-12-28T17:31:03Z",
+    "football-data.org": "2026-12-28T20:00:57Z",
+    "News feeds": "2026-12-28T20:01:03Z",
     "Claude": "2026-12-28T12:16:44Z"
   },
   "cups": {
