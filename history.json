@@ -321,6 +321,13 @@
           "why": "Captain who lifted the 2019 Champions League and the 2020 league title."
         },
         {
+          "name": "Roberto Firmino",
+          "wiki": "Roberto_Firmino",
+          "pos": "Forward",
+          "years": "2015–23",
+          "why": "Led the front three with Salah and Mané; scored the winner in the 2019 Club World Cup final."
+        },
+        {
           "name": "Sadio Mané",
           "wiki": "Sadio_Man%C3%A9",
           "pos": "Forward",
@@ -367,6 +374,13 @@
           "pos": "Forward",
           "years": "2017–26",
           "why": "The club's third-highest scorer, with two league titles and four Premier League Golden Boots."
+        },
+        {
+          "name": "Diogo Jota",
+          "wiki": "Diogo_Jota",
+          "pos": "Forward",
+          "years": "2020–25",
+          "why": "Scored 65 goals and won the 2025 league title. The club retired his number 20 shirt in his memory."
         }
       ]
     }
