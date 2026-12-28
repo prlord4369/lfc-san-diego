@@ -324,8 +324,8 @@
           "name": "Mohamed Salah",
           "wiki": "Mohamed_Salah",
           "pos": "Forward",
-          "years": "2017–",
-          "why": "Scored a then-record 32 goals in the 2017–18 Premier League season."
+          "years": "2017–26",
+          "why": "The club's third-highest scorer, with two league titles and four Premier League Golden Boots."
         },
         {
           "name": "Sadio Mané",
@@ -360,6 +360,13 @@
           "pos": "Full-back",
           "years": "2016–25",
           "why": "Home-grown full-back behind the quick corner that beat Barcelona in 2019."
+        },
+        {
+          "name": "Andy Robertson",
+          "wiki": "Andy_Robertson",
+          "pos": "Full-back",
+          "years": "2017–26",
+          "why": "Scotland's captain and a tireless left-back who won two league titles and the 2019 Champions League."
         }
       ]
     }
