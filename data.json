@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T12:16:46Z",
+  "updated": "2026-12-28T15:31:19Z",
   "venue": {
     "name": "Whiskey Girl",
     "address": "702 Fifth Ave (at G St), Gaslamp Quarter, San Diego, CA 92101",
@@ -1001,8 +1001,8 @@
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png"
       },
       "forecast": {
-        "w": 75,
-        "d": 15,
+        "w": 76,
+        "d": 14,
         "l": 10
       }
     },
@@ -1486,32 +1486,32 @@
   "news": [
     {
       "date": "2026-12-28",
+      "source": "Liverpool Echo",
+      "title": "Liverpool sent Alejandro Balde transfer warning as three Premier League alternatives identified",
+      "summary": "Liverpool have been linked with Barcelona's out-of-favour Spain international left-back Alejandro Balde",
+      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-sent-alejandro-balde-transfer-35111465",
+      "amp": true,
+      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35111554.ece/ALTERNATES/s615/0_GettyImages-2310233533.jpg",
+      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35111554.ece/ALTERNATES/s1200/0_GettyImages-2310233533.jpg"
+    },
+    {
+      "date": "2026-12-28",
+      "source": "Liverpool Echo",
+      "title": "'Get yourself up!' - Ref Watch gives Joe Gomez blunt advice after controversial Hull goal",
+      "summary": "Liverpool dropped points against Hull City when their opponents took advantage of defender Joe Gomez being forced off the field, leaving Andoni Iraola's side down to 10 men",
+      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-hull-goal-joe-gomez-35110882",
+      "amp": true,
+      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35111080.ece/ALTERNATES/s615/0_GettyImages-2310829354.jpg",
+      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35111080.ece/ALTERNATES/s1200/0_GettyImages-2310829354.jpg"
+    },
+    {
+      "date": "2026-12-28",
       "source": "BBC Sport",
       "title": "McNulty's Premier League half-term report: How have teams fared so far?",
       "summary": "BBC Sport chief football writer Phil McNulty gives his verdict on every Premier League team so far this season.",
       "url": "https://www.bbc.co.uk/sport/football/articles/c64gg9rz24pxo",
       "img": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/a812/live/9e10a450-021b-11f2-bd56-651598cca0c5.jpg",
       "big": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/a812/live/9e10a450-021b-11f2-bd56-651598cca0c5.jpg"
-    },
-    {
-      "date": "2026-12-28",
-      "source": "Liverpool Echo",
-      "title": "Alisson Becker lifts lid on Liverpool discussions and makes 'afraid' claim",
-      "summary": "Alisson Becker has addressed Liverpool giving away leads in recent weeks ahead of difficult Premier League trip to Aston Villa",
-      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/alisson-becker-lifts-lid-liverpool-35110460",
-      "amp": true,
-      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35110829.ece/ALTERNATES/s615/0_GettyImages-2310710990.jpg",
-      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35110829.ece/ALTERNATES/s1200/0_GettyImages-2310710990.jpg"
-    },
-    {
-      "date": "2026-12-28",
-      "source": "Liverpool Echo",
-      "title": "Wataru Endo makes New Year vow after Liverpool midfielder hits 'rock bottom'",
-      "summary": "Wataru Endo has endured a miserable time with Liverpool and Japan this year due to injury problems",
-      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/wataru-endo-makes-new-year-35110432",
-      "amp": true,
-      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35110439.ece/ALTERNATES/s615/0_GettyImages-2301624742.jpg",
-      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35110439.ece/ALTERNATES/s1200/0_GettyImages-2301624742.jpg"
     },
     {
       "date": "2026-12-26",
@@ -2919,6 +2919,13 @@
     ],
     "headlines": [
       {
+        "date": "2026-12-28T14:37Z",
+        "source": "Liverpool Echo",
+        "title": "Liverpool sent Alejandro Balde transfer warning as three Premier League alternatives identified",
+        "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-sent-alejandro-balde-transfer-35111465",
+        "amp": true
+      },
+      {
         "date": "2026-12-27T06:00Z",
         "source": "Liverpool Echo",
         "title": "Trent Alexander-Arnold has been given 6 transfer green lights for shock Liverpool return",
@@ -2937,8 +2944,8 @@
   },
   "fullUpdated": "2026-12-28T12:16:44Z",
   "health": {
-    "football-data.org": "2026-12-28T12:16:00Z",
-    "News feeds": "2026-12-28T12:16:05Z",
+    "football-data.org": "2026-12-28T15:31:13Z",
+    "News feeds": "2026-12-28T15:31:17Z",
     "Claude": "2026-12-28T12:16:44Z"
   },
   "cups": {
