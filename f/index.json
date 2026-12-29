@@ -83,6 +83,28 @@
     "ground": "City Ground",
     "msg": "Third Round"
    }
+  },
+  {
+   "id": "crystal-palace-home-carabao-cup-sf-2026-27",
+   "v": "8f984c18",
+   "img": "crystal-palace-home-carabao-cup-sf-2026-27-8f984c18.jpg",
+   "kickoff": "2027-01-12T20:00:00Z",
+   "opp": "Crystal Palace",
+   "ha": "H",
+   "title": "Liverpool v Crystal Palace · Tue, Jan 12, time TBC",
+   "line": "Watch with us at Whiskey Girl, 702 Fifth Ave, Gaslamp Quarter. Carabao Cup, Anfield.",
+   "due": "2027-01-10T19:15:00Z",
+   "ig": true,
+   "tbc": true,
+   "on": {
+    "when": "Tue, Jan 12, time TBC",
+    "tv": "",
+    "bar": "Whiskey Girl",
+    "street": "702 Fifth Ave, Gaslamp Quarter",
+    "closed": false,
+    "ground": "Anfield",
+    "msg": "Semi-final, 1st leg"
+   }
   }
  ],
  "credits": [

@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Liverpool v Crystal Palace · Tue, Jan 12, time TBC | LFC Supporters Club San Diego</title>
+<meta name="description" content="Watch with us at Whiskey Girl, 702 Fifth Ave, Gaslamp Quarter. Carabao Cup, Anfield.">
+<meta name="robots" content="noindex">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="LFC Supporters Club San Diego">
+<meta property="og:title" content="Liverpool v Crystal Palace · Tue, Jan 12, time TBC">
+<meta property="og:description" content="Watch with us at Whiskey Girl, 702 Fifth Ave, Gaslamp Quarter. Carabao Cup, Anfield.">
+<meta property="og:url" content="https://www.lfcsandiego.com/f/crystal-palace-home-carabao-cup-sf-2026-27?v=8f984c18">
+<meta property="og:image" content="https://www.lfcsandiego.com/f/crystal-palace-home-carabao-cup-sf-2026-27-8f984c18.jpg">
+<meta property="og:image:width" content="2400">
+<meta property="og:image:height" content="1260">
+<meta property="og:image:alt" content="Liverpool v Crystal Palace · Tue, Jan 12, time TBC. Watch with us at Whiskey Girl, 702 Fifth Ave, Gaslamp Quarter. Carabao Cup, Anfield.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../favicon.ico">
+<!-- Made by scripts/flyers.py: people are sent on to the right part of the site; apps read the tags above -->
+<script>
+(function () {
+  var g = {"ko": "2027-01-12T20:00:00Z", "opp": "Crystal Palace", "ha": "H"}, ko = Date.parse(g.ko), gone = false;
+  var go = function (to) { if (!gone) { gone = true; location.replace("../" + to); } };
+  var get = function (u) { return fetch("../" + u, { cache: "no-cache" }).then(function (r) { return r.json(); }).catch(function () { return null; }); };
+  setTimeout(function () { go(Date.now() > ko ? "#match" : "#fixtures"); }, 4000);
+  Promise.all([get("reports/index.json"), get("data.json")]).then(function (r) {
+    var rep = (r[0] || []).filter(function (x) { return x.opp === g.opp && x.ha === g.ha && Math.abs(Date.parse(x.kickoff) - ko) < 2 * 864e5; })[0];
+    if (rep) return go("#report-" + rep.id);
+    var next = ((r[1] || {}).fixtures || []).filter(function (f) { return !f.dateTbc && Date.parse(f.kickoff) + 3 * 36e5 > Date.now(); })[0];
+    go(Date.now() > ko || (next && next.opp === g.opp && next.ha === g.ha && next.kickoff === g.ko) ? "#match" : "#fixtures");
+  });
+})();
+</script>
+<style>body{font:16px/1.5 system-ui,sans-serif;margin:40px 16px;text-align:center;background:#f5f3f3;color:#1c1517}a{color:#c8102e;font-weight:700}</style>
+</head><body><p>Liverpool v Crystal Palace · Tue, Jan 12, time TBC</p><p><a href="../#fixtures">See the fixtures</a></p></body></html>
