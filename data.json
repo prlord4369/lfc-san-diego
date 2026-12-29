@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T22:38:14Z",
+  "updated": "2026-12-29T23:31:05Z",
   "venue": {
     "name": "Whiskey Girl",
     "address": "702 Fifth Ave (at G St), Gaslamp Quarter, San Diego, CA 92101",
@@ -1456,6 +1456,15 @@
   "news": [
     {
       "date": "2026-12-29",
+      "source": "The Guardian",
+      "title": "Premier League news: Arteta hints at playing Dowman more, Pochettino avoids the table",
+      "summary": "Arsenal manager says teenager ‘needs to feel important’ as his Manchester United counterpart makes a stark admission",
+      "url": "https://www.theguardian.com/football/2026/dec/29/premier-league-news-mauricio-pochettino-premier-league-table-anoni-iraola-liverpool-finishing",
+      "img": "https://i.guim.co.uk/img/media/f81d811dbf637976eb1326750ce34b5cd504a410/925_144_1137_910/master/1137.jpg?width=460&quality=85&auto=format&fit=max&s=9a5d14d66e3210f7937c87850957fcb5",
+      "big": "https://i.guim.co.uk/img/media/f81d811dbf637976eb1326750ce34b5cd504a410/925_144_1137_910/master/1137.jpg?width=700&quality=85&auto=format&fit=max&s=36cab74e7bbe347cde07889c8cd97e70"
+    },
+    {
+      "date": "2026-12-29",
       "source": "Liverpool Echo",
       "title": "Alisson Becker is right about Alexander Isak - Liverpool problem can't be pinned on £125m man",
       "summary": "Liverpool have scored just 24 goals in the Premier League this season - it's time for an expensively assembled forward line to improve that number quickly",
@@ -1471,15 +1480,6 @@
       "amp": true,
       "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35112220.ece/ALTERNATES/s615/21_GettyImages-2310817403.jpg",
       "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35112220.ece/ALTERNATES/s1200/21_GettyImages-2310817403.jpg"
-    },
-    {
-      "date": "2026-12-29",
-      "source": "The Guardian",
-      "title": "Premier League news: Pochettino ‘trying to avoid’ the table, Iraola wants better finishing",
-      "summary": "Manchester United’s manager says there are ‘a lot of things to improve’, and his Liverpool counterpart is planning finishing lessons",
-      "url": "https://www.theguardian.com/football/2026/dec/29/premier-league-news-mauricio-pochettino-premier-league-table-anoni-iraola-liverpool-finishing",
-      "img": "https://i.guim.co.uk/img/media/a680c900e1a77450deed6ba3a05b167b4dde5764/235_121_1435_1147/master/1435.jpg?width=460&quality=85&auto=format&fit=max&s=f7ab47c019d60d6e406eccb5550fe8b8",
-      "big": "https://i.guim.co.uk/img/media/a680c900e1a77450deed6ba3a05b167b4dde5764/235_121_1435_1147/master/1435.jpg?width=700&quality=85&auto=format&fit=max&s=11c5f936e1863261300a0baec9a26d19"
     },
     {
       "date": "2026-12-29",
@@ -2939,8 +2939,8 @@
   },
   "fullUpdated": "2026-12-29T12:16:34Z",
   "health": {
-    "football-data.org": "2026-12-29T22:38:07Z",
-    "News feeds": "2026-12-29T22:38:12Z",
+    "football-data.org": "2026-12-29T23:30:57Z",
+    "News feeds": "2026-12-29T23:31:01Z",
     "Claude": "2026-12-29T12:16:34Z"
   },
   "cups": {
