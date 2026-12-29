@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T21:55:15Z",
+  "updated": "2026-12-29T22:38:14Z",
   "venue": {
     "name": "Whiskey Girl",
     "address": "702 Fifth Ave (at G St), Gaslamp Quarter, San Diego, CA 92101",
@@ -596,16 +596,6 @@
     "week": 18,
     "weeks": 38,
     "next": {
-      "Everton": {
-        "ko": "2026-12-29T20:15:00Z",
-        "opp": "Manchester City",
-        "ha": "H"
-      },
-      "Manchester City": {
-        "ko": "2026-12-29T20:15:00Z",
-        "opp": "Everton",
-        "ha": "A"
-      },
       "Fulham": {
         "ko": "2026-12-30T19:30:00Z",
         "opp": "Arsenal",
@@ -1603,7 +1593,404 @@
     "asof": "2026-12-29",
     "source": "UEFA",
     "url": "https://www.uefa.com/uefachampionsleague/standings/",
-    "rows": []
+    "rows": [
+      {
+        "pos": 1,
+        "team": "Real Madrid",
+        "p": 6,
+        "w": 6,
+        "d": 0,
+        "l": 0,
+        "gf": 22,
+        "ga": 10,
+        "pts": 18
+      },
+      {
+        "pos": 2,
+        "team": "Barcelona",
+        "p": 6,
+        "w": 5,
+        "d": 0,
+        "l": 1,
+        "gf": 20,
+        "ga": 8,
+        "pts": 15
+      },
+      {
+        "pos": 3,
+        "team": "Paris Saint-Germain",
+        "p": 6,
+        "w": 4,
+        "d": 2,
+        "l": 0,
+        "gf": 23,
+        "ga": 8,
+        "pts": 14
+      },
+      {
+        "pos": 4,
+        "team": "Como 1907",
+        "p": 6,
+        "w": 4,
+        "d": 1,
+        "l": 1,
+        "gf": 20,
+        "ga": 6,
+        "pts": 13
+      },
+      {
+        "pos": 5,
+        "team": "Real Betis Balompié",
+        "p": 6,
+        "w": 4,
+        "d": 1,
+        "l": 1,
+        "gf": 10,
+        "ga": 6,
+        "pts": 13
+      },
+      {
+        "pos": 6,
+        "team": "Borussia Dortmund",
+        "p": 6,
+        "w": 4,
+        "d": 1,
+        "l": 1,
+        "gf": 10,
+        "ga": 7,
+        "pts": 13
+      },
+      {
+        "pos": 7,
+        "team": "Liverpool",
+        "p": 6,
+        "w": 4,
+        "d": 0,
+        "l": 2,
+        "gf": 18,
+        "ga": 12,
+        "pts": 12
+      },
+      {
+        "pos": 8,
+        "team": "Sporting CP",
+        "p": 6,
+        "w": 3,
+        "d": 2,
+        "l": 1,
+        "gf": 10,
+        "ga": 6,
+        "pts": 11
+      },
+      {
+        "pos": 9,
+        "team": "Arsenal",
+        "p": 6,
+        "w": 3,
+        "d": 2,
+        "l": 1,
+        "gf": 11,
+        "ga": 8,
+        "pts": 11
+      },
+      {
+        "pos": 10,
+        "team": "Aston Villa",
+        "p": 6,
+        "w": 3,
+        "d": 1,
+        "l": 2,
+        "gf": 13,
+        "ga": 8,
+        "pts": 10
+      },
+      {
+        "pos": 11,
+        "team": "Manchester City",
+        "p": 6,
+        "w": 3,
+        "d": 1,
+        "l": 2,
+        "gf": 15,
+        "ga": 11,
+        "pts": 10
+      },
+      {
+        "pos": 12,
+        "team": "Galatasaray",
+        "p": 6,
+        "w": 3,
+        "d": 1,
+        "l": 2,
+        "gf": 12,
+        "ga": 12,
+        "pts": 10
+      },
+      {
+        "pos": 13,
+        "team": "Inter Milan",
+        "p": 6,
+        "w": 3,
+        "d": 0,
+        "l": 3,
+        "gf": 11,
+        "ga": 8,
+        "pts": 9
+      },
+      {
+        "pos": 14,
+        "team": "FC Porto",
+        "p": 6,
+        "w": 3,
+        "d": 0,
+        "l": 3,
+        "gf": 9,
+        "ga": 8,
+        "pts": 9
+      },
+      {
+        "pos": 15,
+        "team": "Club Brugge",
+        "p": 6,
+        "w": 3,
+        "d": 0,
+        "l": 3,
+        "gf": 12,
+        "ga": 12,
+        "pts": 9
+      },
+      {
+        "pos": 16,
+        "team": "Villarreal",
+        "p": 6,
+        "w": 3,
+        "d": 0,
+        "l": 3,
+        "gf": 13,
+        "ga": 16,
+        "pts": 9
+      },
+      {
+        "pos": 17,
+        "team": "Fenerbahçe",
+        "p": 6,
+        "w": 2,
+        "d": 3,
+        "l": 1,
+        "gf": 9,
+        "ga": 13,
+        "pts": 9
+      },
+      {
+        "pos": 18,
+        "team": "Bayern Munich",
+        "p": 6,
+        "w": 2,
+        "d": 2,
+        "l": 2,
+        "gf": 16,
+        "ga": 12,
+        "pts": 8
+      },
+      {
+        "pos": 19,
+        "team": "Atlético Madrid",
+        "p": 6,
+        "w": 2,
+        "d": 2,
+        "l": 2,
+        "gf": 7,
+        "ga": 6,
+        "pts": 8
+      },
+      {
+        "pos": 20,
+        "team": "Manchester United",
+        "p": 6,
+        "w": 2,
+        "d": 2,
+        "l": 2,
+        "gf": 11,
+        "ga": 11,
+        "pts": 8
+      },
+      {
+        "pos": 21,
+        "team": "FK Shakhtar Donetsk",
+        "p": 6,
+        "w": 2,
+        "d": 1,
+        "l": 3,
+        "gf": 7,
+        "ga": 5,
+        "pts": 7
+      },
+      {
+        "pos": 22,
+        "team": "LASK Linz",
+        "p": 6,
+        "w": 2,
+        "d": 1,
+        "l": 3,
+        "gf": 12,
+        "ga": 12,
+        "pts": 7
+      },
+      {
+        "pos": 23,
+        "team": "VfB Stuttgart",
+        "p": 6,
+        "w": 2,
+        "d": 1,
+        "l": 3,
+        "gf": 7,
+        "ga": 7,
+        "pts": 7
+      },
+      {
+        "pos": 24,
+        "team": "Viking FK",
+        "p": 6,
+        "w": 2,
+        "d": 1,
+        "l": 3,
+        "gf": 12,
+        "ga": 14,
+        "pts": 7
+      },
+      {
+        "pos": 25,
+        "team": "SSC Napoli",
+        "p": 6,
+        "w": 2,
+        "d": 1,
+        "l": 3,
+        "gf": 10,
+        "ga": 14,
+        "pts": 7
+      },
+      {
+        "pos": 26,
+        "team": "RB Leipzig",
+        "p": 6,
+        "w": 2,
+        "d": 1,
+        "l": 3,
+        "gf": 9,
+        "ga": 13,
+        "pts": 7
+      },
+      {
+        "pos": 27,
+        "team": "Lille OSC",
+        "p": 6,
+        "w": 2,
+        "d": 1,
+        "l": 3,
+        "gf": 7,
+        "ga": 11,
+        "pts": 7
+      },
+      {
+        "pos": 28,
+        "team": "FK Bodø/Glimt",
+        "p": 6,
+        "w": 2,
+        "d": 1,
+        "l": 3,
+        "gf": 5,
+        "ga": 13,
+        "pts": 7
+      },
+      {
+        "pos": 29,
+        "team": "AS Roma",
+        "p": 6,
+        "w": 1,
+        "d": 3,
+        "l": 2,
+        "gf": 12,
+        "ga": 10,
+        "pts": 6
+      },
+      {
+        "pos": 30,
+        "team": "Lens",
+        "p": 6,
+        "w": 2,
+        "d": 0,
+        "l": 4,
+        "gf": 9,
+        "ga": 19,
+        "pts": 6
+      },
+      {
+        "pos": 31,
+        "team": "PSV",
+        "p": 6,
+        "w": 1,
+        "d": 2,
+        "l": 3,
+        "gf": 5,
+        "ga": 10,
+        "pts": 5
+      },
+      {
+        "pos": 32,
+        "team": "SK Slavia Praha",
+        "p": 6,
+        "w": 1,
+        "d": 1,
+        "l": 4,
+        "gf": 10,
+        "ga": 13,
+        "pts": 4
+      },
+      {
+        "pos": 33,
+        "team": "PAE AEK",
+        "p": 6,
+        "w": 1,
+        "d": 1,
+        "l": 4,
+        "gf": 8,
+        "ga": 15,
+        "pts": 4
+      },
+      {
+        "pos": 34,
+        "team": "Feyenoord Rotterdam",
+        "p": 6,
+        "w": 1,
+        "d": 0,
+        "l": 5,
+        "gf": 6,
+        "ga": 15,
+        "pts": 3
+      },
+      {
+        "pos": 35,
+        "team": "Sabah FK",
+        "p": 6,
+        "w": 1,
+        "d": 0,
+        "l": 5,
+        "gf": 7,
+        "ga": 18,
+        "pts": 3
+      },
+      {
+        "pos": 36,
+        "team": "ŠK Slovan Bratislava",
+        "p": 6,
+        "w": 0,
+        "d": 0,
+        "l": 6,
+        "gf": 1,
+        "ga": 22,
+        "pts": 0
+      }
+    ]
   },
   "gallery": {
     "archive": "https://drive.google.com/drive/folders/1gJ392T-aOMDwZ08oKOHL_-yAUcX2df6M",
@@ -2552,8 +2939,8 @@
   },
   "fullUpdated": "2026-12-29T12:16:34Z",
   "health": {
-    "football-data.org": "2026-12-29T21:55:06Z",
-    "News feeds": "2026-12-29T21:55:10Z",
+    "football-data.org": "2026-12-29T22:38:07Z",
+    "News feeds": "2026-12-29T22:38:12Z",
     "Claude": "2026-12-29T12:16:34Z"
   },
   "cups": {
