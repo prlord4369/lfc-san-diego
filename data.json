@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T02:52:56Z",
+  "updated": "2026-12-29T12:16:37Z",
   "venue": {
     "name": "Whiskey Girl",
     "address": "702 Fifth Ave (at G St), Gaslamp Quarter, San Diego, CA 92101",
@@ -987,7 +987,7 @@
       "watchAt": "whiskeygirl",
       "usLocked": false,
       "us": "USA Network",
-      "usUrl": "https://www.nbcsports.com/soccer/news/premier-league-schedule-for-2026-27-season-released",
+      "usUrl": "https://www.nbcsports.com/soccer/news/premier-league-festive-fixtures-how-to-watch-dates-details-as-holiday-season-arrives",
       "h2h": [],
       "ground": {
         "name": "Anfield",
@@ -1069,8 +1069,8 @@
       "comp": "FA Cup R3",
       "opp": "Nottingham Forest",
       "ha": "A",
-      "kickoff": "2027-01-09T17:15:00Z",
       "scope": "domestic",
+      "kickoff": "2027-01-09T17:15:00Z",
       "venueClosed": false,
       "watchAt": "whiskeygirl",
       "usLocked": false,
@@ -1134,8 +1134,8 @@
       "opp": "Crystal Palace",
       "ha": "H",
       "tbc": true,
-      "kickoff": "2027-01-12T20:00:00Z",
       "scope": "domestic",
+      "kickoff": "2027-01-12T20:00:00Z",
       "venueClosed": false,
       "watchAt": "whiskeygirl",
       "usLocked": false,
@@ -1200,8 +1200,8 @@
       "opp": "Crystal Palace",
       "ha": "A",
       "tbc": true,
-      "kickoff": "2027-02-02T20:00:00Z",
       "scope": "domestic",
+      "kickoff": "2027-02-02T20:00:00Z",
       "venueClosed": false,
       "watchAt": "whiskeygirl",
       "usLocked": false,
@@ -1380,11 +1380,11 @@
     {
       "player": "Virgil van Dijk",
       "pos": "DF",
-      "status": "out",
+      "status": "doubt",
       "issue": "Knee",
-      "detail": "He has missed the last five matches with a knee problem and was not part of the squad for the Hull draw. No firm return date has been set.",
-      "source": "Liverpool.com",
-      "url": "https://www.liverpool.com/liverpool-fc-news/features/virgil-van-dijk-among-13-35110172",
+      "detail": "He has missed the last five matches with a knee problem and was not in the Hull squad. ESPN lists him as a doubt for Aston Villa, and no firm return date has been set.",
+      "source": "ESPN",
+      "url": "https://www.espn.com/soccer/story/_/id/50899447/liverpool-vs-aston-villa-team-news-injury-updates",
       "reported": "2026-12-28"
     },
     {
@@ -1412,7 +1412,7 @@
       "pos": "FW",
       "status": "out",
       "issue": "Achilles",
-      "detail": "He is rehabbing from an Achilles rupture from April and is not expected back for at least another six weeks.",
+      "detail": "He is rehabbing from a severe Achilles injury picked up in April and is not expected back for at least another six weeks.",
       "source": "Liverpool.com",
       "url": "https://www.liverpool.com/liverpool-fc-news/features/virgil-van-dijk-among-13-35110172",
       "reported": "2026-12-28"
@@ -1421,18 +1421,18 @@
       "player": "Wataru Endo",
       "pos": "MF",
       "status": "out",
-      "issue": "Foot/calf",
-      "detail": "He has been sidelined since November with a soleus-type problem and is set to be out until at least January 2027.",
+      "issue": "Muscle",
+      "detail": "He has been sidelined since November with a muscular problem and is set to be unavailable until the New Year, around January 2027.",
       "source": "Liverpool.com",
-      "url": "https://www.liverpool.com/liverpool-fc-news/features/van-dijk-ekitike-injury-latest-35087377",
-      "reported": "2026-12-24"
+      "url": "https://www.liverpool.com/liverpool-fc-news/features/virgil-van-dijk-among-13-35110172",
+      "reported": "2026-12-28"
     },
     {
       "player": "Vitezslav Jaros",
       "pos": "GK",
       "status": "out",
       "issue": "Knee",
-      "detail": "He remains out with a serious knee problem and should return to training in January 2027.",
+      "detail": "He remains out after serious knee surgery and should return to training in January 2027.",
       "source": "This Is Anfield",
       "url": "https://www.thisisanfield.com/2026/12/liverpool-fc-team-news-vs-hull-2-doubts-5-injured-1-suspended/",
       "reported": "2026-12-26"
@@ -1441,20 +1441,20 @@
       "player": "Cody Gakpo",
       "pos": "FW",
       "status": "doubt",
-      "issue": "Illness/fitness",
-      "detail": "He was unavailable for the Hull game with a minor injury, and his participation against Aston Villa remains uncertain.",
-      "source": "Liverpool.com",
-      "url": "https://www.liverpool.com/liverpool-fc-news/features/virgil-van-dijk-among-13-35110172",
+      "issue": "Illness",
+      "detail": "He was unavailable for the Hull draw and his participation against Aston Villa remains uncertain.",
+      "source": "ESPN",
+      "url": "https://www.espn.com/soccer/story/_/id/50899447/liverpool-vs-aston-villa-team-news-injury-updates",
       "reported": "2026-12-28"
     },
     {
       "player": "Bradley Barcola",
       "pos": "FW",
       "status": "doubt",
-      "issue": "Illness/fitness",
-      "detail": "He was unavailable for the Hull game with a minor injury, and his participation against Aston Villa remains uncertain.",
-      "source": "Liverpool.com",
-      "url": "https://www.liverpool.com/liverpool-fc-news/features/virgil-van-dijk-among-13-35110172",
+      "issue": "Knock",
+      "detail": "He was unavailable for the Hull draw and his participation against Aston Villa remains uncertain.",
+      "source": "ESPN",
+      "url": "https://www.espn.com/soccer/story/_/id/50899447/liverpool-vs-aston-villa-team-news-injury-updates",
       "reported": "2026-12-28"
     },
     {
@@ -1477,7 +1477,7 @@
       "pos": "DF",
       "status": "back",
       "issue": "ACL",
-      "detail": "He is back in full team training after an ACL injury from September 2025 and was named among the substitutes at the weekend for the first time since then. He has not played yet.",
+      "detail": "He is back in full team training after an ACL injury from September 2025 and was named among the substitutes at the weekend. He has not played yet.",
       "source": "Liverpool.com",
       "url": "https://www.liverpool.com/liverpool-fc-news/features/virgil-van-dijk-among-13-35110172",
       "reported": "2026-12-28"
@@ -1485,14 +1485,33 @@
   ],
   "news": [
     {
+      "date": "2026-12-29",
+      "source": "Liverpool Echo",
+      "title": "Ibrahima Konate makes Liverpool exit claim as he sends message to supporters - 'What I can say'",
+      "summary": "Ibrahima Konate claims he still loves Liverpool and the club's fans - despite leaving as a free agent to join Real Madrid",
+      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/ibrahima-konate-makes-liverpool-exit-35113424",
+      "amp": true,
+      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35113612.ece/ALTERNATES/s615/0_GettyImages-2306852410.jpg",
+      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35113612.ece/ALTERNATES/s1200/0_GettyImages-2306852410.jpg"
+    },
+    {
+      "date": "2026-12-29",
+      "source": "BBC Sport",
+      "title": "Konate on Liverpool exit and wanting to become best in the world",
+      "summary": "Ibrahima Konate says his Liverpool departure was \"not what the fans think\" as he aims to become the best centre-back in the world at Real Madrid.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c9vggeynkmn2o",
+      "img": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/3eb7/live/db854f30-035f-11f2-a3f2-9da47e927ae1.jpg",
+      "big": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/3eb7/live/db854f30-035f-11f2-a3f2-9da47e927ae1.jpg"
+    },
+    {
       "date": "2026-12-28",
       "source": "Liverpool Echo",
-      "title": "Liverpool hit with £34million transfer blow as star's agent rules out January move",
-      "summary": "Liverpool have been given a firm 'hands-off' warning as they try to solve a problem position",
-      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-transfer-news-balde-mendes-35112200",
+      "title": "Liverpool players permitted to speak to rival clubs this week amid January transfer window",
+      "summary": "The January transfer window opens in a few days and several Liverpool players will be thinking about their futures",
+      "url": "https://www.liverpoolecho.co.uk/sport/football/liverpool-players-permitted-speak-rival-35111804",
       "amp": true,
-      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35112220.ece/ALTERNATES/s615/0_GettyImages-2310817403.jpg",
-      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35112220.ece/ALTERNATES/s1200/0_GettyImages-2310817403.jpg"
+      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35111970.ece/ALTERNATES/s615/0_GettyImages-2306318183.jpg",
+      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35111970.ece/ALTERNATES/s1200/0_GettyImages-2306318183.jpg"
     },
     {
       "date": "2026-12-28",
@@ -1511,25 +1530,6 @@
       "url": "https://www.bbc.co.uk/sport/football/articles/c6700jl72718o",
       "img": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/9367/live/5dfd51a0-02b7-11f2-b462-6bbda1ac84cb.png",
       "big": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/9367/live/5dfd51a0-02b7-11f2-b462-6bbda1ac84cb.png"
-    },
-    {
-      "date": "2026-12-28",
-      "source": "Liverpool Echo",
-      "title": "Liverpool sent Alejandro Balde transfer warning as three Premier League alternatives identified",
-      "summary": "Liverpool have been linked with Barcelona's out-of-favour Spain international left-back Alejandro Balde",
-      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-sent-alejandro-balde-transfer-35111465",
-      "amp": true,
-      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35111554.ece/ALTERNATES/s615/0_GettyImages-2310233533.jpg",
-      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35111554.ece/ALTERNATES/s1200/0_GettyImages-2310233533.jpg"
-    },
-    {
-      "date": "2026-12-28",
-      "source": "BBC Sport",
-      "title": "McNulty's Premier League half-term report: How have teams fared so far?",
-      "summary": "BBC Sport chief football writer Phil McNulty gives his verdict on every Premier League team so far this season.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c64gg9rz24pxo",
-      "img": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/a812/live/9e10a450-021b-11f2-bd56-651598cca0c5.jpg",
-      "big": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/a812/live/9e10a450-021b-11f2-bd56-651598cca0c5.jpg"
     },
     {
       "date": "2026-12-26",
@@ -2919,6 +2919,33 @@
     ],
     "headlines": [
       {
+        "date": "2026-12-29T11:15Z",
+        "source": "Liverpool Echo",
+        "title": "Ibrahima Konate makes Liverpool exit claim as he sends message to supporters - 'What I can say'",
+        "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/ibrahima-konate-makes-liverpool-exit-35113424",
+        "amp": true
+      },
+      {
+        "date": "2026-12-29T10:11Z",
+        "source": "BBC Sport",
+        "title": "Konate on Liverpool exit and wanting to become best in the world",
+        "url": "https://www.bbc.co.uk/sport/football/articles/c9vggeynkmn2o"
+      },
+      {
+        "date": "2026-12-29T07:00Z",
+        "source": "Liverpool Echo",
+        "title": "Liverpool players permitted to speak to rival clubs this week amid January transfer window",
+        "url": "https://www.liverpoolecho.co.uk/sport/football/liverpool-players-permitted-speak-rival-35111804",
+        "amp": true
+      },
+      {
+        "date": "2026-12-29T06:00Z",
+        "source": "Liverpool Echo",
+        "title": "Harvey Elliott's struggles, Ifeanyi Ndukwe sidelined – how Liverpool's 12 loan players are faring",
+        "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/harvey-elliotts-struggles-ifeanyi-ndukwe-35110656",
+        "amp": true
+      },
+      {
         "date": "2026-12-28T18:23Z",
         "source": "Liverpool Echo",
         "title": "Liverpool hit with £34million transfer blow as star's agent rules out January move",
@@ -2949,11 +2976,11 @@
     "headlinesFor": "2027-01",
     "checked": "2026-12-29"
   },
-  "fullUpdated": "2026-12-28T12:16:44Z",
+  "fullUpdated": "2026-12-29T12:16:34Z",
   "health": {
-    "football-data.org": "2026-12-29T02:52:42Z",
-    "News feeds": "2026-12-29T02:52:48Z",
-    "Claude": "2026-12-28T12:16:44Z"
+    "football-data.org": "2026-12-29T12:15:55Z",
+    "News feeds": "2026-12-29T12:16:00Z",
+    "Claude": "2026-12-29T12:16:34Z"
   },
   "cups": {
     "lc": {
