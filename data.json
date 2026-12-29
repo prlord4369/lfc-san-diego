@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T15:31:17Z",
+  "updated": "2026-12-29T17:31:04Z",
   "venue": {
     "name": "Whiskey Girl",
     "address": "702 Fifth Ave (at G St), Gaslamp Quarter, San Diego, CA 92101",
@@ -1487,6 +1487,14 @@
     {
       "date": "2026-12-29",
       "source": "Liverpool Echo",
+      "title": "Alisson Becker is right about Alexander Isak - Liverpool problem can't be pinned on £125m man",
+      "summary": "Liverpool have scored just 24 goals in the Premier League this season - it's time for an expensively assembled forward line to improve that number quickly",
+      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/alisson-becker-right-alexander-isak-35115692",
+      "amp": true
+    },
+    {
+      "date": "2026-12-29",
+      "source": "Liverpool Echo",
       "title": "The 14 players set to miss Liverpool's clash with Aston Villa as sickness bug ravages Anfield",
       "summary": "Andoni Iraola admitted it's \"impossible to say\" exactly who he'll have to choose from after a sickness bug ravaged the club",
       "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/14-players-set-miss-liverpools-35115085",
@@ -1502,16 +1510,6 @@
       "url": "https://www.theguardian.com/football/2026/dec/29/premier-league-news-mauricio-pochettino-premier-league-table-anoni-iraola-liverpool-finishing",
       "img": "https://i.guim.co.uk/img/media/a680c900e1a77450deed6ba3a05b167b4dde5764/235_121_1435_1147/master/1435.jpg?width=460&quality=85&auto=format&fit=max&s=f7ab47c019d60d6e406eccb5550fe8b8",
       "big": "https://i.guim.co.uk/img/media/a680c900e1a77450deed6ba3a05b167b4dde5764/235_121_1435_1147/master/1435.jpg?width=700&quality=85&auto=format&fit=max&s=11c5f936e1863261300a0baec9a26d19"
-    },
-    {
-      "date": "2026-12-29",
-      "source": "Liverpool Echo",
-      "title": "Andoni Iraola gives Liverpool injury update ahead of Aston Villa as he sweats on four stars",
-      "summary": "Liverpool head to Aston Villa on Wednesday night with head coach Andoni Iraola sweating on the fitness of a number of players",
-      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/andoni-iraola-gives-liverpool-injury-35114623",
-      "amp": true,
-      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35114718.ece/ALTERNATES/s615/0_GettyImages-2310865641.jpg",
-      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35114718.ece/ALTERNATES/s1200/0_GettyImages-2310865641.jpg"
     },
     {
       "date": "2026-12-29",
@@ -1625,404 +1623,7 @@
     "asof": "2026-12-29",
     "source": "UEFA",
     "url": "https://www.uefa.com/uefachampionsleague/standings/",
-    "rows": [
-      {
-        "pos": 1,
-        "team": "Real Madrid",
-        "p": 6,
-        "w": 6,
-        "d": 0,
-        "l": 0,
-        "gf": 22,
-        "ga": 10,
-        "pts": 18
-      },
-      {
-        "pos": 2,
-        "team": "Barcelona",
-        "p": 6,
-        "w": 5,
-        "d": 0,
-        "l": 1,
-        "gf": 20,
-        "ga": 8,
-        "pts": 15
-      },
-      {
-        "pos": 3,
-        "team": "Paris Saint-Germain",
-        "p": 6,
-        "w": 4,
-        "d": 2,
-        "l": 0,
-        "gf": 23,
-        "ga": 8,
-        "pts": 14
-      },
-      {
-        "pos": 4,
-        "team": "Como 1907",
-        "p": 6,
-        "w": 4,
-        "d": 1,
-        "l": 1,
-        "gf": 20,
-        "ga": 6,
-        "pts": 13
-      },
-      {
-        "pos": 5,
-        "team": "Real Betis Balompié",
-        "p": 6,
-        "w": 4,
-        "d": 1,
-        "l": 1,
-        "gf": 10,
-        "ga": 6,
-        "pts": 13
-      },
-      {
-        "pos": 6,
-        "team": "Borussia Dortmund",
-        "p": 6,
-        "w": 4,
-        "d": 1,
-        "l": 1,
-        "gf": 10,
-        "ga": 7,
-        "pts": 13
-      },
-      {
-        "pos": 7,
-        "team": "Liverpool",
-        "p": 6,
-        "w": 4,
-        "d": 0,
-        "l": 2,
-        "gf": 18,
-        "ga": 12,
-        "pts": 12
-      },
-      {
-        "pos": 8,
-        "team": "Sporting CP",
-        "p": 6,
-        "w": 3,
-        "d": 2,
-        "l": 1,
-        "gf": 10,
-        "ga": 6,
-        "pts": 11
-      },
-      {
-        "pos": 9,
-        "team": "Arsenal",
-        "p": 6,
-        "w": 3,
-        "d": 2,
-        "l": 1,
-        "gf": 11,
-        "ga": 8,
-        "pts": 11
-      },
-      {
-        "pos": 10,
-        "team": "Aston Villa",
-        "p": 6,
-        "w": 3,
-        "d": 1,
-        "l": 2,
-        "gf": 13,
-        "ga": 8,
-        "pts": 10
-      },
-      {
-        "pos": 11,
-        "team": "Manchester City",
-        "p": 6,
-        "w": 3,
-        "d": 1,
-        "l": 2,
-        "gf": 15,
-        "ga": 11,
-        "pts": 10
-      },
-      {
-        "pos": 12,
-        "team": "Galatasaray",
-        "p": 6,
-        "w": 3,
-        "d": 1,
-        "l": 2,
-        "gf": 12,
-        "ga": 12,
-        "pts": 10
-      },
-      {
-        "pos": 13,
-        "team": "Inter Milan",
-        "p": 6,
-        "w": 3,
-        "d": 0,
-        "l": 3,
-        "gf": 11,
-        "ga": 8,
-        "pts": 9
-      },
-      {
-        "pos": 14,
-        "team": "FC Porto",
-        "p": 6,
-        "w": 3,
-        "d": 0,
-        "l": 3,
-        "gf": 9,
-        "ga": 8,
-        "pts": 9
-      },
-      {
-        "pos": 15,
-        "team": "Club Brugge",
-        "p": 6,
-        "w": 3,
-        "d": 0,
-        "l": 3,
-        "gf": 12,
-        "ga": 12,
-        "pts": 9
-      },
-      {
-        "pos": 16,
-        "team": "Villarreal",
-        "p": 6,
-        "w": 3,
-        "d": 0,
-        "l": 3,
-        "gf": 13,
-        "ga": 16,
-        "pts": 9
-      },
-      {
-        "pos": 17,
-        "team": "Fenerbahçe",
-        "p": 6,
-        "w": 2,
-        "d": 3,
-        "l": 1,
-        "gf": 9,
-        "ga": 13,
-        "pts": 9
-      },
-      {
-        "pos": 18,
-        "team": "Bayern Munich",
-        "p": 6,
-        "w": 2,
-        "d": 2,
-        "l": 2,
-        "gf": 16,
-        "ga": 12,
-        "pts": 8
-      },
-      {
-        "pos": 19,
-        "team": "Atlético Madrid",
-        "p": 6,
-        "w": 2,
-        "d": 2,
-        "l": 2,
-        "gf": 7,
-        "ga": 6,
-        "pts": 8
-      },
-      {
-        "pos": 20,
-        "team": "Manchester United",
-        "p": 6,
-        "w": 2,
-        "d": 2,
-        "l": 2,
-        "gf": 11,
-        "ga": 11,
-        "pts": 8
-      },
-      {
-        "pos": 21,
-        "team": "FK Shakhtar Donetsk",
-        "p": 6,
-        "w": 2,
-        "d": 1,
-        "l": 3,
-        "gf": 7,
-        "ga": 5,
-        "pts": 7
-      },
-      {
-        "pos": 22,
-        "team": "LASK Linz",
-        "p": 6,
-        "w": 2,
-        "d": 1,
-        "l": 3,
-        "gf": 12,
-        "ga": 12,
-        "pts": 7
-      },
-      {
-        "pos": 23,
-        "team": "VfB Stuttgart",
-        "p": 6,
-        "w": 2,
-        "d": 1,
-        "l": 3,
-        "gf": 7,
-        "ga": 7,
-        "pts": 7
-      },
-      {
-        "pos": 24,
-        "team": "Viking FK",
-        "p": 6,
-        "w": 2,
-        "d": 1,
-        "l": 3,
-        "gf": 12,
-        "ga": 14,
-        "pts": 7
-      },
-      {
-        "pos": 25,
-        "team": "SSC Napoli",
-        "p": 6,
-        "w": 2,
-        "d": 1,
-        "l": 3,
-        "gf": 10,
-        "ga": 14,
-        "pts": 7
-      },
-      {
-        "pos": 26,
-        "team": "RB Leipzig",
-        "p": 6,
-        "w": 2,
-        "d": 1,
-        "l": 3,
-        "gf": 9,
-        "ga": 13,
-        "pts": 7
-      },
-      {
-        "pos": 27,
-        "team": "Lille OSC",
-        "p": 6,
-        "w": 2,
-        "d": 1,
-        "l": 3,
-        "gf": 7,
-        "ga": 11,
-        "pts": 7
-      },
-      {
-        "pos": 28,
-        "team": "FK Bodø/Glimt",
-        "p": 6,
-        "w": 2,
-        "d": 1,
-        "l": 3,
-        "gf": 5,
-        "ga": 13,
-        "pts": 7
-      },
-      {
-        "pos": 29,
-        "team": "AS Roma",
-        "p": 6,
-        "w": 1,
-        "d": 3,
-        "l": 2,
-        "gf": 12,
-        "ga": 10,
-        "pts": 6
-      },
-      {
-        "pos": 30,
-        "team": "Lens",
-        "p": 6,
-        "w": 2,
-        "d": 0,
-        "l": 4,
-        "gf": 9,
-        "ga": 19,
-        "pts": 6
-      },
-      {
-        "pos": 31,
-        "team": "PSV",
-        "p": 6,
-        "w": 1,
-        "d": 2,
-        "l": 3,
-        "gf": 5,
-        "ga": 10,
-        "pts": 5
-      },
-      {
-        "pos": 32,
-        "team": "SK Slavia Praha",
-        "p": 6,
-        "w": 1,
-        "d": 1,
-        "l": 4,
-        "gf": 10,
-        "ga": 13,
-        "pts": 4
-      },
-      {
-        "pos": 33,
-        "team": "PAE AEK",
-        "p": 6,
-        "w": 1,
-        "d": 1,
-        "l": 4,
-        "gf": 8,
-        "ga": 15,
-        "pts": 4
-      },
-      {
-        "pos": 34,
-        "team": "Feyenoord Rotterdam",
-        "p": 6,
-        "w": 1,
-        "d": 0,
-        "l": 5,
-        "gf": 6,
-        "ga": 15,
-        "pts": 3
-      },
-      {
-        "pos": 35,
-        "team": "Sabah FK",
-        "p": 6,
-        "w": 1,
-        "d": 0,
-        "l": 5,
-        "gf": 7,
-        "ga": 18,
-        "pts": 3
-      },
-      {
-        "pos": 36,
-        "team": "ŠK Slovan Bratislava",
-        "p": 6,
-        "w": 0,
-        "d": 0,
-        "l": 6,
-        "gf": 1,
-        "ga": 22,
-        "pts": 0
-      }
-    ]
+    "rows": []
   },
   "gallery": {
     "archive": "https://drive.google.com/drive/folders/1gJ392T-aOMDwZ08oKOHL_-yAUcX2df6M",
@@ -2960,13 +2561,6 @@
         "amp": true
       },
       {
-        "date": "2026-12-27T06:00Z",
-        "source": "Liverpool Echo",
-        "title": "Trent Alexander-Arnold has been given 6 transfer green lights for shock Liverpool return",
-        "url": "https://www.liverpoolecho.co.uk/sport/football/transfer-news/liverpool-transfer-news-alexander-arnold-35106798",
-        "amp": true
-      },
-      {
         "date": "2026-12-15T15:03Z",
         "source": "The Guardian",
         "title": "Ekitiké’s Liverpool return delayed as Iraola rules out January stopgap signing",
@@ -2978,8 +2572,8 @@
   },
   "fullUpdated": "2026-12-29T12:16:34Z",
   "health": {
-    "football-data.org": "2026-12-29T15:31:10Z",
-    "News feeds": "2026-12-29T15:31:14Z",
+    "football-data.org": "2026-12-29T17:30:57Z",
+    "News feeds": "2026-12-29T17:31:01Z",
     "Claude": "2026-12-29T12:16:34Z"
   },
   "cups": {
