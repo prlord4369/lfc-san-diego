@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T20:01:12Z",
+  "updated": "2026-12-29T21:55:15Z",
   "venue": {
     "name": "Whiskey Girl",
     "address": "702 Fifth Ave (at G St), Gaslamp Quarter, San Diego, CA 92101",
@@ -386,24 +386,24 @@
       {
         "pos": 2,
         "team": "Manchester City",
-        "p": 17,
+        "p": 18,
         "w": 10,
-        "d": 4,
+        "d": 5,
         "l": 3,
         "gf": 34,
         "ga": 22,
-        "pts": 34
+        "pts": 35
       },
       {
         "pos": 3,
         "team": "Brighton & Hove Albion",
         "p": 18,
         "w": 10,
-        "d": 3,
-        "l": 5,
-        "gf": 36,
+        "d": 4,
+        "l": 4,
+        "gf": 37,
         "ga": 12,
-        "pts": 33
+        "pts": 34
       },
       {
         "pos": 4,
@@ -412,7 +412,7 @@
         "w": 8,
         "d": 6,
         "l": 4,
-        "gf": 23,
+        "gf": 27,
         "ga": 14,
         "pts": 30
       },
@@ -462,14 +462,14 @@
       },
       {
         "pos": 9,
-        "team": "Tottenham Hotspur",
-        "p": 18,
+        "team": "Newcastle United",
+        "p": 17,
         "w": 7,
-        "d": 5,
+        "d": 4,
         "l": 6,
-        "gf": 19,
-        "ga": 17,
-        "pts": 26
+        "gf": 26,
+        "ga": 23,
+        "pts": 25
       },
       {
         "pos": 10,
@@ -479,19 +479,19 @@
         "d": 7,
         "l": 5,
         "gf": 23,
-        "ga": 18,
+        "ga": 22,
         "pts": 25
       },
       {
         "pos": 11,
-        "team": "Newcastle United",
-        "p": 17,
-        "w": 7,
-        "d": 4,
+        "team": "Tottenham Hotspur",
+        "p": 18,
+        "w": 6,
+        "d": 6,
         "l": 6,
-        "gf": 26,
-        "ga": 23,
-        "pts": 25
+        "gf": 19,
+        "ga": 18,
+        "pts": 24
       },
       {
         "pos": 12,
@@ -506,6 +506,17 @@
       },
       {
         "pos": 13,
+        "team": "Everton",
+        "p": 18,
+        "w": 4,
+        "d": 7,
+        "l": 7,
+        "gf": 18,
+        "ga": 25,
+        "pts": 19
+      },
+      {
+        "pos": 14,
         "team": "Nottingham Forest",
         "p": 17,
         "w": 4,
@@ -513,17 +524,6 @@
         "l": 7,
         "gf": 17,
         "ga": 23,
-        "pts": 18
-      },
-      {
-        "pos": 14,
-        "team": "Everton",
-        "p": 17,
-        "w": 4,
-        "d": 6,
-        "l": 7,
-        "gf": 18,
-        "ga": 25,
         "pts": 18
       },
       {
@@ -596,26 +596,6 @@
     "week": 18,
     "weeks": 38,
     "next": {
-      "Hull City": {
-        "ko": "2026-12-29T19:30:00Z",
-        "opp": "Leeds United",
-        "ha": "H"
-      },
-      "Leeds United": {
-        "ko": "2026-12-29T19:30:00Z",
-        "opp": "Hull City",
-        "ha": "A"
-      },
-      "Tottenham Hotspur": {
-        "ko": "2026-12-29T19:30:00Z",
-        "opp": "Brighton & Hove Albion",
-        "ha": "H"
-      },
-      "Brighton & Hove Albion": {
-        "ko": "2026-12-29T19:30:00Z",
-        "opp": "Tottenham Hotspur",
-        "ha": "A"
-      },
       "Everton": {
         "ko": "2026-12-29T20:15:00Z",
         "opp": "Manchester City",
@@ -2572,8 +2552,8 @@
   },
   "fullUpdated": "2026-12-29T12:16:34Z",
   "health": {
-    "football-data.org": "2026-12-29T20:01:03Z",
-    "News feeds": "2026-12-29T20:01:08Z",
+    "football-data.org": "2026-12-29T21:55:06Z",
+    "News feeds": "2026-12-29T21:55:10Z",
     "Claude": "2026-12-29T12:16:34Z"
   },
   "cups": {
