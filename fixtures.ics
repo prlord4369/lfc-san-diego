@@ -150,18 +150,17 @@ SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-carabao-cup-sf-crystal-palace-h@lfcsandiego.com
-DTSTART;VALUE=DATE:20270112
-DTEND;VALUE=DATE:20270113
-TRANSP:TRANSPARENT
-SUMMARY:Liverpool v Crystal Palace (time TBC)
+DTSTART:20270113T200000Z
+DTEND:20270113T220000Z
+SUMMARY:Liverpool v Crystal Palace
 LOCATION:Whiskey Girl\, 702 Fifth Ave (at G St)\, Gaslamp Quarter\, San Di
  ego\, CA 92101
-DESCRIPTION:Carabao Cup SF\, at Anfield\nKick-off time to be confirmed\nTi
- mes can change: https://www.lfcsandiego.com/
+DESCRIPTION:Carabao Cup SF\, at Anfield\nTimes can change: https://www.lfc
+ sandiego.com/
 URL:https://www.lfcsandiego.com/
-DTSTAMP:20261219T200057Z
-LAST-MODIFIED:20261219T200057Z
-SEQUENCE:1
+DTSTAMP:20261230T053837Z
+LAST-MODIFIED:20261230T053837Z
+SEQUENCE:2
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-premier-league-crystal-palace-h@lfcsandiego.com
@@ -234,18 +233,16 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-carabao-cup-sf-crystal-palace-a@lfcsandiego.com
-DTSTART;VALUE=DATE:20270202
-DTEND;VALUE=DATE:20270203
-TRANSP:TRANSPARENT
-SUMMARY:Crystal Palace v Liverpool (time TBC)
+DTSTART:20270203T200000Z
+DTEND:20270203T220000Z
+SUMMARY:Crystal Palace v Liverpool
 LOCATION:Whiskey Girl\, 702 Fifth Ave (at G St)\, Gaslamp Quarter\, San Di
  ego\, CA 92101
-DESCRIPTION:Carabao Cup SF\nKick-off time to be confirmed\nTimes can chang
- e: https://www.lfcsandiego.com/
+DESCRIPTION:Carabao Cup SF\nTimes can change: https://www.lfcsandiego.com/
 URL:https://www.lfcsandiego.com/
-DTSTAMP:20261219T200057Z
-LAST-MODIFIED:20261219T200057Z
-SEQUENCE:1
+DTSTAMP:20261230T053837Z
+LAST-MODIFIED:20261230T053837Z
+SEQUENCE:2
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-premier-league-arsenal-a@lfcsandiego.com

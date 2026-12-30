@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T03:42:14Z",
+  "updated": "2026-12-30T05:38:37Z",
   "venue": {
     "name": "Whiskey Girl",
     "address": "702 Fifth Ave (at G St), Gaslamp Quarter, San Diego, CA 92101",
@@ -1103,9 +1103,8 @@
       "comp": "Carabao Cup SF",
       "opp": "Crystal Palace",
       "ha": "H",
-      "tbc": true,
       "scope": "domestic",
-      "kickoff": "2027-01-12T20:00:00Z",
+      "kickoff": "2027-01-13T20:00:00Z",
       "venueClosed": false,
       "watchAt": "whiskeygirl",
       "usLocked": false,
@@ -1169,9 +1168,8 @@
       "comp": "Carabao Cup SF",
       "opp": "Crystal Palace",
       "ha": "A",
-      "tbc": true,
       "scope": "domestic",
-      "kickoff": "2027-02-02T20:00:00Z",
+      "kickoff": "2027-02-03T20:00:00Z",
       "venueClosed": false,
       "watchAt": "whiskeygirl",
       "usLocked": false,
@@ -1456,6 +1454,14 @@
   "news": [
     {
       "date": "2026-12-29",
+      "source": "Liverpool Echo",
+      "title": "Liverpool transfer state of play - Lamine Camara and the two players key to January success",
+      "summary": "Paul Gorst takes a look at Liverpool's plans for the January transfer window as the player-trading period edges closer",
+      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-transfer-state-play-lamine-35114689",
+      "amp": true
+    },
+    {
+      "date": "2026-12-29",
       "source": "The Guardian",
       "title": "Premier League news: Arteta hints at playing Dowman more, Pochettino avoids the table",
       "summary": "Arsenal manager says teenager ‘needs to feel important’ as his Manchester United counterpart makes a stark admission",
@@ -1470,16 +1476,6 @@
       "summary": "Liverpool have scored just 24 goals in the Premier League this season - it's time for an expensively assembled forward line to improve that number quickly",
       "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/alisson-becker-right-alexander-isak-35115692",
       "amp": true
-    },
-    {
-      "date": "2026-12-29",
-      "source": "Liverpool Echo",
-      "title": "The 14 players set to miss Liverpool's clash with Aston Villa as sickness bug ravages Anfield",
-      "summary": "Andoni Iraola admitted it's \"impossible to say\" exactly who he'll have to choose from after a sickness bug ravaged the club",
-      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/14-players-set-miss-liverpools-35115085",
-      "amp": true,
-      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35112220.ece/ALTERNATES/s615/21_GettyImages-2310817403.jpg",
-      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35112220.ece/ALTERNATES/s1200/21_GettyImages-2310817403.jpg"
     },
     {
       "date": "2026-12-29",
@@ -2887,6 +2883,13 @@
     ],
     "headlines": [
       {
+        "date": "2026-12-30T05:00Z",
+        "source": "Liverpool Echo",
+        "title": "Liverpool transfer state of play - Lamine Camara and the two players key to January success",
+        "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-transfer-state-play-lamine-35114689",
+        "amp": true
+      },
+      {
         "date": "2026-12-29T11:15Z",
         "source": "Liverpool Echo",
         "title": "Ibrahima Konate makes Liverpool exit claim as he sends message to supporters - 'What I can say'",
@@ -2939,8 +2942,8 @@
   },
   "fullUpdated": "2026-12-29T12:16:34Z",
   "health": {
-    "football-data.org": "2026-12-30T03:42:03Z",
-    "News feeds": "2026-12-30T03:42:09Z",
+    "football-data.org": "2026-12-30T05:38:32Z",
+    "News feeds": "2026-12-30T05:38:35Z",
     "Claude": "2026-12-29T12:16:34Z"
   },
   "cups": {
