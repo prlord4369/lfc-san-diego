@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T22:31:24Z",
+  "updated": "2026-12-30T23:31:02Z",
   "venue": {
     "name": "Whiskey Girl",
     "address": "702 Fifth Ave (at G St), Gaslamp Quarter, San Diego, CA 92101",
@@ -943,9 +943,9 @@
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png"
       },
       "forecast": {
-        "w": 75,
+        "w": 76,
         "d": 15,
-        "l": 10
+        "l": 9
       }
     },
     {
@@ -1455,6 +1455,15 @@
     },
     {
       "date": "2026-12-30",
+      "source": "Sky Sports",
+      "title": "Liverpool put five past 10-man Villa in astonishing turnaround",
+      "summary": "Liverpool produced an astonishing comeback from two down to defeat 10-man Aston Villa 5-2 at Villa Park and end their opponents’ 13-game unbeaten run.",
+      "url": "https://www.skysports.com/football/aston-villa-vs-liverpool/report/559614",
+      "img": "https://e2.365dm.com/26/12/768x432/skysports-federico-chiesa-liverpool_7444747.jpg?20261230215911",
+      "big": "https://e2.365dm.com/26/12/1600x900/skysports-federico-chiesa-liverpool_7444747.jpg?20261230215911"
+    },
+    {
+      "date": "2026-12-30",
       "source": "Liverpool Echo",
       "title": "Unai Emery makes Liverpool title claim as defender backs Aston Villa victory",
       "summary": "Aston Villa manager Unai Emery and left-back Ian Maatsen have been speaking ahead of the Premier League clash at home to Liverpool on Wednesday",
@@ -1508,15 +1517,6 @@
       "url": "https://www.skysports.com/football/news/11669/13627721/hull-1-1-liverpool-joe-gomez-and-andoni-iraola-frustrated-at-injury-incident-that-cost-reds-win",
       "img": "https://e1.365dm.com/26/12/768x432/skysports-joe-gomez-liverpool_7442162.jpg?20261226203354",
       "big": "https://e1.365dm.com/26/12/1600x900/skysports-joe-gomez-liverpool_7442162.jpg?20261226203354"
-    },
-    {
-      "date": "2026-12-26",
-      "source": "Sky Sports",
-      "title": "Papers: Alexander-Arnold to reject PL return",
-      "summary": "The top stories and transfer rumours from Sunday's newspapers...",
-      "url": "https://www.skysports.com/football/news/11669/13627744/trent-alexander-arnold-is-set-to-reject-a-premier-league-return-to-fight-for-real-madrid-place-paper-talk",
-      "img": "https://e2.365dm.com/26/08/768x432/skysports-paper-talk-football_7317647.jpg?20260809160824",
-      "big": "https://e2.365dm.com/26/08/1600x900/skysports-paper-talk-football_7317647.jpg?20260809160824"
     },
     {
       "date": "2026-12-26",
@@ -2920,18 +2920,10 @@
         "amp": true
       },
       {
-        "date": "2026-12-28T18:23Z",
-        "source": "Liverpool Echo",
-        "title": "Liverpool hit with £34million transfer blow as star's agent rules out January move",
-        "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-transfer-news-balde-mendes-35112200",
-        "amp": true
-      },
-      {
-        "date": "2026-12-28T14:37Z",
-        "source": "Liverpool Echo",
-        "title": "Liverpool sent Alejandro Balde transfer warning as three Premier League alternatives identified",
-        "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-sent-alejandro-balde-transfer-35111465",
-        "amp": true
+        "date": "2026-12-15T15:03Z",
+        "source": "The Guardian",
+        "title": "Ekitiké’s Liverpool return delayed as Iraola rules out January stopgap signing",
+        "url": "https://www.theguardian.com/football/2026/dec/15/hugo-ekitike-achilles-injury-rehab-liverpool-andoni-iraola"
       }
     ],
     "headlinesFor": "2027-01",
@@ -2939,8 +2931,8 @@
   },
   "fullUpdated": "2026-12-30T12:16:43Z",
   "health": {
-    "football-data.org": "2026-12-30T22:30:56Z",
-    "News feeds": "2026-12-30T22:31:00Z",
+    "football-data.org": "2026-12-30T23:30:53Z",
+    "News feeds": "2026-12-30T23:30:57Z",
     "Claude": "2026-12-30T12:16:43Z"
   },
   "cups": {
