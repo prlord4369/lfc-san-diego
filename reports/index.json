@@ -424,5 +424,25 @@
   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
   "card": true,
   "pos": "4th in the PL"
+ },
+ {
+  "id": "2026-12-30-aston-villa",
+  "date": "2026-12-30",
+  "kickoff": "2026-12-30T20:15:00Z",
+  "comp": "Premier League",
+  "opp": "Aston Villa",
+  "ha": "A",
+  "score": "5-2",
+  "r": "W",
+  "scorers": [
+   "Nyoni",
+   "Mac Allister",
+   "Chiesa",
+   "Koumas",
+   "Wirtz"
+  ],
+  "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
+  "card": true,
+  "pos": "4th in the PL"
  }
 ]

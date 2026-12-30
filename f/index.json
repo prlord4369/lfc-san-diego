@@ -1,27 +1,6 @@
 {
  "games": [
   {
-   "id": "aston-villa-away-premier-league-2026-27",
-   "v": "f96ab7ad",
-   "img": "aston-villa-away-premier-league-2026-27-f96ab7ad.jpg",
-   "kickoff": "2026-12-30T20:15:00Z",
-   "opp": "Aston Villa",
-   "ha": "A",
-   "title": "Aston Villa v Liverpool · Wed, Dec 30, 12:15 PM PST",
-   "line": "Watch with us at Whiskey Girl, 702 Fifth Ave, Gaslamp Quarter. Premier League, Villa Park.",
-   "due": "2026-12-27T19:30:00Z",
-   "ig": true,
-   "on": {
-    "when": "Wed, Dec 30, 12:15 PM PST",
-    "tv": "",
-    "bar": "Whiskey Girl",
-    "street": "702 Fifth Ave, Gaslamp Quarter",
-    "closed": false,
-    "ground": "Villa Park",
-    "msg": "Happy Holidays"
-   }
-  },
-  {
    "id": "coventry-city-home-premier-league-2026-27",
    "v": "a90a8664",
    "img": "coventry-city-home-premier-league-2026-27-a90a8664.jpg",

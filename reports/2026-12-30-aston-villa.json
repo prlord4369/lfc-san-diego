@@ -1,0 +1,656 @@
+{
+ "id": "2026-12-30-aston-villa",
+ "espn": "401879194",
+ "league": "eng.1",
+ "comp": "Premier League",
+ "kickoff": "2026-12-30T20:15:00Z",
+ "ha": "A",
+ "opp": "Aston Villa",
+ "oppAbbr": "AVL",
+ "oppLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
+ "ground": {
+  "name": "Villa Park",
+  "city": "Birmingham",
+  "country": "England"
+ },
+ "score": {
+  "lfc": 5,
+  "opp": 2
+ },
+ "r": "W",
+ "ht": {
+  "lfc": 1,
+  "opp": 2
+ },
+ "aet": false,
+ "events": [
+  {
+   "min": "21'",
+   "side": "opp",
+   "kind": "goal",
+   "player": "Pau Torres"
+  },
+  {
+   "min": "26'",
+   "side": "opp",
+   "kind": "pen",
+   "player": "John McGinn"
+  },
+  {
+   "min": "40'",
+   "side": "opp",
+   "kind": "red",
+   "player": "Tyrone Mings"
+  },
+  {
+   "min": "45'+5'",
+   "side": "opp",
+   "kind": "yellow",
+   "player": "Johan Manzambi"
+  },
+  {
+   "min": "45'+8'",
+   "side": "lfc",
+   "kind": "goal",
+   "player": "Trey Nyoni",
+   "assist": "Florian Wirtz"
+  },
+  {
+   "min": "45'",
+   "side": "lfc",
+   "kind": "sub",
+   "player": "Rio Ngumoha",
+   "off": "Jeremie Frimpong"
+  },
+  {
+   "min": "56'",
+   "side": "lfc",
+   "kind": "yellow",
+   "player": "Ronald Araujo"
+  },
+  {
+   "min": "61'",
+   "side": "opp",
+   "kind": "sub",
+   "player": "Alysson",
+   "off": "Ibrahim Mbaye"
+  },
+  {
+   "min": "62'",
+   "side": "lfc",
+   "kind": "goal",
+   "player": "Alexis Mac Allister",
+   "assist": "Dominik Szoboszlai"
+  },
+  {
+   "min": "69'",
+   "side": "lfc",
+   "kind": "sub",
+   "player": "Joe Gomez",
+   "off": "Kostas Tsimikas"
+  },
+  {
+   "min": "69'",
+   "side": "lfc",
+   "kind": "sub",
+   "player": "Federico Chiesa",
+   "off": "Bradley Barcola"
+  },
+  {
+   "min": "71'",
+   "side": "lfc",
+   "kind": "goal",
+   "player": "Federico Chiesa"
+  },
+  {
+   "min": "71'",
+   "side": "lfc",
+   "kind": "yellow",
+   "player": "Alexis Mac Allister"
+  },
+  {
+   "min": "81'",
+   "side": "opp",
+   "kind": "sub",
+   "player": "Brian Madjo",
+   "off": "Nicolas Jackson"
+  },
+  {
+   "min": "81'",
+   "side": "opp",
+   "kind": "sub",
+   "player": "Ross Barkley",
+   "off": "Boubacar Kamara"
+  },
+  {
+   "min": "81'",
+   "side": "opp",
+   "kind": "sub",
+   "player": "Matteo Ruggeri",
+   "off": "Ian Maatsen"
+  },
+  {
+   "min": "81'",
+   "side": "opp",
+   "kind": "sub",
+   "player": "Emiliano Buendía",
+   "off": "Johan Manzambi"
+  },
+  {
+   "min": "85'",
+   "side": "lfc",
+   "kind": "sub",
+   "player": "Lewis Koumas",
+   "off": "Alexander Isak"
+  },
+  {
+   "min": "85'",
+   "side": "opp",
+   "kind": "yellow",
+   "player": "Taylor Harwood-Bellis"
+  },
+  {
+   "min": "87'",
+   "side": "lfc",
+   "kind": "goal",
+   "player": "Lewis Koumas",
+   "assist": "Florian Wirtz"
+  },
+  {
+   "min": "89'",
+   "side": "lfc",
+   "kind": "goal",
+   "player": "Florian Wirtz",
+   "assist": "Dominik Szoboszlai"
+  },
+  {
+   "min": "90'+1'",
+   "side": "lfc",
+   "kind": "sub",
+   "player": "Giovanni Leoni",
+   "off": "Ronald Araujo"
+  }
+ ],
+ "stats": [
+  {
+   "label": "Possession",
+   "lfc": 60.3,
+   "opp": 39.7,
+   "unit": "%"
+  },
+  {
+   "label": "Shots",
+   "lfc": 22,
+   "opp": 18,
+   "unit": ""
+  },
+  {
+   "label": "On target",
+   "lfc": 10,
+   "opp": 7,
+   "unit": ""
+  },
+  {
+   "label": "Corners",
+   "lfc": 5,
+   "opp": 9,
+   "unit": ""
+  },
+  {
+   "label": "Pass accuracy",
+   "lfc": 88,
+   "opp": 80,
+   "unit": "%"
+  },
+  {
+   "label": "Saves",
+   "lfc": 6,
+   "opp": 5,
+   "unit": ""
+  },
+  {
+   "label": "Fouls",
+   "lfc": 12,
+   "opp": 9,
+   "unit": ""
+  },
+  {
+   "label": "Offsides",
+   "lfc": 5,
+   "opp": 1,
+   "unit": ""
+  },
+  {
+   "label": "Yellow cards",
+   "lfc": 2,
+   "opp": 2,
+   "unit": ""
+  },
+  {
+   "label": "Red cards",
+   "lfc": 0,
+   "opp": 1,
+   "unit": ""
+  }
+ ],
+ "lineups": {
+  "opp": {
+   "name": "Aston Villa",
+   "formation": "4-2-3-1",
+   "xi": [
+    {
+     "no": "1",
+     "name": "Suzuki",
+     "full": "Zion Suzuki",
+     "pos": "G",
+     "place": 1
+    },
+    {
+     "no": "14",
+     "name": "Torres",
+     "full": "Pau Torres",
+     "pos": "CD-L",
+     "place": 6
+    },
+    {
+     "no": "5",
+     "name": "Mings",
+     "full": "Tyrone Mings",
+     "pos": "CD-R",
+     "place": 5
+    },
+    {
+     "no": "22",
+     "name": "Maatsen",
+     "full": "Ian Maatsen",
+     "pos": "LB",
+     "place": 3,
+     "on": {
+      "no": "13",
+      "name": "Ruggeri",
+      "full": "Matteo Ruggeri",
+      "at": "81'"
+     }
+    },
+    {
+     "no": "4",
+     "name": "Harwood-Bellis",
+     "full": "Taylor Harwood-Bellis",
+     "pos": "RB",
+     "place": 2
+    },
+    {
+     "no": "44",
+     "name": "Manzambi",
+     "full": "Johan Manzambi",
+     "pos": "AM",
+     "place": 10,
+     "on": {
+      "no": "10",
+      "name": "Buendía",
+      "full": "Emiliano Buendía",
+      "at": "81'"
+     }
+    },
+    {
+     "no": "8",
+     "name": "Kamara",
+     "full": "Boubacar Kamara",
+     "pos": "LM",
+     "place": 4,
+     "on": {
+      "no": "6",
+      "name": "Barkley",
+      "full": "Ross Barkley",
+      "at": "81'"
+     }
+    },
+    {
+     "no": "7",
+     "name": "McGinn",
+     "full": "John McGinn",
+     "pos": "RM",
+     "place": 8
+    },
+    {
+     "no": "11",
+     "name": "Jackson",
+     "full": "Nicolas Jackson",
+     "pos": "F",
+     "place": 9,
+     "on": {
+      "no": "39",
+      "name": "Madjo",
+      "full": "Brian Madjo",
+      "at": "81'"
+     }
+    },
+    {
+     "no": "19",
+     "name": "Mbaye",
+     "full": "Ibrahim Mbaye",
+     "pos": "AM-L",
+     "place": 11,
+     "on": {
+      "no": "47",
+      "name": "Alysson",
+      "full": "Alysson",
+      "at": "61'"
+     }
+    },
+    {
+     "no": "2",
+     "name": "Cash",
+     "full": "Matty Cash",
+     "pos": "AM-R",
+     "place": 7
+    }
+   ],
+   "subs": [
+    {
+     "no": "47",
+     "name": "Alysson",
+     "full": "Alysson",
+     "pos": "SUB",
+     "place": 0,
+     "came": {
+      "at": "61'",
+      "for": "Mbaye"
+     }
+    },
+    {
+     "no": "29",
+     "name": "Wan-Bissaka",
+     "full": "Aaron Wan-Bissaka",
+     "pos": "SUB",
+     "place": 0
+    },
+    {
+     "no": "6",
+     "name": "Barkley",
+     "full": "Ross Barkley",
+     "pos": "SUB",
+     "place": 0,
+     "came": {
+      "at": "81'",
+      "for": "Kamara"
+     }
+    },
+    {
+     "no": "48",
+     "name": "Cissé",
+     "full": "Modou Cissé",
+     "pos": "SUB",
+     "place": 0
+    },
+    {
+     "no": "40",
+     "name": "Bizot",
+     "full": "Marco Bizot",
+     "pos": "SUB",
+     "place": 0
+    },
+    {
+     "no": "53",
+     "name": "Hemmings",
+     "full": "George Hemmings",
+     "pos": "SUB",
+     "place": 0
+    },
+    {
+     "no": "13",
+     "name": "Ruggeri",
+     "full": "Matteo Ruggeri",
+     "pos": "SUB",
+     "place": 0,
+     "came": {
+      "at": "81'",
+      "for": "Maatsen"
+     }
+    },
+    {
+     "no": "10",
+     "name": "Buendía",
+     "full": "Emiliano Buendía",
+     "pos": "SUB",
+     "place": 0,
+     "came": {
+      "at": "81'",
+      "for": "Manzambi"
+     }
+    },
+    {
+     "no": "39",
+     "name": "Madjo",
+     "full": "Brian Madjo",
+     "pos": "SUB",
+     "place": 0,
+     "came": {
+      "at": "81'",
+      "for": "Jackson"
+     }
+    }
+   ]
+  },
+  "lfc": {
+   "name": "Liverpool",
+   "formation": "4-2-3-1",
+   "xi": [
+    {
+     "no": "1",
+     "name": "Becker",
+     "full": "Alisson Becker",
+     "pos": "G",
+     "place": 1
+    },
+    {
+     "no": "5",
+     "name": "Jacquet",
+     "full": "Jérémy Jacquet",
+     "pos": "CD-L",
+     "place": 6
+    },
+    {
+     "no": "33",
+     "name": "Araujo",
+     "full": "Ronald Araujo",
+     "pos": "CD-R",
+     "place": 5,
+     "on": {
+      "no": "15",
+      "name": "Leoni",
+      "full": "Giovanni Leoni",
+      "at": "90'+1'"
+     }
+    },
+    {
+     "no": "21",
+     "name": "Tsimikas",
+     "full": "Kostas Tsimikas",
+     "pos": "LB",
+     "place": 3,
+     "on": {
+      "no": "2",
+      "name": "Gomez",
+      "full": "Joe Gomez",
+      "at": "69'"
+     }
+    },
+    {
+     "no": "8",
+     "name": "Szoboszlai",
+     "full": "Dominik Szoboszlai",
+     "pos": "RB",
+     "place": 2
+    },
+    {
+     "no": "7",
+     "name": "Wirtz",
+     "full": "Florian Wirtz",
+     "pos": "AM",
+     "place": 10
+    },
+    {
+     "no": "10",
+     "name": "Mac Allister",
+     "full": "Alexis Mac Allister",
+     "pos": "LM",
+     "place": 4
+    },
+    {
+     "no": "42",
+     "name": "Nyoni",
+     "full": "Trey Nyoni",
+     "pos": "RM",
+     "place": 8
+    },
+    {
+     "no": "9",
+     "name": "Isak",
+     "full": "Alexander Isak",
+     "pos": "F",
+     "place": 9,
+     "on": {
+      "no": "67",
+      "name": "Koumas",
+      "full": "Lewis Koumas",
+      "at": "85'"
+     }
+    },
+    {
+     "no": "29",
+     "name": "Barcola",
+     "full": "Bradley Barcola",
+     "pos": "AM-L",
+     "place": 11,
+     "on": {
+      "no": "14",
+      "name": "Chiesa",
+      "full": "Federico Chiesa",
+      "at": "69'"
+     }
+    },
+    {
+     "no": "30",
+     "name": "Frimpong",
+     "full": "Jeremie Frimpong",
+     "pos": "AM-R",
+     "place": 7,
+     "on": {
+      "no": "73",
+      "name": "Ngumoha",
+      "full": "Rio Ngumoha",
+      "at": "45'"
+     }
+    }
+   ],
+   "subs": [
+    {
+     "no": "79",
+     "name": "Wright",
+     "full": "Will Wright",
+     "pos": "SUB",
+     "place": 0
+    },
+    {
+     "no": "73",
+     "name": "Ngumoha",
+     "full": "Rio Ngumoha",
+     "pos": "SUB",
+     "place": 0,
+     "came": {
+      "at": "45'",
+      "for": "Frimpong"
+     }
+    },
+    {
+     "no": "15",
+     "name": "Leoni",
+     "full": "Giovanni Leoni",
+     "pos": "SUB",
+     "place": 0,
+     "came": {
+      "at": "90'+1'",
+      "for": "Araujo"
+     }
+    },
+    {
+     "no": "44",
+     "name": "Chambers",
+     "full": "Luke Chambers",
+     "pos": "SUB",
+     "place": 0
+    },
+    {
+     "no": "14",
+     "name": "Chiesa",
+     "full": "Federico Chiesa",
+     "pos": "SUB",
+     "place": 0,
+     "came": {
+      "at": "69'",
+      "for": "Barcola"
+     }
+    },
+    {
+     "no": "67",
+     "name": "Koumas",
+     "full": "Lewis Koumas",
+     "pos": "SUB",
+     "place": 0,
+     "came": {
+      "at": "85'",
+      "for": "Isak"
+     }
+    },
+    {
+     "no": "25",
+     "name": "Mamardashvili",
+     "full": "Giorgi Mamardashvili",
+     "pos": "SUB",
+     "place": 0
+    },
+    {
+     "no": "2",
+     "name": "Gomez",
+     "full": "Joe Gomez",
+     "pos": "SUB",
+     "place": 0,
+     "came": {
+      "at": "69'",
+      "for": "Tsimikas"
+     }
+    },
+    {
+     "no": "53",
+     "name": "McConnell",
+     "full": "James McConnell",
+     "pos": "SUB",
+     "place": 0
+    }
+   ]
+  }
+ },
+ "attendance": 36888,
+ "table": {
+  "comp": "Premier League",
+  "pos": 4,
+  "of": 20,
+  "pts": 33,
+  "played": 18,
+  "w": 9,
+  "d": 6,
+  "l": 3,
+  "before": 5
+ },
+ "links": [
+  {
+   "source": "The Guardian",
+   "title": "Aston Villa 2-5 Liverpool: Premier League – live reaction",
+   "url": "https://www.theguardian.com/football/live/2026/dec/30/aston-villa-v-liverpool-premier-league-live-score-updates"
+  }
+ ],
+ "story": "Liverpool beat Aston Villa 5-2 at Villa Park, a win that lifted them from fifth to fourth in the Premier League. Pau Torres put Villa ahead in the 21st minute, and John McGinn's penalty in the 26th made it 2-0 to Villa. Villa's Tyrone Mings was sent off in the 40th minute, and Trey Nyoni, set up by Florian Wirtz, pulled one back in first-half stoppage time to leave Liverpool 2-1 down at half-time. Alexis Mac Allister levelled in the 62nd minute, and Federico Chiesa, on for Bradley Barcola, put Liverpool ahead in the 71st. Lewis Koumas, who replaced Alexander Isak, made it 4-2 in the 87th minute from a Wirtz assist, and Wirtz added a fifth two minutes later. Liverpool had 22 shots to Villa's 18, and Alisson made six saves. Two substitutes scoring after the red card turned a two-goal deficit into a three-goal win.",
+ "storyV": 8,
+ "storyChecked": true
+}
