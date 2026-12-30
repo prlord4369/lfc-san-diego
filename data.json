@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T01:16:54Z",
+  "updated": "2026-12-30T03:42:14Z",
   "venue": {
     "name": "Whiskey Girl",
     "address": "702 Fifth Ave (at G St), Gaslamp Quarter, San Diego, CA 92101",
@@ -1590,7 +1590,7 @@
     }
   ],
   "clTable": {
-    "asof": "2026-12-29",
+    "asof": "2026-12-30",
     "source": "UEFA",
     "url": "https://www.uefa.com/uefachampionsleague/standings/",
     "rows": [
@@ -2939,8 +2939,8 @@
   },
   "fullUpdated": "2026-12-29T12:16:34Z",
   "health": {
-    "football-data.org": "2026-12-30T01:16:45Z",
-    "News feeds": "2026-12-30T01:16:49Z",
+    "football-data.org": "2026-12-30T03:42:03Z",
+    "News feeds": "2026-12-30T03:42:09Z",
     "Claude": "2026-12-29T12:16:34Z"
   },
   "cups": {
