@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T03:50:06Z",
+  "updated": "2026-12-31T12:17:30Z",
   "venue": {
     "name": "Whiskey Girl",
     "address": "702 Fifth Ave (at G St), Gaslamp Quarter, San Diego, CA 92101",
@@ -943,8 +943,8 @@
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png"
       },
       "forecast": {
-        "w": 76,
-        "d": 15,
+        "w": 77,
+        "d": 14,
         "l": 9
       }
     },
@@ -1382,57 +1382,57 @@
       "pos": "DF",
       "status": "doubt",
       "issue": "Knee",
-      "detail": "He has missed five matches with a knee problem and ESPN lists him as a doubt for the Villa game. No firm return date has been set.",
-      "source": "ESPN",
-      "url": "https://www.espn.com/soccer/story/_/id/50899447/liverpool-vs-aston-villa-team-news-injury-updates",
-      "reported": "2026-12-28"
+      "detail": "He missed the Aston Villa squad after a late fitness test, and Liverpool.com suggests he could be targeting a return against Coventry on January 2. No firm date has been confirmed.",
+      "source": "Liverpool.com",
+      "url": "https://www.liverpool.com/liverpool-fc-news/features/injury-news-barcola-van-dijk-35121384",
+      "reported": "2026-12-31"
     },
     {
       "player": "Ryan Gravenberch",
       "pos": "MF",
-      "status": "out",
+      "status": "doubt",
       "issue": "Heel",
-      "detail": "He has not featured since late October because of a persistent heel problem and is not expected to be involved against Aston Villa.",
+      "detail": "He has missed matches since late October with a persistent heel problem, and Liverpool.com's pre-Villa report named him as a doubt rather than ruling him out. He is still working through pain when wearing boots.",
       "source": "Liverpool.com",
-      "url": "https://www.liverpool.com/liverpool-fc-news/features/virgil-van-dijk-among-13-35110172",
-      "reported": "2026-12-28"
+      "url": "https://liverpool.com/liverpool-fc-news/features/aston-villa-injuries-premier-league-35115931",
+      "reported": "2026-12-30"
     },
     {
       "player": "Conor Bradley",
       "pos": "DF",
       "status": "out",
       "issue": "Knee",
-      "detail": "He is still missing from full team training as he recovers from serious knee damage and will not play against Aston Villa.",
+      "detail": "He remains sidelined with a knee injury picked up in January and is still absent from full team training. He is not expected back until early 2027.",
       "source": "Liverpool.com",
-      "url": "https://www.liverpool.com/liverpool-fc-news/features/virgil-van-dijk-among-13-35110172",
-      "reported": "2026-12-28"
+      "url": "https://liverpool.com/liverpool-fc-news/features/aston-villa-injuries-premier-league-35115931",
+      "reported": "2026-12-30"
     },
     {
       "player": "Hugo Ekitike",
       "pos": "FW",
       "status": "out",
       "issue": "Achilles",
-      "detail": "He is rehabbing a severe Achilles injury from April and is not expected back for at least another six weeks.",
+      "detail": "He is rehabbing a ruptured Achilles and a return is expected around late January 2027, with Iraola saying it will be difficult to perform at the required level quickly.",
       "source": "Liverpool.com",
-      "url": "https://www.liverpool.com/liverpool-fc-news/features/virgil-van-dijk-among-13-35110172",
-      "reported": "2026-12-28"
+      "url": "https://www.liverpool.com/liverpool-fc-news/features/injury-news-barcola-van-dijk-35121384",
+      "reported": "2026-12-31"
     },
     {
       "player": "Wataru Endo",
       "pos": "MF",
       "status": "out",
-      "issue": "Muscle",
-      "detail": "He has been sidelined with a muscular problem and is not expected back until the New Year, around January 2027.",
+      "issue": "Calf",
+      "detail": "He has been sidelined since a calf problem in November and is not expected to return until the New Year.",
       "source": "Liverpool.com",
-      "url": "https://www.liverpool.com/liverpool-fc-news/features/virgil-van-dijk-among-13-35110172",
-      "reported": "2026-12-28"
+      "url": "https://liverpool.com/liverpool-fc-news/features/aston-villa-injuries-premier-league-35115931",
+      "reported": "2026-12-30"
     },
     {
       "player": "Vitezslav Jaros",
       "pos": "GK",
       "status": "out",
       "issue": "Knee",
-      "detail": "He remains out after knee surgery and should return to training in January 2027.",
+      "detail": "He remains out after knee surgery and is expected to return to training in January 2027.",
       "source": "This Is Anfield",
       "url": "https://www.thisisanfield.com/2026/12/liverpool-fc-team-news-vs-hull-2-doubts-5-injured-1-suspended/",
       "reported": "2026-12-26"
@@ -1442,17 +1442,75 @@
       "pos": "FW",
       "status": "doubt",
       "issue": "Illness",
-      "detail": "He missed the Hull draw with illness and his availability for the Aston Villa game is still uncertain.",
-      "source": "ESPN",
-      "url": "https://www.espn.com/soccer/story/_/id/50899447/liverpool-vs-aston-villa-team-news-injury-updates",
-      "reported": "2026-12-28"
+      "detail": "He missed the Aston Villa squad, but Liverpool.com says there is hope he can return for the next match against Coventry. His availability is still uncertain.",
+      "source": "Liverpool.com",
+      "url": "https://www.liverpool.com/liverpool-fc-news/features/injury-news-barcola-van-dijk-35121384",
+      "reported": "2026-12-31"
+    },
+    {
+      "player": "Bradley Barcola",
+      "pos": "FW",
+      "status": "out",
+      "issue": "Injury",
+      "detail": "He was seen limping off and missed the Aston Villa squad, and Liverpool.com considers a quick return for Coventry a surprise. Iraola has not yet given a full update.",
+      "source": "Liverpool.com",
+      "url": "https://www.liverpool.com/liverpool-fc-news/features/injury-news-barcola-van-dijk-35121384",
+      "reported": "2026-12-31"
+    },
+    {
+      "player": "Victor Munoz",
+      "pos": "FW",
+      "status": "doubt",
+      "issue": "Undisclosed",
+      "detail": "Liverpool.com has him as a possible return for the Coventry game on January 2, with every hope he may be involved. His exact issue has not been disclosed.",
+      "source": "Liverpool.com",
+      "url": "https://www.liverpool.com/liverpool-fc-news/features/injury-news-barcola-van-dijk-35121384",
+      "reported": "2026-12-31"
     }
   ],
   "news": [
     {
+      "date": "2026-12-31",
+      "source": "Liverpool Echo",
+      "title": "Unai Emery questions Tyrone Mings red card as John McGinn makes Liverpool claim",
+      "summary": "Aston Villa boss Unai Emery was unhappy with the red card for Tyrone Mings during the Premier League defeat to Liverpool on Wednesday",
+      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/unai-emery-questions-tyrone-mings-35121611",
+      "amp": true,
+      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35121701.ece/ALTERNATES/s615/0_GettyImages-2312320875.jpg",
+      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35121701.ece/ALTERNATES/s1200/0_GettyImages-2312320875.jpg"
+    },
+    {
+      "date": "2026-12-31",
+      "source": "Sky Sports",
+      "title": "'Not acceptable' - Carra critical of Liverpool despite comeback at Villa",
+      "summary": "Jamie Carragher says he is still worried about Liverpool despite their 5-2 comeback win at Aston Villa.",
+      "url": "https://www.skysports.com/football/news/11669/13628842/liverpool-come-from-behind-to-win-at-aston-villa-but-jamie-carragher-still-concerned-about-andoni-iraolas-side",
+      "img": "https://e1.365dm.com/26/12/768x432/skysports-liverpool-carragher_7444944.jpg?20261231084156",
+      "big": "https://e1.365dm.com/26/12/1600x900/skysports-liverpool-carragher_7444944.jpg?20261231084156"
+    },
+    {
+      "date": "2026-12-30",
+      "source": "The Guardian",
+      "title": "January transfer window 2027: what every Premier League club wants",
+      "summary": "A teenage EFL forward, Real Madrid striker and 6ft 9in goalkeeper feature in our look at who could come and go",
+      "url": "https://www.theguardian.com/football/2026/dec/31/january-transfer-window-2027-what-every-premier-league-club-wants",
+      "img": "https://i.guim.co.uk/img/media/2ee1449cd6800728d383bd930027257c0d3c5472/0_0_5000_4000/master/5000.jpg?width=460&quality=85&auto=format&fit=max&s=bfa7bc343a98506ea115373cb5c2cae2",
+      "big": "https://i.guim.co.uk/img/media/2ee1449cd6800728d383bd930027257c0d3c5472/0_0_5000_4000/master/5000.jpg?width=700&quality=85&auto=format&fit=max&s=fdf916a21382b7d7e15decc8268c7d3b"
+    },
+    {
+      "date": "2026-12-30",
+      "source": "Liverpool Echo",
+      "title": "Liverpool star gets earful from Aston Villa manager - then issues perfect response",
+      "summary": "Liverpool completed a remarkable comeback against Aston Villa and left Unai Emery fuming on the sideliness as they came away 5-2 victors",
+      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-aston-villa-unai-emery-35120923",
+      "amp": true,
+      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35120928.ece/ALTERNATES/s615/0_GettyImages-2312321169.jpg",
+      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35120928.ece/ALTERNATES/s1200/0_GettyImages-2312321169.jpg"
+    },
+    {
       "date": "2026-12-30",
       "source": "BBC Sport",
-      "title": "A sliding doors moment - so will the real Liverpool now stand up?",
+      "title": "A sliding-doors moment - so will the real Liverpool now stand up?",
       "summary": "Tyrone Mings' red card helps Liverpool to an improbable 5-2 comeback win at Aston Villa - but concerns remain over their persistent flaws.",
       "url": "https://www.bbc.co.uk/sport/football/articles/cmp331yd7r5lo",
       "img": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/00a9/live/f399af70-04af-11f2-857b-116d6e26972c.jpg",
@@ -1475,26 +1533,6 @@
       "url": "https://www.skysports.com/football/aston-villa-vs-liverpool/report/559614",
       "img": "https://e2.365dm.com/26/12/768x432/skysports-federico-chiesa-liverpool_7444747.jpg?20261230215911",
       "big": "https://e2.365dm.com/26/12/1600x900/skysports-federico-chiesa-liverpool_7444747.jpg?20261230215911"
-    },
-    {
-      "date": "2026-12-30",
-      "source": "Liverpool Echo",
-      "title": "Unai Emery makes Liverpool title claim as defender backs Aston Villa victory",
-      "summary": "Aston Villa manager Unai Emery and left-back Ian Maatsen have been speaking ahead of the Premier League clash at home to Liverpool on Wednesday",
-      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/unai-emery-makes-liverpool-title-35116592",
-      "amp": true,
-      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35116617.ece/ALTERNATES/s615/0_GettyImages-2311767762.jpg",
-      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35116617.ece/ALTERNATES/s1200/0_GettyImages-2311767762.jpg"
-    },
-    {
-      "date": "2026-12-30",
-      "source": "Liverpool Echo",
-      "title": "Alexis Mac Allister sends contract message with Liverpool star prepared to walk away",
-      "summary": "Alexis Mac Allister has once again spoken out about his future with a new Liverpool contract yet to materialise",
-      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/alexis-mac-allister-liverpool-contract-35117217",
-      "amp": true,
-      "img": "https://i2-prod.liverpoolecho.co.uk/sport/football/football-news/article35117216.ece/ALTERNATES/s615/0_Liverpool-FC-v-FC-Porto-UEFA-Champions-League-202627-League-Phase-MD6.jpg",
-      "big": "https://i2-prod.liverpoolecho.co.uk/sport/football/football-news/article35117216.ece/ALTERNATES/s1200/0_Liverpool-FC-v-FC-Porto-UEFA-Champions-League-202627-League-Phase-MD6.jpg"
     },
     {
       "date": "2026-12-29",
@@ -1540,24 +1578,6 @@
       "url": "https://www.bbc.co.uk/sport/football/articles/cxj00r620qvjo",
       "img": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/da99/live/8a2091c0-016d-11f2-857b-116d6e26972c.jpg",
       "big": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/da99/live/8a2091c0-016d-11f2-857b-116d6e26972c.jpg"
-    },
-    {
-      "date": "2026-12-26",
-      "source": "The Guardian",
-      "title": "Liverpool’s Iraola left fuming as Egan earns Hull point with controversial goal",
-      "summary": "Hull ain’t a bad place to be. Though visitors beware – Liverpool became the latest to depart East Yorkshire without a Premier League victory.",
-      "url": "https://www.theguardian.com/football/2026/dec/26/hull-liverpool-premier-league-match-report",
-      "img": "https://i.guim.co.uk/img/media/535240a3db11565c2ca9cbe98e18b30dd69ba0bb/1038_98_1903_1523/master/1903.jpg?width=460&quality=85&auto=format&fit=max&s=66f1aa26ce8bcf129b8cf775b6251196",
-      "big": "https://i.guim.co.uk/img/media/535240a3db11565c2ca9cbe98e18b30dd69ba0bb/1038_98_1903_1523/master/1903.jpg?width=700&quality=85&auto=format&fit=max&s=ec6514df1ef9330cb3f043022ee848b6"
-    },
-    {
-      "date": "2026-12-26",
-      "source": "BBC Sport",
-      "title": "Ngumoha shines but Isak poor - player ratings for Hull v Liverpool",
-      "summary": "How Hull and Liverpool players rated after they played out a 1-1 draw in the Premier League.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cm7886yxy2qpo",
-      "img": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/fc89/live/64adb410-017a-11f2-b462-6bbda1ac84cb.jpg",
-      "big": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/fc89/live/64adb410-017a-11f2-b462-6bbda1ac84cb.jpg"
     }
   ],
   "outlets": [
@@ -2884,6 +2904,19 @@
     ],
     "headlines": [
       {
+        "date": "2026-12-31T07:00Z",
+        "source": "The Guardian",
+        "title": "January transfer window 2027: what every Premier League club wants",
+        "url": "https://www.theguardian.com/football/2026/dec/31/january-transfer-window-2027-what-every-premier-league-club-wants"
+      },
+      {
+        "date": "2026-12-31T06:30Z",
+        "source": "Liverpool Echo",
+        "title": "Liverpool latest: First transfer arrival date set as Andoni Iraola gives green light to £42m deal",
+        "url": "https://www.liverpoolecho.co.uk/sport/football/transfer-news/liverpool-transfer-news-latest-january-35120518",
+        "amp": true
+      },
+      {
         "date": "2026-12-30T10:00Z",
         "source": "Liverpool Echo",
         "title": "Alexis Mac Allister sends contract message with Liverpool star prepared to walk away",
@@ -2898,47 +2931,20 @@
         "amp": true
       },
       {
-        "date": "2026-12-29T11:15Z",
-        "source": "Liverpool Echo",
-        "title": "Ibrahima Konate makes Liverpool exit claim as he sends message to supporters - 'What I can say'",
-        "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/ibrahima-konate-makes-liverpool-exit-35113424",
-        "amp": true
-      },
-      {
         "date": "2026-12-29T10:11Z",
         "source": "BBC Sport",
         "title": "Konate on Liverpool exit and wanting to become best in the world",
         "url": "https://www.bbc.co.uk/sport/football/articles/c9vggeynkmn2o"
-      },
-      {
-        "date": "2026-12-29T07:00Z",
-        "source": "Liverpool Echo",
-        "title": "Liverpool players permitted to speak to rival clubs this week amid January transfer window",
-        "url": "https://www.liverpoolecho.co.uk/sport/football/liverpool-players-permitted-speak-rival-35111804",
-        "amp": true
-      },
-      {
-        "date": "2026-12-29T06:00Z",
-        "source": "Liverpool Echo",
-        "title": "Harvey Elliott's struggles, Ifeanyi Ndukwe sidelined – how Liverpool's 12 loan players are faring",
-        "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/harvey-elliotts-struggles-ifeanyi-ndukwe-35110656",
-        "amp": true
-      },
-      {
-        "date": "2026-12-15T15:03Z",
-        "source": "The Guardian",
-        "title": "Ekitiké’s Liverpool return delayed as Iraola rules out January stopgap signing",
-        "url": "https://www.theguardian.com/football/2026/dec/15/hugo-ekitike-achilles-injury-rehab-liverpool-andoni-iraola"
       }
     ],
     "headlinesFor": "2027-01",
     "checked": "2026-12-31"
   },
-  "fullUpdated": "2026-12-30T12:16:43Z",
+  "fullUpdated": "2026-12-31T12:17:29Z",
   "health": {
-    "football-data.org": "2026-12-31T03:50:00Z",
-    "News feeds": "2026-12-31T03:50:03Z",
-    "Claude": "2026-12-30T12:16:43Z"
+    "football-data.org": "2026-12-31T12:16:39Z",
+    "News feeds": "2026-12-31T12:16:42Z",
+    "Claude": "2026-12-31T12:17:29Z"
   },
   "cups": {
     "lc": {
