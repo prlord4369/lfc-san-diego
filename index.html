@@ -5691,7 +5691,7 @@ window.lfcCarouselMotion = function () {
    heading. "Reduce motion": lights don't twinkle, snow stands still. Test any day with ?festive=1 in the address. */
 (function () {
   var pt = new Date(new Date().toLocaleString("en-US", { timeZone: "America/Los_Angeles" }));
-  var on = pt.getMonth() === 11 && pt.getDate() >= 10 && pt.getDate() <= 30;   // Dec 31 - Jan 1 is New Year's
+  var on = pt.getMonth() === 11 && pt.getDate() >= 10 && pt.getDate() <= 30;   // Dec 31 - Jan 2 is New Year's
   if (/[?&]festive=1\b/.test(location.search)) on = true;
   if (/[?&]thanksgiving=1\b/.test(location.search)) on = false;   // testing Thanksgiving shows it on its own
   if (/[?&]july4=1\b/.test(location.search)) on = false;   // and Independence Day too
@@ -6061,7 +6061,7 @@ window.lfcCarouselMotion = function () {
    Halloween Oct 25–31 (jack-o'-lanterns under the title bar, bats in the banner), Remembrance & Veterans Day from
    Remembrance Sunday (second Sunday of November) to Nov 11, owner; when that Sunday is the 12th–14th, Nov 11 to the Sunday (no title-bar decoration, a row of
    poppies along the banner's bottom edge and a few petals drifting slowly down, owner's "C"), Liverpool FC's birthday June 3 (founded 1892; pennants,
-   confetti, "Happy 135th birthday"), St Patrick's Day March 14–17, owner (shamrock vine, falling shamrocks), New Year Dec 31 – Jan 1
+   confetti, "Happy 135th birthday"), St Patrick's Day March 14–17, owner (shamrock vine, falling shamrocks), New Year Dec 31 – Jan 2
    (owner, 2026-12-20, from mockups/newyear/: a party scatter of trumpet horns, year headbands and curly streamers under the
    title bar, gold fireworks in the banner, "Happy New Year"). San Diego date.
    Test any day with ?holiday=halloween | remember | birthday | stpat | newyear (switches the other looks off). */
@@ -6073,7 +6073,7 @@ window.lfcCarouselMotion = function () {
   else if (M === 10 && D >= Math.min(remSun, 11) && D <= Math.max(remSun, 11)) hol = "remember";
   else if (M === 5 && D === 3) hol = "birthday";
   else if (M === 2 && D >= 14 && D <= 17) hol = "stpat";
-  else if ((M === 11 && D === 31) || (M === 0 && D === 1)) hol = "newyear";
+  else if ((M === 11 && D === 31) || (M === 0 && D <= 2)) hol = "newyear";
   var tm = /[?&]holiday=(halloween|remember|birthday|stpat|newyear)\b/.exec(location.search); if (tm) hol = tm[1];
   if (!hol) return;
   var SPARK = "M12 1.5c.8 5.6 2.4 8.4 10.5 10.5-8.1 2.1-9.7 4.9-10.5 10.5-.8-5.6-2.4-8.4-10.5-10.5C9.6 9.9 11.2 7.1 12 1.5z";
