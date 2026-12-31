@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T16:52:37Z",
+  "updated": "2026-12-31T17:24:40Z",
   "venue": {
     "name": "Whiskey Girl",
     "address": "702 Fifth Ave (at G St), Gaslamp Quarter, San Diego, CA 92101",
@@ -1016,8 +1016,8 @@
       "comp": "FA Cup R3",
       "opp": "Nottingham Forest",
       "ha": "A",
-      "scope": "domestic",
       "kickoff": "2027-01-09T17:15:00Z",
+      "scope": "domestic",
       "venueClosed": false,
       "watchAt": "whiskeygirl",
       "usLocked": false,
@@ -1080,8 +1080,8 @@
       "comp": "Carabao Cup SF",
       "opp": "Crystal Palace",
       "ha": "H",
-      "scope": "domestic",
       "kickoff": "2027-01-13T20:00:00Z",
+      "scope": "domestic",
       "venueClosed": false,
       "watchAt": "whiskeygirl",
       "usLocked": false,
@@ -1200,8 +1200,8 @@
       "comp": "Carabao Cup SF",
       "opp": "Crystal Palace",
       "ha": "A",
-      "scope": "domestic",
       "kickoff": "2027-02-03T20:00:00Z",
+      "scope": "domestic",
       "venueClosed": false,
       "watchAt": "whiskeygirl",
       "usLocked": false,
@@ -1382,7 +1382,7 @@
       "pos": "DF",
       "status": "doubt",
       "issue": "Knee",
-      "detail": "He has missed the last six matches with a knee problem and has begun running with the ball at the training ground. A return against Coventry is not guaranteed, and no date has been confirmed.",
+      "detail": "He has missed the last six matches with a knee problem and is running with the ball at the training ground. A return against Coventry is not guaranteed, and he must first return to team training.",
       "source": "This Is Anfield",
       "url": "https://www.thisisanfield.com/2026/12/virgil-van-dijk-injury-update-axa-training-centre/",
       "reported": "2026-12-31"
@@ -1390,12 +1390,12 @@
     {
       "player": "Ryan Gravenberch",
       "pos": "MF",
-      "status": "doubt",
+      "status": "out",
       "issue": "Heel",
-      "detail": "He has missed 13 matches with a heel problem that returns when he wears boots. No return date has been set.",
+      "detail": "He has missed 13 matches with a heel problem that comes back when he wears boots. It is hard to say when he will be involved again.",
       "source": "Liverpool.com",
-      "url": "https://liverpool.com/liverpool-fc-news/features/aston-villa-injuries-premier-league-35115931",
-      "reported": "2026-12-30"
+      "url": "https://www.liverpool.com/liverpool-fc-news/features/injury-news-barcola-van-dijk-35121384",
+      "reported": "2026-12-31"
     },
     {
       "player": "Conor Bradley",
@@ -1422,7 +1422,7 @@
       "pos": "MF",
       "status": "out",
       "issue": "Calf",
-      "detail": "A calf problem has kept him out since November. He is not expected to return before the new year.",
+      "detail": "A calf problem has kept him out since November, and no return date has been confirmed.",
       "source": "Liverpool.com",
       "url": "https://liverpool.com/liverpool-fc-news/features/aston-villa-injuries-premier-league-35115931",
       "reported": "2026-12-30"
@@ -1442,7 +1442,7 @@
       "pos": "FW",
       "status": "doubt",
       "issue": "Illness",
-      "detail": "He missed the Aston Villa game and there is hope he can return against Coventry. His availability is still uncertain.",
+      "detail": "He missed the Aston Villa game and is hoped to be back against Coventry, though his availability is still uncertain.",
       "source": "Liverpool.com",
       "url": "https://www.liverpool.com/liverpool-fc-news/features/injury-news-barcola-van-dijk-35121384",
       "reported": "2026-12-31"
@@ -1452,7 +1452,7 @@
       "pos": "FW",
       "status": "doubt",
       "issue": "Cramps",
-      "detail": "He limped off in the Aston Villa win with severe cramps. He is a doubt for Coventry, though he is not expected to be out for long.",
+      "detail": "He limped off in the Aston Villa win and is a doubt for Coventry, but he is not expected to be out of action for a long period.",
       "source": "Liverpool.com",
       "url": "https://www.liverpool.com/liverpool-fc-news/features/bradley-barcola-injury-update-liverpool-35120857",
       "reported": "2026-12-31"
@@ -1461,8 +1461,8 @@
       "player": "Victor Munoz",
       "pos": "FW",
       "status": "doubt",
-      "issue": "Undisclosed",
-      "detail": "He missed the Aston Villa game and there is every hope he can be involved against Coventry on January 2. The exact issue has not been disclosed.",
+      "issue": "Illness",
+      "detail": "He missed the Aston Villa game and there is every hope he can be involved against Coventry on January 2.",
       "source": "Liverpool.com",
       "url": "https://www.liverpool.com/liverpool-fc-news/features/injury-news-barcola-van-dijk-35121384",
       "reported": "2026-12-31"
@@ -2933,11 +2933,11 @@
     "headlinesFor": "2027-01",
     "checked": "2026-12-31"
   },
-  "fullUpdated": "2026-12-31T16:52:35Z",
+  "fullUpdated": "2026-12-31T17:24:37Z",
   "health": {
-    "football-data.org": "2026-12-31T16:51:42Z",
-    "News feeds": "2026-12-31T16:51:49Z",
-    "Claude": "2026-12-31T16:52:35Z"
+    "football-data.org": "2026-12-31T17:23:30Z",
+    "News feeds": "2026-12-31T17:23:38Z",
+    "Claude": "2026-12-31T17:24:37Z"
   },
   "cups": {
     "lc": {
