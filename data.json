@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T20:01:28Z",
+  "updated": "2026-12-31T23:30:51Z",
   "venue": {
     "name": "Whiskey Girl",
     "address": "702 Fifth Ave (at G St), Gaslamp Quarter, San Diego, CA 92101",
@@ -1471,9 +1471,19 @@
   "news": [
     {
       "date": "2026-12-31",
+      "source": "Liverpool Echo",
+      "title": "Giovanni Leoni supported by teammates as Liverpool star issues emotional 165-word statement",
+      "summary": "Giovanni Leoni made his Premier League debut for Liverpool on Wednesday after spending over 450 days sidelined with a serious knee injury",
+      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/giovanni-leoni-liverpool-injury-statement-35124633",
+      "amp": true,
+      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35124632.ece/ALTERNATES/s615/0_Screenshot-2026-12-31-221639.png",
+      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35124632.ece/ALTERNATES/s1200/0_Screenshot-2026-12-31-221639.png"
+    },
+    {
+      "date": "2026-12-31",
       "source": "The Guardian",
       "title": "Five great Premier League free transfers, from Gullit to Okocha",
-      "summary": "With Dominic Calvert-Lewin staking a claim to being the Premier League’s best free, we look at another quintet who made a mark without a fee",
+      "summary": "With Dominic Calvert-Lewin staking a claim to being the Premier League’s best freebie, we look at another quintet who made a mark without a fee",
       "url": "https://www.theguardian.com/football/2026/dec/31/five-great-premier-league-free-signings",
       "img": "https://i.guim.co.uk/img/media/59b016898418546565c0234a36401adc3c182c75/31_71_1940_1552/master/1940.jpg?width=460&quality=85&auto=format&fit=max&s=0d500ea22f2ff6870fd52fea5dc428bc",
       "big": "https://i.guim.co.uk/img/media/59b016898418546565c0234a36401adc3c182c75/31_71_1940_1552/master/1940.jpg?width=700&quality=85&auto=format&fit=max&s=ab8e292e2f971055e85ac220c5de424e"
@@ -1523,16 +1533,6 @@
       "url": "https://www.theguardian.com/football/2026/dec/31/january-transfer-window-2027-what-every-premier-league-club-wants",
       "img": "https://i.guim.co.uk/img/media/2ee1449cd6800728d383bd930027257c0d3c5472/0_0_5000_4000/master/5000.jpg?width=460&quality=85&auto=format&fit=max&s=bfa7bc343a98506ea115373cb5c2cae2",
       "big": "https://i.guim.co.uk/img/media/2ee1449cd6800728d383bd930027257c0d3c5472/0_0_5000_4000/master/5000.jpg?width=700&quality=85&auto=format&fit=max&s=fdf916a21382b7d7e15decc8268c7d3b"
-    },
-    {
-      "date": "2026-12-30",
-      "source": "Liverpool Echo",
-      "title": "Liverpool star gets earful from Aston Villa manager - then issues perfect response",
-      "summary": "Liverpool completed a remarkable comeback against Aston Villa and left Unai Emery fuming on the sideliness as they came away 5-2 victors",
-      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-aston-villa-unai-emery-35120923",
-      "amp": true,
-      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35120928.ece/ALTERNATES/s615/0_GettyImages-2312321169.jpg",
-      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35120928.ece/ALTERNATES/s1200/0_GettyImages-2312321169.jpg"
     },
     {
       "date": "2026-12-30",
@@ -2941,8 +2941,8 @@
   },
   "fullUpdated": "2026-12-31T17:24:37Z",
   "health": {
-    "football-data.org": "2026-12-31T20:01:15Z",
-    "News feeds": "2026-12-31T20:01:23Z",
+    "football-data.org": "2026-12-31T23:30:43Z",
+    "News feeds": "2026-12-31T23:30:49Z",
     "Claude": "2026-12-31T17:24:37Z"
   },
   "cups": {
