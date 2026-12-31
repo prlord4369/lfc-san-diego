@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T17:31:09Z",
+  "updated": "2026-12-31T20:01:28Z",
   "venue": {
     "name": "Whiskey Girl",
     "address": "702 Fifth Ave (at G St), Gaslamp Quarter, San Diego, CA 92101",
@@ -1472,7 +1472,16 @@
     {
       "date": "2026-12-31",
       "source": "The Guardian",
-      "title": "Aston Villa launch appeal against Tyrone Mings’s red card in Liverpool game",
+      "title": "Five great Premier League free transfers, from Gullit to Okocha",
+      "summary": "With Dominic Calvert-Lewin staking a claim to being the Premier League’s best free, we look at another quintet who made a mark without a fee",
+      "url": "https://www.theguardian.com/football/2026/dec/31/five-great-premier-league-free-signings",
+      "img": "https://i.guim.co.uk/img/media/59b016898418546565c0234a36401adc3c182c75/31_71_1940_1552/master/1940.jpg?width=460&quality=85&auto=format&fit=max&s=0d500ea22f2ff6870fd52fea5dc428bc",
+      "big": "https://i.guim.co.uk/img/media/59b016898418546565c0234a36401adc3c182c75/31_71_1940_1552/master/1940.jpg?width=700&quality=85&auto=format&fit=max&s=ab8e292e2f971055e85ac220c5de424e"
+    },
+    {
+      "date": "2026-12-31",
+      "source": "The Guardian",
+      "title": "Aston Villa launch appeal against Tyrone Mings’ red card in Liverpool game",
       "summary": "Defender sent off for foul on Alexis Mac Allister in 5-2 loss",
       "url": "https://www.theguardian.com/football/2026/dec/31/aston-villa-appeal-tyrone-mings-red-card-liverpool-premier-league",
       "img": "https://i.guim.co.uk/img/media/80b556061958a8345d288a71cd50817d501d8b16/909_0_4717_3774/master/4717.jpg?width=460&quality=85&auto=format&fit=max&s=7d9e3a8b9f4e293958bdeb9544cd1e0f",
@@ -1551,15 +1560,6 @@
       "url": "https://www.skysports.com/football/aston-villa-vs-liverpool/report/559614",
       "img": "https://e2.365dm.com/26/12/768x432/skysports-federico-chiesa-liverpool_7444747.jpg?20261230215911",
       "big": "https://e2.365dm.com/26/12/1600x900/skysports-federico-chiesa-liverpool_7444747.jpg?20261230215911"
-    },
-    {
-      "date": "2026-12-29",
-      "source": "The Guardian",
-      "title": "Premier League news: Arteta hints at playing Dowman more, Pochettino avoids the table",
-      "summary": "Arsenal manager says teenager ‘needs to feel important’ as his Manchester United counterpart makes a stark admission",
-      "url": "https://www.theguardian.com/football/2026/dec/29/premier-league-news-mauricio-pochettino-premier-league-table-anoni-iraola-liverpool-finishing",
-      "img": "https://i.guim.co.uk/img/media/f81d811dbf637976eb1326750ce34b5cd504a410/925_144_1137_910/master/1137.jpg?width=460&quality=85&auto=format&fit=max&s=9a5d14d66e3210f7937c87850957fcb5",
-      "big": "https://i.guim.co.uk/img/media/f81d811dbf637976eb1326750ce34b5cd504a410/925_144_1137_910/master/1137.jpg?width=700&quality=85&auto=format&fit=max&s=36cab74e7bbe347cde07889c8cd97e70"
     },
     {
       "date": "2026-12-29",
@@ -2904,6 +2904,12 @@
     ],
     "headlines": [
       {
+        "date": "2026-12-31T18:00Z",
+        "source": "The Guardian",
+        "title": "Five great Premier League free transfers, from Gullit to Okocha",
+        "url": "https://www.theguardian.com/football/2026/dec/31/five-great-premier-league-free-signings"
+      },
+      {
         "date": "2026-12-31T07:00Z",
         "source": "The Guardian",
         "title": "January transfer window 2027: what every Premier League club wants",
@@ -2935,8 +2941,8 @@
   },
   "fullUpdated": "2026-12-31T17:24:37Z",
   "health": {
-    "football-data.org": "2026-12-31T17:31:02Z",
-    "News feeds": "2026-12-31T17:31:07Z",
+    "football-data.org": "2026-12-31T20:01:15Z",
+    "News feeds": "2026-12-31T20:01:23Z",
     "Claude": "2026-12-31T17:24:37Z"
   },
   "cups": {
