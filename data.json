@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T15:31:12Z",
+  "updated": "2026-12-31T16:52:37Z",
   "venue": {
     "name": "Whiskey Girl",
     "address": "702 Fifth Ave (at G St), Gaslamp Quarter, San Diego, CA 92101",
@@ -1382,9 +1382,9 @@
       "pos": "DF",
       "status": "doubt",
       "issue": "Knee",
-      "detail": "He missed the Aston Villa squad after a late fitness test, and Liverpool.com suggests he could be targeting a return against Coventry on January 2. No firm date has been confirmed.",
-      "source": "Liverpool.com",
-      "url": "https://www.liverpool.com/liverpool-fc-news/features/injury-news-barcola-van-dijk-35121384",
+      "detail": "He has missed the last six matches with a knee problem and has begun running with the ball at the training ground. A return against Coventry is not guaranteed, and no date has been confirmed.",
+      "source": "This Is Anfield",
+      "url": "https://www.thisisanfield.com/2026/12/virgil-van-dijk-injury-update-axa-training-centre/",
       "reported": "2026-12-31"
     },
     {
@@ -1392,7 +1392,7 @@
       "pos": "MF",
       "status": "doubt",
       "issue": "Heel",
-      "detail": "He has missed matches since late October with a persistent heel problem, and Liverpool.com's pre-Villa report named him as a doubt rather than ruling him out. He is still working through pain when wearing boots.",
+      "detail": "He has missed 13 matches with a heel problem that returns when he wears boots. No return date has been set.",
       "source": "Liverpool.com",
       "url": "https://liverpool.com/liverpool-fc-news/features/aston-villa-injuries-premier-league-35115931",
       "reported": "2026-12-30"
@@ -1402,7 +1402,7 @@
       "pos": "DF",
       "status": "out",
       "issue": "Knee",
-      "detail": "He remains sidelined with a knee injury picked up in January and is still absent from full team training. He is not expected back until early 2027.",
+      "detail": "He is still sidelined with a knee injury and is not yet in full team training. He is not expected back until early 2027.",
       "source": "Liverpool.com",
       "url": "https://liverpool.com/liverpool-fc-news/features/aston-villa-injuries-premier-league-35115931",
       "reported": "2026-12-30"
@@ -1411,8 +1411,8 @@
       "player": "Hugo Ekitike",
       "pos": "FW",
       "status": "out",
-      "issue": "Achilles",
-      "detail": "He is rehabbing a ruptured Achilles and a return is expected around late January 2027, with Iraola saying it will be difficult to perform at the required level quickly.",
+      "issue": "Achilles tendon",
+      "detail": "He has been out since April with an Achilles tendon problem. His earliest possible return is late January 2027, and Iraola has said it will be hard to reach match level quickly.",
       "source": "Liverpool.com",
       "url": "https://www.liverpool.com/liverpool-fc-news/features/injury-news-barcola-van-dijk-35121384",
       "reported": "2026-12-31"
@@ -1422,7 +1422,7 @@
       "pos": "MF",
       "status": "out",
       "issue": "Calf",
-      "detail": "He has been sidelined since a calf problem in November and is not expected to return until the New Year.",
+      "detail": "A calf problem has kept him out since November. He is not expected to return before the new year.",
       "source": "Liverpool.com",
       "url": "https://liverpool.com/liverpool-fc-news/features/aston-villa-injuries-premier-league-35115931",
       "reported": "2026-12-30"
@@ -1432,7 +1432,7 @@
       "pos": "GK",
       "status": "out",
       "issue": "Knee",
-      "detail": "He remains out after knee surgery and is expected to return to training in January 2027.",
+      "detail": "He is recovering from knee surgery and is due to return to training in January 2027. No match return has been confirmed.",
       "source": "This Is Anfield",
       "url": "https://www.thisisanfield.com/2026/12/liverpool-fc-team-news-vs-hull-2-doubts-5-injured-1-suspended/",
       "reported": "2026-12-26"
@@ -1442,7 +1442,7 @@
       "pos": "FW",
       "status": "doubt",
       "issue": "Illness",
-      "detail": "He missed the Aston Villa squad, but Liverpool.com says there is hope he can return for the next match against Coventry. His availability is still uncertain.",
+      "detail": "He missed the Aston Villa game and there is hope he can return against Coventry. His availability is still uncertain.",
       "source": "Liverpool.com",
       "url": "https://www.liverpool.com/liverpool-fc-news/features/injury-news-barcola-van-dijk-35121384",
       "reported": "2026-12-31"
@@ -1450,11 +1450,11 @@
     {
       "player": "Bradley Barcola",
       "pos": "FW",
-      "status": "out",
-      "issue": "Injury",
-      "detail": "He was seen limping off and missed the Aston Villa squad, and Liverpool.com considers a quick return for Coventry a surprise. Iraola has not yet given a full update.",
+      "status": "doubt",
+      "issue": "Cramps",
+      "detail": "He limped off in the Aston Villa win with severe cramps. He is a doubt for Coventry, though he is not expected to be out for long.",
       "source": "Liverpool.com",
-      "url": "https://www.liverpool.com/liverpool-fc-news/features/injury-news-barcola-van-dijk-35121384",
+      "url": "https://www.liverpool.com/liverpool-fc-news/features/bradley-barcola-injury-update-liverpool-35120857",
       "reported": "2026-12-31"
     },
     {
@@ -1462,13 +1462,31 @@
       "pos": "FW",
       "status": "doubt",
       "issue": "Undisclosed",
-      "detail": "Liverpool.com has him as a possible return for the Coventry game on January 2, with every hope he may be involved. His exact issue has not been disclosed.",
+      "detail": "He missed the Aston Villa game and there is every hope he can be involved against Coventry on January 2. The exact issue has not been disclosed.",
       "source": "Liverpool.com",
       "url": "https://www.liverpool.com/liverpool-fc-news/features/injury-news-barcola-van-dijk-35121384",
       "reported": "2026-12-31"
     }
   ],
   "news": [
+    {
+      "date": "2026-12-31",
+      "source": "The Guardian",
+      "title": "Aston Villa launch appeal against Tyrone Mings’s red card in Liverpool game",
+      "summary": "Defender sent off for foul on Alexis Mac Allister in 5-2 loss",
+      "url": "https://www.theguardian.com/football/2026/dec/31/aston-villa-appeal-tyrone-mings-red-card-liverpool-premier-league",
+      "img": "https://i.guim.co.uk/img/media/80b556061958a8345d288a71cd50817d501d8b16/909_0_4717_3774/master/4717.jpg?width=460&quality=85&auto=format&fit=max&s=7d9e3a8b9f4e293958bdeb9544cd1e0f",
+      "big": "https://i.guim.co.uk/img/media/80b556061958a8345d288a71cd50817d501d8b16/909_0_4717_3774/master/4717.jpg?width=700&quality=85&auto=format&fit=max&s=f2551cc78afc2ae5010c4a76a8ff0da2"
+    },
+    {
+      "date": "2026-12-31",
+      "source": "BBC Sport",
+      "title": "Sutton's predictions v singer-songwriter & Spurs fan Nippa",
+      "summary": "BBC Sport football expert Chris Sutton takes on singer-songwriter and Spurs fan Nippa, plus the BBC readers and AI, with his predictions for the midweek Premier League fixtures.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmx22eqvyr2do",
+      "img": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/b16b/live/44cdb5d0-03b6-11f2-857b-116d6e26972c.png",
+      "big": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/b16b/live/44cdb5d0-03b6-11f2-857b-116d6e26972c.png"
+    },
     {
       "date": "2026-12-31",
       "source": "Liverpool Echo",
@@ -1560,24 +1578,6 @@
       "url": "https://www.bbc.co.uk/sport/football/articles/c6700jl72718o",
       "img": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/9367/live/5dfd51a0-02b7-11f2-b462-6bbda1ac84cb.png",
       "big": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/9367/live/5dfd51a0-02b7-11f2-b462-6bbda1ac84cb.png"
-    },
-    {
-      "date": "2026-12-26",
-      "source": "Sky Sports",
-      "title": "'A lot of mistakes in a row' - Iraola on costly ref call in Liverpool draw",
-      "summary": "Liverpool boss Andoni Iraola says referee Darren England \"made a lot of mistakes in a row\" in the incident which saw Joe Gomez forced to leave the field before Hull City scored…",
-      "url": "https://www.skysports.com/football/news/11669/13627721/hull-1-1-liverpool-joe-gomez-and-andoni-iraola-frustrated-at-injury-incident-that-cost-reds-win",
-      "img": "https://e1.365dm.com/26/12/768x432/skysports-joe-gomez-liverpool_7442162.jpg?20261226203354",
-      "big": "https://e1.365dm.com/26/12/1600x900/skysports-joe-gomez-liverpool_7442162.jpg?20261226203354"
-    },
-    {
-      "date": "2026-12-26",
-      "source": "BBC Sport",
-      "title": "Referee made 'lot of mistakes in a row' - Liverpool angry at Hull goal",
-      "summary": "Andoni Iraola says referee Darren England made \"a lot of mistakes in a row\" leading up to Hull's equaliser against Liverpool.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cxj00r620qvjo",
-      "img": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/da99/live/8a2091c0-016d-11f2-857b-116d6e26972c.jpg",
-      "big": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/da99/live/8a2091c0-016d-11f2-857b-116d6e26972c.jpg"
     }
   ],
   "outlets": [
@@ -2924,13 +2924,6 @@
         "amp": true
       },
       {
-        "date": "2026-12-30T05:00Z",
-        "source": "Liverpool Echo",
-        "title": "Liverpool transfer state of play - Lamine Camara and the two players key to January success",
-        "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-transfer-state-play-lamine-35114689",
-        "amp": true
-      },
-      {
         "date": "2026-12-29T10:11Z",
         "source": "BBC Sport",
         "title": "Konate on Liverpool exit and wanting to become best in the world",
@@ -2940,11 +2933,11 @@
     "headlinesFor": "2027-01",
     "checked": "2026-12-31"
   },
-  "fullUpdated": "2026-12-31T12:17:29Z",
+  "fullUpdated": "2026-12-31T16:52:35Z",
   "health": {
-    "football-data.org": "2026-12-31T15:31:03Z",
-    "News feeds": "2026-12-31T15:31:08Z",
-    "Claude": "2026-12-31T12:17:29Z"
+    "football-data.org": "2026-12-31T16:51:42Z",
+    "News feeds": "2026-12-31T16:51:49Z",
+    "Claude": "2026-12-31T16:52:35Z"
   },
   "cups": {
     "lc": {
