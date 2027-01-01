@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T17:31:05Z",
+  "updated": "2027-01-01T20:01:08Z",
   "venue": {
     "name": "Whiskey Girl",
     "address": "702 Fifth Ave (at G St), Gaslamp Quarter, San Diego, CA 92101",
@@ -419,13 +419,13 @@
       {
         "pos": 5,
         "team": "Leeds United",
-        "p": 18,
+        "p": 19,
         "w": 8,
-        "d": 6,
+        "d": 7,
         "l": 4,
         "gf": 27,
         "ga": 14,
-        "pts": 30
+        "pts": 31
       },
       {
         "pos": 6,
@@ -506,23 +506,23 @@
       },
       {
         "pos": 13,
+        "team": "Everton",
+        "p": 19,
+        "w": 4,
+        "d": 8,
+        "l": 7,
+        "gf": 18,
+        "ga": 25,
+        "pts": 20
+      },
+      {
+        "pos": 14,
         "team": "Nottingham Forest",
         "p": 18,
         "w": 4,
         "d": 7,
         "l": 7,
         "gf": 19,
-        "ga": 25,
-        "pts": 19
-      },
-      {
-        "pos": 14,
-        "team": "Everton",
-        "p": 18,
-        "w": 4,
-        "d": 7,
-        "l": 7,
-        "gf": 18,
         "ga": 25,
         "pts": 19
       },
@@ -2962,8 +2962,8 @@
   },
   "fullUpdated": "2027-01-01T12:17:06Z",
   "health": {
-    "football-data.org": "2027-01-01T17:30:53Z",
-    "News feeds": "2027-01-01T17:30:59Z",
+    "football-data.org": "2027-01-01T20:00:52Z",
+    "News feeds": "2027-01-01T20:01:06Z",
     "Claude": "2027-01-01T12:17:06Z"
   },
   "cups": {
