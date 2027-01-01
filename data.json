@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T12:17:10Z",
+  "updated": "2027-01-01T15:31:18Z",
   "venue": {
     "name": "Whiskey Girl",
     "address": "702 Fifth Ave (at G St), Gaslamp Quarter, San Diego, CA 92101",
@@ -1472,20 +1472,20 @@
     {
       "date": "2027-01-01",
       "source": "Liverpool Echo",
-      "title": "Monaco boss makes admission over Liverpool transfer target Lamine Camara - 'Anything can happen'",
-      "summary": "Monaco boss Felipe Luis has spoken out on transfer interest in Liverpool target Lamine Camara, who nearly signed for Chelsea in the summer",
-      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/monaco-boss-makes-admission-over-35125196",
+      "title": "Bradley Barcola, Virgil van Dijk and Cody Gakpo injury latest as Andoni Iraola offers Liverpool update",
+      "summary": "Andoni Iraola provides a number of Liverpool fitness updates before the Premier League clash at home to Coventry City on Saturday",
+      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/bradley-barcola-virgil-van-dijk-35126241",
       "amp": true
     },
     {
       "date": "2027-01-01",
       "source": "Liverpool Echo",
-      "title": "Trent Alexander-Arnold U-turn as Jose Mourinho goes back on his word after transfer agreement",
-      "summary": "Former Liverpool full-back Trent Alexander-Arnold has struggled for minutes at Real Madrid this season following the arrival of Jose Mourinho",
-      "url": "https://www.liverpoolecho.co.uk/sport/football/transfer-news/trent-alexander-arnold-mourinho-transfer-35124988",
+      "title": "Andoni Iraola drops Federico Chiesa exit hint and makes Liverpool transfer window statement",
+      "summary": "Andoni Iraola provides an update on the future of Federico Chiesa amid reports the Italy international could be on his way back to his homeland",
+      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/andoni-iraola-drops-federico-chiesa-35125706",
       "amp": true,
-      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35125106.ece/ALTERNATES/s615/0_GettyImages-2294207355.jpg",
-      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35125106.ece/ALTERNATES/s1200/0_GettyImages-2294207355.jpg"
+      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35126031.ece/ALTERNATES/s615/0_GettyImages-2312319787.jpg",
+      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35126031.ece/ALTERNATES/s1200/0_GettyImages-2312319787.jpg"
     },
     {
       "date": "2026-12-31",
@@ -2902,6 +2902,13 @@
     ],
     "headlines": [
       {
+        "date": "2027-01-01T13:30Z",
+        "source": "Liverpool Echo",
+        "title": "Andoni Iraola drops Federico Chiesa exit hint and makes Liverpool transfer window statement",
+        "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/andoni-iraola-drops-federico-chiesa-35125706",
+        "amp": true
+      },
+      {
         "date": "2027-01-01T10:29Z",
         "source": "Liverpool Echo",
         "title": "Monaco boss makes admission over Liverpool transfer target Lamine Camara - 'Anything can happen'",
@@ -2953,8 +2960,8 @@
   },
   "fullUpdated": "2027-01-01T12:17:06Z",
   "health": {
-    "football-data.org": "2027-01-01T12:16:07Z",
-    "News feeds": "2027-01-01T12:16:15Z",
+    "football-data.org": "2027-01-01T15:31:08Z",
+    "News feeds": "2027-01-01T15:31:16Z",
     "Claude": "2027-01-01T12:17:06Z"
   },
   "cups": {
