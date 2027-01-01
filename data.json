@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T03:58:12Z",
+  "updated": "2027-01-01T12:17:10Z",
   "venue": {
     "name": "Whiskey Girl",
     "address": "702 Fifth Ave (at G St), Gaslamp Quarter, San Diego, CA 92101",
@@ -929,7 +929,7 @@
       "watchAt": "whiskeygirl",
       "usLocked": false,
       "us": "USA Network",
-      "usUrl": "https://www.nbcsports.com/pressbox/press-releases/u-s-captain-tyler-adams-and-bournemouth-host-fifth-place-aston-villa-this-saturday-jan-2-on-nbc-peacock-and-universo-as-premier-league-festive-fixtures-conclude",
+      "usUrl": "https://www.nbcsports.com/soccer/news/premier-league-schedule-for-2026-27-season-released",
       "h2h": [],
       "ground": {
         "name": "Anfield",
@@ -1007,8 +1007,8 @@
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png"
       },
       "forecast": {
-        "w": 56,
-        "d": 24,
+        "w": 57,
+        "d": 23,
         "l": 20
       }
     },
@@ -1382,57 +1382,57 @@
       "pos": "DF",
       "status": "doubt",
       "issue": "Knee",
-      "detail": "He has missed the last six matches with a knee problem and is running with the ball at the training ground. A return against Coventry is not guaranteed, and he must first return to team training.",
+      "detail": "Van Dijk has missed the last six matches with a knee problem and posted footage of himself running at the training ground. His next step is a return to team training, so a return against Coventry is not guaranteed.",
       "source": "This Is Anfield",
       "url": "https://www.thisisanfield.com/2026/12/virgil-van-dijk-injury-update-axa-training-centre/",
-      "reported": "2026-12-31"
+      "reported": "2027-01-01"
     },
     {
       "player": "Ryan Gravenberch",
       "pos": "MF",
       "status": "out",
       "issue": "Heel",
-      "detail": "He has missed 13 matches with a heel problem that comes back when he wears boots. It is hard to say when he will be involved again.",
+      "detail": "Gravenberch has been sidelined since late October with a persistent heel problem and is not anticipated to feature against Coventry.",
       "source": "Liverpool.com",
-      "url": "https://www.liverpool.com/liverpool-fc-news/features/injury-news-barcola-van-dijk-35121384",
-      "reported": "2026-12-31"
+      "url": "https://www.liverpool.com/liverpool-fc-news/features/liverpool-coventry-could-without-12-35124788",
+      "reported": "2027-01-01"
     },
     {
       "player": "Conor Bradley",
       "pos": "DF",
       "status": "out",
       "issue": "Knee",
-      "detail": "He is still sidelined with a knee injury and is not yet in full team training. He is not expected back until early 2027.",
+      "detail": "Bradley remains absent from full team training as he recovers from a significant knee injury that has kept him sidelined since last January.",
       "source": "Liverpool.com",
-      "url": "https://liverpool.com/liverpool-fc-news/features/aston-villa-injuries-premier-league-35115931",
-      "reported": "2026-12-30"
+      "url": "https://www.liverpool.com/liverpool-fc-news/features/liverpool-coventry-could-without-12-35124788",
+      "reported": "2027-01-01"
     },
     {
       "player": "Hugo Ekitike",
       "pos": "FW",
       "status": "out",
-      "issue": "Achilles tendon",
-      "detail": "He has been out since April with an Achilles tendon problem. His earliest possible return is late January 2027, and Iraola has said it will be hard to reach match level quickly.",
+      "issue": "Achilles",
+      "detail": "Ekitike is working back from an Achilles problem picked up in early April and is not expected to return for at least another six weeks.",
       "source": "Liverpool.com",
-      "url": "https://www.liverpool.com/liverpool-fc-news/features/injury-news-barcola-van-dijk-35121384",
-      "reported": "2026-12-31"
+      "url": "https://www.liverpool.com/liverpool-fc-news/features/liverpool-coventry-could-without-12-35124788",
+      "reported": "2027-01-01"
     },
     {
       "player": "Wataru Endo",
       "pos": "MF",
       "status": "out",
-      "issue": "Calf",
-      "detail": "A calf problem has kept him out since November, and no return date has been confirmed.",
+      "issue": "Muscle",
+      "detail": "Endo remains ruled out with a muscular problem sustained in early November.",
       "source": "Liverpool.com",
-      "url": "https://liverpool.com/liverpool-fc-news/features/aston-villa-injuries-premier-league-35115931",
-      "reported": "2026-12-30"
+      "url": "https://www.liverpool.com/liverpool-fc-news/features/liverpool-coventry-could-without-12-35124788",
+      "reported": "2027-01-01"
     },
     {
       "player": "Vitezslav Jaros",
       "pos": "GK",
       "status": "out",
       "issue": "Knee",
-      "detail": "He is out with a knee injury and should be back in training in January 2027.",
+      "detail": "Jaros remains out with a knee injury and is still recovering, and he should be back in training in January.",
       "source": "This Is Anfield",
       "url": "https://www.thisisanfield.com/2026/12/liverpool-fc-team-news-vs-hull-2-doubts-5-injured-1-suspended/",
       "reported": "2026-12-26"
@@ -1441,34 +1441,52 @@
       "player": "Cody Gakpo",
       "pos": "FW",
       "status": "doubt",
-      "issue": "Illness",
-      "detail": "He missed the Aston Villa game and is hoped to be back against Coventry, though his availability is still uncertain.",
+      "issue": "Fitness",
+      "detail": "Gakpo was absent for a second straight match in midweek, and no return date has been confirmed.",
       "source": "Liverpool.com",
-      "url": "https://www.liverpool.com/liverpool-fc-news/features/injury-news-barcola-van-dijk-35121384",
-      "reported": "2026-12-31"
+      "url": "https://www.liverpool.com/liverpool-fc-news/features/liverpool-coventry-could-without-12-35124788",
+      "reported": "2027-01-01"
     },
     {
       "player": "Bradley Barcola",
       "pos": "FW",
       "status": "doubt",
-      "issue": "Cramps",
-      "detail": "He limped off in the Aston Villa win and is a doubt for Coventry, but he is not expected to be out of action for a long period.",
+      "issue": "Fitness",
+      "detail": "Barcola was forced off late in the Aston Villa win and faces a late fitness assessment before Coventry.",
       "source": "Liverpool.com",
-      "url": "https://www.liverpool.com/liverpool-fc-news/features/bradley-barcola-injury-update-liverpool-35120857",
-      "reported": "2026-12-31"
+      "url": "https://www.liverpool.com/liverpool-fc-news/features/liverpool-coventry-could-without-12-35124788",
+      "reported": "2027-01-01"
     },
     {
       "player": "Victor Munoz",
       "pos": "FW",
       "status": "doubt",
       "issue": "Illness",
-      "detail": "He missed the Aston Villa game and there is every hope he can be involved against Coventry on January 2.",
+      "detail": "Munoz has become the latest squad member to fall ill with the sickness circulating in recent weeks, leaving his Coventry availability in doubt.",
       "source": "Liverpool.com",
-      "url": "https://www.liverpool.com/liverpool-fc-news/features/injury-news-barcola-van-dijk-35121384",
-      "reported": "2026-12-31"
+      "url": "https://www.liverpool.com/liverpool-fc-news/features/liverpool-coventry-could-without-12-35124788",
+      "reported": "2027-01-01"
     }
   ],
   "news": [
+    {
+      "date": "2027-01-01",
+      "source": "Liverpool Echo",
+      "title": "Monaco boss makes admission over Liverpool transfer target Lamine Camara - 'Anything can happen'",
+      "summary": "Monaco boss Felipe Luis has spoken out on transfer interest in Liverpool target Lamine Camara, who nearly signed for Chelsea in the summer",
+      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/monaco-boss-makes-admission-over-35125196",
+      "amp": true
+    },
+    {
+      "date": "2027-01-01",
+      "source": "Liverpool Echo",
+      "title": "Trent Alexander-Arnold U-turn as Jose Mourinho goes back on his word after transfer agreement",
+      "summary": "Former Liverpool full-back Trent Alexander-Arnold has struggled for minutes at Real Madrid this season following the arrival of Jose Mourinho",
+      "url": "https://www.liverpoolecho.co.uk/sport/football/transfer-news/trent-alexander-arnold-mourinho-transfer-35124988",
+      "amp": true,
+      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35125106.ece/ALTERNATES/s615/0_GettyImages-2294207355.jpg",
+      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35125106.ece/ALTERNATES/s1200/0_GettyImages-2294207355.jpg"
+    },
     {
       "date": "2026-12-31",
       "source": "The Guardian",
@@ -1477,16 +1495,6 @@
       "url": "https://www.theguardian.com/football/2027/jan/01/premier-league-10-things-to-look-out-for-this-weekend",
       "img": "https://i.guim.co.uk/img/media/7fb04aca4abbcfe0f1a794742f0037e439674358/0_0_5000_4000/master/5000.jpg?width=460&quality=85&auto=format&fit=max&s=3274b37de81f61479f07bcdbf99875ca",
       "big": "https://i.guim.co.uk/img/media/7fb04aca4abbcfe0f1a794742f0037e439674358/0_0_5000_4000/master/5000.jpg?width=700&quality=85&auto=format&fit=max&s=ce10ca0c2c74462ffd4190ed14ae9c78"
-    },
-    {
-      "date": "2026-12-31",
-      "source": "Liverpool Echo",
-      "title": "Giovanni Leoni supported by teammates as Liverpool star issues emotional 165-word statement",
-      "summary": "Giovanni Leoni made his Premier League debut for Liverpool on Wednesday after spending over 450 days sidelined with a serious knee injury",
-      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/giovanni-leoni-liverpool-injury-statement-35124633",
-      "amp": true,
-      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35124632.ece/ALTERNATES/s615/0_Screenshot-2026-12-31-221639.png",
-      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35124632.ece/ALTERNATES/s1200/0_Screenshot-2026-12-31-221639.png"
     },
     {
       "date": "2026-12-31",
@@ -1514,16 +1522,6 @@
       "url": "https://www.bbc.co.uk/sport/football/articles/cmx22eqvyr2do",
       "img": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/b16b/live/44cdb5d0-03b6-11f2-857b-116d6e26972c.png",
       "big": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/b16b/live/44cdb5d0-03b6-11f2-857b-116d6e26972c.png"
-    },
-    {
-      "date": "2026-12-31",
-      "source": "Liverpool Echo",
-      "title": "Unai Emery questions Tyrone Mings red card as John McGinn makes Liverpool claim",
-      "summary": "Aston Villa boss Unai Emery was unhappy with the red card for Tyrone Mings during the Premier League defeat to Liverpool on Wednesday",
-      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/unai-emery-questions-tyrone-mings-35121611",
-      "amp": true,
-      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35121701.ece/ALTERNATES/s615/0_GettyImages-2312320875.jpg",
-      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35121701.ece/ALTERNATES/s1200/0_GettyImages-2312320875.jpg"
     },
     {
       "date": "2026-12-31",
@@ -2904,6 +2902,27 @@
     ],
     "headlines": [
       {
+        "date": "2027-01-01T10:29Z",
+        "source": "Liverpool Echo",
+        "title": "Monaco boss makes admission over Liverpool transfer target Lamine Camara - 'Anything can happen'",
+        "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/monaco-boss-makes-admission-over-35125196",
+        "amp": true
+      },
+      {
+        "date": "2027-01-01T09:42Z",
+        "source": "Liverpool Echo",
+        "title": "Trent Alexander-Arnold U-turn as Jose Mourinho goes back on his word after transfer agreement",
+        "url": "https://www.liverpoolecho.co.uk/sport/football/transfer-news/trent-alexander-arnold-mourinho-transfer-35124988",
+        "amp": true
+      },
+      {
+        "date": "2027-01-01T05:00Z",
+        "source": "Liverpool Echo",
+        "title": "The 9 Liverpool transfers set to happen this month if Andoni Iraola gets his way",
+        "url": "https://www.liverpoolecho.co.uk/sport/football/transfer-news/liverpool-transfer-news-latest-january-35122083",
+        "amp": true
+      },
+      {
         "date": "2026-12-31T18:00Z",
         "source": "The Guardian",
         "title": "Five great Premier League free transfers, from Gullit to Okocha",
@@ -2923,13 +2942,6 @@
         "amp": true
       },
       {
-        "date": "2026-12-30T10:00Z",
-        "source": "Liverpool Echo",
-        "title": "Alexis Mac Allister sends contract message with Liverpool star prepared to walk away",
-        "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/alexis-mac-allister-liverpool-contract-35117217",
-        "amp": true
-      },
-      {
         "date": "2026-12-29T10:11Z",
         "source": "BBC Sport",
         "title": "Konate on Liverpool exit and wanting to become best in the world",
@@ -2939,11 +2951,11 @@
     "headlinesFor": "2027-01",
     "checked": "2027-01-01"
   },
-  "fullUpdated": "2026-12-31T17:24:37Z",
+  "fullUpdated": "2027-01-01T12:17:06Z",
   "health": {
-    "football-data.org": "2027-01-01T03:58:01Z",
-    "News feeds": "2027-01-01T03:58:08Z",
-    "Claude": "2026-12-31T17:24:37Z"
+    "football-data.org": "2027-01-01T12:16:07Z",
+    "News feeds": "2027-01-01T12:16:15Z",
+    "Claude": "2027-01-01T12:17:06Z"
   },
   "cups": {
     "lc": {
