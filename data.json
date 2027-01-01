@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T23:30:51Z",
+  "updated": "2027-01-01T01:20:04Z",
   "venue": {
     "name": "Whiskey Girl",
     "address": "702 Fifth Ave (at G St), Gaslamp Quarter, San Diego, CA 92101",
@@ -365,10 +365,10 @@
         "espn": true
       }
     ],
-    "checked": "2026-12-31"
+    "checked": "2027-01-01"
   },
   "table": {
-    "asof": "2026-12-31",
+    "asof": "2027-01-01",
     "source": "Premier League",
     "url": "https://www.premierleague.com/en/tables",
     "rows": [
@@ -1471,6 +1471,15 @@
   "news": [
     {
       "date": "2026-12-31",
+      "source": "The Guardian",
+      "title": "Premier League: 10 things to look out for this weekend",
+      "summary": "Gross is still the key man for Brighton, Arsenal eye a rare clean sheet and Arbeloa could be pushed closer to the exit",
+      "url": "https://www.theguardian.com/football/2027/jan/01/premier-league-10-things-to-look-out-for-this-weekend",
+      "img": "https://i.guim.co.uk/img/media/7fb04aca4abbcfe0f1a794742f0037e439674358/0_0_5000_4000/master/5000.jpg?width=460&quality=85&auto=format&fit=max&s=3274b37de81f61479f07bcdbf99875ca",
+      "big": "https://i.guim.co.uk/img/media/7fb04aca4abbcfe0f1a794742f0037e439674358/0_0_5000_4000/master/5000.jpg?width=700&quality=85&auto=format&fit=max&s=ce10ca0c2c74462ffd4190ed14ae9c78"
+    },
+    {
+      "date": "2026-12-31",
       "source": "Liverpool Echo",
       "title": "Giovanni Leoni supported by teammates as Liverpool star issues emotional 165-word statement",
       "summary": "Giovanni Leoni made his Premier League debut for Liverpool on Wednesday after spending over 450 days sidelined with a serious knee injury",
@@ -1545,15 +1554,6 @@
     },
     {
       "date": "2026-12-30",
-      "source": "The Guardian",
-      "title": "Liverpool show no mercy with five-goal fightback as Mings red costs Aston Villa",
-      "summary": "On the opening day of last season, Federico Chiesa popped up to restore Liverpool’s lead over Bournemouth with only a couple of minutes of normal time remaining.",
-      "url": "https://www.theguardian.com/football/2026/dec/30/aston-villa-liverpool-premier-league-match-report",
-      "img": "https://i.guim.co.uk/img/media/d18ddb0005619dc726ab450d4e28d41354933347/477_0_2965_2372/master/2965.jpg?width=460&quality=85&auto=format&fit=max&s=2ce24fae8dd4683f2e1d571d5a0d0c75",
-      "big": "https://i.guim.co.uk/img/media/d18ddb0005619dc726ab450d4e28d41354933347/477_0_2965_2372/master/2965.jpg?width=700&quality=85&auto=format&fit=max&s=f89e66fb41402a3be9da6398dd789aca"
-    },
-    {
-      "date": "2026-12-30",
       "source": "Sky Sports",
       "title": "Liverpool put five past 10-man Villa in astonishing turnaround",
       "summary": "Liverpool produced an astonishing comeback from two down to defeat 10-man Aston Villa 5-2 at Villa Park and end their opponents’ 13-game unbeaten run.",
@@ -1607,7 +1607,7 @@
     }
   ],
   "clTable": {
-    "asof": "2026-12-31",
+    "asof": "2027-01-01",
     "source": "UEFA",
     "url": "https://www.uefa.com/uefachampionsleague/standings/",
     "rows": [
@@ -2097,7 +2097,7 @@
         "big": "assets/club/gallery/1nooFS74KndHa9YGcfERu2LT1jEcYoH0X-1600.jpg"
       }
     ],
-    "checked": "2026-12-31"
+    "checked": "2027-01-01"
   },
   "venues": {
     "whiskeygirl": {
@@ -2937,12 +2937,12 @@
       }
     ],
     "headlinesFor": "2027-01",
-    "checked": "2026-12-31"
+    "checked": "2027-01-01"
   },
   "fullUpdated": "2026-12-31T17:24:37Z",
   "health": {
-    "football-data.org": "2026-12-31T23:30:43Z",
-    "News feeds": "2026-12-31T23:30:49Z",
+    "football-data.org": "2027-01-01T01:19:48Z",
+    "News feeds": "2027-01-01T01:19:56Z",
     "Claude": "2026-12-31T17:24:37Z"
   },
   "cups": {
@@ -3422,7 +3422,7 @@
       ],
       "scan": {
         "SF": {
-          "on": "2026-12-31",
+          "on": "2027-01-01",
           "days": [
             "20270112",
             "20270113",
@@ -3823,7 +3823,7 @@
       "done": [],
       "scan": {
         "R3": {
-          "on": "2026-12-31",
+          "on": "2027-01-01",
           "days": [
             "20270108",
             "20270109",
