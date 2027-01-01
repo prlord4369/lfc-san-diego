@@ -1773,6 +1773,8 @@ a.fm-sq:hover { outline: 2px solid var(--fg); outline-offset: 1px; }
 .j4-greet svg.flag { width: 26px; height: 15px; border-radius: 2px; }
 @media (max-width: 480px) { .j4-greet { font-size: .63rem; letter-spacing: .02em; gap: 6px; padding-inline: 9px; } .j4-greet svg.flag { width: 21px; height: 12px; } }
 .hx-bar { position: absolute; left: 0; right: 0; bottom: -16px; height: 30px; pointer-events: none; overflow: hidden; z-index: 1; }
+.hx-bar.tall { height: 62px; }
+.top .live-chip { position: relative; z-index: 2; }   /* a holiday trim never covers the live score */
 .hx-bar svg { display: block; filter: drop-shadow(0 1px 1.5px rgba(0,0,0,.45)); }
 .hx-bar .lan { animation: hx-flick 3.4s ease-in-out infinite; }
 @keyframes hx-flick { 0%, 100% { opacity: 1; } 45% { opacity: .82; } 55% { opacity: .95; } }
@@ -6062,7 +6064,7 @@ window.lfcCarouselMotion = function () {
    Remembrance Sunday (second Sunday of November) to Nov 11, owner; when that Sunday is the 12th–14th, Nov 11 to the Sunday (no title-bar decoration, a row of
    poppies along the banner's bottom edge and a few petals drifting slowly down, owner's "C"), Liverpool FC's birthday June 3 (founded 1892; pennants,
    confetti, "Happy 135th birthday"), St Patrick's Day March 14–17, owner (shamrock vine, falling shamrocks), New Year Dec 31 – Jan 2
-   (owner, 2026-12-20, from mockups/newyear/: a party scatter of trumpet horns, year headbands and curly streamers under the
+   (owner, 2026-12-20, from mockups/newyear/: a party scatter of party blowers (trumpet horns until 2027-01-01, owner), year headbands, champagne and curly streamers under the
    title bar, gold fireworks in the banner, "Happy New Year"). San Diego date.
    Test any day with ?holiday=halloween | remember | birthday | stpat | newyear (switches the other looks off). */
 (function () {
@@ -6138,21 +6140,39 @@ window.lfcCarouselMotion = function () {
       }
       return "<path d=\"" + cord + "\" stroke=\"#f1e6c8\" stroke-width=\"1.2\"/>" + s;
     },
-    newyear: function (W) {   // a party scatter along the bar's bottom edge (y 6): trumpet horns, year headbands and curly streamers at
-      // random spacing (a clear gap after each), sizes and angles, confetti in the gaps; low, flat pieces only under the crest and menu button
+    newyear: function (W) {   // a party scatter along the bar's bottom edge (y 6): party blowers (the paper kind that unrolls), year headbands and curly streamers at
+      // random spacing (a clear gap after each), sizes and angles, confetti in the gaps; only unrolled, flat blowers under the crest and menu button
       var sd = 5, rnd = function () { sd = (sd * 9301 + 49297) % 233280; return sd / 233280; };
       var yr = M === 11 ? Y + 1 : Y, E = 6, out = "", conf = "", av = [], tb = top.getBoundingClientRect(), dg = String(yr).split("");
-      ["header.top img", ".menu-btn"].forEach(function (q) { var e = document.querySelector(q); if (e) { var r = e.getBoundingClientRect(); av.push([r.left - tb.left - 18, r.right - tb.left + 18]); } });
+      ["header.top img", ".menu-btn"].forEach(function (q) { var e = document.querySelector(q); if (e) { var r = e.getBoundingClientRect(); av.push([r.left - tb.left - (top.clientWidth < 600 ? 8 : 18), r.right - tb.left + (top.clientWidth < 600 ? 8 : 18)]); } });
       var clear = function (x, pad) { return !av.some(function (r) { return x > r[0] - pad && x < r[1] + pad; }); };
       var HC = [["#f5c24c", "#ffffff"], ["#ffffff", "#3d8fd6"], ["#e6e8ee", "#d9a92e"], ["#3d8fd6", "#ffffff"], ["#2fbf8f", "#ffffff"]];
       var CC = ["#f5c24c", "#ffffff", "#3d8fd6", "#e6e8ee", "#2fbf8f", "#ffd45c"];
-      var horn = function (x, y, sc, rot, flip, c) { var L = 30;
-        return "<g transform=\"translate(" + x.toFixed(1) + " " + y.toFixed(1) + ") rotate(" + rot.toFixed(0) + ") scale(" + (flip * sc).toFixed(2) + " " + sc.toFixed(2) + ") translate(-15 0)\">" +
-          "<path d=\"M0 -1.3L" + (L * .62) + " -1.8C" + (L * .82) + " -2 " + (L * .92) + " -3.6 " + L + " -6.2V6.2C" + (L * .92) + " 3.6 " + (L * .82) + " 2 " + (L * .62) + " 1.8L0 1.3z\" fill=\"" + c[0] + "\" stroke=\"rgba(0,0,0,.3)\" stroke-width=\".5\"/>" +
-          "<path d=\"M" + (L * .14) + " -1.4V1.4M" + (L * .3) + " -1.5V1.5M" + (L * .46) + " -1.65V1.65M" + (L * .62) + " -1.8V1.8\" stroke=\"" + c[1] + "\" stroke-width=\"1.8\"/>" +
-          "<ellipse cx=\"" + L + "\" cy=\"0\" rx=\"1.3\" ry=\"6.2\" fill=\"" + c[1] + "\" stroke=\"rgba(0,0,0,.3)\" stroke-width=\".5\"/>" +
-          "<rect x=\"-4\" y=\"-1.6\" width=\"4.4\" height=\"3.2\" rx=\"1.2\" fill=\"#ffffff\"/>" +
-          "<path d=\"M" + (L + 1) + " -6l2.6-2.2M" + (L + 1.4) + " -3l3.2-1M" + (L + 1.4) + " 0h3.4M" + (L + 1.4) + " 3l3.2 1M" + (L + 1) + " 6l2.6 2.2\" stroke=\"#f5c24c\" stroke-width=\"1\" stroke-linecap=\"round\"/></g>"; };
+      var BIG = 1.2;   // how big the pieces are (owner, 2027-01-01: bigger)
+      // a blower: mouthpiece, striped paper tube (len = how far it has unrolled), the rest still rolled up in a coil of radius R
+      var blower = function (x, y, sc, rot, flip, c, len, R) {
+        var tube = "M0 0H" + len, d = tube, turns = R > 5 ? 1.9 : 1.1, r0 = R > 5 ? 1.8 : 1.6;
+        for (var t = 1; t <= 44; t++) { var f = t / 44, an = Math.PI / 2 - f * turns * 2 * Math.PI, rr = R - (R - r0) * f; d += " L" + (len + Math.cos(an) * rr).toFixed(2) + " " + (-R + Math.sin(an) * rr).toFixed(2); }
+        var line = function (col, w, dash) { return "<path d=\"" + (dash ? tube : d) + "\" fill=\"none\" stroke=\"" + col + "\" stroke-width=\"" + w + "\" stroke-linejoin=\"round\"" + (dash ? " stroke-dasharray=\"2.4 3.2\"" : "") + "/>"; };
+        return "<g transform=\"translate(" + x.toFixed(1) + " " + y.toFixed(1) + ") rotate(" + rot.toFixed(0) + ") scale(" + (flip * sc).toFixed(2) + " " + sc.toFixed(2) + ") translate(" + (-(len + R - 8) / 2).toFixed(1) + " 0)\">" +
+          line("rgba(0,0,0,.55)", 4) + line(c[0], 2.8) + line(c[1], 2.8, true) +
+          "<path d=\"M-8 -1.2L-1 -2.1H1.2V2.1H-1L-8 1.2z\" fill=\"#fff\" stroke=\"rgba(0,0,0,.35)\" stroke-width=\".5\"/><rect x=\"-1\" y=\"-2.5\" width=\"2.4\" height=\"5\" rx=\".6\" fill=\"#d9a92e\"/></g>"; };
+      var at0 = function (x, y, sc, rot, flip) { return "<g transform=\"translate(" + x.toFixed(1) + " " + y.toFixed(1) + ") scale(" + (flip * sc).toFixed(2) + " " + sc.toFixed(2) + ") rotate(" + rot.toFixed(0) + ")\">"; };
+      // a champagne bottle, tilted, its cork just popped
+      var bottle = function (x, y, sc, flip) {
+        return at0(x - 5 * sc * flip, y, sc, 28, flip) +
+          "<path d=\"M-4.4 0V-11.5C-4.4 -15 -1.8 -15.6 -1.8 -19V-23H1.8V-19C1.8 -15.6 4.4 -15 4.4 -11.5V0Q0 1.2 -4.4 0z\" fill=\"#2c8a55\" stroke=\"#0d3320\" stroke-width=\".7\"/>" +
+          "<path d=\"M-2.9 -1.5V-11.3\" stroke=\"#8fdcae\" stroke-width=\".9\" stroke-linecap=\"round\"/>" +
+          "<rect x=\"-4.4\" y=\"-9.6\" width=\"8.8\" height=\"6\" fill=\"#fff3d0\"/><path d=\"M-2.4 -6.6H2.4\" stroke=\"#b8871f\" stroke-width=\"1.2\"/>" +
+          "<path d=\"M-2.1 -17.6V-23.4H2.1V-17.6Q0 -16.4 -2.1 -17.6z\" fill=\"#f5c24c\" stroke=\"#7d5800\" stroke-width=\".5\"/>" +
+          "<path d=\"M0 -25v-3M-1.8 -24.8l-1.7 -2.6M1.8 -24.8l1.7 -2.6\" stroke=\"#fff\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><circle cx=\"-4.6\" cy=\"-25\" r=\".9\" fill=\"#ffe9a8\"/><circle cx=\"5\" cy=\"-26\" r=\".9\" fill=\"#ffe9a8\"/></g>"; };
+      // two champagne flutes clinking
+      var flute = function (rot, dx) {
+        return "<g transform=\"translate(" + dx + " 0) rotate(" + rot + ")\"><path d=\"M0 -7.5V-.6M-2.9 0H2.9\" stroke=\"#fff\" stroke-width=\"1.3\" stroke-linecap=\"round\"/>" +
+          "<path d=\"M-3 -19.5C-3.4 -12 -2.4 -8.6 0 -7.4C2.4 -8.6 3.4 -12 3 -19.5z\" fill=\"rgba(255,255,255,.35)\" stroke=\"#fff\" stroke-width=\".9\" stroke-linejoin=\"round\"/>" +
+          "<path d=\"M-3.1 -16.6C-3.1 -11.6 -2.1 -9 0 -8C2.1 -9 3.1 -11.6 3.1 -16.6z\" fill=\"#f8c944\"/><circle cx=\"-.8\" cy=\"-11.4\" r=\".6\" fill=\"#fff\"/><circle cx=\".9\" cy=\"-13.6\" r=\".6\" fill=\"#fff\"/></g>"; };
+      var glasses = function (x, y, sc) {
+        return at0(x, y, sc, 0, 1) + flute(13, -7.6) + flute(-13, 7.6) + "<path d=\"M0 -22v-2.6M-2.6 -21.4l-1.5 -2M2.6 -21.4l1.5 -2\" stroke=\"#ffe9a8\" stroke-width=\"1\" stroke-linecap=\"round\"/></g>"; };
       var spring = function (x0, y0, x1, y1) { var d = "M" + x0 + " " + y0; for (var t = 1; t <= 10; t++) { var f = t / 10; d += " L" + (x0 + (x1 - x0) * f + (t % 2 ? 1.4 : -1.4)).toFixed(1) + " " + (y0 + (y1 - y0) * f).toFixed(1); } return "<path d=\"" + d + "\" fill=\"none\" stroke=\"#e6e8ee\" stroke-width=\".8\"/>"; };
       var band = function (x, y, sc, rot) { var hb = "";
         [[-9, 1.6, -10], [-3, -1.4, -3.5], [3, -1.4, 3.5], [9, 1.6, 10]].forEach(function (q, j) { hb += "<text x=\"" + q[0] + "\" y=\"" + q[1] + "\" transform=\"rotate(" + q[2] + " " + q[0] + " " + (q[1] - 3) + ")\">" + dg[j] + "</text>"; });
@@ -6165,27 +6185,45 @@ window.lfcCarouselMotion = function () {
         var L = 6 + rnd() * 4, ph = rnd() * 6.28, d = "M" + x.toFixed(1) + " " + (E - 6), w = 1.8 + rnd();
         for (var y = E - 6; y <= E + L; y += .5) d += " L" + (x + Math.sin(y / 1.5 + ph) * w * Math.min(1, (y - E + 6) / 4)).toFixed(1) + " " + y;
         return "<path d=\"" + d + "\" fill=\"none\" stroke=\"" + c + "\" stroke-width=\"1.7\" stroke-linecap=\"round\"/>"; };
-      var lastBand = -1, spans = [], prevR = -99;
-      for (var hx = 14 + rnd() * 20, n = 0; hx < W - 12; n++) {   // each piece starts a clear gap (6–16 px) after the last one ends
-        var pick = rnd(), low = !clear(hx, 0), kind, half, sc = .75 + rnd() * .3;
-        if (!low && pick < .2 && n - lastBand > 3 && clear(hx, 20)) { kind = "band"; half = 24 * sc; }
-        else if (pick < .72) { kind = "horn"; half = 22 * sc; }
-        else { kind = "curl"; half = 6; }
-        hx = Math.max(hx, prevR + 8 + rnd() * 10 + half);
-        if (hx > W - 8) break;
-        if (kind === "band") { out += band(hx, E + 1 + rnd() * 2, sc, (rnd() - .5) * 30); lastBand = n; }
-        else if (kind === "horn") out += horn(hx, E + (low ? 2 : (rnd() - .5) * 3), sc, (rnd() - .5) * (low ? 14 : 50), rnd() < .5 ? -1 : 1, HC[(rnd() * HC.length) | 0]);
-        else out += curl(hx - 2, CC[(rnd() * CC.length) | 0]) + curl(hx + 3, CC[(rnd() * CC.length) | 0]);
-        spans.push([hx - half, hx + half]); prevR = hx + half;
-        hx += half + (rnd() < .25 ? 20 + rnd() * 30 : 0);   // now and then a wider break
+      var spans = [], bands = [], prevR = -99, edge = 0;
+      // 1. the year headbands first (owner): spread evenly over each stretch clear of the crest and menu button; on phones one, next to
+      // the crest, where the live-score button covers least of it
+      av.slice().sort(function (p, q) { return p[0] - q[0]; }).concat([[W, W]]).forEach(function (r) {
+        var room = r[0] - edge, sc = BIG * .95, half = 24 * sc, k = Math.max(1, Math.round(room / 330));
+        if (room >= 2 * half + 2) for (var i = 0; i < k; i++) {
+          var x = W < 600 ? edge + half + Math.min(6, (room - 2 * half) / 2) : edge + room * (i + .5) / k;
+          bands.push([x - half, x + half]); spans.push([x - half, x + half]); out += band(x, E + 6 - 9 * sc, sc, (rnd() - .5) * 16);
+        }
+        edge = r[1];
+      });
+      var hitBand = function (x, half) { return bands.filter(function (q) { return x + half > q[0] - 6 && x - half < q[1] + 6; })[0]; };
+      // 2. the rest fills in around them, taking turns (owner: champagne in place of some blowers)
+      var TURN = ["glasses", "blower", "bottle", "curl", "blower"], turn = 0;
+      for (var hx = 14 + rnd() * 20, n = 0; hx < W - 12 && n < 400; n++) {   // each piece starts a clear gap after the last one ends
+        var kind = TURN[turn % TURN.length], sc = BIG * (.85 + rnd() * .25), len = W < 600 ? 5 + rnd() * 4 : 7 + rnd() * 17, R = 8.6 + rnd() * 1.2;
+        var half = kind === "blower" ? (len + R + 9) / 2 * sc : kind === "curl" ? 6 * BIG : 11 * sc, gap = W < 600 ? 5 + rnd() * 4 : 8 + rnd() * 10;
+        var at = Math.max(hx, prevR + gap + half), low = !clear(at, half);
+        if (low) { kind = "blower"; sc = BIG * .8; len = 26; R = 3; half = 19 * sc; at = Math.max(hx, prevR + 10 + half); }
+        var hb = hitBand(at, half);
+        if (hb && !low) { kind = "curl"; half = 6 * BIG; at = Math.max(hx, prevR + 6 + half); hb = hitBand(at, half) || (clear(at, half) ? null : hb); }
+        if (hb) { prevR = hb[1]; hx = hb[1] + 6; continue; }   // no room before the headband: carry on after it
+        hx = at;
+        if (hx + half > W - 2) break;
+        if (kind === "blower") out += blower(hx, E + (low ? 3 : 2 + rnd() * 2), sc, (rnd() - .5) * (low ? 6 : 24), rnd() < .5 ? -1 : 1, HC[(rnd() * HC.length) | 0], len, R);
+        else if (kind === "bottle") out += bottle(hx, E + 4, sc, rnd() < .5 ? -1 : 1);
+        else if (kind === "glasses") out += glasses(hx, E + 4, sc);
+        else out += "<g transform=\"translate(" + hx.toFixed(1) + " " + (E - 4) + ") scale(" + BIG + ") translate(" + (-hx).toFixed(1) + " " + (-E) + ")\">" + curl(hx - 2, CC[(rnd() * CC.length) | 0]) + curl(hx + 3, CC[(rnd() * CC.length) | 0]) + "</g>";
+        if (!low) turn++;
+        spans.push([hx - half, hx + half]); prevR = hx + half; hx += half;
       }
       var free = function (x) { return !spans.some(function (q) { return x > q[0] - 2 && x < q[1] + 2; }); };
-      for (var cx = 0; cx < W; cx += 4 + rnd() * 8) {   // confetti strewn along the edge, only in the gaps
+      for (var cx = 0; cx < W; cx += 5 + rnd() * 8) {   // confetti strewn along the edge, only in the gaps
         if (!free(cx)) continue;
         var cy = (clear(cx, 0) ? E - 7 : E - 1) + rnd() * (clear(cx, 0) ? 13 : 7), r = rnd();
-        conf += r < .7 ? "<rect x=\"-1.8\" y=\"-.9\" width=\"" + (2.6 + rnd() * 2).toFixed(1) + "\" height=\"1.8\" fill=\"" + CC[(rnd() * CC.length) | 0] + "\" transform=\"translate(" + cx.toFixed(1) + " " + cy.toFixed(1) + ") rotate(" + (rnd() * 180 | 0) + ")\" opacity=\".9\"/>"
-          : "<circle cx=\"" + cx.toFixed(1) + "\" cy=\"" + cy.toFixed(1) + "\" r=\"" + (.8 + rnd() * .7).toFixed(1) + "\" fill=\"" + CC[(rnd() * CC.length) | 0] + "\"/>";
-      }        return conf + out;
+        conf += r < .7 ? "<rect x=\"-1.8\" y=\"-.9\" width=\"" + (2.6 + rnd() * 2).toFixed(1) + "\" height=\"1.8\" fill=\"" + CC[(rnd() * CC.length) | 0] + "\" transform=\"translate(" + cx.toFixed(1) + " " + cy.toFixed(1) + ") rotate(" + (rnd() * 180 | 0) + ") scale(" + (BIG * .85).toFixed(2) + ")\" opacity=\".9\"/>"
+          : "<circle cx=\"" + cx.toFixed(1) + "\" cy=\"" + cy.toFixed(1) + "\" r=\"" + (1.1 + rnd() * .9).toFixed(1) + "\" fill=\"" + CC[(rnd() * CC.length) | 0] + "\"/>";
+      }
+      return conf + out;
     },
     stpat: function (W) {   // a vine of shamrocks
       var G = W < 600 ? 20 : 24, n = Math.ceil(W / G) + 1, s = "", cord = "M0 4";
@@ -6198,8 +6236,9 @@ window.lfcCarouselMotion = function () {
     }
   };
   if (top && barFor[hol]) {
-    var box = document.createElement("div"); box.className = "hx-bar"; box.setAttribute("aria-hidden", "true"); top.appendChild(box);
-    var lastW = 0, drawBar = function () { var W = top.clientWidth; if (W === lastW) return; lastW = W; box.innerHTML = "<svg viewBox=\"0 0 " + W + " 30\" width=\"" + W + "\" height=\"30\"><g transform=\"translate(0 8)\">" + barFor[hol](W) + "</g></svg>"; };
+    var box = document.createElement("div"); box.className = "hx-bar" + (hol === "newyear" ? " tall" : ""); box.setAttribute("aria-hidden", "true"); top.appendChild(box);
+    var BH = hol === "newyear" ? 62 : 30;   // New Year's pieces are bigger and rise into the bar
+    var lastW = 0, drawBar = function () { var W = top.clientWidth; if (W === lastW) return; lastW = W; box.innerHTML = "<svg viewBox=\"0 0 " + W + " " + BH + "\" width=\"" + W + "\" height=\"" + BH + "\"><g transform=\"translate(0 " + (BH - 22) + ")\">" + barFor[hol](W) + "</g></svg>"; };
     drawBar(); window.addEventListener("resize", drawBar);
   }
 
