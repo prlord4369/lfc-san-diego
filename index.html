@@ -5704,6 +5704,9 @@ window.lfcHol = {
   src: function (n) { return "assets/holiday/" + n + ".webp"; },
   img: function (n, cb) { var i = new Image(); if (cb) i.onload = cb; i.src = this.src(n); return i; },
   ok: function (i) { return i.complete && i.naturalWidth > 0; },
+  // The same speed on every screen (owner, 2027-01-01): screens redraw 30 to 200+ times a second, so each frame moves by the time that
+  // passed. clock() gives how many steps this frame is worth, at 90 steps a second.
+  clock: function () { var last = 0; return function (t) { var k = last && t - last < 250 ? (t - last) * .09 : 1; last = t; return Math.min(4, Math.max(0, k)); }; },
   // a picture centred on x, y in an svg
   pic: function (n, x, y, w, h, rot, more) {
     return "<image href=\"" + this.src(n) + "\" x=\"" + (-w / 2).toFixed(1) + "\" y=\"" + (-h / 2).toFixed(1) + "\" width=\"" + w.toFixed(1) + "\" height=\"" + h.toFixed(1) + "\" transform=\"translate(" + x.toFixed(1) + " " + y.toFixed(1) + ") rotate(" + (rot || 0).toFixed(0) + ")\"" + (more || "") + "/>"; },
@@ -5738,19 +5741,20 @@ window.lfcHol = {
         var x = W * (.08 + R() * .84), ang = R() < .3 ? (R() - .5) * .12 : (.18 + R() * .34) * (x < W / 2 ? 1 : -1) * (R() < .2 ? -1 : 1), vy = -(3.4 + R() * 1.6);
         rockets.push({ x: x, y: H + q * 25, ty: H * (.1 + R() * .45), vy: vy, vx: -vy * Math.tan(ang), arc: (R() - .5) * .004 });
       } };
-    var step = function () {
+    var step = function (d) {   // d = how many steps this frame is worth
+      var q9 = Math.pow(.99, d), q7 = Math.pow(.973, d);
       for (var r = rockets.length - 1; r >= 0; r--) {
-        var k = rockets[r]; k.y += k.vy; k.vy *= .99; k.x += k.vx; k.vx = k.vx * .99 + k.arc * -k.vy;
-        for (var e = 0; e < 2; e++) sparks.push({ x: k.x + (R() - .5), y: k.y + R() * 4, vx: (R() - .5) * .5 - k.vx * .1, vy: R() * .5, l: .55 + R() * .35, f: .028, c: "#ffc872", g: .012, n: 2, t: [k.x, k.y], ember: true });
+        var k = rockets[r]; k.y += k.vy * d; k.vy *= q9; k.x += k.vx * d; k.vx = k.vx * q9 + k.arc * -k.vy * d;
+        for (var e = 0, em = 2 * d + R() - .5; e < em; e++) sparks.push({ x: k.x + (R() - .5), y: k.y + R() * 4, vx: (R() - .5) * .5 - k.vx * .1, vy: R() * .5, l: .55 + R() * .35, f: .028, c: "#ffc872", g: .012, n: 2, t: [k.x, k.y], ember: true });
         if (k.x < -20 || k.x > W + 20) { rockets.splice(r, 1); continue; }
         if (k.y <= k.ty || k.vy > -.9) { burst(k.x, k.y); rockets.splice(r, 1); }
       }
       for (var i = sparks.length - 1; i >= 0; i--) {
-        var p = sparks[i]; p.vx *= .973; p.vy = p.vy * .973 + p.g; p.x += p.vx; p.y += p.vy; p.l -= p.f;
-        p.t.push(p.x, p.y); if (p.t.length > p.n * 2) p.t.splice(0, 2);
+        var p = sparks[i]; p.vx *= q7; p.vy = p.vy * q7 + p.g * d; p.x += p.vx * d; p.y += p.vy * d; p.l -= p.f * d;
+        p.t.push(p.x, p.y); while (p.t.length > 4 && p.t.length > p.n * 2 / Math.max(.25, pace)) p.t.splice(0, 2);
         if (p.l <= 0) sparks.splice(i, 1);
       }
-      for (var j = flashes.length - 1; j >= 0; j--) if ((flashes[j].l -= .07) <= 0) flashes.splice(j, 1);
+      for (var j = flashes.length - 1; j >= 0; j--) if ((flashes[j].l -= .07 * d) <= 0) flashes.splice(j, 1);
     };
     var line = function (t, from) { ctx.beginPath(); ctx.moveTo(t[from], t[from + 1]); for (var i = from + 2; i < t.length; i += 2) ctx.lineTo(t[i], t[i + 1]); ctx.stroke(); };
     var draw = function () {
@@ -5770,9 +5774,10 @@ window.lfcHol = {
     var size = function () {
       if (hero.clientWidth === W && hero.clientHeight === H) return;
       W = hero.clientWidth; H = hero.clientHeight; cv.width = W * dpr; cv.height = H * dpr; ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-      if (still) { sparks = []; (W < 600 ? [[.5, .14], [.93, .42], [.07, .4]] : [[.14, .24], [.86, .3], [.32, .6], [.7, .16]]).forEach(function (b) { burst(b[0] * W, b[1] * H); }); for (var i = 0; i < 38; i++) step(); draw(); }
+      if (still) { sparks = []; (W < 600 ? [[.5, .14], [.93, .42], [.07, .4]] : [[.14, .24], [.86, .3], [.32, .6], [.7, .16]]).forEach(function (b) { burst(b[0] * W, b[1] * H); }); for (var i = 0; i < 38; i++) step(1); draw(); }
     };
-    var loop = function (t) { if (!seen || document.hidden) { run = false; return; } size(); if (t > next) { launch(); next = t + 1100 + R() * 1300; } step(); draw(); requestAnimationFrame(loop); };
+    var clock = lfcHol.clock(), pace = 1;
+    var loop = function (t) { if (!seen || document.hidden) { run = false; return; } size(); var d = clock(t); pace += (d - pace) * .1; if (t > next) { launch(); next = t + 1100 + R() * 1300; } step(d); draw(); requestAnimationFrame(loop); };
     var go = function () { if (!still && !run && seen && !document.hidden) { run = true; requestAnimationFrame(loop); } };
     size(); window.addEventListener("resize", size); setInterval(size, 1000);   // the banner's height changes as data arrives
     if ("IntersectionObserver" in window) new IntersectionObserver(function (es) { seen = es[es.length - 1].isIntersecting; go(); }).observe(hero);
@@ -5792,7 +5797,7 @@ window.lfcHol = {
   if (/[?&]festive=1\b/.test(location.search)) on = true;
   if (/[?&]thanksgiving=1\b/.test(location.search)) on = false;   // testing Thanksgiving shows it on its own
   if (/[?&]july4=1\b/.test(location.search)) on = false;   // and Independence Day too
-  if (/[?&]holiday=\w/.test(location.search)) on = false;   // and the other holidays
+  if (/[?&](holiday|event)=\w/.test(location.search)) on = false;   // and the other looks
   if (!on) return;
   var still = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
 
@@ -5821,7 +5826,7 @@ window.lfcHol = {
     hero.classList.add("fx-on");
     var cv = document.createElement("canvas"); cv.className = "fx-snow"; cv.setAttribute("aria-hidden", "true");
     hero.insertBefore(cv, hero.firstChild);
-    var ctx = cv.getContext("2d"), flakes = [], W = 0, H = 0, dpr = Math.min(2, window.devicePixelRatio || 1), seen = true, run = false;
+    var ctx = cv.getContext("2d"), flakes = [], W = 0, H = 0, dpr = Math.min(2, window.devicePixelRatio || 1), seen = true, run = false, clock = lfcHol.clock(), k = 1;
     // near flakes are bigger, softer and faster; about one in nine is an ice crystal, slowly turning
     var ICE = [lfcHol.img("flake-1", function () { if (still) draw(); }), lfcHol.img("flake-2", function () { if (still) draw(); })];
     var DOT = document.createElement("canvas"); DOT.width = DOT.height = 32;
@@ -5867,7 +5872,7 @@ window.lfcHol = {
       for (var i = 0; i < flakes.length; i++) {
         var f = flakes[i];
         if (!still) {
-          f.y += f.s; f.d += .01; f.x += Math.sin(f.d) * .3; f.a += f.va;
+          f.y += f.s * k; f.d += .01 * k; f.x += Math.sin(f.d) * .3 * k; f.a += f.va * k;
           var col = Math.min(pile.length - 1, Math.max(0, Math.round(f.x / STEP)));
           if (f.y + f.r >= H - (pile[col] || 0)) { land(f); flakes[i] = f = flake(false); }
         }
@@ -5894,7 +5899,7 @@ window.lfcHol = {
         ctx.restore();
       }
     };
-    var loop = function () { if (!seen || document.hidden) { run = false; return; } size(); draw(); requestAnimationFrame(loop); };
+    var loop = function (t) { if (!seen || document.hidden) { run = false; return; } size(); k = clock(t); draw(); requestAnimationFrame(loop); };
     var go = function () { if (!still && !run && seen && !document.hidden) { run = true; requestAnimationFrame(loop); } };
     size(); window.addEventListener("resize", size); setInterval(size, 1000);   // the banner's height changes as data arrives
     if (still) draw();
@@ -5926,7 +5931,7 @@ window.lfcHol = {
   var nov1 = new Date(pt.getFullYear(), 10, 1).getDay(), tday = 1 + (4 - nov1 + 7) % 7 + 21;   // the fourth Thursday
   var on = pt.getMonth() === 10 && pt.getDate() >= tday - 3 && pt.getDate() <= Math.min(tday + 3, 30);
   if (/[?&]thanksgiving=1\b/.test(location.search)) on = true;
-  if (/[?&](july4=1|holiday=\w)/.test(location.search)) on = false;
+  if (/[?&](july4=1|holiday=\w|event=\w)/.test(location.search)) on = false;
   if (!on) return;
   var still = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
 
@@ -5966,7 +5971,7 @@ window.lfcHol = {
     hero.classList.add("tg-on");
     var cv = document.createElement("canvas"); cv.className = "tg-leaves"; cv.setAttribute("aria-hidden", "true");
     hero.insertBefore(cv, hero.firstChild);
-    var ctx = cv.getContext("2d"), leaves = [], rest = [], W = 0, H = 0, dpr = Math.min(2, window.devicePixelRatio || 1), seen = true, run = false;
+    var ctx = cv.getContext("2d"), leaves = [], rest = [], W = 0, H = 0, dpr = Math.min(2, window.devicePixelRatio || 1), seen = true, run = false, clock = lfcHol.clock(), k = 1;
     var PIC = [1, 2, 3, 4].map(function (k) { return lfcHol.img("leaf-" + k, function () { if (still) draw(); }); });
     var leaf = function (any) {
       return { x: Math.random() * W, y: any ? Math.random() * H : -14, r: 7 + Math.random() * 6, s: .35 + Math.random() * .55,
@@ -5998,7 +6003,7 @@ window.lfcHol = {
       for (var i = 0; i < leaves.length; i++) {
         var l = leaves[i];
         if (!still) {
-          l.y += l.s; l.d += .012; l.x += Math.sin(l.d) * .6; l.a += l.va + Math.sin(l.d) * .01; l.f += .03;
+          l.y += l.s * k; l.d += .012 * k; l.x += Math.sin(l.d) * .6 * k; l.a += (l.va + Math.sin(l.d) * .01) * k; l.f += .03 * k;
           if (l.y >= H - 6) {
             if (rest.length < maxRest()) rest.push(restAt(l.x, l.c, l.r));
             leaves[i] = l = leaf(false);
@@ -6008,7 +6013,7 @@ window.lfcHol = {
       }
       ctx.globalAlpha = 1;
     };
-    var loop = function () { if (!seen || document.hidden) { run = false; return; } size(); draw(); requestAnimationFrame(loop); };
+    var loop = function (t) { if (!seen || document.hidden) { run = false; return; } size(); k = clock(t); draw(); requestAnimationFrame(loop); };
     var go = function () { if (!still && !run && seen && !document.hidden) { run = true; requestAnimationFrame(loop); } };
     size(); window.addEventListener("resize", size); setInterval(size, 1000);
     if (still) draw();
@@ -6032,9 +6037,9 @@ window.lfcHol = {
    "Reduce motion": a few still bursts. Test any day with ?july4=1 (which also switches the festive look off). */
 (function () {
   var pt = new Date(new Date().toLocaleString("en-US", { timeZone: "America/Los_Angeles" }));
-  var on = pt.getMonth() === 6 && pt.getDate() <= 5;
+  var on = pt.getMonth() === 6 && pt.getDate() <= 5 && pt.getDate() !== 3;   // July 3 is Diogo Jota's day (owner, 2027-01-01)
   if (/[?&]july4=1\b/.test(location.search)) on = true;
-  if (/[?&](thanksgiving=1|holiday=\w)/.test(location.search)) on = false;
+  if (/[?&](thanksgiving=1|holiday=\w|event=\w)/.test(location.search)) on = false;
   if (!on) return;
 
   // bunting: still swags of blue / white / red fabric hanging from the title bar's bottom edge, a rosette where they meet
@@ -6090,7 +6095,7 @@ window.lfcHol = {
   else if (M === 2 && D >= 14 && D <= 17) hol = "stpat";
   else if ((M === 11 && D === 31) || (M === 0 && D <= 2)) hol = "newyear";
   var tm = /[?&]holiday=(halloween|remember|birthday|stpat|newyear)\b/.exec(location.search); if (tm) hol = tm[1];
-  else if (/[?&](festive|thanksgiving|july4)=1\b/.test(location.search)) hol = "";   // testing one of those shows it on its own
+  else if (/[?&](festive|thanksgiving|july4)=1\b|[?&]event=\w/.test(location.search)) hol = "";   // testing one of those shows it on its own
   if (!hol) return;
   var SPARK = "M12 1.5c.8 5.6 2.4 8.4 10.5 10.5-8.1 2.1-9.7 4.9-10.5 10.5-.8-5.6-2.4-8.4-10.5-10.5C9.6 9.9 11.2 7.1 12 1.5z";
   var still = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -6258,29 +6263,30 @@ window.lfcHol = {
       while (items.length < want) items.push(make[hol](true)); items.length = want;
       if (still) draw(false);
     };
-    var draw = function (move) {
+    var clock = lfcHol.clock();
+    var draw = function (move) {   // move = how many steps this frame is worth
       ctx.clearRect(0, 0, W, H);
       for (var i = 0; i < items.length; i++) {
         var o = items[i];
         if (hol === "halloween") {
-          if (move) { o.x += o.dir * o.s; o.wob += .02; o.y += Math.sin(o.wob) * .5; o.ph += o.fs; if (o.x < -45 || o.x > W + 45) items[i] = o = make.halloween(false); }
+          if (move) { o.x += o.dir * o.s * move; o.wob += .02 * move; o.y += Math.sin(o.wob) * .5 * move; o.ph += o.fs * move; if (o.x < -45 || o.x > W + 45) items[i] = o = make.halloween(false); }
           var beat = still ? .1 : Math.sin(o.ph), im = PICS[beat > .4 ? 0 : beat > -.35 ? 1 : 2], bw = o.r * 2.1;   // wings up, level, down; the body dips as they rise
           if (lfcHol.ok(im)) { ctx.save(); ctx.translate(o.x, o.y + beat * 2.5); ctx.rotate(Math.sin(o.wob) * .12 * o.dir); ctx.drawImage(im, -bw / 2, -bw * .35, bw, bw * im.naturalHeight / im.naturalWidth); ctx.restore(); }
         } else if (hol === "birthday") {
-          if (move) { o.y += o.s; o.a += o.va; o.f += .08; o.d += .02; o.x += Math.sin(o.d) * .5; if (o.y > H + 10) items[i] = o = make.birthday(false); }
+          if (move) { o.y += o.s * move; o.a += o.va * move; o.f += .08 * move; o.d += .02 * move; o.x += Math.sin(o.d) * .5 * move; if (o.y > H + 10) items[i] = o = make.birthday(false); }
           var fc = Math.cos(o.f);   // foil paper: it flashes as it turns to the light and darkens as it turns away
           ctx.save(); ctx.translate(o.x, o.y); ctx.rotate(o.a); ctx.scale(1, Math.max(.12, Math.abs(fc))); ctx.globalAlpha = .95; ctx.fillStyle = o.c; ctx.fillRect(-o.w / 2, -o.h / 2, o.w, o.h);
           ctx.fillStyle = fc > 0 ? "rgba(255,255,255," + (fc * fc * .6).toFixed(2) + ")" : "rgba(40,20,0," + (-fc * .32).toFixed(2) + ")"; ctx.fillRect(-o.w / 2, -o.h / 2, o.w, o.h);
           ctx.fillStyle = "rgba(255,255,255,.45)"; ctx.fillRect(-o.w / 2, -o.h / 2, o.w * .28, o.h); ctx.restore();
         } else {
-          if (move) { o.y += o.s; o.a += o.va; o.d += .012; o.f += .025; o.x += Math.sin(o.d) * .5; if (o.y > H + 14) items[i] = o = make.stpat(false); }
+          if (move) { o.y += o.s * move; o.a += o.va * move; o.d += .012 * move; o.f += .025 * move; o.x += Math.sin(o.d) * .5 * move; if (o.y > H + 14) items[i] = o = make.stpat(false); }
           var sh = PICS[o.c], sw = o.r * 2.3;
           if (lfcHol.ok(sh)) { ctx.save(); ctx.translate(o.x, o.y); ctx.rotate(o.a); ctx.scale(Math.max(.28, Math.abs(Math.cos(o.f))), 1); ctx.globalAlpha = .95; ctx.drawImage(sh, -sw / 2, -sw / 2, sw, sw * sh.naturalHeight / sh.naturalWidth); ctx.restore(); }
         }
       }
       ctx.globalAlpha = 1;
     };
-    var loop = function () { if (!seen || document.hidden) { run = false; return; } size(); draw(true); requestAnimationFrame(loop); };
+    var loop = function (t) { if (!seen || document.hidden) { run = false; return; } size(); draw(clock(t)); requestAnimationFrame(loop); };
     var go = function () { if (!still && !run && seen && !document.hidden) { run = true; requestAnimationFrame(loop); } };
     size(); window.addEventListener("resize", size); setInterval(size, 1000);
     if ("IntersectionObserver" in window) new IntersectionObserver(function (es) { seen = es[es.length - 1].isIntersecting; go(); }).observe(hero);
@@ -6312,7 +6318,7 @@ window.lfcHol = {
       rx.clearRect(0, 0, RW, RH);
       for (var i = 0; i < petals.length; i++) {
         var p = petals[i];
-        if (move) { p.y += p.s; p.a += p.va; p.d += .01; p.f += .02; p.x += Math.sin(p.d) * .35; if (p.y > RH + 10) petals[i] = p = petal(false); }
+        if (move) { p.y += p.s * move; p.a += p.va * move; p.d += .01 * move; p.f += .02 * move; p.x += Math.sin(p.d) * .35 * move; if (p.y > RH + 10) petals[i] = p = petal(false); }
         rx.save(); rx.translate(p.x, p.y); rx.rotate(p.a); rx.scale(Math.max(.3, Math.abs(Math.cos(p.f))), 1);
         var im = PET[p.k], w = p.r * 3; if (lfcHol.ok(im)) { rx.shadowColor = "rgba(0,0,0,.5)"; rx.shadowBlur = 3; rx.drawImage(im, -w / 2, -w * .4, w, w * im.naturalHeight / im.naturalWidth); } rx.restore();
       }
@@ -6329,7 +6335,8 @@ window.lfcHol = {
       drawRow();
       if (still || !rrun) rdraw(false);
     };
-    var rloop = function () { if (!rseen || document.hidden) { rrun = false; return; } rdraw(true); requestAnimationFrame(rloop); };
+    var rclock = lfcHol.clock();
+    var rloop = function (t) { if (!rseen || document.hidden) { rrun = false; return; } rdraw(rclock(t)); requestAnimationFrame(rloop); };
     var rgo = function () { if (!still && !rrun && rseen && !document.hidden) { rrun = true; requestAnimationFrame(rloop); } };
     rsize(); window.addEventListener("resize", rsize); setInterval(rsize, 1000);   // the banner's height changes as data arrives
     if ("IntersectionObserver" in window) new IntersectionObserver(function (es) { rseen = es[es.length - 1].isIntersecting; rgo(); }).observe(hero);
@@ -6361,6 +6368,134 @@ window.lfcHol = {
     }[hol];
     var g = document.createElement("p"); g.className = "hx-greet " + hol; g.innerHTML = icon + text;
     h.parentNode.insertBefore(g, h);
+  }
+})();
+</script>
+<script>
+/* More looks (owner, 2027-01-01, from mockups/new-events/), classes "ev-*", San Diego date. Fixed days: Valentine's Feb 11-13, Bob Paisley
+   Feb 14 (his statue, photo by Phil Nash, CC BY-SA 4.0: keep the credit), Hillsborough Apr 15, Cinco de Mayo May 3-5, Diogo Jota July 3
+   (the July 4 look leaves that day to him). From data.json: a trophy for a week after it's won (data.trophy, set by find_trophy in
+   update.py), Final Day and Opening Day (3 days before Liverpool's last / first league game to the day after), European nights (the day of
+   a Champions League game at Anfield). One look at a time: a dated look wins, but a trophy takes over the greeting of a cheerful one.
+   Remembrance days stay quiet: nothing moves. "Reduce motion": everything still. Test any day with ?event=valentine | paisley | hills |
+   cinco | jota | euro | opening | final | trophy-lc | trophy-fa | trophy-pl | trophy-ucl (switches the other looks off). */
+(function () {
+  var PILLS = ".fx-greet,.tg-greet,.j4-greet,.hx-greet,.ev-greet";
+  var ymd = function (d) { return new Intl.DateTimeFormat("en-CA", { timeZone: "America/Los_Angeles", year: "numeric", month: "2-digit", day: "2-digit" }).format(d); };
+  var today = ymd(new Date()), md = today.slice(5), test = /[?&]event=(valentine|paisley|hills|cinco|jota|euro|opening|final|trophy)(?:-(lc|fa|pl|ucl))?\b/.exec(location.search);
+  var fixed = md >= "02-11" && md <= "02-13" ? "valentine" : md === "02-14" ? "paisley" : md === "04-15" ? "hills" : md >= "05-03" && md <= "05-05" ? "cinco" : md === "07-03" ? "jota" : "";
+  if (/[?&](festive|thanksgiving|july4)=1\b|[?&]holiday=\w/.test(location.search)) return;   // testing one of those shows it on its own
+  if (test) { look(test[1], test[2] || "lc"); return; }
+  if (fixed) look(fixed);
+  if (/^(paisley|hills|jota)$/.test(fixed) || document.querySelector(".hx-greet.remember")) return;
+  fetch("data.json", { cache: "no-cache" }).then(function (r) { return r.json(); }).then(function (d) {
+    var num = function (s) { return Date.parse(s + "T12:00:00Z") / 864e5; }, now = num(today), t = d.trophy, busy = !!document.querySelector(PILLS);
+    if (t && now >= num(t.date) && now - num(t.date) <= 7) { look("trophy", t.cup, busy); return; }
+    if (busy) return;
+    var all = (d.results || []).map(function (g) { return { day: g.date, comp: g.comp, ha: g.ha }; }).concat((d.fixtures || []).filter(function (f) { return !f.dateTbc; }).map(function (f) { return { day: ymd(new Date(f.kickoff)), comp: f.comp, ha: f.ha }; }));
+    var season = function (s) { return +s.slice(0, 4) - (s.slice(5, 7) < "07" ? 1 : 0); }, last = {};
+    // the first and last league game of each season whose 38 games are all known
+    all.forEach(function (g) { if (g.comp === "Premier League") (last[season(g.day)] = last[season(g.day)] || []).push(g.day); });
+    var near = function (day) { return now >= num(day) - 3 && now <= num(day) + 1; }, ev = "";
+    Object.keys(last).forEach(function (s) { var L = last[s].sort(); if (L.length < 38) return; if (near(L[L.length - 1])) ev = "final"; else if (near(L[0])) ev = "opening"; });
+    if (!ev && all.some(function (g) { return g.day === today && g.ha === "H" && /^Champions League/.test(g.comp) && !(md >= "05-15" && md <= "06-30"); })) ev = "euro";
+    if (ev) look(ev);
+  }).catch(function () {});
+
+  function look(ev, cup, cardOnly) {
+    var still = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches, top = document.querySelector("header.top"), hero = document.getElementById("top"), h = document.getElementById("welcome-h"), R = Math.random;
+    if (!top || !hero || !h) return;
+    var CUP = { lc: ["cup-lc", "Carabao Cup winners!"], fa: ["cup-fa", "FA Cup winners!"], pl: ["cup-league", "Premier League champions!"], ucl: ["cup-ucl", "Champions of Europe!"] }[cup] || [];
+    var dark = function (p) { return [["euro", "169,188,255"], ["opening", "127,214,143"], ["final", "255,138,155"], ["cinco", "255,156,203"], ["valentine", "255,154,181"]].map(function (q) { return p + " .ev-" + q[0] + "{color:rgb(" + q[1] + ");background:rgba(" + q[1] + ",.13)}"; }).join(""); };
+    var css = document.createElement("style"); css.textContent = [
+      ".ev-bar{position:absolute;left:0;right:0;top:100%;height:0;pointer-events:none;z-index:1}.ev-bar svg{position:absolute;left:0;top:-40px;display:block;overflow:visible;filter:drop-shadow(0 1px 1.5px rgba(0,0,0,.45))}",
+      ".ev-sway{animation:ev-sway 4.2s ease-in-out infinite;transform-box:fill-box;transform-origin:50% 0}@keyframes ev-sway{0%,100%{transform:rotate(-3.2deg)}50%{transform:rotate(3.2deg)}}",
+      ".ev-flap{animation:ev-flap 2.6s ease-in-out infinite;transform-box:fill-box;transform-origin:0 50%}@keyframes ev-flap{0%,100%{transform:scaleX(1)}50%{transform:scaleX(.86) skewY(3deg)}}",
+      ".ev-lamp{animation:ev-lamp 5s ease-in-out infinite}@keyframes ev-lamp{0%,100%{opacity:.95}50%{opacity:.7}}",
+      "@media (prefers-reduced-motion:reduce){.ev-sway,.ev-flap,.ev-lamp{animation:none}}",
+      ".ev-greet{display:inline-flex;align-items:center;gap:8px;margin:0 0 8px;padding:5px 12px 4px;border-radius:999px;font:700 .76rem/1.3 var(--font-body);letter-spacing:.07em;text-transform:uppercase}.ev-greet img{width:24px;height:24px;margin:-3px 0;object-fit:contain;flex:none}",
+      "@media(max-width:480px){.ev-greet{font-size:.66rem;letter-spacing:.03em;padding-inline:10px}}",
+      ".ev-euro{color:#1b2f8f;background:rgba(27,47,143,.11)}.ev-opening{color:#1b6b2a;background:rgba(40,140,60,.13)}.ev-final{color:#a10d24;background:rgba(200,16,46,.1)}.ev-cinco{color:#a31763;background:rgba(255,79,160,.14)}.ev-valentine{color:#b0174a;background:rgba(255,110,150,.16)}",
+      ".ev-card{display:flex;align-items:center;gap:14px;margin:0 0 16px;padding:13px 16px;border-radius:8px;text-align:left}.ev-card img{flex:none;object-fit:contain}.ev-card b{display:block;font:800 1.5rem/1.05 var(--font-display);letter-spacing:.01em}.ev-card span{display:block;font-size:.9rem;line-height:1.4;margin-top:3px}",
+      ".ev-card.quiet{background:#1f1f23;color:#f3f1ee}.ev-card.quiet img{width:46px;height:58px}.ev-card.quiet b{font-size:1.35rem}",
+      ".ev-num{flex:none;font:800 3.9rem/.9 var(--font-display);padding-right:14px;border-right:1px solid rgba(255,255,255,.3)}.ev-card.quiet.wide{gap:10px;padding:10px 16px 8px 12px}.ev-card.quiet.wide img{width:88px;height:126px}.ev-card small{display:block;margin-top:6px;font-size:.68rem;line-height:1.3;opacity:.72}.ev-card small a{color:inherit}",
+      ".ev-card.win{background:linear-gradient(120deg,#fff6d8,#f8dc8c 55%,#ecbb4a);color:#3a2703;box-shadow:inset 0 0 0 2px #c98f1f}.ev-card.win img{width:74px;height:84px}",
+      ".ev-card.quiet{border:1px solid rgba(255,255,255,.14)}",
+      dark(":root[data-theme=\"dark\"]"), "@media(prefers-color-scheme:dark){" + dark(":root:not([data-theme=\"light\"])") + "}",
+      "#top.ev-quiet{background:linear-gradient(135deg,#3b1a20 0 35%,#1b1b1f 78%)!important}#top.ev-quiet .xpin *{animation:none!important}",
+      "#top.ev-win{box-shadow:inset 0 0 0 3px #e8b23a}#top.ev-night{background:linear-gradient(180deg,#1b0910,#5d0f1c 62%,#8a1426)!important}#top.ev-pitch{background:linear-gradient(135deg,#8f1022 0 40%,var(--opp,#16506f) 78%)}",
+      ".ev-fx{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:0}#top.ev-on .wrap{z-index:1}"].join("\n"); document.head.appendChild(css);
+    var pic = lfcHol.pic.bind(lfcHol), G = function (cls, d, s) { return "<g class=\"" + cls + "\" style=\"animation-delay:-" + d.toFixed(2) + "s\">" + s + "</g>"; };
+    // a picture hung at (x, y) by its top edge, swaying from there
+    var hang = function (n, x, y, w, h, i) { return "<g transform=\"translate(" + x.toFixed(1) + " " + y.toFixed(1) + ")\">" + G("ev-sway", (i * .83) % 4.2, pic(n, 0, h / 2, w, h, 0)) + "</g>"; };
+    var cord = function (W, g, dip, y0) { var s = "M0 " + y0; for (var x = 0; x < W + g; x += g) s += " Q" + (x + g / 2) + " " + (y0 + dip * 2) + " " + (x + g) + " " + y0; return s; };
+
+    // 1. along the title bar's bottom edge (y = 40 is the edge itself; the "Next" line's text starts about y = 53 to 57)
+    var bars = {
+      trophy: function (W, ph) { var w = W / Math.max(3, Math.round(W / (ph ? 92 : 118))), s = ""; for (var x = 0; x < W - 1; x += w) s += pic("goldswag", x + w / 2, 43.5, w + 1, ph ? 13 : 14.5, 0, " preserveAspectRatio=\"none\""); for (x = 0; x < W + 1; x += w) s += pic("bow", x, 42, 21, 15, 0); return s; },
+      euro: function (W, ph) { var s = "<defs><radialGradient id=\"ev-gl\"><stop offset=\"0\" stop-color=\"#fff\" stop-opacity=\".85\"/><stop offset=\".35\" stop-color=\"#dfeaff\" stop-opacity=\".38\"/><stop offset=\"1\" stop-color=\"#cfe0ff\" stop-opacity=\"0\"/></radialGradient></defs>", n = Math.max(3, Math.round(W / (ph ? 78 : 128))), w = W / n;
+        for (var i = 0; i < n; i++) { var x = (i + .5) * w; s += G("ev-lamp", i * 1.1, "<ellipse cx=\"" + x + "\" cy=\"43\" rx=\"32\" ry=\"19\" fill=\"url(#ev-gl)\"/>") + pic("lamps", x, 43, 20, 18.9, 180); } return "<path d=\"M0 38.5H" + W + "\" stroke=\"#343a44\" stroke-width=\"2.4\"/><path d=\"M0 37.9H" + W + "\" stroke=\"#a9b3c2\" stroke-width=\".7\"/>" + s; },
+      opening: function (W, ph) { var s = "", w = ph ? 90 : 112; for (var x = 0; x < W; x += w) s += pic("turf", x + w / 2, 42, w + 1.5, 16, 0, " preserveAspectRatio=\"none\""); var g = ph ? 150 : 236, a = ph ? 205 : 300, b = W - (ph ? 70 : 250), k = 0;
+        for (x = a; x < b; x += g / 2, k++) s = (k % 2 ? "<g transform=\"translate(" + x + " 0)\">" + pic("corner", 0, 23, 37, 36, 0) + "</g>" : pic("ball", x, 33.5, 15, 15, k * 47)) + s; return s; },
+      final: function (W, ph) { var g = ph ? 31 : 40, s = lfcHol.stem(cord(W, g * 4, 1.6, 33), "#4b4038", "#d9cdbb", "#fff", 1.5); for (var i = 0, x = g / 2; x < W + 10; x += g, i++) { var m = i % 4, dp = 3.2 * (1 - Math.pow((m + .5 - 2) / 2, 2)) * .5; s += hang("scarf-" + [1, 2, 1, 3][m], x, 32 + dp, ph ? 8 : 9, ph ? 15.5 : 17, i); } return s; },
+      cinco: function (W, ph) { var w = ph ? 24 : 29, s = lfcHol.stem(cord(W, w * 5, 1.5, 31.5), "#5f5240", "#efe4cc", "#fff", 1.3), C = ["pink", "teal", "yellow", "green", "purple"]; for (var i = 0, x = w / 2; x < W + 12; x += w, i++) { var m = i % 5, dp = 3 * (1 - Math.pow((m + .5 - 2.5) / 2.5, 2)) * .5; s += hang("papel-" + C[i % 5], x, 31.1 + dp, w - 3, (w - 3) * .7, i); } return s; },
+      valentine: function (W, ph) { var g = ph ? 24 : 30, s = lfcHol.stem(cord(W, g * 4, 2, 38), "#8d3350", "#ffc4d3", "#fff", 1.4); for (var i = 0, x = g / 2; x < W + 10; x += g, i++) { var m = i % 4, dp = 4 * (1 - Math.pow((m + .5 - 2) / 2, 2)) * .5; s += m === 0 ? pic("rose", x, 41 + dp, 19, 17, 0) : hang("heart-" + (m === 2 ? "white" : "pink"), x, 38 + dp, 12, 11, i); } return s; }
+    };
+    if (bars[ev] && !cardOnly) { var box = document.createElement("div"); box.className = "ev-bar"; box.setAttribute("aria-hidden", "true"); top.appendChild(box); var bw = 0, bar = function () { var W = top.clientWidth; if (W === bw) return; bw = W; box.innerHTML = "<svg width=\"" + W + "\" height=\"70\" viewBox=\"0 0 " + W + " 70\">" + bars[ev](W, W < 600) + "</svg>"; }; bar(); addEventListener("resize", bar); }
+
+    // 2. the next-match banner
+    if (!cardOnly) hero.classList.add("ev-on"); var cls = { hills: "ev-quiet", paisley: "ev-quiet", jota: "ev-quiet", trophy: "ev-win", euro: "ev-night", opening: "ev-pitch" }[ev]; if (cls && !cardOnly) hero.classList.add(cls);
+    if (cls !== "ev-quiet" && !cardOnly) {
+      var cv = document.createElement("canvas"); cv.className = "ev-fx"; cv.setAttribute("aria-hidden", "true"); hero.insertBefore(cv, hero.firstChild);
+      var c = cv.getContext("2d"), W = 0, H = 0, dpr = Math.min(2, devicePixelRatio || 1), P = {}, T = 0, it = [], clock = lfcHol.clock();
+      var img = function (n) { return P[n] || (P[n] = lfcHol.img(n, function () { if (still) draw(0); })); };
+      var put = function (n, x, y, w, a, sx, sy) { var i = img(n); if (!lfcHol.ok(i)) return; var h = w * i.naturalHeight / i.naturalWidth; c.save(); c.translate(x, y); c.rotate(a || 0); c.scale(sx == null ? 1 : sx, sy == null ? 1 : sy); c.drawImage(i, -w / 2, -h / 2, w, h); c.restore(); };
+      var puffs = [0, 1, 2].map(function () { var q = document.createElement("canvas"); q.width = q.height = 256; var x = q.getContext("2d"); for (var i = 0; i < 46; i++) { var a = R() * 6.28, d = Math.sqrt(R()) * 74, r = 22 + R() * 34, X = 128 + Math.cos(a) * d, Y = 128 + Math.sin(a) * d * .8, l = Y < 120 ? "255,120,110" : "205,26,44", k = x.createRadialGradient(X, Y, 0, X, Y, r); k.addColorStop(0, "rgba(" + l + ",.16)"); k.addColorStop(1, "rgba(" + l + ",0)"); x.fillStyle = k; x.fillRect(0, 0, 256, 256); } return q; });
+      var fall = function (any, o) { o.x = R() * W; o.y = any ? R() * H : -16; o.a = R() * 6.28; o.d = R() * 6.28; o.f = R() * 6.28; return o; };
+      var make = {
+        trophy: function (any) { var tape = R() < .4; return fall(any, { s: .8 + R() * .9, tape: tape, w: tape ? 3 : 4 + R() * 3, h: tape ? 34 + R() * 34 : 7 + R() * 4, va: (R() - .5) * (tape ? .012 : .1), c: ["#f7c948", "#ffffff", "#ffe9a8", "#e0a526"][R() * 4 | 0] }); },
+        euro: function (any) { var i = { x: R() * (W + 260) - 130, y: H - R() * R() * H * .5, r: 120 + R() * 150, k: R() * 3 | 0, a: R() * 6.28, va: (R() - .5) * .0022, s: .12 + R() * .3, l: any ? R() : 0, f: .0011 + R() * .0009 }; return i; },
+        opening: function () { return { x: -30, v: 1.15, wait: 30 }; },
+        final: function (any) { return fall(any, { s: .6 + R() * .7, w: 4 + R() * 3, h: 6 + R() * 4, va: (R() - .5) * .09, c: ["#ffffff", "#ffd45c", "#ffe4e6"][R() * 3 | 0] }); },
+        cinco: function (any) { return fall(any, { s: .5 + R() * .6, fl: R() < .3 ? 1 + (R() * 2 | 0) : 0, w: 5 + R() * 4, h: 5 + R() * 4, va: (R() - .5) * .05, c: ["#ff5cab", "#21cfc4", "#ffd23c", "#5fd268", "#b083f0", "#ffa047"][R() * 6 | 0] }); },
+        valentine: function (any) { return fall(any, { s: .35 + R() * .5, n: R() < .16 ? "heart-white" : "rpetal-" + (R() < .6 ? 1 : 2), w: 11 + R() * 8, va: (R() - .5) * .025 }); }
+      }, per = { trophy: 9500, final: 14000, cinco: 15000, valentine: 17000 };
+      var size = function () { if (hero.clientWidth === W && hero.clientHeight === H) return; W = hero.clientWidth; H = hero.clientHeight; cv.width = W * dpr; cv.height = H * dpr; c.setTransform(dpr, 0, 0, dpr, 0, 0); var n = ev === "opening" ? 1 : ev === "euro" ? (W < 720 ? 20 : 34) : Math.max(10, Math.round(W * H / per[ev])); it = []; while (it.length < n) it.push(make[ev](true)); if (still) draw(0); };
+      var paper = function (o) { var q = Math.cos(o.f); c.save(); c.translate(o.x, o.y); c.rotate(o.a); c.scale(1, Math.max(.15, Math.abs(q))); c.fillStyle = o.c; c.fillRect(-o.w / 2, -o.h / 2, o.w, o.h); c.fillStyle = q > 0 ? "rgba(255,255,255," + q * q * .5 + ")" : "rgba(50,20,0," + -q * .3 + ")"; c.fillRect(-o.w / 2, -o.h / 2, o.w, o.h); c.restore(); };
+      var tape = function (o) { c.save(); c.translate(o.x, o.y); c.rotate(Math.sin(o.a) * .5); var n = 16, L = o.h; for (var i = 0; i < n; i++) { var u = i / n, v = (i + 1) / n, p = o.f + u * 7, q = Math.cos(p), x0 = Math.sin(p) * 5, x1 = Math.sin(o.f + v * 7) * 5; c.beginPath(); c.moveTo(x0, (u - .5) * L); c.lineTo(x1, (v - .5) * L + .6); c.lineWidth = 1 + 2.6 * Math.abs(q); c.strokeStyle = o.c; c.stroke(); c.strokeStyle = q > 0 ? "rgba(255,255,255," + q * .5 + ")" : "rgba(70,35,0," + -q * .42 + ")"; c.stroke(); } c.restore(); };
+      var heldRow = function () { var g = W < 720 ? 62 : 78; for (var i = 0, x = g * .3; x < W + 30; x += g, i++) put("held-" + (i % 2 + 1), x, H - 11 + Math.sin(T * .022 + i * 1.9) * 2.4, g * .8, Math.sin(T * .018 + i * 2.3) * .09); };
+      var beam = function (x, y, a, len, wd) { c.save(); c.translate(x, y); c.rotate(a); var k = c.createLinearGradient(0, 0, 0, len); k.addColorStop(0, "rgba(235,243,255,.34)"); k.addColorStop(.5, "rgba(225,236,255,.1)"); k.addColorStop(1, "rgba(220,232,255,0)"); c.fillStyle = k; c.beginPath(); c.moveTo(-9, 0); c.lineTo(9, 0); c.lineTo(wd, len); c.lineTo(-wd, len); c.fill(); c.restore(); };
+      var draw = function (k) {
+        c.clearRect(0, 0, W, H); T += k; c.globalAlpha = 1; var ph = W < 720;
+        if (ev === "opening") {   // freshly mown stripes in perspective, a touchline, and a ball that rolls by
+          var hz = H * .34, vx = W / 2, n = ph ? 12 : 20; for (var s = 0; s < n; s++) { var u0 = (s / n - .5) * 3.4, u1 = ((s + 1) / n - .5) * 3.4, g = c.createLinearGradient(0, hz, 0, H); g.addColorStop(0, "rgba(40,120,52,0)"); g.addColorStop(.6, s % 2 ? "rgba(48,140,62,.34)" : "rgba(26,94,42,.42)"); g.addColorStop(1, s % 2 ? "rgba(64,164,76,.86)" : "rgba(32,112,48,.9)"); c.fillStyle = g; c.beginPath(); c.moveTo(vx + u0 * W * .42, hz); c.lineTo(vx + u1 * W * .42 + .5, hz); c.lineTo(vx + u1 * W + .5, H); c.lineTo(vx + u0 * W, H); c.fill(); }
+          c.fillStyle = "rgba(255,255,255,.85)"; c.fillRect(0, H - 5, W, 2.5);
+          var b = it[0], r = 9; if (still) b.x = W * .2; else if (b.wait > 0) b.wait -= k; else { b.x += b.v * k; if (b.x > W + 30) { b.x = -30; b.wait = 260; } } c.fillStyle = "rgba(0,20,0,.4)"; c.beginPath(); c.ellipse(b.x + 3, H - 5, r * 1.05, 2.6, 0, 0, 7); c.fill(); put("ball", b.x, H - 5 - r, r * 2, b.x / r); return; }
+        if (ev === "euro") {
+          var ex = ph ? 24 : Math.max(46, W / 2 - 590), y0 = ph ? 34 : 46, sw = Math.sin(T * .006) * .05; c.globalCompositeOperation = "lighter"; [[1, -.62], [1, -.3], [-1, .62], [-1, .3]].forEach(function (q, i) { beam(q[0] > 0 ? ex : W - ex, y0, q[1] + sw * (i % 2 ? 1 : -1), H * 1.15, ph ? 70 : 130); });
+          [ex, W - ex].forEach(function (x) { var g = c.createRadialGradient(x, y0, 0, x, y0, ph ? 60 : 100); g.addColorStop(0, "rgba(255,255,255,.75)"); g.addColorStop(.3, "rgba(220,233,255,.28)"); g.addColorStop(1, "rgba(210,226,255,0)"); c.fillStyle = g; c.fillRect(x - 100, y0 - 100, 200, 200); }); c.globalCompositeOperation = "source-over"; put("lamps", ex, y0 + 8, ph ? 34 : 54); put("lamps", W - ex, y0 + 8, ph ? 34 : 54);
+          for (var i = 0; i < it.length; i++) { var o = it[i]; o.x += o.s * k; o.y -= .13 * k; o.a += o.va * k; o.r += .05 * k; o.l += o.f * k; if (o.l >= 1 || o.x > W + 240) it[i] = o = make.euro(false); c.globalAlpha = Math.sin(Math.PI * Math.min(1, o.l)) * (ph ? .42 : .5); c.save(); c.translate(o.x, o.y); c.rotate(o.a); c.drawImage(puffs[o.k], -o.r, -o.r, 2 * o.r, 2 * o.r); c.restore(); } c.globalAlpha = 1; return; }
+        for (i = 0; i < it.length; i++) { o = it[i]; o.y += o.s * k; o.a += o.va * k; o.d += .016 * k; o.f += (o.tape ? .035 : ev === "valentine" ? .02 : .05) * k; o.x += Math.sin(o.d) * .5 * k; if (o.y > H + 30) it[i] = o = make[ev](false);
+          if (o.tape) tape(o); else if (o.n) put(o.n, o.x, o.y, o.w, o.a, o.n[0] === "h" ? 1 : Math.max(.3, Math.abs(Math.cos(o.f)))); else if (o.fl) put("pflower-" + o.fl, o.x, o.y, 17, o.a, Math.max(.45, Math.abs(Math.cos(o.f * .4)))); else paper(o); }
+        if (ev === "final") heldRow();
+      };
+      var seen = true, run = false;   // paused while off screen or in the background
+      var loop = function (t) { if (!seen || document.hidden) { run = false; return; } size(); draw(clock(t)); requestAnimationFrame(loop); };
+      var go = function () { if (!still && !run && seen && !document.hidden) { run = true; requestAnimationFrame(loop); } };
+      size(); setInterval(size, 1000); if (still) draw(0);
+      if ("IntersectionObserver" in window) new IntersectionObserver(function (es) { seen = es[es.length - 1].isIntersecting; go(); }).observe(hero);
+      document.addEventListener("visibilitychange", go);
+      go();
+    }
+
+    // 3. above the welcome heading
+    var I = function (n) { return n[0] === "#" ? "<strong class=\"ev-num\">" + n.slice(1) + "</strong>" : "<img src=\"" + lfcHol.src(n) + "\" alt=\"\">"; }, el;
+    var card = { paisley: ["quiet wide", "paisley", "Remembering Bob Paisley", "Liverpool manager, 1974 &ndash; 1983<br>Six league titles &middot; Three European Cups</span><small>Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Paisley_cu,_Bob_Paisley_statue,_Anfield.jpg\" target=\"_blank\" rel=\"noopener\">Phil Nash, CC BY-SA 4.0</a></small><span>"], hills: ["quiet", "#97", "We remember", "Hillsborough &middot; April 15, 1989<br>You'll Never Walk Alone"], jota: ["quiet", "shirt20", "Remembering Diogo Jota &middot; Forever our No. 20", "And his brother, Andr&eacute; Silva &middot; July 3, 2025<br>You'll Never Walk Alone"], trophy: ["win", CUP[0], CUP[1], "Congratulations, Reds, from all of us at LFC San Diego"] }[ev];
+    var line = { euro: ["ball", "European night at Anfield"], opening: ["ball", "Welcome back, Reds! The new season is here"], final: ["scarf-1", "Thanks for a great season, Reds"], cinco: ["pflower-1", "Happy Cinco de Mayo from LFC San Diego"], valentine: ["heart-red", "Happy Valentine's Day from LFC San Diego"] }[ev];
+    if (card) { el = document.createElement("div"); el.className = "ev-card " + card[0]; el.innerHTML = I(card[1]) + "<div><b>" + card[2] + "</b><span>" + card[3] + "</span></div>"; }
+    else { el = document.createElement("p"); el.className = "ev-greet ev-" + ev; el.innerHTML = I(line[0]) + line[1]; }
+    if (cardOnly) { var was = document.querySelector(PILLS); if (was) was.remove(); }
+    h.parentNode.insertBefore(el, h);
   }
 })();
 </script>
