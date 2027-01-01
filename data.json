@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T15:31:18Z",
+  "updated": "2027-01-01T17:31:05Z",
   "venue": {
     "name": "Whiskey Girl",
     "address": "702 Fifth Ave (at G St), Gaslamp Quarter, San Diego, CA 92101",
@@ -1472,20 +1472,22 @@
     {
       "date": "2027-01-01",
       "source": "Liverpool Echo",
-      "title": "Bradley Barcola, Virgil van Dijk and Cody Gakpo injury latest as Andoni Iraola offers Liverpool update",
-      "summary": "Andoni Iraola provides a number of Liverpool fitness updates before the Premier League clash at home to Coventry City on Saturday",
-      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/bradley-barcola-virgil-van-dijk-35126241",
-      "amp": true
+      "title": "Five players guaranteed to miss Liverpool vs Coventry and new doubt after illness ravages squad",
+      "summary": "The Liverpool squad is being stretched by injury and illness ahead of a busy run of games",
+      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-team-news-coventry-barcola-35127244",
+      "amp": true,
+      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35112220.ece/ALTERNATES/s615/21_GettyImages-2310817403.jpg",
+      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35112220.ece/ALTERNATES/s1200/21_GettyImages-2310817403.jpg"
     },
     {
       "date": "2027-01-01",
       "source": "Liverpool Echo",
-      "title": "Andoni Iraola drops Federico Chiesa exit hint and makes Liverpool transfer window statement",
-      "summary": "Andoni Iraola provides an update on the future of Federico Chiesa amid reports the Italy international could be on his way back to his homeland",
-      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/andoni-iraola-drops-federico-chiesa-35125706",
+      "title": "Trey Nyoni question speaks volumes as Liverpool have a clear lesson to learn",
+      "summary": "Our Liverpool fans' jury deliver their first verdicts of 2027 as they look back on the win at Aston Villa and the visit of Coventry City",
+      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/trey-nyoni-question-speaks-volumes-35125547",
       "amp": true,
-      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35126031.ece/ALTERNATES/s615/0_GettyImages-2312319787.jpg",
-      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35126031.ece/ALTERNATES/s1200/0_GettyImages-2312319787.jpg"
+      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35125629.ece/ALTERNATES/s615/0_GettyImages-2311481135.jpg",
+      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35125629.ece/ALTERNATES/s1200/0_GettyImages-2311481135.jpg"
     },
     {
       "date": "2026-12-31",
@@ -2960,8 +2962,8 @@
   },
   "fullUpdated": "2027-01-01T12:17:06Z",
   "health": {
-    "football-data.org": "2027-01-01T15:31:08Z",
-    "News feeds": "2027-01-01T15:31:16Z",
+    "football-data.org": "2027-01-01T17:30:53Z",
+    "News feeds": "2027-01-01T17:30:59Z",
     "Claude": "2027-01-01T12:17:06Z"
   },
   "cups": {
