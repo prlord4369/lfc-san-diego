@@ -1,12 +1,12 @@
 {
-  "updated": "2027-01-01T20:01:08Z",
+  "updated": "2027-01-01T21:48:10Z",
   "venue": {
     "name": "Whiskey Girl",
     "address": "702 Fifth Ave (at G St), Gaslamp Quarter, San Diego, CA 92101",
     "map": "https://www.google.com/maps/search/?api=1&query=Whiskey+Girl+702+Fifth+Ave+San+Diego+CA"
   },
   "standing": {
-    "position": "4th",
+    "position": "5th",
     "competition": "Premier League",
     "record": "P18 W9 D6 L3 · 33 pts"
   },
@@ -407,6 +407,17 @@
       },
       {
         "pos": 4,
+        "team": "Leeds United",
+        "p": 19,
+        "w": 9,
+        "d": 6,
+        "l": 4,
+        "gf": 30,
+        "ga": 14,
+        "pts": 33
+      },
+      {
+        "pos": 5,
         "team": "Liverpool",
         "p": 18,
         "w": 9,
@@ -415,17 +426,6 @@
         "gf": 29,
         "ga": 19,
         "pts": 33
-      },
-      {
-        "pos": 5,
-        "team": "Leeds United",
-        "p": 19,
-        "w": 8,
-        "d": 7,
-        "l": 4,
-        "gf": 27,
-        "ga": 14,
-        "pts": 31
       },
       {
         "pos": 6,
@@ -506,17 +506,6 @@
       },
       {
         "pos": 13,
-        "team": "Everton",
-        "p": 19,
-        "w": 4,
-        "d": 8,
-        "l": 7,
-        "gf": 18,
-        "ga": 25,
-        "pts": 20
-      },
-      {
-        "pos": 14,
         "team": "Nottingham Forest",
         "p": 18,
         "w": 4,
@@ -524,6 +513,17 @@
         "l": 7,
         "gf": 19,
         "ga": 25,
+        "pts": 19
+      },
+      {
+        "pos": 14,
+        "team": "Everton",
+        "p": 19,
+        "w": 4,
+        "d": 7,
+        "l": 8,
+        "gf": 18,
+        "ga": 28,
         "pts": 19
       },
       {
@@ -2962,8 +2962,8 @@
   },
   "fullUpdated": "2027-01-01T12:17:06Z",
   "health": {
-    "football-data.org": "2027-01-01T20:00:52Z",
-    "News feeds": "2027-01-01T20:01:06Z",
+    "football-data.org": "2027-01-01T21:47:58Z",
+    "News feeds": "2027-01-01T21:48:06Z",
     "Claude": "2027-01-01T12:17:06Z"
   },
   "cups": {
