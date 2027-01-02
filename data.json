@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T01:09:25Z",
+  "updated": "2027-01-02T03:39:22Z",
   "venue": {
     "name": "Whiskey Girl",
     "address": "702 Fifth Ave (at G St), Gaslamp Quarter, San Diego, CA 92101",
@@ -596,16 +596,6 @@
     "week": 19,
     "weeks": 38,
     "next": {
-      "Leeds United": {
-        "ko": "2027-01-01T20:00:00Z",
-        "opp": "Everton",
-        "ha": "H"
-      },
-      "Everton": {
-        "ko": "2027-01-01T20:00:00Z",
-        "opp": "Leeds United",
-        "ha": "A"
-      },
       "Brighton & Hove Albion": {
         "ko": "2027-01-02T12:30:00Z",
         "opp": "Manchester United",
@@ -2962,8 +2952,8 @@
   },
   "fullUpdated": "2027-01-01T12:17:06Z",
   "health": {
-    "football-data.org": "2027-01-02T01:09:17Z",
-    "News feeds": "2027-01-02T01:09:21Z",
+    "football-data.org": "2027-01-02T03:39:08Z",
+    "News feeds": "2027-01-02T03:39:15Z",
     "Claude": "2027-01-01T12:17:06Z"
   },
   "cups": {
