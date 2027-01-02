@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T23:31:09Z",
+  "updated": "2027-01-02T01:09:25Z",
   "venue": {
     "name": "Whiskey Girl",
     "address": "702 Fifth Ave (at G St), Gaslamp Quarter, San Diego, CA 92101",
@@ -365,10 +365,10 @@
         "espn": true
       }
     ],
-    "checked": "2027-01-01"
+    "checked": "2027-01-02"
   },
   "table": {
-    "asof": "2027-01-01",
+    "asof": "2027-01-02",
     "source": "Premier League",
     "url": "https://www.premierleague.com/en/tables",
     "rows": [
@@ -1607,7 +1607,7 @@
     }
   ],
   "clTable": {
-    "asof": "2027-01-01",
+    "asof": "2027-01-02",
     "source": "UEFA",
     "url": "https://www.uefa.com/uefachampionsleague/standings/",
     "rows": [
@@ -2097,7 +2097,7 @@
         "big": "assets/club/gallery/1nooFS74KndHa9YGcfERu2LT1jEcYoH0X-1600.jpg"
       }
     ],
-    "checked": "2027-01-01"
+    "checked": "2027-01-02"
   },
   "venues": {
     "whiskeygirl": {
@@ -2958,12 +2958,12 @@
       }
     ],
     "headlinesFor": "2027-01",
-    "checked": "2027-01-01"
+    "checked": "2027-01-02"
   },
   "fullUpdated": "2027-01-01T12:17:06Z",
   "health": {
-    "football-data.org": "2027-01-01T23:30:57Z",
-    "News feeds": "2027-01-01T23:31:03Z",
+    "football-data.org": "2027-01-02T01:09:17Z",
+    "News feeds": "2027-01-02T01:09:21Z",
     "Claude": "2027-01-01T12:17:06Z"
   },
   "cups": {
@@ -3443,7 +3443,7 @@
       ],
       "scan": {
         "SF": {
-          "on": "2027-01-01",
+          "on": "2027-01-02",
           "days": [
             "20270112",
             "20270113",
@@ -3844,7 +3844,7 @@
       "done": [],
       "scan": {
         "R3": {
-          "on": "2027-01-01",
+          "on": "2027-01-02",
           "days": [
             "20270108",
             "20270109",
