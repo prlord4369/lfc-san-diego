@@ -91,6 +91,27 @@
      ]
     }
    ]
+  },
+  {
+   "id": "crystal-palace-home-premier-league-2026-27",
+   "v": "6e384505",
+   "img": "crystal-palace-home-premier-league-2026-27-6e384505.jpg",
+   "kickoff": "2027-01-16T15:00:00Z",
+   "opp": "Crystal Palace",
+   "ha": "H",
+   "title": "Liverpool v Crystal Palace · Sat, Jan 16, 7:00 AM PST",
+   "line": "Watch with us at Whiskey Girl, 702 Fifth Ave, Gaslamp Quarter. Premier League, Anfield.",
+   "due": "2027-01-14T22:00:00Z",
+   "ig": true,
+   "on": {
+    "when": "Sat, Jan 16, 7:00 AM PST",
+    "tv": "",
+    "bar": "Whiskey Girl",
+    "street": "702 Fifth Ave, Gaslamp Quarter",
+    "closed": false,
+    "ground": "Anfield",
+    "msg": "Week 21"
+   }
   }
  ],
  "credits": [
