@@ -6432,6 +6432,9 @@ window.lfcHol = {
       ".ev-lamp{animation:ev-lamp 5s ease-in-out infinite}@keyframes ev-lamp{0%,100%{opacity:.95}50%{opacity:.7}}",
       "@media (prefers-reduced-motion:reduce){.ev-sway,.ev-flap,.ev-lamp{animation:none}}",
       ".ev-greet{display:inline-flex;align-items:center;gap:8px;margin:0 0 8px;padding:5px 12px 4px;border-radius:999px;font:700 .76rem/1.3 var(--font-body);letter-spacing:.07em;text-transform:uppercase}.ev-greet img{width:24px;height:24px;margin:-3px 0;object-fit:contain;flex:none}",
+      "#top.ev-on>.xpin.lg{translate:0 calc(var(--s38,0px) / -2)}#top .ev-38{position:relative;z-index:1;padding:13px 16px 22px;text-align:center;color:#fff;background:rgba(38,4,12,.8);border-top:1px solid rgba(255,255,255,.22)}.ev-38 .t{font:800 1.05rem/1.3 var(--font-display);letter-spacing:.08em;text-transform:uppercase;color:#f5c65a}.ev-38 .n b{font:800 2rem/1.15 var(--font-display)}.ev-38 .n small{font:600 .9rem/1.3 var(--font-body);color:#ead9d6;margin-left:10px}",
+      ".ev-38 .g{display:grid;grid-template-columns:repeat(38,1fr);gap:3px;max-width:1100px;margin:10px auto 0}.ev-38 i{height:30px;border-radius:3px;background:rgba(255,255,255,.13);font:800 1rem/30px var(--font-display);color:transparent}.ev-38 i.on{color:#fff}.ev-38 i.W{background:#1b8a43}.ev-38 i.D{background:#73777e}.ev-38 i.L{background:#17090c;box-shadow:inset 0 0 0 1px rgba(255,255,255,.45)}.ev-38 i.next{box-shadow:inset 0 0 0 2px #f5c65a}.ev-38 i.now{position:relative;z-index:1;transform:scale(1.35,1.5);box-shadow:0 0 16px rgba(255,255,255,.75)}",
+      "@media(max-width:720px){.ev-38 .g{grid-template-columns:repeat(19,1fr)}.ev-38 i{height:24px;font-size:.85rem;line-height:24px}.ev-38 .n b{display:block;font-size:1.5rem;white-space:nowrap}.ev-38 .n small{margin:0}}@media(max-width:360px){.ev-38 .n b{font-size:1.25rem}}",
       "@media(max-width:480px){.ev-greet{font-size:.66rem;letter-spacing:.03em;padding-inline:10px}}",
       ".ev-euro{color:#1b2f8f;background:rgba(27,47,143,.11)}.ev-opening{color:#1b6b2a;background:rgba(40,140,60,.13)}.ev-final{color:#a10d24;background:rgba(200,16,46,.1)}.ev-cinco{color:#a31763;background:rgba(255,79,160,.14)}.ev-valentine{color:#b0174a;background:rgba(255,110,150,.16)}",
       ".ev-card{display:flex;align-items:center;gap:14px;margin:0 0 16px;padding:13px 16px;border-radius:8px;text-align:left}.ev-card img{flex:none;object-fit:contain}.ev-card b{display:block;font:800 1.5rem/1.05 var(--font-display);letter-spacing:.01em}.ev-card span{display:block;font-size:.9rem;line-height:1.4;margin-top:3px}",
@@ -6471,11 +6474,9 @@ window.lfcHol = {
       var fall = function (any, o) { o.x = R() * W; o.y = any ? R() * H : -16; o.a = R() * 6.28; o.d = R() * 6.28; o.f = R() * 6.28; return o; };
       var make = {
         trophy: function (any) { var tape = R() < .4; return fall(any, { s: .8 + R() * .9, tape: tape, w: tape ? 3 : 4 + R() * 3, h: tape ? 34 + R() * 34 : 7 + R() * 4, va: (R() - .5) * (tape ? .012 : .1), c: ["#f7c948", "#ffffff", "#ffe9a8", "#e0a526"][R() * 4 | 0] }); },
-        opening: function () { return { x: -30, v: 1.15, wait: 30 }; },
-        final: function (any) { return fall(any, { s: .6 + R() * .7, w: 4 + R() * 3, h: 6 + R() * 4, va: (R() - .5) * .09, c: ["#ffffff", "#ffd45c", "#ffe4e6"][R() * 3 | 0] }); },
         cinco: function (any) { return fall(any, { s: .5 + R() * .6, fl: R() < .3 ? 1 + (R() * 2 | 0) : 0, w: 5 + R() * 4, h: 5 + R() * 4, va: (R() - .5) * .05, c: ["#ff5cab", "#21cfc4", "#ffd23c", "#5fd268", "#b083f0", "#ffa047"][R() * 6 | 0] }); },
         valentine: function (any) { return fall(any, { s: .35 + R() * .5, n: R() < .16 ? "heart-white" : "rpetal-" + (R() < .6 ? 1 : 2), w: 11 + R() * 8, va: (R() - .5) * .025 }); }
-      }, per = { trophy: 9500, final: 14000, cinco: 15000, valentine: 17000 };
+      }, per = { trophy: 9500, cinco: 15000, valentine: 17000 };
       // European night (owner, 2027-01-02, from mockups/euro-smoke/; it was soft red blurs creeping across): flares lit along the
       // banner's bottom edge, smoke pouring off them and sparks. Computers: the smoke blows across to the right. Phones: in
       // from both sides, or half of it would leave the screen at once.
@@ -6488,17 +6489,86 @@ window.lfcHol = {
         flares.forEach(function (f) { if (R() < (ph ? .45 : .35) * k) sparks.push({ x: f.x, y: H - 16, vx: (R() - .5) * 2.4, vy: -1 - R() * 2.2, l: 0 }); });
         for (i = sparks.length - 1; i >= 0; i--) { o = sparks[i]; o.x += o.vx * k; o.y += o.vy * k; o.vy += .05 * k; o.l += .025 * k; if (o.l >= 1) sparks.splice(i, 1); }
       };
-      var size = function () { if (hero.clientWidth === W && hero.clientHeight === H) return; var oldW = W, dh = hero.clientHeight - H; W = hero.clientWidth; H = hero.clientHeight; cv.width = W * dpr; cv.height = H * dpr; c.setTransform(dpr, 0, 0, dpr, 0, 0); if (ev === "euro") { if (W === oldW) smoke.concat(sparks).forEach(function (o) { o.y += dh; }); else light(); if (still) draw(0); return; } var n = ev === "opening" ? 1 : Math.max(10, Math.round(W * H / per[ev])); it = []; while (it.length < n) it.push(make[ev](true)); if (still) draw(0); };
+      var size = function () { if (hero.clientWidth === W && hero.clientHeight === H) return; var oldW = W, dh = hero.clientHeight - H; W = hero.clientWidth; H = hero.clientHeight; cv.width = W * dpr; cv.height = H * dpr; c.setTransform(dpr, 0, 0, dpr, 0, 0); if (ev === "euro") { if (W === oldW) smoke.concat(sparks).forEach(function (o) { o.y += dh; }); else light(); if (still) draw(0); return; } var n = ev === "opening" || ev === "final" ? 0 : Math.max(10, Math.round(W * H / per[ev])); it = []; while (it.length < n) it.push(make[ev](true)); if (still) draw(0); };
       var paper = function (o) { var q = Math.cos(o.f); c.save(); c.translate(o.x, o.y); c.rotate(o.a); c.scale(1, Math.max(.15, Math.abs(q))); c.fillStyle = o.c; c.fillRect(-o.w / 2, -o.h / 2, o.w, o.h); c.fillStyle = q > 0 ? "rgba(255,255,255," + q * q * .5 + ")" : "rgba(50,20,0," + -q * .3 + ")"; c.fillRect(-o.w / 2, -o.h / 2, o.w, o.h); c.restore(); };
       var tape = function (o) { c.save(); c.translate(o.x, o.y); c.rotate(Math.sin(o.a) * .5); var n = 16, L = o.h; for (var i = 0; i < n; i++) { var u = i / n, v = (i + 1) / n, p = o.f + u * 7, q = Math.cos(p), x0 = Math.sin(p) * 5, x1 = Math.sin(o.f + v * 7) * 5; c.beginPath(); c.moveTo(x0, (u - .5) * L); c.lineTo(x1, (v - .5) * L + .6); c.lineWidth = 1 + 2.6 * Math.abs(q); c.strokeStyle = o.c; c.stroke(); c.strokeStyle = q > 0 ? "rgba(255,255,255," + q * .5 + ")" : "rgba(70,35,0," + -q * .42 + ")"; c.stroke(); } c.restore(); };
-      var heldRow = function () { var g = W < 720 ? 62 : 78; for (var i = 0, x = g * .3; x < W + 30; x += g, i++) put("held-" + (i % 2 + 1), x, H - 11 + Math.sin(T * .022 + i * 1.9) * 2.4, g * .8, Math.sin(T * .018 + i * 2.3) * .09); };
       var beam = function (x, y, a, len, wd) { c.save(); c.translate(x, y); c.rotate(a); var k = c.createLinearGradient(0, 0, 0, len); k.addColorStop(0, "rgba(235,243,255,.34)"); k.addColorStop(.5, "rgba(225,236,255,.1)"); k.addColorStop(1, "rgba(220,232,255,0)"); c.fillStyle = k; c.beginPath(); c.moveTo(-9, 0); c.lineTo(9, 0); c.lineTo(wd, len); c.lineTo(-wd, len); c.fill(); c.restore(); };
+        // Opening Day's net: knots joined by cords. The ball drags out a pocket, the cords go tight, then it snaps back and hangs still
+      var net = {}, TAU = 6.2832, goal = function (k, ph) {
+        var s = net, D = ph ? 520 : 820, R1 = ph ? 23 : 36, i, j, n, q;
+        c.strokeStyle = "rgba(255,255,255,.32)"; c.lineWidth = 1.5; c.beginPath(); c.ellipse(W / 2, H * .34, W * .1, H * .04, 0, 0, TAU); c.stroke(); c.beginPath(); c.moveTo(0, H * .34); c.lineTo(W, H * .34); c.stroke();
+        if (!s.X || s.hh !== H) { var g = ph ? 17 : Math.max(23, W / 64); s.hh = H; s.C = Math.round(W / g); s.R = Math.round(H / g); s.gx = W / s.C; s.gy = H / s.R; n = (s.C + 1) * (s.R + 1); ["X", "Y", "Z", "U", "V", "Q", "A", "B"].forEach(function (a) { s[a] = new Float32Array(n); });
+          for (j = 0; j <= s.R; j++) for (i = 0; i <= s.C; i++) { q = j * (s.C + 1) + i; s.A[q] = s.X[q] = i * s.gx; s.B[q] = s.Y[q] = j * s.gy; } s.t = 0; s.n = 0; s.b = null; s.acc = 0; s.calm = 91; }
+        var spots = ph ? [[.11, .43], [.885, .72], [.12, .72], [.89, .42]] : W < 1280 ? [[.1, .3], [.9, .62], [.105, .66], [.9, .3]] : [[.27, .28], [.73, .62], [.08, .3], [.725, .25], [.27, .62], [.93, .34]], p = spots[s.n % spots.length], tx = p[0] * W, ty = p[1] * H, x0 = W * (.5 + (p[0] < .5 ? .09 : -.09)), y0 = H * .34, FL = 58, N = s.C + 1;
+        var step = function () {
+          s.t++; var b = s.b;
+          if (s.t === FL) { var dx = tx - x0; b = s.b = { x: tx, y: ty, z: -R1, vx: W < 1280 ? 0 : dx * .006, vy: (ty - y0) * .008, vz: ph ? 7.5 : 12, a: 0, sp: .12, g: 0 }; }
+          if (b) { b.g++; var deep = b.z + R1; if (deep > 0) { b.vz -= deep * (b.vz > 0 ? .0135 : .006); b.vx *= .93; b.vy *= .95; if (b.vz < 0) b.vz *= .9; } else if (b.vz < 0) b.vz *= .9; b.vy += b.g > 12 ? .11 : 0; b.x += b.vx; b.y += b.vy; b.z += b.vz; if (b.y > H - R1 - 3) { b.y = H - R1 - 3; b.vy = b.vy > 1.2 ? -b.vy * .38 : 0; b.vx += (p[0] < .5 ? 1 : -1) * .012; b.sp = b.vx / R1; } b.a += b.sp; b.sp *= .985; if (s.t > 250) { s.t = -20; s.n++; s.b = null; } }
+          if (b) s.calm = 0; else if (++s.calm > 90) return;   // hanging still: nothing to work out
+      var X = s.X, Y = s.Y, Z = s.Z, n = X.length, q, r, i, j, m;
+          for (q = 0; q < n; q++) { s.U[q] = (s.U[q] + (s.A[q] - X[q]) * .005) * .85; s.V[q] = (s.V[q] + (s.B[q] - Y[q]) * .005) * .85; s.Q[q] = (s.Q[q] - Z[q] * .0035) * .86; }
+          var ox = s.ox || (s.ox = new Float32Array(n)), oy = s.oy || (s.oy = new Float32Array(n)), oz = s.oz || (s.oz = new Float32Array(n)); if (ox.length !== n) { ox = s.ox = new Float32Array(n); oy = s.oy = new Float32Array(n); oz = s.oz = new Float32Array(n); }
+          ox.set(X); oy.set(Y); oz.set(Z); for (q = 0; q < n; q++) { X[q] += s.U[q]; Y[q] += s.V[q]; Z[q] += s.Q[q]; }
+          var cord = function (q, r, L) { var dx = X[r] - X[q], dy = Y[r] - Y[q], dz = Z[r] - Z[q], d = Math.sqrt(dx * dx + dy * dy + dz * dz); if (d > L) { var f = (d - L) / d * .47; X[q] += dx * f; Y[q] += dy * f; Z[q] += dz * f; X[r] -= dx * f; Y[r] -= dy * f; Z[r] -= dz * f; } };
+          var pin = function () { for (var i = 0; i < N; i++) { X[i] = s.A[i]; Y[i] = s.B[i]; Z[i] = 0; } for (var j = 0; j <= s.R; j++) { var q = j * N; X[q] = s.A[q]; Y[q] = s.B[q]; Z[q] = 0; q += N - 1; X[q] = s.A[q]; Y[q] = s.B[q]; Z[q] = 0; } };
+          var push = function () { if (!b) return; var R2 = R1 * 1.04, a0 = Math.max(0, Math.floor((b.x - R2) / s.gx) - 2), a1 = Math.min(s.C, a0 + Math.ceil(2 * R2 / s.gx) + 4), rr = R2 * R2; for (var j = 0; j <= s.R; j++) for (var i = a0; i <= a1; i++) { var q = j * N + i, dx = X[q] - b.x, dy = Y[q] - b.y, d = dx * dx + dy * dy; if (d < rr) { var z = b.z + Math.sqrt(rr - d); if (Z[q] < z) Z[q] = z; } } };
+          push(); for (m = 0; m < 14; m++) { for (j = 0; j <= s.R; j++) for (i = 0; i < N; i++) { q = j * N + i; if (i < N - 1) cord(q, q + 1, s.gx); if (j < s.R) cord(q, q + N, s.gy); } pin(); push(); }
+          for (q = 0; q < n; q++) { s.U[q] = X[q] - ox[q]; s.V[q] = Y[q] - oy[q]; s.Q[q] = Z[q] - oz[q]; }
+        };
+        if (still) put("ball", W * (ph ? .12 : .1), H - R1 - 3, R1 * 2, .4); s.acc += Math.min(k, 6); while (s.acc >= 1) { s.acc--; step(); }
+        // the ball: flying in, then in the net (things nearer to you are drawn bigger)
+        var b = s.b; if (!b && s.t > 0) { var u = s.t / FL, z = u * u, bx = x0 + (tx - x0) * (z * .8 + u * .2) + Math.sin(u * 3.14) * (p[0] < .5 ? -1 : 1) * W * .03, by = y0 + (ty - y0) * z - Math.sin(u * 3.14) * H * .2, br = 2.5 + (R1 * D / (D + R1) - 2.5) * z; c.fillStyle = "rgba(0,25,5,.3)"; c.beginPath(); c.ellipse(bx, H * .34 + H * .61 * z, br, br * .25, 0, 0, TAU); c.fill(); put("ball", bx, by, br * 2, s.t * .2); }
+        var f = function (x, y, z) { var m = D / (D - Math.min(z, D * .6)), cx = b ? b.x * (W < 1280 ? 1 : .8) + (W < 1280 ? 0 : W * .1) : W / 2, cy = b ? b.y * .8 + H * .1 : H / 2; f.x = cx + (x - cx) * m; f.y = cy + (y - cy) * m; f.m = m; };
+        if (b) { f(b.x, b.y, b.z); c.globalAlpha = s.t > 225 ? Math.max(0, (250 - s.t) / 25) : 1; put("ball", f.x, f.y, R1 * 2 * f.m, b.a + FL * .2); c.globalAlpha = 1; }
+        var PX = s.PX && s.PX.length === s.X.length ? s.PX : (s.PX = new Float32Array(s.X.length)), PY = s.PY && s.PY.length === PX.length ? s.PY : (s.PY = new Float32Array(PX.length)); for (q = 0; q < PX.length; q++) { f(s.X[q], s.Y[q], s.Z[q]); PX[q] = f.x; PY[q] = f.y; }
+        c.lineJoin = "round"; c.lineWidth = ph ? 1 : 1.25; c.strokeStyle = "rgba(255,255,255,.27)"; c.beginPath(); for (j = 0; j <= s.R; j++) for (i = 0; i < N; i++) { q = j * N + i; if (i) c.lineTo(PX[q], PY[q]); else c.moveTo(PX[q], PY[q]); } for (i = 0; i < N; i++) for (j = 0; j <= s.R; j++) { q = j * N + i; if (j) c.lineTo(PX[q], PY[q]); else c.moveTo(PX[q], PY[q]); } c.stroke();
+        // over the ball the cords show dark
+        if (b && b.z > -R1 * .9) { f(b.x, b.y, b.z); c.save(); c.beginPath(); c.arc(f.x, f.y, R1 * f.m * .97, 0, TAU); c.clip(); c.strokeStyle = "rgba(30,34,40,.62)"; c.lineWidth = ph ? 1.2 : 1.6; c.beginPath(); for (q = 0; q < PX.length; q++) if (s.Z[q] > 2) { if (q % N < N - 1) { c.moveTo(PX[q], PY[q]); c.lineTo(PX[q + 1], PY[q + 1]); } if (q + N < PX.length) { c.moveTo(PX[q], PY[q]); c.lineTo(PX[q + N], PY[q + N]); } } c.stroke(); c.restore(); }
+        // cords pulled towards you catch more light
+        [[5, .2], [22, .26]].forEach(function (v) { c.strokeStyle = "rgba(255,255,255," + v[1] + ")"; c.lineWidth = (ph ? 1 : 1.25) + v[0] * .02; c.beginPath(); for (q = 0; q < PX.length; q++) if (s.Z[q] > v[0]) { if (q % N < N - 1) { c.moveTo(PX[q], PY[q]); c.lineTo(PX[q + 1], PY[q + 1]); } if (q + N < PX.length) { c.moveTo(PX[q], PY[q]); c.lineTo(PX[q + N], PY[q + N]); } } c.stroke(); });
+        var post = function (x, y, w, h, v) { var l = v ? c.createLinearGradient(x, 0, x + w, 0) : c.createLinearGradient(0, y, 0, y + h); l.addColorStop(0, "#b9bfc6"); l.addColorStop(.4, "#fff"); l.addColorStop(1, "#9aa1a9"); c.fillStyle = l; c.fillRect(x, y, w, h); }, pw = ph ? 6 : 10; post(0, 0, pw, H, 1); post(W - pw, 0, pw, H, 1); post(0, 0, W, pw, 0);
+      };
+      // Final Day: the whole banner is one huge flag rolling in the wind. Under the match, a strip replays the season's league
+      // games one by one (reports/season.json), then shows the tally; "reduce motion" shows the tally only
+      var FL = {}, flag = function (k, ph) {
+        var TAU = 6.2832, sin = Math.sin, cos = Math.cos, B = img("bird"), st = 4, t = T * .021, D = strip ? strip.offsetTop : H;
+        if (FL.W !== W || FL.H !== H || (!FL.bird && lfcHol.ok(B))) {
+          var w = W * 1.16 + 120, hh = H * 1.2 + W * .12, q = document.createElement("canvas"), x = q.getContext("2d"); q.width = w; q.height = hh; FL = { W: W, H: H, w: w, h: hh, q: q, bird: lfcHol.ok(B) };
+          x.fillStyle = "#bd1230"; x.fillRect(0, 0, w, hh);
+          if (FL.bird) { var bh = D * (ph ? .62 : .84), bw = Math.round(bh / 1.84), o = document.createElement("canvas"), y = o.getContext("2d"); o.width = bw; o.height = Math.round(bh); y.drawImage(B, 0, 0, o.width, o.height); y.globalCompositeOperation = "source-in"; y.fillStyle = "#f2c45a"; y.fillRect(0, 0, o.width, o.height); x.globalAlpha = .5; x.drawImage(o, (w - bw) / 2, hh / 2 - H / 2 + (D - bh) / 2); x.globalAlpha = 1; }
+          x.fillStyle = "#f2c45a"; var e = (hh - H) / 2; x.fillRect(0, e - 4, w, 7); x.fillRect(0, e + D + 6, w, 7);
+        }
+        c.fillStyle = "#4a0713"; c.fillRect(0, 0, W, H); c.save(); c.translate(W / 2, H / 2); c.rotate(-.1);
+        for (var z = 0; z < FL.w; z += st) { var u = z * .0068, a = u * 2.1 - t * 1.5 + sin(u * .9 - t * .5) * 1.3, b = u * 5.3 - t * 2.6 + sin(u * 1.7 + t * .4) * .9, l, dx = z - FL.w / 2 + sin(a + 1) * 5, dy = sin(a) * 17 + sin(b) * 5 - FL.h / 2; c.drawImage(FL.q, z, 0, Math.min(st, FL.q.width - z), FL.h, dx, dy, st + 2.4, FL.h); }
+        // light and dark of the folds: a strip one dot tall, stretched over the flag (far cheaper than a big gradient)
+        var N = 320, F = FL.f || (FL.f = document.createElement("canvas")), X = FL.x || (F.width = N, F.height = 1, FL.x = F.getContext("2d")), D1 = FL.d || (FL.d = X.createImageData(N, 1)), d = D1.data;
+        for (z = 0; z < N; z++) { u = z / N * FL.w * .0068; l = cos(u * 2.1 - t * 1.5 + sin(u * .9 - t * .5) * 1.3) * .7 + cos(u * 5.3 - t * 2.6 + sin(u * 1.7 + t * .4) * .9) * .42; var up = l > 0; d[z * 4] = up ? 255 : 40; d[z * 4 + 1] = up ? 170 : 0; d[z * 4 + 2] = up ? 150 : 8; d[z * 4 + 3] = 255 * (up ? l * .26 : -l * .55); }
+        X.putImageData(D1, 0, 0); c.drawImage(F, 0, 0, N, 1, -FL.w / 2, -FL.h / 2 - 30, FL.w, FL.h + 60);
+        c.restore(); var v = ph ? .5 : .62, g = c.createRadialGradient(0, 0, .1, 0, 0, 1); g.addColorStop(0, "rgba(96,8,26," + v + ")"); g.addColorStop(.62, "rgba(96,8,26," + v * .86 + ")"); g.addColorStop(1, "rgba(96,8,26,0)");   // darker behind the words
+        c.save(); c.translate(W / 2, D / 2); c.scale(ph ? W * .78 : Math.min(W * .4, 480), D * .74); c.fillStyle = g; c.fillRect(-1, -1, 2, 2); c.restore();
+        if (strip && !still) replay(k);
+      };
+      var strip = null, replay = null;
+      if (ev === "final") fetch("reports/season.json", { cache: "no-cache" }).then(function (r) { return r.json(); }).then(function (d) {
+        var G = d.games.filter(function (g) { return g.comp === "Premier League"; }); if (!G.length || G.length > 38) return;
+        var nth = function (n) { return n + (n % 100 > 10 && n % 100 < 14 ? "th" : ["th", "st", "nd", "rd"][n % 10] || "th"); }, many = function (x) { return G.filter(function (g) { return g.r === x; }).length; }, left = 38 - G.length;
+        var score = function (g) { return g.ha === "A" ? g.opp + " " + g.score[1] + "–" + g.score[0] + " Liverpool" : "Liverpool " + g.score[0] + "–" + g.score[1] + " " + g.opp; };
+        var end = [many("W") + " won, " + many("D") + " drawn, " + many("L") + " lost", left ? (left === 1 ? "One" : left) + " to go" : "Thank you, Reds"];
+        var el = function (tag, cls, into) { var e = document.createElement(tag); e.className = cls; into.appendChild(e); return e; };
+        strip = el("div", "ev-38", hero); strip.setAttribute("role", "img"); strip.setAttribute("aria-label", "The season, game by game: " + end.join(". "));
+        el("div", "t", strip).textContent = "The season, game by game"; var n = el("div", "n", strip), big = el("b", "", n), sm = el("small", "", n), row = el("div", "g", strip), at = -1, go = 0, cells = [];
+        for (var i = 0; i < 38; i++) { var e = el("i", "", row); if (G[i]) { e.textContent = G[i].r; e.title = score(G[i]); } cells.push(e); }
+        var show = function (i) { if (i === at) return; at = i; var done = i >= G.length; cells.forEach(function (e, j) { e.className = j < G.length ? (j <= i ? "on " + G[j].r + (j === i ? " now" : "") : "") : j === G.length && done ? "next" : ""; }); big.textContent = done ? end[0] : score(G[i]); sm.textContent = done ? end[1] : "Game " + (i + 1) + (G[i].pos ? " · " + nth(G[i].pos) : ""); };
+        replay = function (k) { go += k; var i = Math.floor(go / 58); if (i > G.length + 7) go = i = 0; show(Math.min(i, G.length)); };   // two thirds of a second a game, the tally for five
+        show(still ? G.length : 0);
+        var fit = function () { hero.style.setProperty("--s38", strip.offsetHeight + "px"); }; fit(); addEventListener("resize", fit); size();
+      }).catch(function () {});
       var draw = function (k) {
         c.clearRect(0, 0, W, H); T += k; c.globalAlpha = 1; var ph = W < 720;
-        if (ev === "opening") {   // freshly mown stripes in perspective, a touchline, and a ball that rolls by
+        if (ev === "final") { flag(k, ph); return; }
+        if (ev === "opening") {   // seen from behind the goal: freshly mown stripes in perspective, shots that hit the net (goal)
           var hz = H * .34, vx = W / 2, n = ph ? 12 : 20; for (var s = 0; s < n; s++) { var u0 = (s / n - .5) * 3.4, u1 = ((s + 1) / n - .5) * 3.4, g = c.createLinearGradient(0, hz, 0, H); g.addColorStop(0, "rgba(40,120,52,0)"); g.addColorStop(.6, s % 2 ? "rgba(48,140,62,.34)" : "rgba(26,94,42,.42)"); g.addColorStop(1, s % 2 ? "rgba(64,164,76,.86)" : "rgba(32,112,48,.9)"); c.fillStyle = g; c.beginPath(); c.moveTo(vx + u0 * W * .42, hz); c.lineTo(vx + u1 * W * .42 + .5, hz); c.lineTo(vx + u1 * W + .5, H); c.lineTo(vx + u0 * W, H); c.fill(); }
-          c.fillStyle = "rgba(255,255,255,.85)"; c.fillRect(0, H - 5, W, 2.5);
-          var b = it[0], r = 9; if (still) b.x = W * .2; else if (b.wait > 0) b.wait -= k; else { b.x += b.v * k; if (b.x > W + 30) { b.x = -30; b.wait = 260; } } c.fillStyle = "rgba(0,20,0,.4)"; c.beginPath(); c.ellipse(b.x + 3, H - 5, r * 1.05, 2.6, 0, 0, 7); c.fill(); put("ball", b.x, H - 5 - r, r * 2, b.x / r); return; }
+          goal(k, ph); return; }
         if (ev === "euro") {
           var ex = ph ? 24 : Math.max(46, W / 2 - 590), y0 = ph ? 34 : 46, sw = Math.sin(T * .006) * .05; c.globalCompositeOperation = "lighter"; [[1, -.62], [1, -.3], [-1, .62], [-1, .3]].forEach(function (q, i) { beam(q[0] > 0 ? ex : W - ex, y0, q[1] + sw * (i % 2 ? 1 : -1), H * 1.15, ph ? 70 : 130); });
           [ex, W - ex].forEach(function (x) { var g = c.createRadialGradient(x, y0, 0, x, y0, ph ? 60 : 100); g.addColorStop(0, "rgba(255,255,255,.75)"); g.addColorStop(.3, "rgba(220,233,255,.28)"); g.addColorStop(1, "rgba(210,226,255,0)"); c.fillStyle = g; c.fillRect(x - 100, y0 - 100, 200, 200); }); c.globalCompositeOperation = "source-over"; put("lamps", ex, y0 + 8, ph ? 34 : 54); put("lamps", W - ex, y0 + 8, ph ? 34 : 54);
@@ -6509,7 +6579,6 @@ window.lfcHol = {
           c.globalCompositeOperation = "source-over"; c.globalAlpha = 1; c.fillStyle = "#3a1216"; flares.forEach(function (f) { c.fillRect(f.x - 2.5, H - 14, 5, 14); }); return; }
         for (i = 0; i < it.length; i++) { o = it[i]; o.y += o.s * k; o.a += o.va * k; o.d += .016 * k; o.f += (o.tape ? .035 : ev === "valentine" ? .02 : .05) * k; o.x += Math.sin(o.d) * .5 * k; if (o.y > H + 30) it[i] = o = make[ev](false);
           if (o.tape) tape(o); else if (o.n) put(o.n, o.x, o.y, o.w, o.a, o.n[0] === "h" ? 1 : Math.max(.3, Math.abs(Math.cos(o.f)))); else if (o.fl) put("pflower-" + o.fl, o.x, o.y, 17, o.a, Math.max(.45, Math.abs(Math.cos(o.f * .4)))); else paper(o); }
-        if (ev === "final") heldRow();
       };
       var seen = true, run = false;   // paused while off screen or in the background
       var loop = function (t) { if (!seen || document.hidden) { run = false; return; } size(); draw(clock(t)); requestAnimationFrame(loop); };
