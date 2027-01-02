@@ -4955,7 +4955,7 @@ function render(data) {
   var minN = function (m) { var p = String(m).replace(/'/g, "").split("+"); return (+p[0] || 0) + (+p[1] || 0) / 100; };
   var ord = function (n) { var s = ["th", "st", "nd", "rd"], v = n % 100; return n + (s[(v - 20) % 10] || s[v] || s[0]); };
   var short = function (opp) { return (window.lfcShort || {})[opp] || opp; };
-  var cache = {}, cur = "", hasCard = false;
+  var cache = {}, cur = "", hasCard = false, asked = {};
 
   // Share icon: phones and tablets open their own share menu (WhatsApp, Messages, Instagram, Facebook, X...) with the
   // report's link; computers copy the link and say so. Nothing is posted by the site itself.
@@ -4978,6 +4978,9 @@ function render(data) {
   };
   shareBtn.addEventListener("click", function () {
     if (!share) return;
+    // r/<id> carries this game's link preview (picture, score, first line) and opens the report; without a share card
+    // yet, the report's own address
+    share.url = location.origin + location.pathname.replace(/[^/]*$/, "") + (hasCard ? "r/" : "#report-") + cur;
     var touch = window.matchMedia && matchMedia("(pointer: coarse)").matches;
     if (touch && navigator.share) { navigator.share({ title: share.title, text: share.title, url: share.url }).catch(function () { /* closed */ }); return; }
     copy(share.url).then(function () { tip("Link copied"); }, function () { tip("Copy the address from the address bar"); });
@@ -4986,16 +4989,17 @@ function render(data) {
   window.lfcReport = function (id, data) {
     cur = id;
     share = null; shareBtn.hidden = true;   // shown once the report has loaded
-    var list = data.reports || [], i = -1;
-    list.forEach(function (r, k) { if (r.id === id) i = k; });
-    var step = function (r, lab) {
-      return r ? "<a href=\"#report-" + esc(r.id) + "\" title=\"" + esc(r.comp) + "\">" + lab + "</a>" : "";
-    };
-    var p = list[i - 1], n = list[i + 1];
-    hasCard = !!(list[i] && list[i].card);
-    pager.innerHTML = i < 0 ? "" : (p ? step(p, "‹ " + (p.ha === "H" ? "v " : "@ ") + esc(short(p.opp))) : "<span>‹ First game</span>") +
-      (n ? step(n, (n.ha === "H" ? "v " : "@ ") + esc(short(n.opp)) + " ›") : "<span>Latest ›</span>");
-    if (window.lfcPinBars) window.lfcPinBars();
+    place(id, data);
+    // A page opened before this report was made (during the game, say) has the old list: read it again, or the share
+    // icon would hand out the address without the picture (2027-01-02, owner's phone after Coventry)
+    if (!hasCard && !asked[id]) {
+      asked[id] = 1;
+      fetch("reports/index.json", { cache: "no-store" }).then(function (r) { return r.ok ? r.json() : []; }).then(function (idx) {
+        if (!Array.isArray(idx) || !idx.some(function (r) { return r.id === id; })) throw 0;
+        data.reports = idx;
+        if (cur === id) place(id, data);
+      }).catch(function () { delete asked[id]; /* asked again next time it's opened */ });
+    }
     if (cache[id]) { draw(cache[id], data); return; }
     body.innerHTML = "<p class=\"rp-msg\">Loading the match report…</p>";
     fetch("reports/" + id + ".json", { cache: "no-cache" })
@@ -5006,6 +5010,20 @@ function render(data) {
         window.lfcFooterOn();
       });
   };
+
+  // Where the report is in the list: previous / next game, and whether it has a share card
+  function place(id, data) {
+    var list = data.reports || [], i = -1;
+    list.forEach(function (r, k) { if (r.id === id) i = k; });
+    var step = function (r, lab) {
+      return r ? "<a href=\"#report-" + esc(r.id) + "\" title=\"" + esc(r.comp) + "\">" + lab + "</a>" : "";
+    };
+    var p = list[i - 1], n = list[i + 1];
+    hasCard = !!(list[i] && list[i].card);
+    pager.innerHTML = i < 0 ? "" : (p ? step(p, "‹ " + (p.ha === "H" ? "v " : "@ ") + esc(short(p.opp))) : "<span>‹ First game</span>") +
+      (n ? step(n, (n.ha === "H" ? "v " : "@ ") + esc(short(n.opp)) + " ›") : "<span>Latest ›</span>");
+    if (window.lfcPinBars) window.lfcPinBars();
+  }
 
   function draw(R, data) {
     var home = R.ha === "H";
@@ -5022,10 +5040,7 @@ function render(data) {
     var isGoal = function (e) { return e.kind === "goal" || e.kind === "pen" || e.kind === "og"; };
     // What the share icon hands over: "Crystal Palace 1–3 Liverpool · Match report" (home team first) and this page's link
     var sp = function (s) { return R.score[s] + (R.pens ? " (" + R.pens[s] + ")" : ""); };
-    share = { title: (home ? "Liverpool " + sp("lfc") + "–" + sp("opp") + " " + R.opp : R.opp + " " + sp("opp") + "–" + sp("lfc") + " Liverpool") + " · Match report",
-              // r/<id> carries this game's link preview (picture, score, first line) and opens the report; without
-              // a share card yet, the report's own address
-              url: location.origin + location.pathname.replace(/[^/]*$/, "") + (hasCard ? "r/" + R.id : "#report-" + R.id) };
+    share = { title: (home ? "Liverpool " + sp("lfc") + "–" + sp("opp") + " " + R.opp : R.opp + " " + sp("opp") + "–" + sp("lfc") + " Liverpool") + " · Match report" };   // its link: see the click above
     shareBtn.hidden = false;
 
     // Score banner: home team on the left, scorers (and red cards) under each team
