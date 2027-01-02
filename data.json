@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T03:39:22Z",
+  "updated": "2027-01-02T12:16:47Z",
   "venue": {
     "name": "Whiskey Girl",
     "address": "702 Fifth Ave (at G St), Gaslamp Quarter, San Diego, CA 92101",
@@ -919,7 +919,7 @@
       "watchAt": "whiskeygirl",
       "usLocked": false,
       "us": "USA Network",
-      "usUrl": "https://www.nbcsports.com/soccer/news/premier-league-schedule-for-2026-27-season-released",
+      "usUrl": "https://www.nbcsports.com/pressbox/press-releases/u-s-captain-tyler-adams-and-bournemouth-host-fifth-place-aston-villa-this-saturday-jan-2-on-nbc-peacock-and-universo-as-premier-league-festive-fixtures-conclude",
       "h2h": [],
       "ground": {
         "name": "Anfield",
@@ -933,8 +933,8 @@
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png"
       },
       "forecast": {
-        "w": 78,
-        "d": 13,
+        "w": 76,
+        "d": 15,
         "l": 9
       }
     },
@@ -1006,8 +1006,8 @@
       "comp": "FA Cup R3",
       "opp": "Nottingham Forest",
       "ha": "A",
-      "kickoff": "2027-01-09T17:15:00Z",
       "scope": "domestic",
+      "kickoff": "2027-01-09T17:15:00Z",
       "venueClosed": false,
       "watchAt": "whiskeygirl",
       "usLocked": false,
@@ -1070,8 +1070,8 @@
       "comp": "Carabao Cup SF",
       "opp": "Crystal Palace",
       "ha": "H",
-      "kickoff": "2027-01-13T20:00:00Z",
       "scope": "domestic",
+      "kickoff": "2027-01-13T20:00:00Z",
       "venueClosed": false,
       "watchAt": "whiskeygirl",
       "usLocked": false,
@@ -1190,8 +1190,8 @@
       "comp": "Carabao Cup SF",
       "opp": "Crystal Palace",
       "ha": "A",
-      "kickoff": "2027-02-03T20:00:00Z",
       "scope": "domestic",
+      "kickoff": "2027-02-03T20:00:00Z",
       "venueClosed": false,
       "watchAt": "whiskeygirl",
       "usLocked": false,
@@ -1370,20 +1370,20 @@
     {
       "player": "Virgil van Dijk",
       "pos": "DF",
-      "status": "doubt",
+      "status": "out",
       "issue": "Knee",
-      "detail": "Van Dijk has missed the last six matches with a knee problem and posted footage of himself running at the training ground. His next step is a return to team training, so a return against Coventry is not guaranteed.",
-      "source": "This Is Anfield",
-      "url": "https://www.thisisanfield.com/2026/12/virgil-van-dijk-injury-update-axa-training-centre/",
-      "reported": "2027-01-01"
+      "detail": "Has not trained with the squad properly and has been out since early December. The head coach says it is very difficult for him to play against Coventry.",
+      "source": "Liverpool FC",
+      "url": "https://www.liverpool.com/liverpool-fc-news/features/liverpool-still-without-virgil-van-35127929",
+      "reported": "2027-01-02"
     },
     {
       "player": "Ryan Gravenberch",
       "pos": "MF",
       "status": "out",
       "issue": "Heel",
-      "detail": "Gravenberch has been sidelined since late October with a persistent heel problem and is not anticipated to feature against Coventry.",
-      "source": "Liverpool.com",
+      "detail": "Has been on the sidelines since late October with a persistent heel injury and is not anticipated to feature against Coventry.",
+      "source": "Liverpool FC",
       "url": "https://www.liverpool.com/liverpool-fc-news/features/liverpool-coventry-could-without-12-35124788",
       "reported": "2027-01-01"
     },
@@ -1392,8 +1392,8 @@
       "pos": "DF",
       "status": "out",
       "issue": "Knee",
-      "detail": "Bradley remains absent from full team training as he recovers from a significant knee injury that has kept him sidelined since last January.",
-      "source": "Liverpool.com",
+      "detail": "Remains absent from full team training while recovering from a significant knee injury that has sidelined him since last January. No return date has been confirmed.",
+      "source": "Liverpool FC",
       "url": "https://www.liverpool.com/liverpool-fc-news/features/liverpool-coventry-could-without-12-35124788",
       "reported": "2027-01-01"
     },
@@ -1402,8 +1402,8 @@
       "pos": "FW",
       "status": "out",
       "issue": "Achilles",
-      "detail": "Ekitike is working back from an Achilles problem picked up in early April and is not expected to return for at least another six weeks.",
-      "source": "Liverpool.com",
+      "detail": "Is working his way back from an Achilles problem picked up in early April and is not expected to return for at least another six weeks.",
+      "source": "Liverpool FC",
       "url": "https://www.liverpool.com/liverpool-fc-news/features/liverpool-coventry-could-without-12-35124788",
       "reported": "2027-01-01"
     },
@@ -1411,9 +1411,9 @@
       "player": "Wataru Endo",
       "pos": "MF",
       "status": "out",
-      "issue": "Muscle",
-      "detail": "Endo remains ruled out with a muscular problem sustained in early November.",
-      "source": "Liverpool.com",
+      "issue": "Muscle problem",
+      "detail": "Remains ruled out with a muscular problem sustained in early November. No return date has been confirmed.",
+      "source": "Liverpool FC",
       "url": "https://www.liverpool.com/liverpool-fc-news/features/liverpool-coventry-could-without-12-35124788",
       "reported": "2027-01-01"
     },
@@ -1431,53 +1431,63 @@
       "player": "Cody Gakpo",
       "pos": "FW",
       "status": "doubt",
-      "issue": "Fitness",
-      "detail": "Gakpo was absent for a second straight match in midweek, and no return date has been confirmed.",
-      "source": "Liverpool.com",
-      "url": "https://www.liverpool.com/liverpool-fc-news/features/liverpool-coventry-could-without-12-35124788",
-      "reported": "2027-01-01"
+      "issue": "Illness",
+      "detail": "Missed the Aston Villa win and remains uncertain for Coventry amid an illness outbreak in the squad.",
+      "source": "Liverpool FC",
+      "url": "https://www.liverpool.com/liverpool-fc-news/features/liverpool-still-without-virgil-van-35127929",
+      "reported": "2027-01-02"
     },
     {
       "player": "Bradley Barcola",
       "pos": "FW",
       "status": "doubt",
-      "issue": "Fitness",
-      "detail": "Barcola was forced off late in the Aston Villa win and faces a late fitness assessment before Coventry.",
-      "source": "Liverpool.com",
-      "url": "https://www.liverpool.com/liverpool-fc-news/features/liverpool-coventry-could-without-12-35124788",
-      "reported": "2027-01-01"
+      "issue": "Cramp",
+      "detail": "Came off at Aston Villa with what appeared to be severe cramping and is being assessed ahead of Coventry.",
+      "source": "Liverpool FC",
+      "url": "https://www.liverpool.com/liverpool-fc-news/features/liverpool-still-without-virgil-van-35127929",
+      "reported": "2027-01-02"
     },
     {
       "player": "Victor Munoz",
       "pos": "FW",
       "status": "doubt",
       "issue": "Illness",
-      "detail": "Munoz has become the latest squad member to fall ill with the sickness circulating in recent weeks, leaving his Coventry availability in doubt.",
-      "source": "Liverpool.com",
-      "url": "https://www.liverpool.com/liverpool-fc-news/features/liverpool-coventry-could-without-12-35124788",
-      "reported": "2027-01-01"
+      "detail": "Remains uncertain for the Coventry game amid an illness outbreak in the squad.",
+      "source": "Liverpool FC",
+      "url": "https://www.liverpool.com/liverpool-fc-news/features/liverpool-still-without-virgil-van-35127929",
+      "reported": "2027-01-02"
+    },
+    {
+      "player": "Milos Kerkez",
+      "pos": "DF",
+      "status": "doubt",
+      "issue": "Illness",
+      "detail": "Has returned from his one-match suspension but has been affected by a virus, so his availability for Coventry is in doubt.",
+      "source": "Liverpool FC",
+      "url": "https://www.liverpool.com/liverpool-fc-news/features/liverpool-still-without-virgil-van-35127929",
+      "reported": "2027-01-02"
     }
   ],
   "news": [
     {
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "source": "Liverpool Echo",
-      "title": "Five players guaranteed to miss Liverpool vs Coventry and new doubt after illness ravages squad",
-      "summary": "The Liverpool squad is being stretched by injury and illness ahead of a busy run of games",
-      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-team-news-coventry-barcola-35127244",
+      "title": "Rafa Benitez appointed Ipswich Town manager as ex-Liverpool and Everton boss makes shock return",
+      "summary": "Former Liverpool and Everton boss Rafa Benitez has been appointed as the new manager of Premier League basement boys Ipswich Town",
+      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/rafa-bentiez-ipswich-town-breaking-35128280",
       "amp": true,
-      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35112220.ece/ALTERNATES/s615/21_GettyImages-2310817403.jpg",
-      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35112220.ece/ALTERNATES/s1200/21_GettyImages-2310817403.jpg"
+      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35128286.ece/ALTERNATES/s615/0_GettyImages-2301177391.jpg",
+      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35128286.ece/ALTERNATES/s1200/0_GettyImages-2301177391.jpg"
     },
     {
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "source": "Liverpool Echo",
-      "title": "Trey Nyoni question speaks volumes as Liverpool have a clear lesson to learn",
-      "summary": "Our Liverpool fans' jury deliver their first verdicts of 2027 as they look back on the win at Aston Villa and the visit of Coventry City",
-      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/trey-nyoni-question-speaks-volumes-35125547",
+      "title": "Liverpool winger Kieran Morrison released from hospital after suffering heart scare",
+      "summary": "Liverpool loan winger Kieran Morrison suffered dizziness and heart palpitations during his latest appearance on loan for Sheffield Wednesday on Friday",
+      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-winger-released-hospital-after-35128097",
       "amp": true,
-      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35125629.ece/ALTERNATES/s615/0_GettyImages-2311481135.jpg",
-      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35125629.ece/ALTERNATES/s1200/0_GettyImages-2311481135.jpg"
+      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35128084.ece/ALTERNATES/s615/0_GettyImages-2292114380.jpg",
+      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35128084.ece/ALTERNATES/s1200/0_GettyImages-2292114380.jpg"
     },
     {
       "date": "2026-12-31",
@@ -2934,13 +2944,6 @@
         "url": "https://www.theguardian.com/football/2026/dec/31/january-transfer-window-2027-what-every-premier-league-club-wants"
       },
       {
-        "date": "2026-12-31T06:30Z",
-        "source": "Liverpool Echo",
-        "title": "Liverpool latest: First transfer arrival date set as Andoni Iraola gives green light to £42m deal",
-        "url": "https://www.liverpoolecho.co.uk/sport/football/transfer-news/liverpool-transfer-news-latest-january-35120518",
-        "amp": true
-      },
-      {
         "date": "2026-12-29T10:11Z",
         "source": "BBC Sport",
         "title": "Konate on Liverpool exit and wanting to become best in the world",
@@ -2950,11 +2953,11 @@
     "headlinesFor": "2027-01",
     "checked": "2027-01-02"
   },
-  "fullUpdated": "2027-01-01T12:17:06Z",
+  "fullUpdated": "2027-01-02T12:16:43Z",
   "health": {
-    "football-data.org": "2027-01-02T03:39:08Z",
-    "News feeds": "2027-01-02T03:39:15Z",
-    "Claude": "2027-01-01T12:17:06Z"
+    "football-data.org": "2027-01-02T12:15:46Z",
+    "News feeds": "2027-01-02T12:15:53Z",
+    "Claude": "2027-01-02T12:16:43Z"
   },
   "cups": {
     "lc": {
