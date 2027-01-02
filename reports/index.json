@@ -444,5 +444,22 @@
   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
   "card": true,
   "pos": "4th in the PL"
+ },
+ {
+  "id": "2027-01-02-coventry-city",
+  "date": "2027-01-02",
+  "kickoff": "2027-01-02T15:00:00Z",
+  "comp": "Premier League",
+  "opp": "Coventry City",
+  "ha": "H",
+  "score": "2-1",
+  "r": "W",
+  "scorers": [
+   "Nyoni",
+   "Mac Allister"
+  ],
+  "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
+  "card": true,
+  "pos": "3rd in the PL"
  }
 ]

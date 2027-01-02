@@ -1,27 +1,6 @@
 {
  "games": [
   {
-   "id": "coventry-city-home-premier-league-2026-27",
-   "v": "a90a8664",
-   "img": "coventry-city-home-premier-league-2026-27-a90a8664.jpg",
-   "kickoff": "2027-01-02T15:00:00Z",
-   "opp": "Coventry City",
-   "ha": "H",
-   "title": "Liverpool v Coventry City · Sat, Jan 2, 7:00 AM PST",
-   "line": "Watch with us at Whiskey Girl, 702 Fifth Ave, Gaslamp Quarter. Premier League, Anfield.",
-   "due": "2026-12-31T22:15:00Z",
-   "ig": true,
-   "on": {
-    "when": "Sat, Jan 2, 7:00 AM PST",
-    "tv": "",
-    "bar": "Whiskey Girl",
-    "street": "702 Fifth Ave, Gaslamp Quarter",
-    "closed": false,
-    "ground": "Anfield",
-    "msg": "Week 19"
-   }
-  },
-  {
    "id": "sunderland-away-premier-league-2026-27",
    "v": "04cbd2a3",
    "img": "sunderland-away-premier-league-2026-27-04cbd2a3.jpg",

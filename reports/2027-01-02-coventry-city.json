@@ -1,0 +1,554 @@
+{
+ "id": "2027-01-02-coventry-city",
+ "espn": "401879181",
+ "league": "eng.1",
+ "comp": "Premier League",
+ "kickoff": "2027-01-02T15:00:00Z",
+ "ha": "H",
+ "opp": "Coventry City",
+ "oppAbbr": "COV",
+ "oppLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
+ "ground": {
+  "name": "Anfield",
+  "city": "Liverpool",
+  "country": "England"
+ },
+ "score": {
+  "lfc": 2,
+  "opp": 1
+ },
+ "r": "W",
+ "ht": {
+  "lfc": 0,
+  "opp": 1
+ },
+ "aet": false,
+ "events": [
+  {
+   "min": "42'",
+   "side": "opp",
+   "kind": "goal",
+   "player": "Victor Torp",
+   "assist": "Jay Da Silva"
+  },
+  {
+   "min": "45'",
+   "side": "lfc",
+   "kind": "sub",
+   "player": "Trey Nyoni",
+   "off": "Jeremie Frimpong"
+  },
+  {
+   "min": "66'",
+   "side": "lfc",
+   "kind": "yellow",
+   "player": "Alexis Mac Allister"
+  },
+  {
+   "min": "67'",
+   "side": "lfc",
+   "kind": "sub",
+   "player": "Víctor Muñoz",
+   "off": "Alexander Isak"
+  },
+  {
+   "min": "67'",
+   "side": "lfc",
+   "kind": "sub",
+   "player": "Federico Chiesa",
+   "off": "Milos Kerkez"
+  },
+  {
+   "min": "68'",
+   "side": "opp",
+   "kind": "sub",
+   "player": "Tatsuhiro Sakamoto",
+   "off": "Gustavo Hamer"
+  },
+  {
+   "min": "69'",
+   "side": "lfc",
+   "kind": "goal",
+   "player": "Trey Nyoni",
+   "assist": "Florian Wirtz"
+  },
+  {
+   "min": "73'",
+   "side": "lfc",
+   "kind": "yellow",
+   "player": "Ronald Araujo"
+  },
+  {
+   "min": "80'",
+   "side": "opp",
+   "kind": "sub",
+   "player": "Ellis Simms",
+   "off": "Jack Rudoni"
+  },
+  {
+   "min": "84'",
+   "side": "lfc",
+   "kind": "sub",
+   "player": "Joe Gomez",
+   "off": "Jérémy Jacquet"
+  },
+  {
+   "min": "87'",
+   "side": "opp",
+   "kind": "yellow",
+   "player": "Tatsuhiro Sakamoto"
+  },
+  {
+   "min": "90'",
+   "side": "lfc",
+   "kind": "sub",
+   "player": "Lewis Koumas",
+   "off": "Bradley Barcola"
+  },
+  {
+   "min": "90'+1'",
+   "side": "lfc",
+   "kind": "goal",
+   "player": "Alexis Mac Allister",
+   "assist": "Dominik Szoboszlai"
+  }
+ ],
+ "stats": [
+  {
+   "label": "Possession",
+   "lfc": 77.1,
+   "opp": 22.9,
+   "unit": "%"
+  },
+  {
+   "label": "Shots",
+   "lfc": 30,
+   "opp": 14,
+   "unit": ""
+  },
+  {
+   "label": "On target",
+   "lfc": 10,
+   "opp": 4,
+   "unit": ""
+  },
+  {
+   "label": "Corners",
+   "lfc": 16,
+   "opp": 5,
+   "unit": ""
+  },
+  {
+   "label": "Pass accuracy",
+   "lfc": 89,
+   "opp": 68,
+   "unit": "%"
+  },
+  {
+   "label": "Saves",
+   "lfc": 3,
+   "opp": 8,
+   "unit": ""
+  },
+  {
+   "label": "Fouls",
+   "lfc": 11,
+   "opp": 3,
+   "unit": ""
+  },
+  {
+   "label": "Offsides",
+   "lfc": 0,
+   "opp": 3,
+   "unit": ""
+  },
+  {
+   "label": "Yellow cards",
+   "lfc": 2,
+   "opp": 1,
+   "unit": ""
+  }
+ ],
+ "lineups": {
+  "lfc": {
+   "name": "Liverpool",
+   "formation": "4-2-3-1",
+   "xi": [
+    {
+     "no": "1",
+     "name": "Becker",
+     "full": "Alisson Becker",
+     "pos": "G",
+     "place": 1
+    },
+    {
+     "no": "5",
+     "name": "Jacquet",
+     "full": "Jérémy Jacquet",
+     "pos": "CD-L",
+     "place": 6,
+     "on": {
+      "no": "2",
+      "name": "Gomez",
+      "full": "Joe Gomez",
+      "at": "84'"
+     }
+    },
+    {
+     "no": "33",
+     "name": "Araujo",
+     "full": "Ronald Araujo",
+     "pos": "CD-R",
+     "place": 5
+    },
+    {
+     "no": "6",
+     "name": "Kerkez",
+     "full": "Milos Kerkez",
+     "pos": "LB",
+     "place": 3,
+     "on": {
+      "no": "14",
+      "name": "Chiesa",
+      "full": "Federico Chiesa",
+      "at": "67'"
+     }
+    },
+    {
+     "no": "30",
+     "name": "Frimpong",
+     "full": "Jeremie Frimpong",
+     "pos": "RB",
+     "place": 2,
+     "on": {
+      "no": "42",
+      "name": "Nyoni",
+      "full": "Trey Nyoni",
+      "at": "45'"
+     }
+    },
+    {
+     "no": "7",
+     "name": "Wirtz",
+     "full": "Florian Wirtz",
+     "pos": "AM",
+     "place": 10
+    },
+    {
+     "no": "10",
+     "name": "Mac Allister",
+     "full": "Alexis Mac Allister",
+     "pos": "LM",
+     "place": 4
+    },
+    {
+     "no": "8",
+     "name": "Szoboszlai",
+     "full": "Dominik Szoboszlai",
+     "pos": "RM",
+     "place": 8
+    },
+    {
+     "no": "9",
+     "name": "Isak",
+     "full": "Alexander Isak",
+     "pos": "F",
+     "place": 9,
+     "on": {
+      "no": "23",
+      "name": "Muñoz",
+      "full": "Víctor Muñoz",
+      "at": "67'"
+     }
+    },
+    {
+     "no": "29",
+     "name": "Barcola",
+     "full": "Bradley Barcola",
+     "pos": "AM-L",
+     "place": 11,
+     "on": {
+      "no": "67",
+      "name": "Koumas",
+      "full": "Lewis Koumas",
+      "at": "90'"
+     }
+    },
+    {
+     "no": "73",
+     "name": "Ngumoha",
+     "full": "Rio Ngumoha",
+     "pos": "AM-R",
+     "place": 7
+    }
+   ],
+   "subs": [
+    {
+     "no": "2",
+     "name": "Gomez",
+     "full": "Joe Gomez",
+     "pos": "SUB",
+     "place": 0,
+     "came": {
+      "at": "84'",
+      "for": "Jacquet"
+     }
+    },
+    {
+     "no": "23",
+     "name": "Muñoz",
+     "full": "Víctor Muñoz",
+     "pos": "SUB",
+     "place": 0,
+     "came": {
+      "at": "67'",
+      "for": "Isak"
+     }
+    },
+    {
+     "no": "42",
+     "name": "Nyoni",
+     "full": "Trey Nyoni",
+     "pos": "SUB",
+     "place": 0,
+     "came": {
+      "at": "45'",
+      "for": "Frimpong"
+     }
+    },
+    {
+     "no": "53",
+     "name": "McConnell",
+     "full": "James McConnell",
+     "pos": "SUB",
+     "place": 0
+    },
+    {
+     "no": "25",
+     "name": "Mamardashvili",
+     "full": "Giorgi Mamardashvili",
+     "pos": "SUB",
+     "place": 0
+    },
+    {
+     "no": "21",
+     "name": "Tsimikas",
+     "full": "Kostas Tsimikas",
+     "pos": "SUB",
+     "place": 0
+    },
+    {
+     "no": "14",
+     "name": "Chiesa",
+     "full": "Federico Chiesa",
+     "pos": "SUB",
+     "place": 0,
+     "came": {
+      "at": "67'",
+      "for": "Kerkez"
+     }
+    },
+    {
+     "no": "15",
+     "name": "Leoni",
+     "full": "Giovanni Leoni",
+     "pos": "SUB",
+     "place": 0
+    },
+    {
+     "no": "67",
+     "name": "Koumas",
+     "full": "Lewis Koumas",
+     "pos": "SUB",
+     "place": 0,
+     "came": {
+      "at": "90'",
+      "for": "Barcola"
+     }
+    }
+   ]
+  },
+  "opp": {
+   "name": "Coventry City",
+   "formation": "3-4-2-1",
+   "xi": [
+    {
+     "no": "19",
+     "name": "Rushworth",
+     "full": "Carl Rushworth",
+     "pos": "G",
+     "place": 1
+    },
+    {
+     "no": "4",
+     "name": "Thomas",
+     "full": "Bobby Thomas",
+     "pos": "CD",
+     "place": 5
+    },
+    {
+     "no": "12",
+     "name": "Mfuni",
+     "full": "Stephen Mfuni",
+     "pos": "CD-L",
+     "place": 4
+    },
+    {
+     "no": "24",
+     "name": "Amenda",
+     "full": "Aurèle Amenda",
+     "pos": "CD-R",
+     "place": 6
+    },
+    {
+     "no": "29",
+     "name": "Torp",
+     "full": "Victor Torp",
+     "pos": "CM-L",
+     "place": 8
+    },
+    {
+     "no": "8",
+     "name": "Yirenkyi",
+     "full": "Caleb Yirenkyi",
+     "pos": "CM-R",
+     "place": 7
+    },
+    {
+     "no": "3",
+     "name": "Da Silva",
+     "full": "Jay Da Silva",
+     "pos": "LM",
+     "place": 3
+    },
+    {
+     "no": "27",
+     "name": "van Ewijk",
+     "full": "Milan van Ewijk",
+     "pos": "RM",
+     "place": 2
+    },
+    {
+     "no": "23",
+     "name": "Thomas-Asante",
+     "full": "Brandon Thomas-Asante",
+     "pos": "F",
+     "place": 9
+    },
+    {
+     "no": "38",
+     "name": "Hamer",
+     "full": "Gustavo Hamer",
+     "pos": "CF-L",
+     "place": 11,
+     "on": {
+      "no": "7",
+      "name": "Sakamoto",
+      "full": "Tatsuhiro Sakamoto",
+      "at": "68'"
+     }
+    },
+    {
+     "no": "5",
+     "name": "Rudoni",
+     "full": "Jack Rudoni",
+     "pos": "CF-R",
+     "place": 10,
+     "on": {
+      "no": "9",
+      "name": "Simms",
+      "full": "Ellis Simms",
+      "at": "80'"
+     }
+    }
+   ],
+   "subs": [
+    {
+     "no": "11",
+     "name": "Wright",
+     "full": "Haji Wright",
+     "pos": "SUB",
+     "place": 0
+    },
+    {
+     "no": "49",
+     "name": "Cherif",
+     "full": "Sidiki Cherif",
+     "pos": "SUB",
+     "place": 0
+    },
+    {
+     "no": "22",
+     "name": "Latibeaudiere",
+     "full": "Joel Latibeaudiere",
+     "pos": "SUB",
+     "place": 0
+    },
+    {
+     "no": "6",
+     "name": "Grimes",
+     "full": "Matt Grimes",
+     "pos": "SUB",
+     "place": 0
+    },
+    {
+     "no": "2",
+     "name": "Pinnock",
+     "full": "Ethan Pinnock",
+     "pos": "SUB",
+     "place": 0
+    },
+    {
+     "no": "34",
+     "name": "Gboho",
+     "full": "Yann Gboho",
+     "pos": "SUB",
+     "place": 0
+    },
+    {
+     "no": "25",
+     "name": "Bentley",
+     "full": "Daniel Bentley",
+     "pos": "SUB",
+     "place": 0
+    },
+    {
+     "no": "7",
+     "name": "Sakamoto",
+     "full": "Tatsuhiro Sakamoto",
+     "pos": "SUB",
+     "place": 0,
+     "came": {
+      "at": "68'",
+      "for": "Hamer"
+     }
+    },
+    {
+     "no": "9",
+     "name": "Simms",
+     "full": "Ellis Simms",
+     "pos": "SUB",
+     "place": 0,
+     "came": {
+      "at": "80'",
+      "for": "Rudoni"
+     }
+    }
+   ]
+  }
+ },
+ "table": {
+  "comp": "Premier League",
+  "pos": 3,
+  "of": 20,
+  "pts": 36,
+  "played": 19,
+  "w": 10,
+  "d": 6,
+  "l": 3,
+  "before": 5
+ },
+ "story": "Liverpool beat Coventry City 2-1 at Anfield, a win that lifted them from fifth to third in the Premier League. Coventry City went ahead in the 42nd minute, when Victor Torp scored from a Jay Da Silva assist, and Liverpool trailed 1-0 at half-time. Trey Nyoni, who had come off the bench for Jeremie Frimpong, levelled in the 69th minute from a Florian Wirtz assist. Alexis Mac Allister then scored the winner in stoppage time at the end of the match, set up by Dominik Szoboszlai, to put Liverpool 2-1 ahead. Liverpool had 77.1% of the possession and 30 shots to Coventry City's 14, with 10 of them on target. Carl Rushworth made eight saves for Coventry City, so it took Liverpool until the final minute to turn that volume of chances into the win.",
+ "storyV": 8,
+ "storyChecked": true
+}
