@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T17:01:10Z",
+  "updated": "2027-01-02T17:31:01Z",
   "venue": {
     "name": "Whiskey Girl",
     "address": "702 Fifth Ave (at G St), Gaslamp Quarter, San Diego, CA 92101",
@@ -431,12 +431,12 @@
         "pos": 6,
         "team": "Brentford",
         "p": 19,
-        "w": 8,
-        "d": 8,
+        "w": 7,
+        "d": 9,
         "l": 3,
         "gf": 36,
-        "ga": 21,
-        "pts": 32
+        "ga": 22,
+        "pts": 30
       },
       {
         "pos": 7,
@@ -561,6 +561,17 @@
       },
       {
         "pos": 18,
+        "team": "Crystal Palace",
+        "p": 19,
+        "w": 3,
+        "d": 5,
+        "l": 11,
+        "gf": 27,
+        "ga": 45,
+        "pts": 14
+      },
+      {
+        "pos": 19,
         "team": "Fulham",
         "p": 19,
         "w": 2,
@@ -568,17 +579,6 @@
         "l": 10,
         "gf": 16,
         "ga": 30,
-        "pts": 13
-      },
-      {
-        "pos": 19,
-        "team": "Crystal Palace",
-        "p": 19,
-        "w": 3,
-        "d": 4,
-        "l": 12,
-        "gf": 26,
-        "ga": 45,
         "pts": 13
       },
       {
@@ -596,36 +596,6 @@
     "week": 19,
     "weeks": 38,
     "next": {
-      "Brentford": {
-        "ko": "2027-01-02T15:00:00Z",
-        "opp": "Crystal Palace",
-        "ha": "H"
-      },
-      "Crystal Palace": {
-        "ko": "2027-01-02T15:00:00Z",
-        "opp": "Brentford",
-        "ha": "A"
-      },
-      "Sunderland": {
-        "ko": "2027-01-02T15:00:00Z",
-        "opp": "Hull City",
-        "ha": "H"
-      },
-      "Hull City": {
-        "ko": "2027-01-02T15:00:00Z",
-        "opp": "Sunderland",
-        "ha": "A"
-      },
-      "Nottingham Forest": {
-        "ko": "2027-01-02T15:00:00Z",
-        "opp": "Fulham",
-        "ha": "H"
-      },
-      "Fulham": {
-        "ko": "2027-01-02T15:00:00Z",
-        "opp": "Nottingham Forest",
-        "ha": "A"
-      },
       "AFC Bournemouth": {
         "ko": "2027-01-02T17:30:00Z",
         "opp": "Aston Villa",
@@ -1469,6 +1439,34 @@
   "news": [
     {
       "date": "2027-01-02",
+      "source": "The Guardian",
+      "title": "Alexis Mac Allister snatches late comeback win for Liverpool against spirited Coventry",
+      "summary": "Liverpool 2-1 Coventry",
+      "url": "https://www.theguardian.com/football/2027/jan/02/liverpool-coventry-premier-league-match-report",
+      "img": "https://i.guim.co.uk/img/media/5bdd9b61b398f988ab8130c2acd6bb1ed305f6e1/226_257_2289_1832/master/2289.jpg?width=460&quality=85&auto=format&fit=max&s=60ce19f947b63a4a8709f28d8221ffa6",
+      "big": "https://i.guim.co.uk/img/media/5bdd9b61b398f988ab8130c2acd6bb1ed305f6e1/226_257_2289_1832/master/2289.jpg?width=700&quality=85&auto=format&fit=max&s=83fce846825af78a4ad3293c8d1b0a02"
+    },
+    {
+      "date": "2027-01-02",
+      "source": "Liverpool Echo",
+      "title": "Liverpool player ratings as Trey Nyoni the 8/10 gamechanger in dramatic Coventry win",
+      "summary": "Ian Doyle with the Liverpool player ratings and scores from the Premier League clash at home to Coventry City on Saturday afternoon",
+      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-player-ratings-trey-nyoni-35128990",
+      "amp": true,
+      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35129201.ece/ALTERNATES/s615/0_GettyImages-2311988847-1.jpg",
+      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35129201.ece/ALTERNATES/s1200/0_GettyImages-2311988847-1.jpg"
+    },
+    {
+      "date": "2027-01-02",
+      "source": "Sky Sports",
+      "title": "Liverpool come from behind to beat Coventry in stoppage time",
+      "summary": "Liverpool completed a stunning second-half turnaround to beat Coventry City 2-1 at Anfield after falling behind to a goalkeeping howler from Alisson.",
+      "url": "https://www.skysports.com/football/liverpool-vs-coventry-city/report/559630",
+      "img": "https://e2.365dm.com/27/01/768x432/skysports-alexis-mac-allister_7446407.jpg?20270102165817",
+      "big": "https://e2.365dm.com/27/01/1600x900/skysports-alexis-mac-allister_7446407.jpg?20270102165817"
+    },
+    {
+      "date": "2027-01-02",
       "source": "Liverpool Echo",
       "title": "Rafa Benitez appointed Ipswich Town manager as ex-Liverpool and Everton boss makes shock return",
       "summary": "Former Liverpool and Everton boss Rafa Benitez has been appointed as the new manager of Premier League basement boys Ipswich Town",
@@ -1476,16 +1474,6 @@
       "amp": true,
       "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35128286.ece/ALTERNATES/s615/0_GettyImages-2301177391.jpg",
       "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35128286.ece/ALTERNATES/s1200/0_GettyImages-2301177391.jpg"
-    },
-    {
-      "date": "2027-01-02",
-      "source": "Liverpool Echo",
-      "title": "Liverpool winger Kieran Morrison released from hospital after suffering heart scare",
-      "summary": "Liverpool loan winger Kieran Morrison suffered dizziness and heart palpitations during his latest appearance on loan for Sheffield Wednesday on Friday",
-      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-winger-released-hospital-after-35128097",
-      "amp": true,
-      "img": "https://i2-prod.liverpoolecho.co.uk/incoming/article35128084.ece/ALTERNATES/s615/0_GettyImages-2292114380.jpg",
-      "big": "https://i2-prod.liverpoolecho.co.uk/incoming/article35128084.ece/ALTERNATES/s1200/0_GettyImages-2292114380.jpg"
     },
     {
       "date": "2026-12-31",
@@ -1534,15 +1522,6 @@
     },
     {
       "date": "2026-12-30",
-      "source": "The Guardian",
-      "title": "January transfer window 2027: what every Premier League club wants",
-      "summary": "A teenage EFL forward, Real Madrid striker and 6ft 9in goalkeeper feature in our look at who could come and go",
-      "url": "https://www.theguardian.com/football/2026/dec/31/january-transfer-window-2027-what-every-premier-league-club-wants",
-      "img": "https://i.guim.co.uk/img/media/2ee1449cd6800728d383bd930027257c0d3c5472/0_0_5000_4000/master/5000.jpg?width=460&quality=85&auto=format&fit=max&s=bfa7bc343a98506ea115373cb5c2cae2",
-      "big": "https://i.guim.co.uk/img/media/2ee1449cd6800728d383bd930027257c0d3c5472/0_0_5000_4000/master/5000.jpg?width=700&quality=85&auto=format&fit=max&s=fdf916a21382b7d7e15decc8268c7d3b"
-    },
-    {
-      "date": "2026-12-30",
       "source": "BBC Sport",
       "title": "A sliding-doors moment - so will the real Liverpool now stand up?",
       "summary": "Tyrone Mings' red card helps Liverpool to an improbable 5-2 comeback win at Aston Villa - but concerns remain over their persistent flaws.",
@@ -1567,15 +1546,6 @@
       "url": "https://www.bbc.co.uk/sport/football/articles/c9vggeynkmn2o",
       "img": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/3eb7/live/db854f30-035f-11f2-a3f2-9da47e927ae1.jpg",
       "big": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/3eb7/live/db854f30-035f-11f2-a3f2-9da47e927ae1.jpg"
-    },
-    {
-      "date": "2026-12-28",
-      "source": "BBC Sport",
-      "title": "Sutton's predictions v superstar DJ Paul Oakenfold",
-      "summary": "BBC Sport football expert Chris Sutton takes on superstar DJ Paul Oakenfold, plus the BBC readers and AI, with his predictions for the midweek Premier League fixtures.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c6700jl72718o",
-      "img": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/9367/live/5dfd51a0-02b7-11f2-b462-6bbda1ac84cb.png",
-      "big": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/9367/live/5dfd51a0-02b7-11f2-b462-6bbda1ac84cb.png"
     }
   ],
   "outlets": [
@@ -2953,8 +2923,8 @@
   },
   "fullUpdated": "2027-01-02T12:16:43Z",
   "health": {
-    "football-data.org": "2027-01-02T17:00:49Z",
-    "News feeds": "2027-01-02T17:00:53Z",
+    "football-data.org": "2027-01-02T17:30:50Z",
+    "News feeds": "2027-01-02T17:30:58Z",
     "Claude": "2027-01-02T12:16:43Z"
   },
   "cups": {

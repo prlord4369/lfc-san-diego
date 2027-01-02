@@ -550,5 +550,13 @@
  },
  "story": "Liverpool beat Coventry City 2-1 at Anfield, a win that lifted them from fifth to third in the Premier League. Coventry City went ahead in the 42nd minute, when Victor Torp scored from a Jay Da Silva assist, and Liverpool trailed 1-0 at half-time. Trey Nyoni, who had come off the bench for Jeremie Frimpong, levelled in the 69th minute from a Florian Wirtz assist. Alexis Mac Allister then scored the winner in stoppage time at the end of the match, set up by Dominik Szoboszlai, to put Liverpool 2-1 ahead. Liverpool had 77.1% of the possession and 30 shots to Coventry City's 14, with 10 of them on target. Carl Rushworth made eight saves for Coventry City, so it took Liverpool until stoppage time to turn that volume of chances into the win.",
  "storyV": 8,
- "storyChecked": true
+ "storyChecked": true,
+ "links": [
+  {
+   "source": "Liverpool Echo",
+   "title": "Liverpool player ratings as Trey Nyoni the 8/10 gamechanger in dramatic Coventry win",
+   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-player-ratings-trey-nyoni-35128990",
+   "amp": true
+  }
+ ]
 }
